@@ -1,9 +1,10 @@
 ---
 title: "딥러닝 멀티 GPU 기술"
 date: 2026-05-09T07:09:12+09:00
-tags: ["peim", "최신기술", "AI", "GPU", "멀티GPU", "분산학습", "데이터병렬", "모델병렬"]
+tags: ["peim", "pecs", "최신기술", "AI", "GPU", "멀티GPU", "분산학습", "데이터병렬", "모델병렬", "All-reduce", "AIDC"]
 draft: false
 exam_peim: ["134회"]
+exam_pecs: ["140회"]
 ---
 
 ## 개요
@@ -29,9 +30,9 @@ exam_peim: ["134회"]
 | **텐서 병렬화 (Tensor Parallelism)** | 단일 레이어(행렬)를 여러 GPU에 분할 | 레이어 내 병렬 | Transformer 레이어 분산 |
 
 **All-reduce 집합 통신**
-- 데이터 병렬화에서 모든 GPU의 그래디언트를 집계하는 연산
-- Ring All-reduce (NCCL): 대역폭 효율 95%+
-- AllReduce 지연이 병목 → InfiniBand, NVLink 중요
+- 데이터 병렬화에서 모든 GPU의 그래디언트를 집계하는 연산: 각 GPU가 계산한 로컬 그래디언트를 전체 합산(Reduce) 후, 그 결과를 모든 GPU에 다시 배포(Broadcast)하여 동일한 그래디언트로 파라미터를 갱신
+- **Ring All-reduce (NCCL)**: N개 GPU를 논리적 링(Ring)으로 연결, 인접 GPU끼리만 데이터를 주고받는 방식으로 Reduce-Scatter → All-gather 2단계 수행 — 특정 GPU에 트래픽이 집중되지 않아 대역폭 효율 95%+ 달성 (Tree All-reduce 등 다른 토폴로지도 존재)
+- AI 데이터센터(AIDC)의 초거대 GPU 클러스터에서는 All-reduce 통신량이 노드 수에 비례해 증가하므로 이 통신 지연이 학습 처리량의 핵심 병목 → InfiniBand·NVLink·NVSwitch 등 저지연 인터커넥트가 필수
 
 **장점 요약**
 - 학습 시간 단축 (GPU 수에 비례한 선형 스케일링 이상적)
@@ -83,3 +84,4 @@ exam_peim: ["134회"]
 ## 참고 기출
 
 - 134회 4교시 2번 (PEIM)
+- 140회 3교시 6번 (PECS) — 인공지능 데이터센터(AIDC)의 All-reduce

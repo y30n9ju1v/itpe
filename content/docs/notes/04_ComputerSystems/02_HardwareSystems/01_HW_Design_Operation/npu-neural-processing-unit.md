@@ -3,7 +3,7 @@ title: "NPU (신경망 처리장치, Neural Processing Unit)"
 date: 2026-05-09T14:07:16+09:00
 tags: ["pecs", "하드웨어시스템", "HW설계", "NPU", "AI가속기", "온디바이스AI", "딥러닝"]
 draft: false
-exam_pecs: ["134회"]
+exam_pecs: ["134회", "140회"]
 ---
 
 ## 개요
@@ -69,3 +69,4 @@ NPU(Neural Processing Unit)는 딥러닝 신경망 연산에 특화된 전용 �
 ## 참고 기출
 
 - 134회 1교시 8번 (PECS)
+- 140회 1교시 2번 (PECS)

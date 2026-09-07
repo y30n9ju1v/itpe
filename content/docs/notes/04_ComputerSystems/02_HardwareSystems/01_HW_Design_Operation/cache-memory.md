@@ -4,7 +4,7 @@ date: 2026-05-08T00:00:00+09:00
 tags: ["peim", "pecs", "컴퓨터시스템", "알고리즘", "캐시메모리", "쓰기정책", "캐시일관성", "멀티코어"]
 draft: false
 exam_peim: ["137회"]
-exam_pecs: ["135회"]
+exam_pecs: ["135회", "140회"]
 ---
 
 ## 개요
@@ -52,6 +52,18 @@ exam_pecs: ["135회"]
 - **S**hared: 여러 캐시에 공유, 미수정
 - **I**nvalid: 무효 (사용 불가)
 
+**MESI 상태 전이 동작 원리** (버스 스누핑 기반):
+
+| 이벤트 | Invalid → | Shared → | Exclusive → | Modified → |
+|--------|-----------|----------|-------------|------------|
+| **로컬 Read (Miss)** | 다른 캐시 無 → Exclusive / 다른 캐시 有 → Shared | 그대로 Shared | 그대로 Exclusive | 그대로 Modified |
+| **로컬 Write** | Modified (버스에 Invalidate 신호 브로드캐스트) | Modified (다른 캐시 Invalidate) | Modified (신호 불필요, 이미 단독 보유) | 그대로 Modified |
+| **다른 코어의 Read 감지** | 영향 없음 | 그대로 Shared | Shared로 전이 (필요 시 데이터 공유) | Shared로 전이 + 메모리에 Write-Back |
+| **다른 코어의 Write 감지** | 영향 없음 | Invalid로 전이 | Invalid로 전이 | Invalid로 전이 + 메모리에 Write-Back |
+
+- 각 코어의 캐시 컨트롤러는 공유 버스를 상시 감시(Snooping)하다가 다른 코어의 R/W 요청을 감지하면 자신의 캐시 라인 상태를 전이시켜 항상 하나의 최신 값만 Modified/Exclusive로 존재하도록 보장한다.
+- Modified 상태에서 다른 코어가 접근하면 캐시 간 직접 전달(Cache-to-Cache Transfer) 또는 메모리 Write-Back 후 Shared로 전이한다.
+
 ## 출제 포인트
 
 - Write-Through vs Write-Back 비교 (장단점 포함)
@@ -69,3 +81,4 @@ exam_pecs: ["135회"]
 
 - 137회 2교시 1번 (PEIM)
 - 135회 2교시 4번 (PECS)
+- 140회 3교시 2번 (PECS) — 멀티코어 캐시 일관성 문제와 MESI 프로토콜 동작 원리

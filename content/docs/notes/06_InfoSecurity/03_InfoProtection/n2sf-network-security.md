@@ -1,9 +1,10 @@
 ---
 title: "국가 망 보안체계 N²SF (National Network Security Framework)"
 date: 2026-05-08T00:00:00+09:00
-tags: ["peim", "정보보안", "정보보호", "N2SF", "망보안", "국가정보원", "공공보안"]
+tags: ["peim", "pecs", "정보보안", "정보보호", "N2SF", "망보안", "국가정보원", "공공보안"]
 draft: false
 exam_peim: ["137회"]
+exam_pecs: ["140회"]
 ---
 
 ## 개요
@@ -71,3 +72,4 @@ exam_peim: ["137회"]
 ## 참고 기출
 
 - 137회 3교시 6번 (PEIM)
+- 140회 1교시 9번 (PECS)

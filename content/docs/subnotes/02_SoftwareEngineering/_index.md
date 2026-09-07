@@ -7,8 +7,12 @@ title: "소프트웨어공학"
 | :--- | :--- | :--- |
 | 1 | [애자일 규모/일정 산정 기법]({{< relref "/docs/subnotes/02_SoftwareEngineering/agile-estimation" >}}) | 사용자 스토리의 복잡도를 상대 지표인 **스토리 포인트**로 정의하고 **플래닝 포커**로 합의해 범위를 조율하는 애자일 일정 관리 기법 |
 | 2 | [애자일 개발방법론]({{< relref "/docs/subnotes/02_SoftwareEngineering/agile-sw-development" >}}) | 짧은 개발 주기(**Sprint**)를 반복하며 작동 가능한 SW를 신속히 인도하고 고객 피드백을 상시 반영하는 개발방법론 |
+| 2-1 | [AI 생성 코드·오픈웨이트 모델의 오픈소스 라이선스 리스크]({{< relref "/docs/subnotes/02_SoftwareEngineering/ai-generated-code-license-risk" >}}) | 생성형AI 학습코드베이스 기반 코드생성·오픈웨이트모델 활용 시 원본오픈소스 라이선스 의무(고지·소스공개·동일조건배포) 승계여부 불분명 → 컴플라이언스 리스크 발생 |
 | 3 | [AI 소프트웨어 품질 보증 테스트 기법]({{< relref "/docs/subnotes/02_SoftwareEngineering/ai-sw-testing" >}}) | 입력 간 관계로 검증하는 **메타모픽 테스트**, 뉴런 활성화를 측정하는 **뉴런 커버리지**, 강건성 검증 등 AI 특화 테스트 기법 |
 | 4 | [블랙박스 & 경계값 테스트]({{< relref "/docs/subnotes/02_SoftwareEngineering/black-white-box-testing" >}}) | 요구사항 명세로 기능 정합성을 검증하는 **블랙박스**와 소스코드의 제어 구조를 검증하는 **화이트박스** 테스팅 기법 |
+| 4-1 | [카오스 엔지니어링]({{< relref "/docs/subnotes/02_SoftwareEngineering/chaos-engineering" >}}) | 운영중인 분산시스템에 의도적으로 장애를 주입해 복원력(Resilience)을 사전검증하는 실천방법론, Netflix Chaos Monkey에서 유래, "장애는 필연적으로 발생한다"는 전제 |
+| 4-2 | [CI/CD]({{< relref "/docs/subnotes/02_SoftwareEngineering/ci-cd" >}}) | 코드 변경사항을 짧은주기로 통합·검증하는 **CI(지속적통합)**와, 신속·안전하게 운영환경까지 전달·배포하는 **CD(지속적전달/배포)**로 구성된 DevOps 핵심 자동화 실천방법론 |
+| 4-3 | [상속보다 조합]({{< relref "/docs/subnotes/02_SoftwareEngineering/composition-over-inheritance" >}}) | 객체지향설계에서 코드재사용을 위해 클래스상속(Inheritance)보다 객체조합(Composition)을 우선고려해야 한다는 GoF 강조 설계원칙, 상속의 경직성·결합도 문제 회피 |
 | 5 | [형상관리와 기준선]({{< relref "/docs/subnotes/02_SoftwareEngineering/configuration-management-baseline" >}}) | 산출물(형상항목)의 변경을 체계적으로 관리해 무결성과 추적성을 보장하는 **형상관리**와, 승인된 시점의 형상항목 집합인 **기준선** |
 | 6 | [배포 전략 및 무중단 배포]({{< relref "/docs/subnotes/02_SoftwareEngineering/deployment-strategy" >}}) | 시스템 다운타임 없이 새 버전의 애플리케이션을 안전하게 릴리즈하는 트래픽 제어 및 배포 자동화 기술 |
 | 7 | [데브옵스, SRE, 플랫폼 엔지니어링]({{< relref "/docs/subnotes/02_SoftwareEngineering/devops-sre-platform" >}}) | DevOps 사상을 SW 공학으로 실현한 **SRE(사이트 신뢰성 공학)**와, 인지 부하를 줄이는 내부 개발자 플랫폼(**IDP**) 기반 **플랫폼 엔지니어링** |
@@ -18,11 +22,13 @@ title: "소프트웨어공학"
 | 11 | [ITA 기반 H/W 용량산정]({{< relref "/docs/subnotes/02_SoftwareEngineering/hw-capacity-planning" >}}) | 목표 시스템의 업무 처리 능력 요구사항을 만족시키는 CPU·Memory·Storage·Network의 최소 필요 규모를 정량적으로 도출하는 프로세스로, ITA 기반 공공 사업에서는 산정 결과가 예산 편성의 공식 근거가 됨 |
 | 12 | [소프트웨어 설계 원리 (추상화, 정보은닉, 단계적분해, 모듈화)]({{< relref "/docs/subnotes/02_SoftwareEngineering/information-hiding" >}}) | SW 개발 시 복잡성을 관리하고 품질을 확보하기 위한 4대 설계 원칙으로, 핵심 본질만 추출하는 **추상화**, David Parnas가 1972년 제안한 원칙으로 모듈 내부 구현을 인터페이스 뒤로 은폐하는 **정보은닉**, 상위→하위로 점진 분할하는 **단계적 분해**, 독립된 SW 단위로 형상화하는 **모듈화**가 순서대로 유기적으로 연결되어 유지보수성·재사용성의 기반을 형성 |
 | 13 | [ISMP와 ISP, EA/ITA 비교]({{< relref "/docs/subnotes/02_SoftwareEngineering/ismp-isp" >}}) | 특정 SW 개발 사업의 상세 분석과 RFP 마련을 위해 업무·IT 현황과 요구사항을 분석하고 **기능점수(FP) 도출 가능 수준까지** 기능적·기술적 요건을 상세 기술하여 구축 전략 및 이행 계획을 수립하는 활동으로, 전사 정보화 로드맵인 **ISP**의 추상적 전략을 본 사업(SI) 발주 직전 정밀 요건으로 구체화하는 징검다리 |
+| 13-1 | [ISO/IEC 25010 소프트웨어 품질모델]({{< relref "/docs/subnotes/02_SoftwareEngineering/iso-25010" >}}) | SQuaRE(Software product Quality Requirements and Evaluation) 시리즈 핵심표준, SW제품품질을 8대주특성·다수부특성으로 정의한 국제품질모델, 기존 ISO/IEC 9126을 대체, 품질요구정의·설계·평가 공통기준 |
 | 14 | [로우코드/노코드와 제품계열 방법론]({{< relref "/docs/subnotes/02_SoftwareEngineering/lowcode-productline" >}}) | 시민개발자가 시각적 개발로 앱을 신속 생산하는 **로우코드/노코드**와, 공통 핵심 자산 기반 **제품계열 방법론(SPL)** |
 | 15 | [McCabe 순환 복잡도]({{< relref "/docs/subnotes/02_SoftwareEngineering/mccabe-complexity" >}}) | 제어 흐름 그래프(**CFG**)를 분석해 프로그램의 선형 독립 경로 수를 계산하는 정적 소프트웨어 복잡도 메트릭 |
 | 16 | [MCDC & 커버리지]({{< relref "/docs/subnotes/02_SoftwareEngineering/mcdc-coverage" >}}) | 복합 조건식에서 각 개별 조건이 다른 조건의 영향 없이 전체 결정 결과에 독립적으로 영향을 미치는지 검증하는 화이트박스 커버리지 기법 |
 | 17 | [MLOps와 DevOps 비교]({{< relref "/docs/subnotes/02_SoftwareEngineering/mlops-devops" >}}) | 코드 개발·운영을 통합하는 DevOps에, 데이터·모델의 학습·검증·배포를 자동화하는 **CT**를 결합한 ML 특화 운영 방법론 |
 | 18 | [MSA 아키텍처]({{< relref "/docs/subnotes/02_SoftwareEngineering/msa-architecture" >}}) | 애플리케이션을 비즈니스 영역(**Bounded Context**)별 독립 배포·확장 가능한 최소 단위 서비스 집합으로 설계하는 아키텍처 스타일 |
+| 18-1 | [관찰 가능성과 Logs·Metrics·Traces]({{< relref "/docs/subnotes/02_SoftwareEngineering/observability-logs-metrics-traces" >}}) | 사전정의 지표 감시로 알려진 문제를 탐지하는 **모니터링**과 달리, 로그·메트릭·트레이스 등 외부신호만으로 내부상태를 추론해 예상치 못한 새 문제까지 진단하는 시스템속성이 **관찰 가능성(Observability)**, MSA 환경에서 필수 |
 | 19 | [오픈소스 라이선스 정책 변경과 SBOM 공급망 관리]({{< relref "/docs/subnotes/02_SoftwareEngineering/opensource-license-sbom" >}}) | 클라우드 무임승차 문제로 Redis·MongoDB 등이 개방형에서 준폐쇄형(**SSPL·BSL**)으로 전환하는 추세와, 공급망 보안 수단 **SBOM** |
 | 20 | [성능 테스트와 리틀의 법칙(Little's Law)]({{< relref "/docs/subnotes/02_SoftwareEngineering/performance-testing-littlelaw" >}}) | 부하 상황에서 시스템의 속도(Speed)·확장성(Scalability)·안정성(Stability)을 비즈니스 요구사항 기준으로 검증하는 비기능 테스트로, 대기 이론에 기반한 **리틀의 법칙(L = λ × W)**을 통해 목표 동시 사용자 수와 응답시간으로부터 필요 처리율(TPS)을 수학적으로 도출하여 성능 목표의 객관적 근거를 제공 |
 | 21 | [품질보증(QA)/품질통제(QC)와 QC 7도구]({{< relref "/docs/subnotes/02_SoftwareEngineering/qa-qc-7tools" >}}) | **QA**는 소프트웨어가 품질 목표를 달성하도록 개발 프로세스를 계획·수행·감시하는 예방 중심 활동(프로세스 지향), **QC**는 산출물이 품질 기준을 충족하는지 검사하여 결함을 발견·수정하는 활동(제품 지향)이며, **QC 7도구**는 QC 수행 시 품질 데이터를 수집·시각화·분석하는 구 7도구(수치)와 신 7도구(언어)의 통계적 기법 집합 |

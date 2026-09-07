@@ -15,6 +15,19 @@
       "category": "03_DataProcessing"
     },
     {
+      "id": "notes/03_DataProcessing/01_DataStructures/bloom-filter",
+      "title": "블룸 필터 (Bloom Filter)",
+      "tags": [
+        "pecs",
+        "자료처리",
+        "자료구조",
+        "블룸필터",
+        "확률적자료구조",
+        "해시함수"
+      ],
+      "category": "03_DataProcessing"
+    },
+    {
       "id": "notes/03_DataProcessing/01_DataStructures/linked-list",
       "title": "연결 리스트 (Linked List)",
       "tags": [
@@ -54,6 +67,20 @@
         "동적해싱",
         "버킷",
         "디렉토리"
+      ],
+      "category": "03_DataProcessing"
+    },
+    {
+      "id": "notes/03_DataProcessing/03_DBMS_Distributed/lsm-tree",
+      "title": "LSM-Tree (Log-Structured Merge-Tree)",
+      "tags": [
+        "pecs",
+        "자료처리",
+        "DBMS및분산",
+        "LSM-Tree",
+        "NoSQL",
+        "쓰기최적화",
+        "컴팩션"
       ],
       "category": "03_DataProcessing"
     },
@@ -401,6 +428,20 @@
       "category": "03_DataProcessing"
     },
     {
+      "id": "notes/03_DataProcessing/04_DataMining/time-series-anomaly-detection",
+      "title": "시계열 데이터 이상치 탐지",
+      "tags": [
+        "peim",
+        "자료처리",
+        "데이터마이닝",
+        "시계열",
+        "이상치탐지",
+        "딥러닝",
+        "실시간탐지"
+      ],
+      "category": "03_DataProcessing"
+    },
+    {
       "id": "notes/03_DataProcessing/04_DataMining/outlier-detection",
       "title": "아웃라이어(Outlier) 탐지",
       "tags": [
@@ -412,6 +453,20 @@
         "전역이상치",
         "맥락이상치",
         "군집이상치"
+      ],
+      "category": "03_DataProcessing"
+    },
+    {
+      "id": "notes/03_DataProcessing/04_DataMining/synthetic-data",
+      "title": "합성데이터 (Synthetic Data)",
+      "tags": [
+        "peim",
+        "자료처리",
+        "데이터마이닝",
+        "합성데이터",
+        "GAN",
+        "데이터증강",
+        "프라이버시보호"
       ],
       "category": "03_DataProcessing"
     },
@@ -499,6 +554,20 @@
         "ISMS-P",
         "인증",
         "개인정보"
+      ],
+      "category": "06_InfoSecurity"
+    },
+    {
+      "id": "notes/06_InfoSecurity/04_AdminSecurity/info-security-compliance",
+      "title": "정보보호 컴플라이언스",
+      "tags": [
+        "peim",
+        "정보보안",
+        "관리적보안",
+        "정보보호컴플라이언스",
+        "ISMS",
+        "개인정보보호법",
+        "규제대응"
       ],
       "category": "06_InfoSecurity"
     },
@@ -674,7 +743,7 @@
     },
     {
       "id": "notes/06_InfoSecurity/02_SecuritySystems/owasp-llm-top10",
-      "title": "OWASP LLM Top 10 (2025)",
+      "title": "OWASP LLM Top 10 (2023 아카이브)",
       "tags": [
         "peim",
         "정보보안",
@@ -683,6 +752,21 @@
         "LLM",
         "AI보안",
         "프롬프트인젝션"
+      ],
+      "category": "06_InfoSecurity"
+    },
+    {
+      "id": "notes/06_InfoSecurity/01_SecurityTech/non-human-identity",
+      "title": "비인간 신원 (NHI, Non-Human Identities) 보안 취약점",
+      "tags": [
+        "peim",
+        "정보보안",
+        "보안기술",
+        "NHI",
+        "비인간신원",
+        "서비스계정",
+        "API키",
+        "IAM"
       ],
       "category": "06_InfoSecurity"
     },
@@ -730,7 +814,7 @@
     },
     {
       "id": "notes/06_InfoSecurity/01_SecurityTech/llm-security-threats-owasp",
-      "title": "LLM 보안 위협 (OWASP LLM Top 10)",
+      "title": "LLM 보안 위협 (OWASP LLM Top 10 2023 아카이브)",
       "tags": [
         "pecs",
         "정보보안",
@@ -869,15 +953,44 @@
       "category": "06_InfoSecurity"
     },
     {
-      "id": "notes/06_InfoSecurity/05_DigitalForensics/digital-forensics-artifact",
-      "title": "디지털 포렌식 아티팩트 (Digital Forensics Artifact)",
+      "id": "notes/06_InfoSecurity/01_SecurityTech/ai-frontier-model-security-threat",
+      "title": "고성능 AI 모델의 보안 위협 (사이버공격 지원·자율성 통제상실)",
+      "tags": [
+        "peim",
+        "정보보안",
+        "보안기술",
+        "AI보안",
+        "프론티어모델",
+        "자율성위협",
+        "AI에이전트보안"
+      ],
+      "category": "06_InfoSecurity"
+    },
+    {
+      "id": "notes/06_InfoSecurity/05_DigitalForensics/digital-forensics",
+      "title": "디지털 포렌식 (Digital Forensics)",
       "tags": [
         "peim",
         "정보보안",
         "디지털포렌식",
+        "증거수집",
+        "포렌식원칙",
+        "포렌식절차"
+      ],
+      "category": "06_InfoSecurity"
+    },
+    {
+      "id": "notes/06_InfoSecurity/05_DigitalForensics/digital-forensics-artifact",
+      "title": "디지털 포렌식 아티팩트 (Digital Forensics Artifact)",
+      "tags": [
+        "peim",
+        "pecs",
+        "정보보안",
+        "디지털포렌식",
         "아티팩트",
         "증거수집",
-        "포렌식분석"
+        "포렌식분석",
+        "포렌식소프트웨어"
       ],
       "category": "06_InfoSecurity"
     },
@@ -886,6 +999,7 @@
       "title": "국가 망 보안체계 N²SF (National Network Security Framework)",
       "tags": [
         "peim",
+        "pecs",
         "정보보안",
         "정보보호",
         "N2SF",
@@ -1014,12 +1128,14 @@
       "title": "가명처리 기법 (Pseudonymization)",
       "tags": [
         "peim",
+        "pecs",
         "정보보안",
         "개인정보보호",
         "가명처리",
         "비식별화",
         "개인정보보호법",
-        "데이터활용"
+        "데이터활용",
+        "가명정보처리단계"
       ],
       "category": "06_InfoSecurity"
     },
@@ -1092,6 +1208,21 @@
         "슈퍼네팅",
         "VLSM",
         "IP주소설계"
+      ],
+      "category": "05_Networks"
+    },
+    {
+      "id": "notes/05_Networks/04_Network_QualityEval/fifo-vs-wfq-queueing",
+      "title": "FIFO와 WFQ 큐잉 방식 비교",
+      "tags": [
+        "peim",
+        "컴퓨터시스템및정보통신",
+        "네트워크품질평가",
+        "FIFO",
+        "WFQ",
+        "큐잉",
+        "QoS",
+        "혼잡제어"
       ],
       "category": "05_Networks"
     },
@@ -1195,6 +1326,33 @@
       "category": "05_Networks"
     },
     {
+      "id": "notes/05_Networks/01_Network_Protocol/cdma",
+      "title": "CDMA (Code Division Multiple Access)",
+      "tags": [
+        "peim",
+        "컴퓨터시스템및정보통신",
+        "네트워크프로토콜",
+        "CDMA",
+        "다중접속",
+        "확산코드",
+        "이동통신"
+      ],
+      "category": "05_Networks"
+    },
+    {
+      "id": "notes/05_Networks/01_Network_Protocol/differential-manchester-encoding",
+      "title": "차등적 맨체스터 부호화 (Differential Manchester Encoding)",
+      "tags": [
+        "peim",
+        "컴퓨터시스템및정보통신",
+        "네트워크프로토콜",
+        "맨체스터부호화",
+        "디지털부호화",
+        "물리계층"
+      ],
+      "category": "05_Networks"
+    },
+    {
       "id": "notes/05_Networks/01_Network_Protocol/soap-vs-rest",
       "title": "SOAP와 REST 비교",
       "tags": [
@@ -1205,6 +1363,34 @@
         "REST",
         "웹서비스",
         "API"
+      ],
+      "category": "05_Networks"
+    },
+    {
+      "id": "notes/05_Networks/01_Network_Protocol/csma-ca",
+      "title": "CSMA/CA (Carrier Sense Multiple Access with Collision Avoidance)",
+      "tags": [
+        "peim",
+        "컴퓨터시스템및정보통신",
+        "네트워크프로토콜",
+        "CSMACA",
+        "무선랜",
+        "매체접근제어",
+        "WiFi"
+      ],
+      "category": "05_Networks"
+    },
+    {
+      "id": "notes/05_Networks/01_Network_Protocol/tdma",
+      "title": "TDMA (Time Division Multiple Access)",
+      "tags": [
+        "peim",
+        "컴퓨터시스템및정보통신",
+        "네트워크프로토콜",
+        "TDMA",
+        "다중접속",
+        "시분할",
+        "이동통신"
       ],
       "category": "05_Networks"
     },
@@ -1279,6 +1465,20 @@
       "category": "05_Networks"
     },
     {
+      "id": "notes/05_Networks/03_CommunicationSystems/5g-private-network",
+      "title": "5G 특화망 (5G Private Network)",
+      "tags": [
+        "pecs",
+        "통신시스템",
+        "5G",
+        "특화망",
+        "이음5G",
+        "산업용네트워크",
+        "보안위협"
+      ],
+      "category": "05_Networks"
+    },
+    {
       "id": "notes/05_Networks/03_CommunicationSystems/shannon-channel-capacity",
       "title": "채널용량과 샤논 제3정리 (Shannon Information Capacity Theorem)",
       "tags": [
@@ -1318,6 +1518,22 @@
         "SONET",
         "디지털계위",
         "전송시스템"
+      ],
+      "category": "05_Networks"
+    },
+    {
+      "id": "notes/05_Networks/03_CommunicationSystems/5g-network-slicing",
+      "title": "5G 네트워크 슬라이싱 (5G Network Slicing)",
+      "tags": [
+        "pecs",
+        "통신시스템",
+        "5G",
+        "네트워크슬라이싱",
+        "NFV",
+        "SDN",
+        "eMBB",
+        "URLLC",
+        "mMTC"
       ],
       "category": "05_Networks"
     },
@@ -1379,6 +1595,20 @@
       "category": "04_ComputerSystems"
     },
     {
+      "id": "notes/04_ComputerSystems/06_InfraArchitecture/rto-rpo",
+      "title": "RTO와 RPO (Recovery Time/Point Objective)",
+      "tags": [
+        "peim",
+        "컴퓨터시스템및정보통신",
+        "인프라아키텍처",
+        "RTO",
+        "RPO",
+        "재해복구",
+        "BCP"
+      ],
+      "category": "04_ComputerSystems"
+    },
+    {
       "id": "notes/04_ComputerSystems/06_InfraArchitecture/cbdc",
       "title": "중앙은행 디지털 화폐 (CBDC, Central Bank Digital Currency)",
       "tags": [
@@ -1422,6 +1652,34 @@
       "category": "04_ComputerSystems"
     },
     {
+      "id": "notes/04_ComputerSystems/06_InfraArchitecture/ai-supercomputing-platform",
+      "title": "AI 슈퍼컴퓨팅 플랫폼 (AI Supercomputing Platform)",
+      "tags": [
+        "peim",
+        "컴퓨터시스템및정보통신",
+        "인프라아키텍처",
+        "AI슈퍼컴퓨팅",
+        "GPU클러스터",
+        "고성능컴퓨팅",
+        "멀티모달"
+      ],
+      "category": "04_ComputerSystems"
+    },
+    {
+      "id": "notes/04_ComputerSystems/06_InfraArchitecture/dr-strategy-active-passive-pilot-light",
+      "title": "DR 전략: Active-Active, Active-Passive, Pilot Light 비교",
+      "tags": [
+        "peim",
+        "컴퓨터시스템및정보통신",
+        "인프라아키텍처",
+        "재해복구",
+        "PilotLight",
+        "ActivePassive",
+        "DR전략"
+      ],
+      "category": "04_ComputerSystems"
+    },
+    {
       "id": "notes/04_ComputerSystems/06_InfraArchitecture/multi-region-active-active",
       "title": "다중지역 동시 가동방식 재해복구 (Multi-Region Active-Active)",
       "tags": [
@@ -1432,6 +1690,21 @@
         "Active-Active",
         "멀티리전",
         "DR"
+      ],
+      "category": "04_ComputerSystems"
+    },
+    {
+      "id": "notes/04_ComputerSystems/06_InfraArchitecture/five-nines-availability",
+      "title": "Five Nines 가용성 (99.999% 고가용성)",
+      "tags": [
+        "pecs",
+        "컴퓨터시스템및정보통신",
+        "인프라아키텍처",
+        "가용성",
+        "FiveNines",
+        "이중화",
+        "HA",
+        "SPOF"
       ],
       "category": "04_ComputerSystems"
     },
@@ -1468,12 +1741,14 @@
       "title": "CXL (Compute Express Link)",
       "tags": [
         "peim",
+        "pecs",
         "컴퓨터시스템및정보통신",
         "인프라아키텍처",
         "CXL",
         "메모리확장",
         "이종컴퓨팅",
-        "PCIe"
+        "PCIe",
+        "메모리벽"
       ],
       "category": "04_ComputerSystems"
     },
@@ -1496,13 +1771,15 @@
       "title": "대규모 AI 데이터센터 구축 기술",
       "tags": [
         "peim",
+        "pecs",
         "컴퓨터시스템및정보통신",
         "인프라아키텍처",
         "데이터센터",
         "DCI",
         "저지연",
         "스케일링",
-        "AI인프라"
+        "AI인프라",
+        "AIDC"
       ],
       "category": "04_ComputerSystems"
     },
@@ -1608,6 +1885,20 @@
       "category": "04_ComputerSystems"
     },
     {
+      "id": "notes/04_ComputerSystems/03_SystemSoftware/01_OS_Embedded/hrn-scheduling",
+      "title": "HRN 스케줄링 알고리즘 (Highest Response-ratio Next)",
+      "tags": [
+        "pecs",
+        "시스템소프트웨어및응용소프트웨어",
+        "운영체제",
+        "HRN",
+        "CPU스케줄링",
+        "기아현상",
+        "Aging"
+      ],
+      "category": "04_ComputerSystems"
+    },
+    {
       "id": "notes/04_ComputerSystems/03_SystemSoftware/01_OS_Embedded/intermittent-computing",
       "title": "인터미턴트 컴퓨팅 (Intermittent Computing)",
       "tags": [
@@ -1691,6 +1982,20 @@
       "category": "04_ComputerSystems"
     },
     {
+      "id": "notes/04_ComputerSystems/03_SystemSoftware/01_OS_Embedded/zombie-process",
+      "title": "좀비 프로세스 (Zombie Process)",
+      "tags": [
+        "peim",
+        "컴퓨터시스템및정보통신",
+        "운영체제",
+        "좀비프로세스",
+        "고아프로세스",
+        "프로세스관리",
+        "리눅스"
+      ],
+      "category": "04_ComputerSystems"
+    },
+    {
       "id": "notes/04_ComputerSystems/01_CS_Fundamentals/risc-v",
       "title": "RISC-V",
       "tags": [
@@ -1737,6 +2042,7 @@
       "title": "서버리스 컴퓨팅 (Serverless Computing)",
       "tags": [
         "peim",
+        "pecs",
         "컴퓨터시스템및정보통신",
         "가상화",
         "서버리스",
@@ -1790,6 +2096,20 @@
       "category": "04_ComputerSystems"
     },
     {
+      "id": "notes/04_ComputerSystems/02_HardwareSystems/01_HW_Design_Operation/memory-wall",
+      "title": "메모리 벽 (Memory Wall)",
+      "tags": [
+        "pecs",
+        "하드웨어시스템",
+        "HW설계",
+        "메모리벽",
+        "CXL",
+        "메모리대역폭",
+        "폰노이만병목"
+      ],
+      "category": "04_ComputerSystems"
+    },
+    {
       "id": "notes/04_ComputerSystems/02_HardwareSystems/01_HW_Design_Operation/hw-sizing-guideline",
       "title": "정보시스템 하드웨어 규모산정 방법 (TTAK.KO-10.0292/R3)",
       "tags": [
@@ -1814,6 +2134,34 @@
         "쓰기정책",
         "캐시일관성",
         "멀티코어"
+      ],
+      "category": "04_ComputerSystems"
+    },
+    {
+      "id": "notes/04_ComputerSystems/02_HardwareSystems/01_HW_Design_Operation/asic",
+      "title": "ASIC (주문형 반도체, Application-Specific Integrated Circuit)",
+      "tags": [
+        "pecs",
+        "하드웨어시스템",
+        "HW설계",
+        "ASIC",
+        "반도체",
+        "AI가속기",
+        "FPGA"
+      ],
+      "category": "04_ComputerSystems"
+    },
+    {
+      "id": "notes/04_ComputerSystems/02_HardwareSystems/01_HW_Design_Operation/memory-hierarchy",
+      "title": "메모리 계층구조 (Memory Hierarchy)",
+      "tags": [
+        "pecs",
+        "하드웨어시스템",
+        "HW설계",
+        "메모리계층",
+        "지역성",
+        "메모리대역폭",
+        "HBM"
       ],
       "category": "04_ComputerSystems"
     },
@@ -1901,6 +2249,20 @@
       "category": "04_ComputerSystems"
     },
     {
+      "id": "notes/04_ComputerSystems/02_HardwareSystems/01_HW_Design_Operation/storage-types-block-file-object",
+      "title": "블록·파일·오브젝트 스토리지 비교",
+      "tags": [
+        "peim",
+        "컴퓨터시스템및정보통신",
+        "HW구성설계운영",
+        "블록스토리지",
+        "파일스토리지",
+        "오브젝트스토리지",
+        "AI인프라"
+      ],
+      "category": "04_ComputerSystems"
+    },
+    {
       "id": "notes/04_ComputerSystems/02_HardwareSystems/01_HW_Design_Operation/mmu-memory-management-unit",
       "title": "MMU (Memory Management Unit)",
       "tags": [
@@ -1943,6 +2305,20 @@
       "category": "04_ComputerSystems"
     },
     {
+      "id": "notes/02_SoftwareEngineering/04_Operation_Maintenance/chaos-engineering",
+      "title": "카오스 엔지니어링 (Chaos Engineering)",
+      "tags": [
+        "pecs",
+        "소프트웨어공학",
+        "운영관리",
+        "카오스엔지니어링",
+        "SRE",
+        "장애복원력",
+        "가용성"
+      ],
+      "category": "02_SoftwareEngineering"
+    },
+    {
       "id": "notes/02_SoftwareEngineering/04_Operation_Maintenance/reengineering-reverse-engineering",
       "title": "재공학과 역공학 (Re-engineering & Reverse-engineering)",
       "tags": [
@@ -1952,6 +2328,37 @@
         "재공학",
         "역공학",
         "레거시"
+      ],
+      "category": "02_SoftwareEngineering"
+    },
+    {
+      "id": "notes/02_SoftwareEngineering/04_Operation_Maintenance/observability-logs-metrics-traces",
+      "title": "관찰 가능성(Observability)과 Logs·Metrics·Traces",
+      "tags": [
+        "pecs",
+        "소프트웨어공학",
+        "운영관리",
+        "Observability",
+        "모니터링",
+        "로그",
+        "메트릭",
+        "분산추적",
+        "MSA"
+      ],
+      "category": "02_SoftwareEngineering"
+    },
+    {
+      "id": "notes/02_SoftwareEngineering/01_Dev_Methodology/ai-generated-code-license-risk",
+      "title": "AI 생성 코드·오픈웨이트 모델의 오픈소스 라이선스 리스크",
+      "tags": [
+        "peim",
+        "소프트웨어공학",
+        "개발방법론",
+        "오픈소스라이선스",
+        "AI생성코드",
+        "오픈웨이트",
+        "컴플라이언스",
+        "AI거버넌스"
       ],
       "category": "02_SoftwareEngineering"
     },
@@ -2069,6 +2476,20 @@
       "category": "02_SoftwareEngineering"
     },
     {
+      "id": "notes/02_SoftwareEngineering/01_Dev_Methodology/ci-cd",
+      "title": "CI/CD (지속적 통합/지속적 배포)",
+      "tags": [
+        "pecs",
+        "시스템소프트웨어및응용소프트웨어",
+        "개발방법론",
+        "CI/CD",
+        "DevOps",
+        "자동화",
+        "파이프라인"
+      ],
+      "category": "02_SoftwareEngineering"
+    },
+    {
       "id": "notes/02_SoftwareEngineering/01_Dev_Methodology/tailoring",
       "title": "개발방법론 테일러링 (Tailoring)",
       "tags": [
@@ -2132,6 +2553,34 @@
         "정보은닉",
         "캡슐화",
         "객체지향"
+      ],
+      "category": "02_SoftwareEngineering"
+    },
+    {
+      "id": "notes/02_SoftwareEngineering/02_Analysis_Design/atam",
+      "title": "ATAM (Architecture Trade-off Analysis Method)",
+      "tags": [
+        "peim",
+        "소프트웨어공학",
+        "SW분석설계",
+        "ATAM",
+        "아키텍처평가",
+        "품질속성",
+        "트레이드오프"
+      ],
+      "category": "02_SoftwareEngineering"
+    },
+    {
+      "id": "notes/02_SoftwareEngineering/02_Analysis_Design/composition-over-inheritance",
+      "title": "상속보다 조합 (Composition over Inheritance)",
+      "tags": [
+        "pecs",
+        "시스템소프트웨어및응용소프트웨어",
+        "응용SW",
+        "객체지향설계",
+        "상속",
+        "조합",
+        "설계원칙"
       ],
       "category": "02_SoftwareEngineering"
     },
@@ -2276,6 +2725,20 @@
       "category": "02_SoftwareEngineering"
     },
     {
+      "id": "notes/02_SoftwareEngineering/05_SW_Quality/iso-25010",
+      "title": "ISO/IEC 25010 소프트웨어 품질모델",
+      "tags": [
+        "peim",
+        "소프트웨어공학",
+        "SW품질",
+        "ISO25010",
+        "품질특성",
+        "SQuaRE",
+        "소프트웨어품질모델"
+      ],
+      "category": "02_SoftwareEngineering"
+    },
+    {
       "id": "notes/02_SoftwareEngineering/05_SW_Quality/sbom",
       "title": "SBOM (소프트웨어 자재명세서, Software Bill of Materials)",
       "tags": [
@@ -2295,13 +2758,16 @@
       "title": "소프트웨어 보안 품질",
       "tags": [
         "peim",
+        "pecs",
         "소프트웨어공학",
         "SW품질",
         "보안품질",
         "DevSecOps",
         "SAST",
         "DAST",
-        "보안자동화"
+        "보안자동화",
+        "소프트웨어개발보안",
+        "시큐어코딩"
       ],
       "category": "02_SoftwareEngineering"
     },
@@ -2418,6 +2884,34 @@
       "category": "02_SoftwareEngineering"
     },
     {
+      "id": "notes/07_SystemEvaluation/01_PerformanceEvaluation/ai-inference-benchmark",
+      "title": "AI 추론 인프라 벤치마크 평가지표",
+      "tags": [
+        "pecs",
+        "시스템평가",
+        "성능평가",
+        "AI추론",
+        "벤치마크",
+        "전력효율성",
+        "MLPerf"
+      ],
+      "category": "07_SystemEvaluation"
+    },
+    {
+      "id": "notes/07_SystemEvaluation/01_PerformanceEvaluation/iops-throughput",
+      "title": "IOPS와 Throughput (시스템 성능평가 지표)",
+      "tags": [
+        "pecs",
+        "시스템평가",
+        "성능평가",
+        "IOPS",
+        "Throughput",
+        "스토리지성능",
+        "벤치마크"
+      ],
+      "category": "07_SystemEvaluation"
+    },
+    {
       "id": "notes/07_SystemEvaluation/01_PerformanceEvaluation/e-government-performance-metrics",
       "title": "전자정부 정보시스템 성과 측정지표",
       "tags": [
@@ -2458,6 +2952,19 @@
       "category": "08_EmergingTech"
     },
     {
+      "id": "notes/08_EmergingTech/03_Regulations_Policies/high-impact-ai",
+      "title": "고영향 인공지능 (High-Impact AI)",
+      "tags": [
+        "peim",
+        "법규및정책",
+        "인공지능기본법",
+        "고영향AI",
+        "AI규제",
+        "안전성신뢰성"
+      ],
+      "category": "08_EmergingTech"
+    },
+    {
       "id": "notes/08_EmergingTech/03_Regulations_Policies/generative-ai-user-protection",
       "title": "생성형 AI 서비스 이용자 보호 가이드라인 (2025)",
       "tags": [
@@ -2478,7 +2985,7 @@
         "법규및정책",
         "인공지능기본법",
         "AI규제",
-        "고위험AI",
+        "고영향AI",
         "국가AI전략"
       ],
       "category": "08_EmergingTech"
@@ -2493,6 +3000,20 @@
         "저작권",
         "특허권",
         "SW라이선스"
+      ],
+      "category": "08_EmergingTech"
+    },
+    {
+      "id": "notes/08_EmergingTech/03_Regulations_Policies/ai-datacenter-special-act",
+      "title": "인공지능 데이터센터 산업 진흥에 관한 특별법",
+      "tags": [
+        "pecs",
+        "법규정책",
+        "AIDC",
+        "데이터센터",
+        "특별법",
+        "전력수급",
+        "국가전략시설"
       ],
       "category": "08_EmergingTech"
     },
@@ -2533,6 +3054,20 @@
         "공공데이터",
         "정보주체",
         "데이터이동권"
+      ],
+      "category": "08_EmergingTech"
+    },
+    {
+      "id": "notes/08_EmergingTech/01_AI_IoT_Cloud/harness-engineering",
+      "title": "하네스 엔지니어링 (Harness Engineering)",
+      "tags": [
+        "peim",
+        "최신기술",
+        "AI",
+        "하네스엔지니어링",
+        "AI에이전트",
+        "에이전틱AI",
+        "프롬프트엔지니어링"
       ],
       "category": "08_EmergingTech"
     },
@@ -2882,6 +3417,20 @@
       "category": "08_EmergingTech"
     },
     {
+      "id": "notes/08_EmergingTech/01_AI_IoT_Cloud/digital-therapeutics",
+      "title": "디지털 치료기기 (DTx, Digital Therapeutics)",
+      "tags": [
+        "pecs",
+        "최신기술",
+        "AI",
+        "DTx",
+        "디지털헬스케어",
+        "의료기기",
+        "SaMD"
+      ],
+      "category": "08_EmergingTech"
+    },
+    {
       "id": "notes/08_EmergingTech/01_AI_IoT_Cloud/moravec-paradox",
       "title": "모라벡의 역설 (Moravec's Paradox)",
       "tags": [
@@ -2906,6 +3455,22 @@
         "QML",
         "머신러닝",
         "양자회로"
+      ],
+      "category": "08_EmergingTech"
+    },
+    {
+      "id": "notes/08_EmergingTech/01_AI_IoT_Cloud/physical-ai",
+      "title": "피지컬 AI (Physical AI)",
+      "tags": [
+        "peim",
+        "pecs",
+        "최신기술",
+        "AI",
+        "피지컬AI",
+        "로보틱스",
+        "임베디드AI",
+        "휴머노이드",
+        "생성형AI"
       ],
       "category": "08_EmergingTech"
     },
@@ -2935,6 +3500,21 @@
         "SaaS",
         "FaaS",
         "서버리스"
+      ],
+      "category": "08_EmergingTech"
+    },
+    {
+      "id": "notes/08_EmergingTech/01_AI_IoT_Cloud/hybrid-search",
+      "title": "하이브리드 검색 (Hybrid Search: Lexical + Vector Search)",
+      "tags": [
+        "peim",
+        "최신기술",
+        "AI",
+        "하이브리드검색",
+        "어휘검색",
+        "벡터검색",
+        "RAG",
+        "검색엔진"
       ],
       "category": "08_EmergingTech"
     },
@@ -3008,6 +3588,20 @@
         "자율행동",
         "MCP",
         "멀티에이전트"
+      ],
+      "category": "08_EmergingTech"
+    },
+    {
+      "id": "notes/08_EmergingTech/01_AI_IoT_Cloud/paged-attention",
+      "title": "페이지드 어텐션 (Paged Attention)",
+      "tags": [
+        "pecs",
+        "최신기술",
+        "AI",
+        "PagedAttention",
+        "LLM추론",
+        "KV캐시",
+        "vLLM"
       ],
       "category": "08_EmergingTech"
     },
@@ -3099,6 +3693,20 @@
       "category": "08_EmergingTech"
     },
     {
+      "id": "notes/08_EmergingTech/01_AI_IoT_Cloud/dark-factory",
+      "title": "다크 팩토리 (Dark Factory)",
+      "tags": [
+        "peim",
+        "최신기술",
+        "스마트팩토리",
+        "다크팩토리",
+        "완전자동화",
+        "AI제조",
+        "무인공장"
+      ],
+      "category": "08_EmergingTech"
+    },
+    {
       "id": "notes/08_EmergingTech/01_AI_IoT_Cloud/multi-agent-system",
       "title": "다중 에이전트 시스템 (MAS, Multi-Agent System)",
       "tags": [
@@ -3114,17 +3722,34 @@
       "category": "08_EmergingTech"
     },
     {
+      "id": "notes/08_EmergingTech/01_AI_IoT_Cloud/affective-ai",
+      "title": "정서 인공지능 (Affective AI)",
+      "tags": [
+        "pecs",
+        "최신기술",
+        "AI",
+        "정서AI",
+        "감정인식",
+        "멀티모달",
+        "AI윤리"
+      ],
+      "category": "08_EmergingTech"
+    },
+    {
       "id": "notes/08_EmergingTech/01_AI_IoT_Cloud/multi-gpu-training",
       "title": "딥러닝 멀티 GPU 기술",
       "tags": [
         "peim",
+        "pecs",
         "최신기술",
         "AI",
         "GPU",
         "멀티GPU",
         "분산학습",
         "데이터병렬",
-        "모델병렬"
+        "모델병렬",
+        "All-reduce",
+        "AIDC"
       ],
       "category": "08_EmergingTech"
     },
@@ -3291,6 +3916,20 @@
       "category": "01_InfoStrategy"
     },
     {
+      "id": "notes/01_InfoStrategy/05_Statistics/jackknife-resampling",
+      "title": "잭나이프 기법 (Jackknife Resampling)",
+      "tags": [
+        "peim",
+        "정보전략및관리",
+        "통계분석",
+        "잭나이프",
+        "리샘플링",
+        "편향추정",
+        "분산추정"
+      ],
+      "category": "01_InfoStrategy"
+    },
+    {
       "id": "notes/01_InfoStrategy/05_Statistics/binomial-poisson-distribution",
       "title": "이항분포와 포아송분포 비교",
       "tags": [
@@ -3314,6 +3953,20 @@
         "베이즈정리",
         "조건부확률",
         "머신러닝"
+      ],
+      "category": "01_InfoStrategy"
+    },
+    {
+      "id": "notes/01_InfoStrategy/05_Statistics/sampling-methods",
+      "title": "표본추출 (Sampling): 확률·비확률 표본추출",
+      "tags": [
+        "peim",
+        "정보전략및관리",
+        "통계분석",
+        "표본추출",
+        "확률표본추출",
+        "비확률표본추출",
+        "AI학습데이터"
       ],
       "category": "01_InfoStrategy"
     },
@@ -3439,6 +4092,20 @@
       "category": "01_InfoStrategy"
     },
     {
+      "id": "notes/01_InfoStrategy/06_ProjectManagement/pmc-vs-pmo",
+      "title": "PMC(Project Management Consultancy)와 PMO 비교",
+      "tags": [
+        "peim",
+        "정보전략및관리",
+        "프로젝트관리",
+        "PMC",
+        "PMO",
+        "사업관리",
+        "건설IT사업"
+      ],
+      "category": "01_InfoStrategy"
+    },
+    {
       "id": "notes/01_InfoStrategy/06_ProjectManagement/wbs",
       "title": "WBS (작업 분류 체계, Work Breakdown Structure)",
       "tags": [
@@ -3489,6 +4156,33 @@
         "화이트레이블",
         "OEM",
         "브랜드전략"
+      ],
+      "category": "01_InfoStrategy"
+    },
+    {
+      "id": "notes/01_InfoStrategy/02_ManagementIS/bpr-business-process-reengineering",
+      "title": "AI 기반 업무 프로세스 재설계 (AI-BPR)",
+      "tags": [
+        "peim",
+        "정보전략및관리",
+        "경영정보",
+        "BPR",
+        "업무프로세스재설계",
+        "AI전환",
+        "생성형AI"
+      ],
+      "category": "01_InfoStrategy"
+    },
+    {
+      "id": "notes/01_InfoStrategy/02_ManagementIS/devrel",
+      "title": "DevRel (개발자 관계, Developer Relations)",
+      "tags": [
+        "pecs",
+        "경영정보",
+        "DevRel",
+        "개발자관계",
+        "개발자경험",
+        "생태계전략"
       ],
       "category": "01_InfoStrategy"
     },
@@ -3599,6 +4293,14 @@
       "target": "notes/03_DataProcessing/04_DataMining/association-rule-analysis"
     },
     {
+      "source": "notes/03_DataProcessing/01_DataStructures/bloom-filter",
+      "target": "notes/03_DataProcessing/03_DBMS_Distributed/lsm-tree"
+    },
+    {
+      "source": "notes/03_DataProcessing/01_DataStructures/bloom-filter",
+      "target": "notes/06_InfoSecurity/01_SecurityTech/hash-function-rainbow-table"
+    },
+    {
       "source": "notes/03_DataProcessing/01_DataStructures/linked-list",
       "target": "notes/03_DataProcessing/01_DataStructures/binary-search-tree"
     },
@@ -3621,6 +4323,18 @@
     {
       "source": "notes/03_DataProcessing/01_DataStructures/extendible-hashing",
       "target": "notes/03_DataProcessing/01_DataStructures/binary-search-tree"
+    },
+    {
+      "source": "notes/03_DataProcessing/03_DBMS_Distributed/lsm-tree",
+      "target": "notes/03_DataProcessing/01_DataStructures/bloom-filter"
+    },
+    {
+      "source": "notes/03_DataProcessing/03_DBMS_Distributed/lsm-tree",
+      "target": "notes/03_DataProcessing/03_DBMS_Distributed/db-index-clustered-nonclustered"
+    },
+    {
+      "source": "notes/03_DataProcessing/03_DBMS_Distributed/lsm-tree",
+      "target": "notes/04_ComputerSystems/02_HardwareSystems/01_HW_Design_Operation/ssd-solid-state-drive"
     },
     {
       "source": "notes/03_DataProcessing/03_DBMS_Distributed/vector-database-hnsw-ivf",
@@ -3815,12 +4529,32 @@
       "target": "notes/03_DataProcessing/04_DataMining/ml-performance-metrics"
     },
     {
+      "source": "notes/03_DataProcessing/04_DataMining/time-series-anomaly-detection",
+      "target": "notes/03_DataProcessing/04_DataMining/outlier-detection"
+    },
+    {
+      "source": "notes/03_DataProcessing/04_DataMining/time-series-anomaly-detection",
+      "target": "notes/03_DataProcessing/04_DataMining/overfitting-underfitting"
+    },
+    {
       "source": "notes/03_DataProcessing/04_DataMining/outlier-detection",
       "target": "notes/03_DataProcessing/04_DataMining/confusion-matrix-metrics"
     },
     {
       "source": "notes/03_DataProcessing/04_DataMining/outlier-detection",
       "target": "notes/03_DataProcessing/05_DataQuality/data-observability"
+    },
+    {
+      "source": "notes/03_DataProcessing/04_DataMining/synthetic-data",
+      "target": "notes/03_DataProcessing/05_DataQuality/ai-training-data-quality"
+    },
+    {
+      "source": "notes/03_DataProcessing/04_DataMining/synthetic-data",
+      "target": "notes/06_InfoSecurity/06_PrivacyProtection/pet-privacy-enhancing-technology"
+    },
+    {
+      "source": "notes/03_DataProcessing/04_DataMining/synthetic-data",
+      "target": "notes/03_DataProcessing/04_DataMining/data-annotation"
     },
     {
       "source": "notes/03_DataProcessing/04_DataMining/ml-performance-metrics",
@@ -3864,6 +4598,18 @@
     },
     {
       "source": "notes/06_InfoSecurity/04_AdminSecurity/isms-isms-p",
+      "target": "notes/06_InfoSecurity/06_PrivacyProtection/pet-privacy-enhancing-technology"
+    },
+    {
+      "source": "notes/06_InfoSecurity/04_AdminSecurity/info-security-compliance",
+      "target": "notes/06_InfoSecurity/04_AdminSecurity/isms-isms-p"
+    },
+    {
+      "source": "notes/06_InfoSecurity/04_AdminSecurity/info-security-compliance",
+      "target": "notes/08_EmergingTech/03_Regulations_Policies/high-impact-ai"
+    },
+    {
+      "source": "notes/06_InfoSecurity/04_AdminSecurity/info-security-compliance",
       "target": "notes/06_InfoSecurity/06_PrivacyProtection/pet-privacy-enhancing-technology"
     },
     {
@@ -3987,6 +4733,18 @@
       "target": "notes/06_InfoSecurity/02_SecuritySystems/supply-chain-security"
     },
     {
+      "source": "notes/06_InfoSecurity/01_SecurityTech/non-human-identity",
+      "target": "notes/06_InfoSecurity/03_InfoProtection/zero-trust-maturity-model"
+    },
+    {
+      "source": "notes/06_InfoSecurity/01_SecurityTech/non-human-identity",
+      "target": "notes/06_InfoSecurity/02_SecuritySystems/supply-chain-security"
+    },
+    {
+      "source": "notes/06_InfoSecurity/01_SecurityTech/non-human-identity",
+      "target": "notes/06_InfoSecurity/03_InfoProtection/mcp-security"
+    },
+    {
       "source": "notes/06_InfoSecurity/01_SecurityTech/model-inversion-attack",
       "target": "notes/06_InfoSecurity/01_SecurityTech/prompt-injection"
     },
@@ -4105,6 +4863,30 @@
     {
       "source": "notes/06_InfoSecurity/01_SecurityTech/dynamic-wep-key",
       "target": "notes/06_InfoSecurity/02_SecuritySystems/firewall-ids-ips-vpn"
+    },
+    {
+      "source": "notes/06_InfoSecurity/01_SecurityTech/ai-frontier-model-security-threat",
+      "target": "notes/08_EmergingTech/01_AI_IoT_Cloud/ai-risk"
+    },
+    {
+      "source": "notes/06_InfoSecurity/01_SecurityTech/ai-frontier-model-security-threat",
+      "target": "notes/08_EmergingTech/01_AI_IoT_Cloud/agentic-ai"
+    },
+    {
+      "source": "notes/06_InfoSecurity/01_SecurityTech/ai-frontier-model-security-threat",
+      "target": "notes/06_InfoSecurity/01_SecurityTech/non-human-identity"
+    },
+    {
+      "source": "notes/06_InfoSecurity/01_SecurityTech/ai-frontier-model-security-threat",
+      "target": "notes/06_InfoSecurity/01_SecurityTech/ai-system-vulnerabilities"
+    },
+    {
+      "source": "notes/06_InfoSecurity/05_DigitalForensics/digital-forensics",
+      "target": "notes/06_InfoSecurity/05_DigitalForensics/digital-forensics-artifact"
+    },
+    {
+      "source": "notes/06_InfoSecurity/05_DigitalForensics/digital-forensics",
+      "target": "notes/06_InfoSecurity/02_SecuritySystems/siem-soar"
     },
     {
       "source": "notes/06_InfoSecurity/05_DigitalForensics/digital-forensics-artifact",
@@ -4255,6 +5037,10 @@
       "target": "notes/03_DataProcessing/01_DataStructures/binary-search-tree"
     },
     {
+      "source": "notes/05_Networks/04_Network_QualityEval/fifo-vs-wfq-queueing",
+      "target": "notes/05_Networks/01_Network_Protocol/network-protocol"
+    },
+    {
       "source": "notes/05_Networks/01_Network_Protocol/dns-security",
       "target": "notes/05_Networks/01_Network_Protocol/tls-1-2-vs-1-3"
     },
@@ -4311,12 +5097,44 @@
       "target": "notes/05_Networks/03_CommunicationSystems/shannon-channel-capacity"
     },
     {
+      "source": "notes/05_Networks/01_Network_Protocol/cdma",
+      "target": "notes/05_Networks/01_Network_Protocol/csma-ca"
+    },
+    {
+      "source": "notes/05_Networks/01_Network_Protocol/cdma",
+      "target": "notes/05_Networks/01_Network_Protocol/tdma"
+    },
+    {
+      "source": "notes/05_Networks/01_Network_Protocol/differential-manchester-encoding",
+      "target": "notes/05_Networks/01_Network_Protocol/network-protocol"
+    },
+    {
       "source": "notes/05_Networks/01_Network_Protocol/soap-vs-rest",
       "target": "notes/05_Networks/01_Network_Protocol/open-api"
     },
     {
       "source": "notes/05_Networks/01_Network_Protocol/soap-vs-rest",
       "target": "notes/02_SoftwareEngineering/02_Analysis_Design/ta-aa-architect"
+    },
+    {
+      "source": "notes/05_Networks/01_Network_Protocol/csma-ca",
+      "target": "notes/05_Networks/01_Network_Protocol/cdma"
+    },
+    {
+      "source": "notes/05_Networks/01_Network_Protocol/csma-ca",
+      "target": "notes/05_Networks/01_Network_Protocol/tdma"
+    },
+    {
+      "source": "notes/05_Networks/01_Network_Protocol/csma-ca",
+      "target": "notes/05_Networks/01_Network_Protocol/network-protocol"
+    },
+    {
+      "source": "notes/05_Networks/01_Network_Protocol/tdma",
+      "target": "notes/05_Networks/01_Network_Protocol/cdma"
+    },
+    {
+      "source": "notes/05_Networks/01_Network_Protocol/tdma",
+      "target": "notes/05_Networks/01_Network_Protocol/csma-ca"
     },
     {
       "source": "notes/05_Networks/01_Network_Protocol/network-protocol",
@@ -4371,6 +5189,14 @@
       "target": "notes/05_Networks/01_Network_Protocol/arq-error-control"
     },
     {
+      "source": "notes/05_Networks/03_CommunicationSystems/5g-private-network",
+      "target": "notes/05_Networks/03_CommunicationSystems/5g-network-slicing"
+    },
+    {
+      "source": "notes/05_Networks/03_CommunicationSystems/5g-private-network",
+      "target": "notes/08_EmergingTech/01_AI_IoT_Cloud/smart-city-data-governance"
+    },
+    {
       "source": "notes/05_Networks/03_CommunicationSystems/shannon-channel-capacity",
       "target": "notes/05_Networks/03_CommunicationSystems/ai-native-network-6g"
     },
@@ -4385,6 +5211,10 @@
     {
       "source": "notes/05_Networks/03_CommunicationSystems/digital-hierarchy-pdh-sdh",
       "target": "notes/05_Networks/01_Network_Protocol/osi-7-layer"
+    },
+    {
+      "source": "notes/05_Networks/03_CommunicationSystems/5g-network-slicing",
+      "target": "notes/05_Networks/03_CommunicationSystems/5g-private-network"
     },
     {
       "source": "notes/05_Networks/03_CommunicationSystems/etsi-zsm",
@@ -4423,6 +5253,18 @@
       "target": "notes/08_EmergingTech/01_AI_IoT_Cloud/gnn-graph-neural-network"
     },
     {
+      "source": "notes/04_ComputerSystems/06_InfraArchitecture/rto-rpo",
+      "target": "notes/04_ComputerSystems/06_InfraArchitecture/dr-strategy-active-passive-pilot-light"
+    },
+    {
+      "source": "notes/04_ComputerSystems/06_InfraArchitecture/rto-rpo",
+      "target": "notes/04_ComputerSystems/06_InfraArchitecture/multi-region-active-active"
+    },
+    {
+      "source": "notes/04_ComputerSystems/06_InfraArchitecture/rto-rpo",
+      "target": "notes/04_ComputerSystems/06_InfraArchitecture/fts-ha"
+    },
+    {
       "source": "notes/04_ComputerSystems/06_InfraArchitecture/cbdc",
       "target": "notes/04_ComputerSystems/06_InfraArchitecture/blockchain-network-types"
     },
@@ -4455,6 +5297,30 @@
       "target": "notes/08_EmergingTech/01_AI_IoT_Cloud/multicloud"
     },
     {
+      "source": "notes/04_ComputerSystems/06_InfraArchitecture/ai-supercomputing-platform",
+      "target": "notes/04_ComputerSystems/06_InfraArchitecture/ai-datacenter-tech"
+    },
+    {
+      "source": "notes/04_ComputerSystems/06_InfraArchitecture/ai-supercomputing-platform",
+      "target": "notes/08_EmergingTech/01_AI_IoT_Cloud/multi-gpu-training"
+    },
+    {
+      "source": "notes/04_ComputerSystems/06_InfraArchitecture/ai-supercomputing-platform",
+      "target": "notes/04_ComputerSystems/06_InfraArchitecture/high-bandwidth-memory"
+    },
+    {
+      "source": "notes/04_ComputerSystems/06_InfraArchitecture/dr-strategy-active-passive-pilot-light",
+      "target": "notes/04_ComputerSystems/06_InfraArchitecture/rto-rpo"
+    },
+    {
+      "source": "notes/04_ComputerSystems/06_InfraArchitecture/dr-strategy-active-passive-pilot-light",
+      "target": "notes/04_ComputerSystems/06_InfraArchitecture/multi-region-active-active"
+    },
+    {
+      "source": "notes/04_ComputerSystems/06_InfraArchitecture/dr-strategy-active-passive-pilot-light",
+      "target": "notes/04_ComputerSystems/06_InfraArchitecture/fts-ha"
+    },
+    {
       "source": "notes/04_ComputerSystems/06_InfraArchitecture/multi-region-active-active",
       "target": "notes/04_ComputerSystems/06_InfraArchitecture/fts-ha"
     },
@@ -4465,6 +5331,22 @@
     {
       "source": "notes/04_ComputerSystems/06_InfraArchitecture/multi-region-active-active",
       "target": "notes/03_DataProcessing/03_DBMS_Distributed/transaction-isolation-level"
+    },
+    {
+      "source": "notes/04_ComputerSystems/06_InfraArchitecture/five-nines-availability",
+      "target": "notes/04_ComputerSystems/06_InfraArchitecture/fts-ha"
+    },
+    {
+      "source": "notes/04_ComputerSystems/06_InfraArchitecture/five-nines-availability",
+      "target": "notes/04_ComputerSystems/06_InfraArchitecture/server-redundancy"
+    },
+    {
+      "source": "notes/04_ComputerSystems/06_InfraArchitecture/five-nines-availability",
+      "target": "notes/04_ComputerSystems/06_InfraArchitecture/multi-region-active-active"
+    },
+    {
+      "source": "notes/04_ComputerSystems/06_InfraArchitecture/five-nines-availability",
+      "target": "notes/02_SoftwareEngineering/04_Operation_Maintenance/chaos-engineering"
     },
     {
       "source": "notes/04_ComputerSystems/06_InfraArchitecture/fts-ha",
@@ -4489,6 +5371,14 @@
     {
       "source": "notes/04_ComputerSystems/06_InfraArchitecture/cxl-compute-express-link",
       "target": "notes/04_ComputerSystems/06_InfraArchitecture/fts-ha"
+    },
+    {
+      "source": "notes/04_ComputerSystems/06_InfraArchitecture/cxl-compute-express-link",
+      "target": "notes/04_ComputerSystems/02_HardwareSystems/01_HW_Design_Operation/memory-wall"
+    },
+    {
+      "source": "notes/04_ComputerSystems/06_InfraArchitecture/cxl-compute-express-link",
+      "target": "notes/04_ComputerSystems/06_InfraArchitecture/high-bandwidth-memory"
     },
     {
       "source": "notes/04_ComputerSystems/06_InfraArchitecture/public-network-backup-recovery",
@@ -4579,6 +5469,14 @@
       "target": "notes/04_ComputerSystems/03_SystemSoftware/01_OS_Embedded/banker-algorithm"
     },
     {
+      "source": "notes/04_ComputerSystems/03_SystemSoftware/01_OS_Embedded/hrn-scheduling",
+      "target": "notes/04_ComputerSystems/03_SystemSoftware/01_OS_Embedded/os-scheduling"
+    },
+    {
+      "source": "notes/04_ComputerSystems/03_SystemSoftware/01_OS_Embedded/hrn-scheduling",
+      "target": "notes/04_ComputerSystems/03_SystemSoftware/01_OS_Embedded/starvation-deadlock"
+    },
+    {
       "source": "notes/04_ComputerSystems/03_SystemSoftware/01_OS_Embedded/intermittent-computing",
       "target": "notes/04_ComputerSystems/04_OS_Virtualization/serverless-computing"
     },
@@ -4625,6 +5523,10 @@
     {
       "source": "notes/04_ComputerSystems/03_SystemSoftware/01_OS_Embedded/banker-algorithm",
       "target": "notes/04_ComputerSystems/03_SystemSoftware/01_OS_Embedded/memory-areas"
+    },
+    {
+      "source": "notes/04_ComputerSystems/03_SystemSoftware/01_OS_Embedded/zombie-process",
+      "target": "notes/04_ComputerSystems/03_SystemSoftware/01_OS_Embedded/priority-inversion"
     },
     {
       "source": "notes/04_ComputerSystems/01_CS_Fundamentals/risc-v",
@@ -4691,6 +5593,18 @@
       "target": "notes/04_ComputerSystems/02_HardwareSystems/01_HW_Design_Operation/cache-memory"
     },
     {
+      "source": "notes/04_ComputerSystems/02_HardwareSystems/01_HW_Design_Operation/memory-wall",
+      "target": "notes/04_ComputerSystems/06_InfraArchitecture/cxl-compute-express-link"
+    },
+    {
+      "source": "notes/04_ComputerSystems/02_HardwareSystems/01_HW_Design_Operation/memory-wall",
+      "target": "notes/04_ComputerSystems/02_HardwareSystems/01_HW_Design_Operation/memory-hierarchy"
+    },
+    {
+      "source": "notes/04_ComputerSystems/02_HardwareSystems/01_HW_Design_Operation/memory-wall",
+      "target": "notes/04_ComputerSystems/06_InfraArchitecture/high-bandwidth-memory"
+    },
+    {
       "source": "notes/04_ComputerSystems/02_HardwareSystems/01_HW_Design_Operation/hw-sizing-guideline",
       "target": "notes/04_ComputerSystems/06_InfraArchitecture/fts-ha"
     },
@@ -4705,6 +5619,30 @@
     {
       "source": "notes/04_ComputerSystems/02_HardwareSystems/01_HW_Design_Operation/cache-memory",
       "target": "notes/04_ComputerSystems/06_InfraArchitecture/fts-ha"
+    },
+    {
+      "source": "notes/04_ComputerSystems/02_HardwareSystems/01_HW_Design_Operation/asic",
+      "target": "notes/04_ComputerSystems/02_HardwareSystems/01_HW_Design_Operation/npu-neural-processing-unit"
+    },
+    {
+      "source": "notes/04_ComputerSystems/02_HardwareSystems/01_HW_Design_Operation/asic",
+      "target": "notes/08_EmergingTech/01_AI_IoT_Cloud/gpu-tpu"
+    },
+    {
+      "source": "notes/04_ComputerSystems/02_HardwareSystems/01_HW_Design_Operation/memory-hierarchy",
+      "target": "notes/04_ComputerSystems/02_HardwareSystems/01_HW_Design_Operation/cache-memory"
+    },
+    {
+      "source": "notes/04_ComputerSystems/02_HardwareSystems/01_HW_Design_Operation/memory-hierarchy",
+      "target": "notes/04_ComputerSystems/06_InfraArchitecture/high-bandwidth-memory"
+    },
+    {
+      "source": "notes/04_ComputerSystems/02_HardwareSystems/01_HW_Design_Operation/memory-hierarchy",
+      "target": "notes/04_ComputerSystems/02_HardwareSystems/01_HW_Design_Operation/memory-wall"
+    },
+    {
+      "source": "notes/04_ComputerSystems/02_HardwareSystems/01_HW_Design_Operation/memory-hierarchy",
+      "target": "notes/04_ComputerSystems/06_InfraArchitecture/cxl-compute-express-link"
     },
     {
       "source": "notes/04_ComputerSystems/02_HardwareSystems/01_HW_Design_Operation/fram-ferroelectric-ram",
@@ -4759,6 +5697,14 @@
       "target": "notes/04_ComputerSystems/03_SystemSoftware/01_OS_Embedded/deadlock"
     },
     {
+      "source": "notes/04_ComputerSystems/02_HardwareSystems/01_HW_Design_Operation/storage-types-block-file-object",
+      "target": "notes/04_ComputerSystems/04_OS_Virtualization/storage-virtualization"
+    },
+    {
+      "source": "notes/04_ComputerSystems/02_HardwareSystems/01_HW_Design_Operation/storage-types-block-file-object",
+      "target": "notes/04_ComputerSystems/06_InfraArchitecture/ai-datacenter-tech"
+    },
+    {
       "source": "notes/04_ComputerSystems/02_HardwareSystems/01_HW_Design_Operation/mmu-memory-management-unit",
       "target": "notes/04_ComputerSystems/03_SystemSoftware/01_OS_Embedded/virtual-memory"
     },
@@ -4787,8 +5733,44 @@
       "target": "notes/04_ComputerSystems/02_HardwareSystems/03_IO_Interface/dma-direct-memory-access"
     },
     {
+      "source": "notes/02_SoftwareEngineering/04_Operation_Maintenance/chaos-engineering",
+      "target": "notes/02_SoftwareEngineering/05_SW_Quality/slo-error-budget"
+    },
+    {
+      "source": "notes/02_SoftwareEngineering/04_Operation_Maintenance/chaos-engineering",
+      "target": "notes/04_ComputerSystems/06_InfraArchitecture/five-nines-availability"
+    },
+    {
+      "source": "notes/02_SoftwareEngineering/04_Operation_Maintenance/chaos-engineering",
+      "target": "notes/02_SoftwareEngineering/03_Implementation_Testing/ab-testing"
+    },
+    {
       "source": "notes/02_SoftwareEngineering/04_Operation_Maintenance/reengineering-reverse-engineering",
       "target": "notes/02_SoftwareEngineering/02_Analysis_Design/ta-aa-architect"
+    },
+    {
+      "source": "notes/02_SoftwareEngineering/04_Operation_Maintenance/observability-logs-metrics-traces",
+      "target": "notes/02_SoftwareEngineering/02_Analysis_Design/monolithic-vs-msa"
+    },
+    {
+      "source": "notes/02_SoftwareEngineering/04_Operation_Maintenance/observability-logs-metrics-traces",
+      "target": "notes/06_InfoSecurity/02_SecuritySystems/siem-soar"
+    },
+    {
+      "source": "notes/02_SoftwareEngineering/04_Operation_Maintenance/observability-logs-metrics-traces",
+      "target": "notes/02_SoftwareEngineering/05_SW_Quality/slo-error-budget"
+    },
+    {
+      "source": "notes/02_SoftwareEngineering/01_Dev_Methodology/ai-generated-code-license-risk",
+      "target": "notes/02_SoftwareEngineering/01_Dev_Methodology/opensource-license-change"
+    },
+    {
+      "source": "notes/02_SoftwareEngineering/01_Dev_Methodology/ai-generated-code-license-risk",
+      "target": "notes/02_SoftwareEngineering/05_SW_Quality/sbom"
+    },
+    {
+      "source": "notes/02_SoftwareEngineering/01_Dev_Methodology/ai-generated-code-license-risk",
+      "target": "notes/08_EmergingTech/03_Regulations_Policies/intellectual-property-rights"
     },
     {
       "source": "notes/02_SoftwareEngineering/01_Dev_Methodology/opensource-license-change",
@@ -4855,6 +5837,18 @@
       "target": "notes/08_EmergingTech/01_AI_IoT_Cloud/rag-retrieval-augmented-generation"
     },
     {
+      "source": "notes/02_SoftwareEngineering/01_Dev_Methodology/ci-cd",
+      "target": "notes/02_SoftwareEngineering/01_Dev_Methodology/devops-pros-cons"
+    },
+    {
+      "source": "notes/02_SoftwareEngineering/01_Dev_Methodology/ci-cd",
+      "target": "notes/02_SoftwareEngineering/03_Implementation_Testing/deployment-strategy"
+    },
+    {
+      "source": "notes/02_SoftwareEngineering/01_Dev_Methodology/ci-cd",
+      "target": "notes/02_SoftwareEngineering/01_Dev_Methodology/devsecops"
+    },
+    {
       "source": "notes/02_SoftwareEngineering/02_Analysis_Design/monolithic-vs-msa",
       "target": "notes/05_Networks/01_Network_Protocol/soap-vs-rest"
     },
@@ -4885,6 +5879,18 @@
     {
       "source": "notes/02_SoftwareEngineering/02_Analysis_Design/information-hiding",
       "target": "notes/02_SoftwareEngineering/02_Analysis_Design/uml-behavior-diagrams"
+    },
+    {
+      "source": "notes/02_SoftwareEngineering/02_Analysis_Design/atam",
+      "target": "notes/02_SoftwareEngineering/05_SW_Quality/iso-25010"
+    },
+    {
+      "source": "notes/02_SoftwareEngineering/02_Analysis_Design/composition-over-inheritance",
+      "target": "notes/02_SoftwareEngineering/02_Analysis_Design/proxy-design-pattern"
+    },
+    {
+      "source": "notes/02_SoftwareEngineering/02_Analysis_Design/composition-over-inheritance",
+      "target": "notes/02_SoftwareEngineering/02_Analysis_Design/information-hiding"
     },
     {
       "source": "notes/02_SoftwareEngineering/02_Analysis_Design/proxy-design-pattern",
@@ -4975,6 +5981,18 @@
       "target": "notes/06_InfoSecurity/01_SecurityTech/llm-security-risks"
     },
     {
+      "source": "notes/02_SoftwareEngineering/05_SW_Quality/iso-25010",
+      "target": "notes/02_SoftwareEngineering/02_Analysis_Design/atam"
+    },
+    {
+      "source": "notes/02_SoftwareEngineering/05_SW_Quality/iso-25010",
+      "target": "notes/02_SoftwareEngineering/05_SW_Quality/sw-quality-assurance-inspection"
+    },
+    {
+      "source": "notes/02_SoftwareEngineering/05_SW_Quality/iso-25010",
+      "target": "notes/02_SoftwareEngineering/05_SW_Quality/sw-security-quality"
+    },
+    {
       "source": "notes/02_SoftwareEngineering/05_SW_Quality/sbom",
       "target": "notes/06_InfoSecurity/02_SecuritySystems/supply-chain-security"
     },
@@ -5051,6 +6069,30 @@
       "target": "notes/02_SoftwareEngineering/05_SW_Quality/sp-software-process-quality"
     },
     {
+      "source": "notes/07_SystemEvaluation/01_PerformanceEvaluation/ai-inference-benchmark",
+      "target": "notes/07_SystemEvaluation/01_PerformanceEvaluation/iops-throughput"
+    },
+    {
+      "source": "notes/07_SystemEvaluation/01_PerformanceEvaluation/ai-inference-benchmark",
+      "target": "notes/08_EmergingTech/01_AI_IoT_Cloud/ttft-tpot-llm-performance"
+    },
+    {
+      "source": "notes/07_SystemEvaluation/01_PerformanceEvaluation/ai-inference-benchmark",
+      "target": "notes/04_ComputerSystems/02_HardwareSystems/01_HW_Design_Operation/npu-neural-processing-unit"
+    },
+    {
+      "source": "notes/07_SystemEvaluation/01_PerformanceEvaluation/iops-throughput",
+      "target": "notes/04_ComputerSystems/02_HardwareSystems/01_HW_Design_Operation/ssd-solid-state-drive"
+    },
+    {
+      "source": "notes/07_SystemEvaluation/01_PerformanceEvaluation/iops-throughput",
+      "target": "notes/02_SoftwareEngineering/03_Implementation_Testing/benchmark-poc-pilot"
+    },
+    {
+      "source": "notes/07_SystemEvaluation/01_PerformanceEvaluation/iops-throughput",
+      "target": "notes/07_SystemEvaluation/01_PerformanceEvaluation/e-government-performance-metrics"
+    },
+    {
       "source": "notes/07_SystemEvaluation/01_PerformanceEvaluation/e-government-performance-metrics",
       "target": "notes/01_InfoStrategy/04_IT_Audit/it-audit-operation-maintenance"
     },
@@ -5073,6 +6115,18 @@
     {
       "source": "notes/08_EmergingTech/03_Regulations_Policies/cloud-service-safety-review",
       "target": "notes/06_InfoSecurity/04_AdminSecurity/isms-isms-p"
+    },
+    {
+      "source": "notes/08_EmergingTech/03_Regulations_Policies/high-impact-ai",
+      "target": "notes/08_EmergingTech/03_Regulations_Policies/ai-basic-law"
+    },
+    {
+      "source": "notes/08_EmergingTech/03_Regulations_Policies/high-impact-ai",
+      "target": "notes/08_EmergingTech/01_AI_IoT_Cloud/ai-rmf"
+    },
+    {
+      "source": "notes/08_EmergingTech/03_Regulations_Policies/high-impact-ai",
+      "target": "notes/08_EmergingTech/01_AI_IoT_Cloud/iso-iec-42001"
     },
     {
       "source": "notes/08_EmergingTech/03_Regulations_Policies/generative-ai-user-protection",
@@ -5103,6 +6157,14 @@
       "target": "notes/02_SoftwareEngineering/01_Dev_Methodology/opensource-license-change"
     },
     {
+      "source": "notes/08_EmergingTech/03_Regulations_Policies/ai-datacenter-special-act",
+      "target": "notes/04_ComputerSystems/06_InfraArchitecture/ai-datacenter-tech"
+    },
+    {
+      "source": "notes/08_EmergingTech/03_Regulations_Policies/ai-datacenter-special-act",
+      "target": "notes/08_EmergingTech/01_AI_IoT_Cloud/multi-gpu-training"
+    },
+    {
       "source": "notes/08_EmergingTech/03_Regulations_Policies/sw-impact-assessment",
       "target": "notes/01_InfoStrategy/01_InfoStrategy_Planning/sw-cost-estimation"
     },
@@ -5121,6 +6183,18 @@
     {
       "source": "notes/08_EmergingTech/03_Regulations_Policies/public-mydata",
       "target": "notes/06_InfoSecurity/06_PrivacyProtection/pet-privacy-enhancing-technology"
+    },
+    {
+      "source": "notes/08_EmergingTech/01_AI_IoT_Cloud/harness-engineering",
+      "target": "notes/08_EmergingTech/01_AI_IoT_Cloud/prompt-engineering"
+    },
+    {
+      "source": "notes/08_EmergingTech/01_AI_IoT_Cloud/harness-engineering",
+      "target": "notes/08_EmergingTech/01_AI_IoT_Cloud/agentic-ai"
+    },
+    {
+      "source": "notes/08_EmergingTech/01_AI_IoT_Cloud/harness-engineering",
+      "target": "notes/06_InfoSecurity/03_InfoProtection/mcp-security"
     },
     {
       "source": "notes/08_EmergingTech/01_AI_IoT_Cloud/cloud-ai-vs-ondevice-ai",
@@ -5391,6 +6465,14 @@
       "target": "notes/06_InfoSecurity/01_SecurityTech/prompt-injection"
     },
     {
+      "source": "notes/08_EmergingTech/01_AI_IoT_Cloud/prompt-engineering",
+      "target": "notes/08_EmergingTech/01_AI_IoT_Cloud/harness-engineering"
+    },
+    {
+      "source": "notes/08_EmergingTech/01_AI_IoT_Cloud/digital-therapeutics",
+      "target": "notes/08_EmergingTech/01_AI_IoT_Cloud/iso-pas-8800-ai-safety"
+    },
+    {
       "source": "notes/08_EmergingTech/01_AI_IoT_Cloud/moravec-paradox",
       "target": "notes/08_EmergingTech/01_AI_IoT_Cloud/neuromorphic-computing"
     },
@@ -5405,6 +6487,18 @@
     {
       "source": "notes/08_EmergingTech/01_AI_IoT_Cloud/quantum-machine-learning",
       "target": "notes/08_EmergingTech/01_AI_IoT_Cloud/gpu-tpu"
+    },
+    {
+      "source": "notes/08_EmergingTech/01_AI_IoT_Cloud/physical-ai",
+      "target": "notes/08_EmergingTech/01_AI_IoT_Cloud/adas-ads-autonomous-driving"
+    },
+    {
+      "source": "notes/08_EmergingTech/01_AI_IoT_Cloud/physical-ai",
+      "target": "notes/08_EmergingTech/01_AI_IoT_Cloud/moravec-paradox"
+    },
+    {
+      "source": "notes/08_EmergingTech/01_AI_IoT_Cloud/physical-ai",
+      "target": "notes/08_EmergingTech/01_AI_IoT_Cloud/reinforcement-learning"
     },
     {
       "source": "notes/08_EmergingTech/01_AI_IoT_Cloud/transformer-moe",
@@ -5429,6 +6523,14 @@
     {
       "source": "notes/08_EmergingTech/01_AI_IoT_Cloud/cloud-service-types",
       "target": "notes/06_InfoSecurity/03_InfoProtection/cloud-native-security"
+    },
+    {
+      "source": "notes/08_EmergingTech/01_AI_IoT_Cloud/hybrid-search",
+      "target": "notes/03_DataProcessing/03_DBMS_Distributed/vector-database-hnsw-ivf"
+    },
+    {
+      "source": "notes/08_EmergingTech/01_AI_IoT_Cloud/hybrid-search",
+      "target": "notes/08_EmergingTech/01_AI_IoT_Cloud/rag-retrieval-augmented-generation"
     },
     {
       "source": "notes/08_EmergingTech/01_AI_IoT_Cloud/multimodal-data-quality",
@@ -5485,6 +6587,18 @@
     {
       "source": "notes/08_EmergingTech/01_AI_IoT_Cloud/agentic-ai",
       "target": "notes/06_InfoSecurity/01_SecurityTech/llm-security-risks"
+    },
+    {
+      "source": "notes/08_EmergingTech/01_AI_IoT_Cloud/paged-attention",
+      "target": "notes/08_EmergingTech/01_AI_IoT_Cloud/self-attention-mechanism"
+    },
+    {
+      "source": "notes/08_EmergingTech/01_AI_IoT_Cloud/paged-attention",
+      "target": "notes/04_ComputerSystems/03_SystemSoftware/01_OS_Embedded/virtual-memory"
+    },
+    {
+      "source": "notes/08_EmergingTech/01_AI_IoT_Cloud/paged-attention",
+      "target": "notes/08_EmergingTech/01_AI_IoT_Cloud/ttft-tpot-llm-performance"
     },
     {
       "source": "notes/08_EmergingTech/01_AI_IoT_Cloud/monte-carlo-tree-search",
@@ -5555,12 +6669,36 @@
       "target": "notes/01_InfoStrategy/03_AI_Ethics/ai-governance"
     },
     {
+      "source": "notes/08_EmergingTech/01_AI_IoT_Cloud/dark-factory",
+      "target": "notes/08_EmergingTech/01_AI_IoT_Cloud/opc-ua"
+    },
+    {
+      "source": "notes/08_EmergingTech/01_AI_IoT_Cloud/dark-factory",
+      "target": "notes/08_EmergingTech/01_AI_IoT_Cloud/intelligent-edge-computing"
+    },
+    {
+      "source": "notes/08_EmergingTech/01_AI_IoT_Cloud/dark-factory",
+      "target": "notes/01_InfoStrategy/02_ManagementIS/bpr-business-process-reengineering"
+    },
+    {
       "source": "notes/08_EmergingTech/01_AI_IoT_Cloud/multi-agent-system",
       "target": "notes/08_EmergingTech/01_AI_IoT_Cloud/agentic-ai"
     },
     {
       "source": "notes/08_EmergingTech/01_AI_IoT_Cloud/multi-agent-system",
       "target": "notes/08_EmergingTech/01_AI_IoT_Cloud/mcp-model-context-protocol"
+    },
+    {
+      "source": "notes/08_EmergingTech/01_AI_IoT_Cloud/affective-ai",
+      "target": "notes/08_EmergingTech/01_AI_IoT_Cloud/multimodal-llm"
+    },
+    {
+      "source": "notes/08_EmergingTech/01_AI_IoT_Cloud/affective-ai",
+      "target": "notes/01_InfoStrategy/02_ManagementIS/dark-pattern"
+    },
+    {
+      "source": "notes/08_EmergingTech/01_AI_IoT_Cloud/affective-ai",
+      "target": "notes/01_InfoStrategy/03_AI_Ethics/ai-ethics-generative-ai"
     },
     {
       "source": "notes/08_EmergingTech/01_AI_IoT_Cloud/multi-gpu-training",
@@ -5687,6 +6825,14 @@
       "target": "notes/01_InfoStrategy/05_Statistics/binomial-poisson-distribution"
     },
     {
+      "source": "notes/01_InfoStrategy/05_Statistics/jackknife-resampling",
+      "target": "notes/01_InfoStrategy/05_Statistics/unbiased-estimator"
+    },
+    {
+      "source": "notes/01_InfoStrategy/05_Statistics/jackknife-resampling",
+      "target": "notes/01_InfoStrategy/05_Statistics/sampling-methods"
+    },
+    {
       "source": "notes/01_InfoStrategy/05_Statistics/binomial-poisson-distribution",
       "target": "notes/01_InfoStrategy/05_Statistics/unbiased-estimator"
     },
@@ -5697,6 +6843,18 @@
     {
       "source": "notes/01_InfoStrategy/05_Statistics/bayes-theorem",
       "target": "notes/01_InfoStrategy/05_Statistics/ar-ma-model"
+    },
+    {
+      "source": "notes/01_InfoStrategy/05_Statistics/sampling-methods",
+      "target": "notes/01_InfoStrategy/05_Statistics/unbiased-estimator"
+    },
+    {
+      "source": "notes/01_InfoStrategy/05_Statistics/sampling-methods",
+      "target": "notes/01_InfoStrategy/05_Statistics/jackknife-resampling"
+    },
+    {
+      "source": "notes/01_InfoStrategy/05_Statistics/sampling-methods",
+      "target": "notes/03_DataProcessing/05_DataQuality/ai-training-data-quality"
     },
     {
       "source": "notes/01_InfoStrategy/05_Statistics/unbiased-estimator",
@@ -5751,6 +6909,14 @@
       "target": "notes/01_InfoStrategy/06_ProjectManagement/project-risk-management"
     },
     {
+      "source": "notes/01_InfoStrategy/06_ProjectManagement/pmc-vs-pmo",
+      "target": "notes/01_InfoStrategy/04_IT_Audit/pmo-vs-audit"
+    },
+    {
+      "source": "notes/01_InfoStrategy/06_ProjectManagement/pmc-vs-pmo",
+      "target": "notes/01_InfoStrategy/06_ProjectManagement/it-project-management"
+    },
+    {
       "source": "notes/01_InfoStrategy/06_ProjectManagement/wbs",
       "target": "notes/01_InfoStrategy/06_ProjectManagement/it-project-management"
     },
@@ -5773,6 +6939,22 @@
     {
       "source": "notes/01_InfoStrategy/02_ManagementIS/white-label-marketing",
       "target": "notes/01_InfoStrategy/02_ManagementIS/scm-supply-chain-management"
+    },
+    {
+      "source": "notes/01_InfoStrategy/02_ManagementIS/bpr-business-process-reengineering",
+      "target": "notes/08_EmergingTech/01_AI_IoT_Cloud/ai-transformation-ax"
+    },
+    {
+      "source": "notes/01_InfoStrategy/02_ManagementIS/bpr-business-process-reengineering",
+      "target": "notes/08_EmergingTech/01_AI_IoT_Cloud/dark-factory"
+    },
+    {
+      "source": "notes/01_InfoStrategy/02_ManagementIS/devrel",
+      "target": "notes/02_SoftwareEngineering/01_Dev_Methodology/opensource-license-change"
+    },
+    {
+      "source": "notes/01_InfoStrategy/02_ManagementIS/devrel",
+      "target": "notes/02_SoftwareEngineering/01_Dev_Methodology/platform-engineering"
     },
     {
       "source": "notes/01_InfoStrategy/02_ManagementIS/dark-pattern",

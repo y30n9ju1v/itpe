@@ -3,7 +3,7 @@ title: "프롬프트 엔지니어링 (Prompt Engineering)"
 date: 2026-05-09T00:00:00+09:00
 tags: ["peim", "최신기술", "AI", "프롬프트엔지니어링", "LLM", "CoT", "RAG"]
 draft: false
-exam_peim: ["135회"]
+exam_peim: ["135회", "140회"]
 ---
 
 ## 개요
@@ -65,7 +65,9 @@ CoT 활성화 방법:
 
 - [공공기관 LLM 아키텍처]({{< relref "/docs/notes/08_EmergingTech/01_AI_IoT_Cloud/llm-architecture-public-sector" >}}) — 프롬프트 엔지니어링 적용 맥락
 - [프롬프트 인젝션]({{< relref "/docs/notes/06_InfoSecurity/01_SecurityTech/prompt-injection" >}}) — 프롬프트 엔지니어링의 보안 위협
+- [하네스 엔지니어링]({{< relref "/docs/notes/08_EmergingTech/01_AI_IoT_Cloud/harness-engineering" >}}) — 프롬프트를 감싸는 실행 환경·도구 체계 설계 기법 (비교 개념)
 
 ## 참고 기출
 
 - 135회 3교시 2번 (PEIM)
+- 140회 1교시 13번 (PEIM)

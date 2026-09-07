@@ -1,9 +1,10 @@
 ---
 title: "CXL (Compute Express Link)"
 date: 2026-05-08T23:38:40+09:00
-tags: ["peim", "컴퓨터시스템및정보통신", "인프라아키텍처", "CXL", "메모리확장", "이종컴퓨팅", "PCIe"]
+tags: ["peim", "pecs", "컴퓨터시스템및정보통신", "인프라아키텍처", "CXL", "메모리확장", "이종컴퓨팅", "PCIe", "메모리벽"]
 draft: false
 exam_peim: ["136회"]
+exam_pecs: ["140회"]
 ---
 
 ## 개요
@@ -71,7 +72,10 @@ CXL(Compute Express Link)은 CPU·GPU·FPGA·메모리 등 이종 디바이스 �
 
 - [GPU/TPU]({{< relref "/docs/notes/08_EmergingTech/01_AI_IoT_Cloud/gpu-tpu" >}}) — CXL로 연결되는 AI 가속기
 - [FTS/HA 인프라]({{< relref "/docs/notes/04_ComputerSystems/06_InfraArchitecture/fts-ha" >}}) — 고성능 인프라 아키텍처
+- [메모리 벽(Memory Wall)]({{< relref "/docs/notes/04_ComputerSystems/02_HardwareSystems/01_HW_Design_Operation/memory-wall" >}}) — CXL이 해결하고자 하는 근본 문제
+- [고대역 초고속 메모리(HBM)]({{< relref "/docs/notes/04_ComputerSystems/06_InfraArchitecture/high-bandwidth-memory" >}}) — 메모리 대역폭을 높이는 또 다른 접근
 
 ## 참고 기출
 
 - 136회 1교시 8번 (PEIM)
+- 140회 3교시 1번 (PECS) — 메모리 벽 문제의 발생원인과 해결을 위한 CXL 3.0 구조

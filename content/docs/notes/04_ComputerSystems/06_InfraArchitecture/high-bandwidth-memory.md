@@ -4,7 +4,7 @@ date: 2026-05-09T07:09:12+09:00
 tags: ["peim", "pecs", "컴퓨터시스템및정보통신", "인프라아키텍처", "HBM", "메모리", "AI가속기", "GPU"]
 draft: false
 exam_peim: ["134회"]
-exam_pecs: ["137회"]
+exam_pecs: ["137회", "140회"]
 ---
 
 ## 개요
@@ -76,3 +76,4 @@ HBM(High Bandwidth Memory)은 여러 DRAM 다이를 수직으로 적층(3D Stack
 
 - 134회 1교시 12번 (PEIM)
 - 137회 1교시 7번 (PECS)
+- 140회 2교시 3번 (PECS) — 메모리 계층구조 기반 AI 시대 메모리 대역폭 중요성 및 HBM 수요증가 이유

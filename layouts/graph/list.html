@@ -139,11 +139,11 @@ function initGraph(data) {
   const W = container.clientWidth;
   const H = container.clientHeight;
 
-  const categories = [...new Set(data.nodes.map(n => n.id.split("/")[0] + "/" + (n.id.split("/")[1] || "")))].sort();
+  const categories = [...new Set(data.nodes.map(n => n.category || n.id.split("/")[1] || "other"))].sort();
   const categorySelect = document.getElementById("category-filter");
   categories.forEach(c => {
     const opt = document.createElement("option");
-    opt.value = c.split("/")[0];
+    opt.value = c;
     opt.textContent = c;
     categorySelect.appendChild(opt);
   });
@@ -243,7 +243,7 @@ function initGraph(data) {
     const cat = document.getElementById("category-filter").value;
     const fn = nodes.filter(n => {
       const matchQ = !q || n.title.toLowerCase().includes(q) || n.id.toLowerCase().includes(q);
-      const matchC = !cat || n.id.startsWith(cat);
+      const matchC = !cat || (n.category || n.id.split("/")[1]) === cat;
       return matchQ && matchC;
     });
     render(fn, links);

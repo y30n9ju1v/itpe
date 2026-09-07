@@ -46,7 +46,8 @@ links = []
 seen_links = set()
 
 for slug, path in slug_to_file.items():
-    category = slug.split("/")[0] if "/" in slug else "other"
+    # slug is "notes/{category}/..." because it is relative to content/docs.
+    category = slug.split("/")[1] if slug.startswith("notes/") and "/" in slug else "other"
     nodes.append({"id": slug, "title": slug_to_title[slug], "tags": slug_to_tags[slug], "category": category})
 
 for slug, path in slug_to_file.items():

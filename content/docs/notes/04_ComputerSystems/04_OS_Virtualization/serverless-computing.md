@@ -1,9 +1,10 @@
 ---
 title: "서버리스 컴퓨팅 (Serverless Computing)"
 date: 2026-05-08T23:38:40+09:00
-tags: ["peim", "컴퓨터시스템및정보통신", "가상화", "서버리스", "FaaS", "AWS Lambda", "클라우드"]
+tags: ["peim", "pecs", "컴퓨터시스템및정보통신", "가상화", "서버리스", "FaaS", "AWS Lambda", "클라우드"]
 draft: false
-exam_peim: ["136회"]
+exam_peim: ["136회", "140회"]
+exam_pecs: ["140회"]
 ---
 
 ## 개요
@@ -64,3 +65,5 @@ exam_peim: ["136회"]
 ## 참고 기출
 
 - 136회 1교시 9번 (PEIM)
+- 140회 1교시 6번 (PECS)
+- 140회 2교시 1번 (PEIM)

@@ -33,7 +33,7 @@
       "icon": "🚀"
     }
   },
-  "total_count": 1227,
+  "total_count": 1256,
   "cards": [
     {
       "id": "01_InfoStrategy_ai-cat-certification",
@@ -211,11 +211,11 @@
         "**점·부·지** (PI 3대 특징: **점**진적·지속적 개선, **부**문별 확대, IT는 **지**원 도구)"
       ],
       "definition": "BPR: 비용·품질·서비스·속도 등 핵심성과 극적개선 위해 업무프로세스 근본재고·급진재설계 경영혁신기법(Michael Hammer, 1990) / PI: IT활용 기존프로세스 문제점 지속적·전사적 개선 → 경영성과 향상 활동(Thomas Davenport, 1993)",
-      "keywords": "급진적 재설계(Radical), 점진적 개선(Continuous), Zero-base, IT Enabler, 조직 저항",
+      "keywords": "급진적 재설계(Radical), 점진적 개선(Continuous), Zero-base, IT Enabler, 조직 저항, 프로세스 마이닝, 하이퍼오토메이션",
       "concept_diagram": "`[ 기존 프로세스 ]`\n    `├──➔ [ BPR: 전사 핵심 프로세스 Zero-base 재설계 ] ── 급진적·단기집중 ──➔ [ 신규 프로세스 ]`\n    `└──➔ [ PI: 부문별 프로세스 점진 개선 ] ── 지속적·단계적 ──➔ [ 개선된 프로세스 ]`",
-      "components": "**BPR(급·전·핵)**: ①급진적(Radical) 혁신속도, 단기집중 ②전사적 범위, 핵심프로세스 전면재설계 ③IT는 재설계 가능케 하는 필수전제조건(Enabler), 조직저항 실패율 50~70%\n**PI(점·부·지)**: ①점진적(Continuous)·단계적 혁신속도 ②부문별 프로세스에서 시작 → 확대가능 ③IT는 개선지원 도구, 낮은 위험·높은 조직수용성",
+      "components": "**BPR(급·전·핵)**: ①급진적(Radical) 혁신속도, 단기집중 ②전사적 범위, 핵심프로세스 전면재설계 ③IT는 재설계 가능케 하는 필수전제조건(Enabler), 조직저항 실패율 50~70%\n**PI(점·부·지)**: ①점진적(Continuous)·단계적 혁신속도 ②부문별 프로세스에서 시작 → 확대가능 ③IT는 개선지원 도구, 낮은 위험·높은 조직수용성\n**AI 기반 BPR(140회)**: ①프로세스 마이닝 → 이벤트로그 분석, 병목 자동식별 ②생성형AI 에이전트 → 문서작성·분류·의사결정지원 대체 ③하이퍼오토메이션(RPA+AI+BPM) → End-to-End 자동화 ④정적설계 → AI 기반 실시간 재조정으로 진화",
       "comparison": "**BPR (Michael Hammer)**\n- 혁신강도: 급진적, 전면재설계(Zero-base)\n- 접근범위: 전사 핵심프로세스\n- IT위치: 재설계 가능케 하는 전제조건\n- 조직변화: 조직구조·인력 대규모 재편\n- 적용상황: 근본적 위기, 경쟁력상실 상황\n\n**PI (Thomas Davenport)**\n- 혁신강도: 점진적·지속적 개선\n- 접근범위: 개별/부문 프로세스에서 확대\n- IT위치: 개선지원 도구\n- 조직변화: 유연한 조직적응\n- 적용상황: 지속적 경쟁우위 확보 목표",
-      "differentiation": "**디지털전환(DX) 환경 BPR·PI 선택적 적용전략**\n1. **위기진단에 따른 방식선택**: 시장지위 급락·근본적 경쟁력상실 → BPR Zero-base 재설계 / 안정적 성장기 → PI 점진개선, 상황판단 기준수립\n2. **BPR 실패위험 완화 하이브리드**: BPR 급진성 조직저항 유발 → 핵심프로세스만 BPR, 주변은 PI 병행\n3. **애자일 시대 PI 재해석**: 클라우드·MSA 환경 → CI/CD가 PI 실행도구화, 개선주기 스프린트 단위 단축",
+      "differentiation": "**디지털전환(DX) 환경 BPR·PI 선택적 적용전략**\n1. **위기진단에 따른 방식선택**: 시장지위 급락·근본적 경쟁력상실 → BPR Zero-base 재설계 / 안정적 성장기 → PI 점진개선, 상황판단 기준수립\n2. **BPR 실패위험 완화 하이브리드**: BPR 급진성 조직저항 유발 → 핵심프로세스만 BPR, 주변은 PI 병행\n3. **애자일 시대 PI 재해석**: 클라우드·MSA 환경 → CI/CD가 PI 실행도구화, 개선주기 스프린트 단위 단축\n4. **AI-BPR 도입효과 구조화**: 비용·속도·품질·의사결정 4관점으로 서술\n5. **AI-BPR 적용사례**: 금융 여신심사 자동화 → 처리기간 단축",
       "source_file": "content/docs/subnotes/01_InfoStrategy/bpr-pi.md",
       "doc_url": "../docs/subnotes/01_InfoStrategy/bpr-pi/"
     },
@@ -365,6 +365,36 @@
       "differentiation": "**국내 데이터경제 활성화 실무 로드맵**\n1. **데이터3법 이후 가명정보 활용 정착**: 개보법·정통망법·신용정보법 개정 가명정보 결합근거 → 데이터결합 전문기관 절차 표준화\n2. **공공-민간 데이터 유통 생태계 연계**: 공공데이터 개방 + 데이터바우처 연계 → 중소기업 공공·민간데이터 결합 신규서비스 지원\n3. **가치사슬 단계별 병목 진단**: 5단계 중 침체 원인단계(유통시장 미성숙 등) 진단 → 정책자원 병목해소 집중투입",
       "source_file": "content/docs/subnotes/01_InfoStrategy/data-economy-value-chain.md",
       "doc_url": "../docs/subnotes/01_InfoStrategy/data-economy-value-chain/"
+    },
+    {
+      "id": "01_InfoStrategy_devrel",
+      "type": "subnote",
+      "category_id": "01_InfoStrategy",
+      "category_name": "정보전략 및 관리",
+      "category_icon": "📊",
+      "title": "DevRel (Developer Relations, 개발자 관계)",
+      "doc_title": "DevRel (개발자 관계, Developer Relations)",
+      "tags": [
+        "정보전략",
+        "경영정보",
+        "DevRel",
+        "개발자관계",
+        "개발자경험",
+        "생태계전략",
+        "서브노트"
+      ],
+      "mnemonics": [
+        "**마·D·커** (DevRel 3대 축: 개발자 **마**케팅, **D**X, **커**뮤니티 운영)",
+        "**Ad·Ev·TW** (DevRel 담당자 역할: Developer **Ad**vocate, Developer **Ev**angelist, **T**echnical **W**riter)"
+      ],
+      "definition": "기업이 자사 플랫폼·API·SDK를 사용하는 외부 개발자 커뮤니티와 관계를 구축·유지해 기술 채택과 생태계 성장을 촉진하는 교차기능 조직 활동",
+      "keywords": "API 경제, 개발자 마케팅, DX(개발자경험), 커뮤니티/애드보커시, Bottom-up Adoption",
+      "concept_diagram": "`[기업 플랫폼/API] ──DevRel──➔ [외부 개발자]`\n    `├─ 마케팅: 컨퍼런스·블로그·SNS`\n    `├─ DX: 문서화·SDK품질·온보딩`\n    `└─ 커뮤니티: 포럼·오픈소스·해커톤`",
+      "components": "**3대 축(마·D·커)**: ①개발자 마케팅 → 컨퍼런스발표·블로그·튜토리얼, 인지도·유입 목표 ②DX(개발자경험) → API문서화·SDK품질·온보딩, 전환율 향상 ③커뮤니티/애드보커시 → 포럼·오픈소스기여·해커톤, 충성사용자 확보\n**담당자 역할**: Developer Advocate(개발자 대변 → 제품팀 피드백), Developer Evangelist(신기술 전도·초기채택 유도), Technical Writer(API문서·튜토리얼)\n**등장배경**: API 경제 확산 → 개발자=실질 B2B 고객·채널, 오픈소스 생태계 경쟁심화, SaaS/PaaS 성장은 Bottom-up Adoption 의존\n**성과지표**: API 호출수/활성개발자수, 문서만족도·온보딩완료율, 커뮤니티 참여도, 이벤트 리드전환율",
+      "comparison": "**DevRel**\n- 대상: 외부 개발자(B2B 고객·채널)\n- 목적: 플랫폼 채택·생태계 확장\n- 활동: 마케팅+DX+커뮤니티 통합\n\n**일반 마케팅**\n- 대상: 일반 소비자·의사결정권자\n- 목적: 브랜드 인지·구매전환\n- 활동: 캠페인·광고 중심, 기술깊이 낮음",
+      "differentiation": "**개발자 생태계 확장 실무전략**\n1. **3대 축 KPI 분리관리**: 마케팅=유입지표, DX=전환·만족지표, 커뮤니티=참여·충성지표로 구분측정 → 단계별 병목 진단\n2. **Bottom-up 채택 설계**: 의사결정권자 대상 세일즈보다 실개발자 우선경험(무료티어·샘플코드) → 조직 내 자발적 확산 유도\n3. **레퍼런스 기업 벤치마킹**: AWS·Stripe·GitHub식 문서품질·포럼응답속도 핵심KPI화 → 자사 개발자포털 성숙도 평가",
+      "source_file": "content/docs/subnotes/01_InfoStrategy/devrel.md",
+      "doc_url": "../docs/subnotes/01_InfoStrategy/devrel/"
     },
     {
       "id": "01_InfoStrategy_digital-twin-cps",
@@ -737,6 +767,36 @@
       "doc_url": "../docs/subnotes/01_InfoStrategy/itsm-itil-service-management/"
     },
     {
+      "id": "01_InfoStrategy_jackknife-resampling",
+      "type": "subnote",
+      "category_id": "01_InfoStrategy",
+      "category_name": "정보전략 및 관리",
+      "category_icon": "📊",
+      "title": "잭나이프 기법 (Jackknife Resampling)",
+      "doc_title": "잭나이프 기법 (Jackknife Resampling)",
+      "tags": [
+        "정보전략",
+        "통계학",
+        "잭나이프",
+        "리샘플링",
+        "편향추정",
+        "분산추정",
+        "서브노트"
+      ],
+      "mnemonics": [
+        "**Q·T** (잭나이프 제안·발전: **Q**uenouille(1949) 제안 → **T**ukey(1958) 발전, 부트스트랩의 전신)",
+        "**편·분** (잭나이프 2대 활용: **편**향(Bias) 보정, **분**산(Variance) 추정)"
+      ],
+      "definition": "표본에서 관측값을 하나씩 제외한 부분표본(Leave-one-out)을 반복 생성해 통계량의 편향을 보정하고 분산을 추정하는 재표본(Resampling) 기법",
+      "keywords": "Leave-one-out, 편향(Bias) 보정, 분산(Variance) 추정, 부트스트랩 전신, 결정론적 재표본",
+      "concept_diagram": "`[원표본 n개] ──i번째 제외──➔ [부분표본 θ̂(i), i=1..n]`\n`θ̂(·) = (1/n)Σθ̂(i)  (잭나이프 평균)`\n`Bias_jack = (n-1)(θ̂(·) - θ̂)`\n`Var_jack = [(n-1)/n]Σ(θ̂(i) - θ̂(·))²`",
+      "components": "1. **원리**: 원표본 n개 중 i번째 관측값 제외 → n개 부분표본(Leave-one-out) 생성 → 각각 통계량 θ̂(i) 계산\n2. **편향 보정**: Bias_jack=(n-1)(θ̂(·)-θ̂) → 보정추정량 θ̂_jack=n·θ̂-(n-1)·θ̂(·)\n3. **분산 추정**: Var_jack(θ̂)=[(n-1)/n]Σ(θ̂(i)-θ̂(·))² → 표준오차·신뢰구간 산출에 활용\n4. **연혁**: Quenouille(1949) 제안 → Tukey(1958) 발전, 부트스트랩의 이론적 전신",
+      "comparison": "**잭나이프(Jackknife)**\n- 재표본 방식: 결정론적(각 1개씩 제외, n개 고정)\n- 계산량: 적음(n회)\n- 적용범위: 매끄러운(smooth) 통계량\n- 정확도: 상대적으로 낮음\n\n**부트스트랩(Bootstrap)**\n- 재표본 방식: 확률적(복원추출, 임의 B회 반복)\n- 계산량: 많음(수천 회)\n- 적용범위: 비매끄러운 통계량(중앙값 등)도 가능\n- 정확도: 일반적으로 더 정확",
+      "differentiation": "**소표본 상황 통계적 신뢰성 확보 전략**\n1. **적용 판단 기준**: 매끄러운 통계량(평균 등)·계산자원 제약 → 잭나이프 / 비매끄러운 통계량·정확도 우선 → 부트스트랩 선택\n2. **ML 모델평가 적용**: 소규모 데이터셋 → 교차검증과 잭나이프 병행, 성능지표 편향보정·신뢰구간 산출로 모델 안정성 평가\n3. **표본추출과의 연계**: 표본 구성(층화·군집 등) 이후 잭나이프로 추정량 편향·분산 재검증 → 표본설계-추정 전 과정 신뢰성 확보",
+      "source_file": "content/docs/subnotes/01_InfoStrategy/jackknife-resampling.md",
+      "doc_url": "../docs/subnotes/01_InfoStrategy/jackknife-resampling/"
+    },
+    {
       "id": "01_InfoStrategy_lean-ux",
       "type": "subnote",
       "category_id": "01_InfoStrategy",
@@ -824,6 +884,36 @@
       "differentiation": "**실무 파이프라인 설계시 PCA/LDA 선택·결합 전략**\n1. **선택기준**: 레이블 有+분류성능 향상목적 → LDA / 레이블 無 또는 압축·시각화·노이즈제거 목적 → PCA\n2. **PCA+LDA 파이프라인**: 고차원 이미지데이터(얼굴인식 등) → 먼저 PCA로 노이즈제거 후 LDA로 클래스분리(하이브리드 효과적)\n3. **LDA 축소제한 보완**: 클래스 수−1 차원까지만 축소가능 → 클래스 수 적을 때 PCA 보완 또는 커널LDA(KLDA) 검토",
       "source_file": "content/docs/subnotes/01_InfoStrategy/pca-lda-dimensionality-reduction.md",
       "doc_url": "../docs/subnotes/01_InfoStrategy/pca-lda-dimensionality-reduction/"
+    },
+    {
+      "id": "01_InfoStrategy_pmc-vs-pmo",
+      "type": "subnote",
+      "category_id": "01_InfoStrategy",
+      "category_name": "정보전략 및 관리",
+      "category_icon": "📊",
+      "title": "PMC(Project Management Consultancy)와 PMO(Project Management Office) 비교",
+      "doc_title": "PMC(Project Management Consultancy)와 PMO 비교",
+      "tags": [
+        "정보전략",
+        "프로젝트관리",
+        "PMC",
+        "PMO",
+        "사업관리",
+        "건설IT사업",
+        "서브노트"
+      ],
+      "mnemonics": [
+        "**건·EPC** (PMC 적용분야·역할: **건**설·플랜트 대형복합사업, **EPC**(설계·조달·시공) 통합관리)",
+        "**정·일·품·위** (PMO 지원범위: **정**보화사업 중심, **일**정·**품**질·**위**험관리 지원)"
+      ],
+      "definition": "둘 다 발주기관 사업관리 역량을 보완하는 외부 전문조직이나, PMC는 대형·복합사업(건설·플랜트, 확장 시 대형IT)의 설계·조달·시공을 포괄하는 종합 사업관리 자문이고, PMO는 정보화사업의 일정·품질·위험관리 지원에 특화된 조직",
+      "keywords": "EPC 통합관리, 전자정부법 시행령, 권한위임 수준, R&R 중복, 이중구조",
+      "concept_diagram": "`[발주기관] ──대형복합사업(건설+IT)──➔`\n    `├─ PMC: 사업 총괄, EPC 전과정 통합관리(권한 상당부분 위임)`\n    `└─ PMO: 하위 정보화부문 상주, 일정·품질·위험 지원(권한 제한적)`",
+      "components": "**PMC**: ①적용분야 → 대형건설·플랜트, 초대형 복합사업 ②역할범위 → 설계·조달·시공(EPC) 전과정 통합관리 ③법적근거(국내) → 건설기술진흥법 등 ④권한 → 발주자 권한 상당부분 위임, 직접관리·조정\n**PMO**: ①적용분야 → IT·정보화사업 중심 ②역할범위 → 일정·품질·위험·범위 등 사업관리 지원 ③법적근거 → 전자정부법 시행령(전자정부사업관리 위탁) ④권한 → 발주기관 의사결정 지원, 직접권한 제한적, 내부조직처럼 상주\n**공통점**: 발주기관 전문인력·경험부족 보완, 사업 전생애주기 참여가능, 다수 이해관계자(발주자·수행사·감리) 조정\n**도입 고려사항**: R&R 명확화(감리·수행사 권한중복 방지), 독립성 확보(중립적 운영), 비용대비효과 검토",
+      "comparison": "**PMC**\n- 적용분야: 대형 건설·플랜트, 초대형 복합사업\n- 권한수준: 발주자 권한 상당부분 위임, 직접관리\n- 계약관계: 발주자와 별도계약, 시공사 대비 상위감독\n\n**PMO**\n- 적용분야: IT·정보화사업 중심\n- 권한수준: 의사결정 지원, 직접권한 제한적\n- 계약관계: 발주기관 내부조직처럼 상주지원",
+      "differentiation": "**복합대형사업 PMC-PMO 이중구조 운영전략**\n1. **역할분담 이중구조**: 스마트시티 등 건설+IT 복합사업 → PMC가 전체사업 총괄, 하위 정보화부문에 PMO 별도투입\n2. **PMO-감리 혼동방지**: PMO(관리지원)와 정보시스템 감리(제3자 독립평가)는 별개 — 문제출제 시 혼동주의(별도기출)\n3. **권한충돌 리스크 관리**: PMC·PMO·감리·수행사 다자간 R&R 사전 명확화 → 권한중복·책임소재 분쟁 예방",
+      "source_file": "content/docs/subnotes/01_InfoStrategy/pmc-vs-pmo.md",
+      "doc_url": "../docs/subnotes/01_InfoStrategy/pmc-vs-pmo/"
     },
     {
       "id": "01_InfoStrategy_preliminary-feasibility-study",
@@ -1058,11 +1148,11 @@
         "**점·구** (추정 2대 유형: **점**추정(하나의 값) vs **구**추정(구간·신뢰수준))"
       ],
       "definition": "모집단에서 대표성 있는 표본 추출하는 **표본추출 기법** + 표본의 대푯값·산포·형태 요약하는 **기술통계** + 표본정보로 모집단 추정·검정하는 **추론통계**(점추정·구간추정)를 아우르는 통계분석 기초체계",
-      "keywords": "확률적/비확률적 표본추출, 왜도(Skewness)·첨도(Kurtosis), 점추정·구간추정, IQR 이상치 탐지, 백분위(Percentile)",
+      "keywords": "확률적/비확률적 표본추출, 왜도(Skewness)·첨도(Kurtosis), 점추정·구간추정, IQR 이상치 탐지, 백분위(Percentile), 표본프레임, AI 학습데이터 표본편향",
       "concept_diagram": "`[모집단] ──표본추출(확률적/비확률적)──➔ [표본] ──기술통계(요약)──➔ 대표값·산포·왜도·첨도`\n`                                          │`\n`                                     추론통계(모집단 추정)`\n`                                          ├─➔ 점추정: θ̂ (하나의 값)`\n`                                          └─➔ 구간추정: [하한, 상한] (신뢰수준 90/95/99%)`\n\n`Outliers ←●●│◀──IQR──▶│●●→ Outliers`\n`      (Q1-1.5·IQR)  Q1 Median Q3  (Q3+1.5·IQR)`",
-      "components": "1. **확률적 표본추출**: 단순임의추출(전표본 동일확률), 층화추출(층분리 후 각층 임의추출), 계통추출(등간격 추출), 집락추출(군집단위 추출 후 일부/전부 조사)\n2. **비확률적 표본추출**: 유의·판단·할당·편의·눈덩이추출 — 조사원 주관·편의 의존, 표본오차 통제 어려움\n3. **왜도(Skewness)**: 분포 기울기 방향·정도, S=0(좌우대칭)·S>0(우측꼬리)·S<0(좌측꼬리)\n4. **첨도(Kurtosis)**: 분포 뾰족한 정도, K=0(표준정규 동일)·K>0(뾰족)·K<0(납작)\n5. **점추정 vs 구간추정**: 점추정=모수를 값 하나로(불편성·효율성·일치성) / 구간추정=신뢰구간·신뢰수준으로 불확실성 표현\n6. **IQR 기반 이상치 탐지**: Inner fence(Q1-1.5IQR, Q3+1.5IQR) 밖=Mild Outlier, Outer fence(Q1-3IQR, Q3+3IQR) 밖=Extreme Outlier",
+      "components": "1. **확률적 표본추출**: 단순임의추출(전표본 동일확률), 층화추출(층분리 후 각층 임의추출), 계통추출(등간격 추출), 집락추출(군집단위 추출 후 일부/전부 조사)\n2. **비확률적 표본추출**: 유의·판단·할당·편의·눈덩이추출 — 조사원 주관·편의 의존, 표본오차 통제 어려움\n3. **표본추출 절차(140회)**: 모집단 정의 → 표본프레임 구성 → 추출방법 선택 → 표본크기 결정(신뢰수준·오차범위·분산 고려) → 추출 → 대표성 검증\n4. **왜도(Skewness)**: 분포 기울기 방향·정도, S=0(좌우대칭)·S>0(우측꼬리)·S<0(좌측꼬리)\n5. **첨도(Kurtosis)**: 분포 뾰족한 정도, K=0(표준정규 동일)·K>0(뾰족)·K<0(납작)\n6. **점추정 vs 구간추정**: 점추정=모수를 값 하나로(불편성·효율성·일치성) / 구간추정=신뢰구간·신뢰수준으로 불확실성 표현\n7. **IQR 기반 이상치 탐지**: Inner fence(Q1-1.5IQR, Q3+1.5IQR) 밖=Mild Outlier, Outer fence(Q1-3IQR, Q3+3IQR) 밖=Extreme Outlier",
       "comparison": "**기술통계 (Descriptive Statistics)**\n- 정의: 표본 대푯값·산포·빈도 요약·도식화\n- 활용기법: 평균, 최빈값, 범위, 표준편차\n\n**추론통계 (Inferential Statistics)**\n- 정의: 표본정보로 모집단 특성 추측\n- 활용기법: 점추정, 구간추정, 가설검정, 차이검정\n\n**점추정**\n- 장점: 직관적 해석 / 단점: 신뢰성 정도 표현 불가\n\n**구간추정**\n- 장점: 신뢰수준으로 신뢰성 표현 가능 / 단점: 상대적 많은 표본 필요",
-      "differentiation": "**표본설계·전처리 단계의 실무 적용**\n1. **표본추출 기법 선택 기준**: 이질적 하위그룹 모집단→층화추출로 대표성 확보 / 지리적 분산 대규모→집락추출로 비용효율 / 명부없는 특수집단(예: 특정질환자)→눈덩이추출\n2. **왜도·첨도로 정규성 사전진단**: 회귀·t검정 등 정규분포 가정기법 적용 전 분포형태 사전진단 → 위반 시 로그·Box-Cox 변환 또는 비모수검정 전환\n3. **IQR·Z-score 병행**: IQR=비정규 데이터에 강건(Robust) / Z-score(평균±3σ)=정규분포 가정시 유효 → 데이터특성 따라 병행적용해 탐지신뢰도 제고",
+      "differentiation": "**표본설계·전처리 단계의 실무 적용**\n1. **표본추출 기법 선택 기준**: 이질적 하위그룹→층화, 지리적 분산 대규모→집락, 명부 없는 특수집단→눈덩이\n2. **왜도·첨도로 정규성 사전진단**: 정규성 가정기법 적용 전 진단 → 위반 시 변환·비모수검정 전환\n3. **IQR·Z-score 병행**: IQR=비정규에 강건 / Z-score=정규분포 가정 시 유효\n4. **AI 학습데이터 표본추출(140회)**: 층화로 클래스불균형 통제 → 선택편향 보정 → 데이터 분할도 분포 일관성 유지",
       "source_file": "content/docs/subnotes/01_InfoStrategy/sampling-descriptive-inferential-statistics.md",
       "doc_url": "../docs/subnotes/01_InfoStrategy/sampling-descriptive-inferential-statistics/"
     },
@@ -1433,6 +1523,36 @@
       "doc_url": "../docs/subnotes/02_SoftwareEngineering/agile-sw-development/"
     },
     {
+      "id": "02_SoftwareEngineering_ai-generated-code-license-risk",
+      "type": "subnote",
+      "category_id": "02_SoftwareEngineering",
+      "category_name": "소프트웨어 공학",
+      "category_icon": "⚙️",
+      "title": "AI 생성 코드·오픈웨이트(Open-weight) 모델의 오픈소스 라이선스 리스크",
+      "doc_title": "AI 생성 코드·오픈웨이트 모델의 오픈소스 라이선스 리스크",
+      "tags": [
+        "소프트웨어공학",
+        "개발방법론",
+        "오픈소스라이선스",
+        "AI생성코드",
+        "라이선스오염",
+        "SBOM",
+        "서브노트"
+      ],
+      "mnemonics": [
+        "**출·오·저** (AI 생성 코드 3대 핵심 위험: **출**처 불투명성(Provenance 부재), **오**염(License Contamination), **저**작권 귀속 불명확)",
+        "**정·코·커·S·감** (통합 컴플라이언스 프로세스 5단계: **정**책 수립, **코**드 생성단계 검증, **커**밋단계 스캔(CI/CD), **S**BOM 생성·관리, **감**사(정기 감사))"
+      ],
+      "definition": "생성형AI 학습코드베이스 기반 코드생성·오픈웨이트모델 활용 시 원본오픈소스 라이선스 의무(고지·소스공개·동일조건배포) 승계여부 불분명 → 컴플라이언스 리스크 발생",
+      "keywords": "License Contamination, Provenance, Copyleft, 오픈웨이트(Llama/Gemma), SBOM, SCA, SPDX",
+      "concept_diagram": "`[ 정책 수립 ]` → `[ 코드생성단계 검증 (사전) ]` → `[ 커밋단계 스캔 (CI/CD) ]` → `[ SBOM 생성·관리 ]` → `[ 정기 감사 ]`\n                                    `▲ Copyleft 코드 혼입 시 병합 차단(게이트)`",
+      "components": "1. **Permissive(MIT/Apache 2.0)**: 저작권고지 유지의무, 고지누락 시 침해소지\n2. **Copyleft(GPL/AGPL)**: 파생물 동일라이선스 공개의무, 학습데이터 혼입 시 생성코드 GPL오염\n3. **오픈웨이트모델 라이선스**: 상업이용제한·재배포조건 모델별상이(Llama/Gemma), 파인튜닝·임베딩 시 위반가능\n4. **핵심위험 3가지**: 출처불투명성(추적불가), 라이선스오염(암묵적혼입), 저작권귀속 법적불확실성\n5. **컴플라이언스 점검항목**: 코드유사도검사(Clone Detection), 라이선스자동식별(SPDX 태깅), SBOM작성, 모델출처확인, 재배포조건 체크리스트화",
+      "comparison": "**AI 생성 코드 재사용**\n- 출처추적: 불가(블랙박스, Provenance 부재)\n- 라이선스 리스크: 오염(Contamination) 암묵적 혼입, 저작권귀속 불확실\n\n**전통적 오픈소스 재사용**\n- 출처추적: 명확(직접 임포트·카피 이력 확인)\n- 라이선스 리스크: 라이선스 파일 명시적 확인 가능, 컴플라이언스 상대적 용이",
+      "differentiation": "**AI 코드생성 오픈소스 거버넌스 실무 로드맵**\n1. **CI/CD 라이선스 게이트**: SCA도구(Snyk/FOSSA) 커밋마다 자동스캔 → Copyleft 혼입 시 PR 병합차단\n2. **SBOM 전과정 관리**: Syft/CycloneDX로 AI생성코드 포함 전 구성요소 SBOM화 → 취약점·라이선스 동시추적\n3. **모델선정 사전검토**: 오픈웨이트 모델 채택 전 상업이용·재배포 조건 체크리스트 검증 → 파인튜닝 착수 전 리스크 차단",
+      "source_file": "content/docs/subnotes/02_SoftwareEngineering/ai-generated-code-license-risk.md",
+      "doc_url": "../docs/subnotes/02_SoftwareEngineering/ai-generated-code-license-risk/"
+    },
+    {
       "id": "02_SoftwareEngineering_ai-sw-testing",
       "type": "subnote",
       "category_id": "02_SoftwareEngineering",
@@ -1491,6 +1611,94 @@
       "differentiation": "**경계값 분석 고도화 및 실무적 자동테스팅 연계 방안**\n1. **2-Point vs 3-Point 선별 적용**: 단순로직은 2-Point(경계값·외곽값1개), 고위험/금융로직은 3-Point(경계값·내부인접1·외곽인접1)로 정밀도 제어\n2. **API Gate/백엔드 동시 경계값 검증**: 클라이언트단(HTML5/JS) 외 조작데이터 유입 가능 → API서버·DB Constraint 단계 병행설계 → OWASP Top-10(인젝션 등) 원천방지\n3. **퍼징(Fuzzing) 연계**: 경계값·예외값 자동생성 대량입력 도구 연계 → 사람이 놓친 경계결함 조기탐지",
       "source_file": "content/docs/subnotes/02_SoftwareEngineering/black-white-box-testing.md",
       "doc_url": "../docs/subnotes/02_SoftwareEngineering/black-white-box-testing/"
+    },
+    {
+      "id": "02_SoftwareEngineering_chaos-engineering",
+      "type": "subnote",
+      "category_id": "02_SoftwareEngineering",
+      "category_name": "소프트웨어 공학",
+      "category_icon": "⚙️",
+      "title": "카오스 엔지니어링(Chaos Engineering)",
+      "doc_title": "카오스 엔지니어링 (Chaos Engineering)",
+      "tags": [
+        "소프트웨어공학",
+        "운영관리",
+        "카오스엔지니어링",
+        "SRE",
+        "장애복원력",
+        "서브노트"
+      ],
+      "mnemonics": [
+        "**정·가·주·관** (카오스 엔지니어링 4단계: **정**상상태 정의, **가**설 수립, 장애 **주**입, **관**찰·학습)",
+        "**인·네·리·의** (장애주입 실험 4유형: **인**프라 장애, **네**트워크 장애, **리**소스 고갈, **의**존성 장애)"
+      ],
+      "definition": "운영중인 분산시스템에 의도적으로 장애를 주입해 복원력(Resilience)을 사전검증하는 실천방법론, Netflix Chaos Monkey에서 유래, \"장애는 필연적으로 발생한다\"는 전제",
+      "keywords": "Fault Injection, Steady State, Blast Radius, Chaos Monkey/Gremlin, SRE",
+      "concept_diagram": "`[ 정상상태 정의 (응답시간·에러율 지표) ]` → `[ 가설 수립 (\"장애발생해도 정상유지\") ]` → `[ 실제 장애주입(운영/스테이징) ]` → `[ 결과관찰·학습(가설-실제 차이분석) ]`\n                                                                       `▲ 시스템 개선 반영 (반복 루프)`",
+      "components": "1. **정상상태정의(Steady State)**: 응답시간·에러율 등 측정가능지표 설정\n2. **가설수립**: \"이 장애가 발생해도 정상상태가 유지될 것\"이라는 가설설정\n3. **실제장애주입**: 운영/스테이징 환경에 실제유사 장애유발\n4. **결과관찰·학습**: 가설-실제결과 차이분석, 시스템개선\n5. **실험유형**: 인프라장애(인스턴스종료·AZ차단), 네트워크장애(지연·패킷손실), 리소스고갈(CPU/메모리급증), 의존성장애(API응답지연)\n6. **도구**: Chaos Monkey(Netflix, 무작위종료), Gremlin(상용플랫폼), Litmus Chaos(K8s네이티브), AWS FIS(관리형)\n7. **모범사례**: 최소 Blast Radius부터 점진확대, 운영환경 실험(스테이징은 트래픽재현 한계), 자동롤백 장치 필수",
+      "comparison": "**카오스 엔지니어링**\n- 방식: 상시·무작위·운영환경\n- 목적: 상시취약점 능동발견\n\n**전통적 DR(재해복구) 훈련**\n- 방식: 계획된 시나리오, 정기(연 1~2회)\n- 목적: 사전공지된 복구절차 검증",
+      "differentiation": "**카오스 엔지니어링 실무 정착 전략**\n1. **단계적 Blast Radius 확대**: 단일인스턴스 → AZ전체 → 리전 순으로 영향범위 점진확대·사전제한\n2. **SRE 오류예산 연계**: 카오스실험 결과를 SLO/Error Budget 지표와 연동 → 실험강도 자동조절\n3. **GameDay 문화 정착**: 정기 장애대응훈련(GameDay)으로 팀 대응숙련도 제고, Observability 도구 결합 필수",
+      "source_file": "content/docs/subnotes/02_SoftwareEngineering/chaos-engineering.md",
+      "doc_url": "../docs/subnotes/02_SoftwareEngineering/chaos-engineering/"
+    },
+    {
+      "id": "02_SoftwareEngineering_ci-cd",
+      "type": "subnote",
+      "category_id": "02_SoftwareEngineering",
+      "category_name": "소프트웨어 공학",
+      "category_icon": "⚙️",
+      "title": "CI/CD (Continuous Integration / Continuous Delivery·Deployment)",
+      "doc_title": "CI/CD (지속적 통합/지속적 배포)",
+      "tags": [
+        "소프트웨어공학",
+        "개발방법론",
+        "CI/CD",
+        "DevOps",
+        "파이프라인",
+        "서브노트"
+      ],
+      "mnemonics": [
+        "**소·빌·테·패·배·모** (CI/CD 파이프라인 6단계: **소**스, **빌**드, **테**스트, **패**키징, **배**포, **모**니터링)",
+        "**수·완** (CD 2유형의 사람개입 차이: Continuous Delivery는 **수**동승인 버튼, Continuous Deployment는 **완**전자동)"
+      ],
+      "definition": "코드 변경사항을 짧은주기로 통합·검증하는 **CI(지속적통합)**와, 신속·안전하게 운영환경까지 전달·배포하는 **CD(지속적전달/배포)**로 구성된 DevOps 핵심 자동화 실천방법론",
+      "keywords": "Jenkins/GitHub Actions/GitLab CI, Continuous Delivery vs Deployment, 카나리·블루그린, 아티팩트",
+      "concept_diagram": "`[ 소스(커밋/PR) ]` → `[ 빌드(컴파일/아티팩트) ]` → `[ 테스트(단위·통합·SAST) ]` → `[ 패키징(컨테이너이미지) ]` → `[ 배포(카나리/블루그린) ]` → `[ 모니터링(이상시 자동롤백) ]`",
+      "components": "1. **CI**: 짧은주기(수시간) 공유저장소 병합, 병합마다 자동빌드·단위테스트로 통합오류 조기발견\n2. **Continuous Delivery**: 언제든 배포가능 상태로 자동준비, 운영반영은 수동승인, 리스크낮음\n3. **Continuous Deployment**: 테스트통과 시 운영환경까지 완전자동배포, 사람개입없음, 리스크높음(강력한 테스트자동화 전제)\n4. **파이프라인 6단계**: 소스→빌드→테스트→패키징→배포→모니터링\n5. **기대효과**: 릴리스주기단축(월→일/시간), 품질향상(조기결함발견), 리스크분산(소규모 잦은배포), 피드백루프단축",
+      "comparison": "**Continuous Delivery**\n- 사람개입: 최종배포 버튼 수동클릭\n- 리스크: 상대적으로 낮음\n\n**Continuous Deployment**\n- 사람개입: 없음(완전자동)\n- 리스크: 높음(강력한 테스트자동화 전제)",
+      "differentiation": "**CI/CD 성숙도 향상 실무 로드맵**\n1. **단계적 자동화 확대**: Continuous Delivery로 시작 → 테스트커버리지·자동화신뢰도 축적 후 Deployment 전환\n2. **배포전략 결합**: CD단계에 카나리/블루그린 결합 → 신버전 점진노출로 장애영향 최소화\n3. **DevSecOps 게이트 통합**: 테스트단계에 SAST/SCA 삽입 → 보안취약점 조기차단, 파이프라인 신뢰성 확보",
+      "source_file": "content/docs/subnotes/02_SoftwareEngineering/ci-cd.md",
+      "doc_url": "../docs/subnotes/02_SoftwareEngineering/ci-cd/"
+    },
+    {
+      "id": "02_SoftwareEngineering_composition-over-inheritance",
+      "type": "subnote",
+      "category_id": "02_SoftwareEngineering",
+      "category_name": "소프트웨어 공학",
+      "category_icon": "⚙️",
+      "title": "상속보다 조합(Composition over Inheritance)",
+      "doc_title": "상속보다 조합 (Composition over Inheritance)",
+      "tags": [
+        "소프트웨어공학",
+        "객체지향설계",
+        "상속",
+        "조합",
+        "위임",
+        "설계원칙",
+        "서브노트"
+      ],
+      "mnemonics": [
+        "**강·캡·유·다·불** (상속 5대 문제점: **강**한 결합(White-box재사용), **캡**슐화 위반, **유**연성 부족(정적바인딩), **다**중상속 복잡성(다이아몬드문제), **불**필요 기능 상속(LSP위반위험))",
+        "**LSP·얕** (상속 적용 시 지켜야 할 원칙 2가지: **LSP** 준수(is-a 논리성립 시만), **얕**은 상속계층 유지(최대 1~2단계))"
+      ],
+      "definition": "객체지향설계에서 코드재사용을 위해 클래스상속(Inheritance)보다 객체조합(Composition)을 우선고려해야 한다는 GoF 강조 설계원칙, 상속의 경직성·결합도 문제 회피",
+      "keywords": "is-a vs has-a, Delegation(위임), Strategy Pattern, LSP, White-box 재사용",
+      "concept_diagram": "`[ 상속(문제) ]` `class Car extends Engine` — Car는 Engine이 아니다(is-a 부적절)\n`[ 조합(권장) ]` `class Car { private Engine engine; }` — Car는 Engine을 가진다(has-a, 위임)",
+      "components": "1. **강한결합**: 상속은 부모구현세부까지 노출(White-box재사용) → 부모변경 시 자식연쇄영향\n2. **캡슐화위반**: 자식이 부모내부구조에 의존\n3. **유연성부족**: 상속관계 컴파일타임고정, 런타임 동작변경불가(정적바인딩)\n4. **다중상속복잡성**: 여러기능조합 시 상속계층 기하급수적복잡화, 다이아몬드문제\n5. **불필요기능상속**: 부모의 모든메서드 상속 → 불필요·부적절 기능노출(LSP위반위험)\n6. **조합의 장점**: 런타임 객체주입/교체(유연성), 필요기능만 위임(Delegation)받아 결합도낮음, 인터페이스기반 테스트용이\n7. **상속적용 원칙 2가지**: LSP(자식이 부모계약 위반금지, is-a 논리성립시만 상속), 얕은계층유지(최대1~2단계, 깊으면 변경영향 예측어려움·다형성 오남용 유발)",
+      "comparison": "**상속 (White-box 재사용)**\n- 의존대상: 부모클래스 구현 노출\n- 바인딩시점: 컴파일타임(정적)\n- 결합도: 강결합\n\n**조합 (Black-box 재사용)**\n- 의존대상: 인터페이스만 의존\n- 바인딩시점: 런타임(동적, 위임)\n- 결합도: 느슨결합",
+      "differentiation": "**객체지향 설계 실무 적용 전략**\n1. **전략패턴 적용**: 조합기반 런타임 알고리즘교체 → OCP(개방-폐쇄원칙) 준수 확장\n2. **LSP 사전검증**: 상속도입 전 \"is-a\" 논리성립 여부 체크 → 실패 시 조합+인터페이스 구현으로 전환\n3. **상속계층 얕게 유지**: 최대 1~2단계 제한 룰을 코드리뷰 체크리스트 반영 → 다형성 오·남용 예방",
+      "source_file": "content/docs/subnotes/02_SoftwareEngineering/composition-over-inheritance.md",
+      "doc_url": "../docs/subnotes/02_SoftwareEngineering/composition-over-inheritance/"
     },
     {
       "id": "02_SoftwareEngineering_configuration-management-baseline",
@@ -1597,18 +1805,22 @@
         "DAST",
         "SCA",
         "보안자동화",
+        "보안설계기준",
+        "보안약점",
         "서브노트"
       ],
       "mnemonics": [
         "**SAST·DAST·SCA·IAST** (보안 자동화 4대 도구 계열: **SAST**(정적분석), **DAST**(동적분석), **SCA**(오픈소스 구성분석), **IAST**(대화형 런타임분석) — 영문 약어 그대로 암기)",
-        "**기·무·부·책·인** (ISO/IEC 25010 보안성 하위 특성: **기**밀성, **무**결성, **부**인방지, **책**임추적성, **인**증성)"
+        "**기·무·부·책·인** (ISO/IEC 25010 보안성 하위 특성: **기**밀성, **무**결성, **부**인방지, **책**임추적성, **인**증성)",
+        "**인·접·암·로** (행안부 보안설계 기준 4유형: **인**증·권한관리 설계, **접**근통제 설계, **암**호화 설계, **로**깅·예외처리 설계)",
+        "**입·보·시·에·코·캡·API** (행안부/KISA 보안약점 제거 기준 7유형: **입**력데이터 검증및표현, **보**안기능, **시**간및상태, **에**러처리, **코**드오류, **캡**슐화, **API** 오용)"
       ],
       "definition": "**DevSecOps**는 \"Shift Left\" 원칙 → DevOps 파이프라인 초기부터 보안검사 자동화하는 방법론, 목표는 ISO/IEC 25010 보안성(기밀성·무결성·부인방지·책임추적성·인증성) 포함 **소프트웨어 보안품질** 확보",
-      "keywords": "Shift Left, SAST/DAST/SCA/IAST, 보안 게이트(Security Gate), Threat Modeling(STRIDE), 컨테이너 스캔",
+      "keywords": "Shift Left, SAST/DAST/SCA/IAST, 보안 게이트(Security Gate), Threat Modeling(STRIDE), 보안설계기준(4유형)·보안약점(7유형)",
       "concept_diagram": "`[ 코드 작성 ]` → `[ 빌드(CI): SAST+SCA ]` → `[ 컨테이너 빌드: 이미지 스캔 ]` → `[ 스테이징(CD): DAST ]` → `[ 배포: IaC 보안검사 ]` → `[ 운영: RASP/SIEM ]`\n                                                                          `▼ (단계별 보안 게이트: Critical 즉시 차단 / High 승인필요 / Medium 이하 리포트)`",
-      "components": "1. **SAST(정적분석)**: 소스코드·바이너리 취약점스캔, 빌드단계, 오탐많음 (SonarQube, Checkmarx)\n2. **DAST(동적분석)**: 실행중 앱 취약점테스트, 스테이징·운영단계 (OWASP ZAP)\n3. **SCA(구성분석)**: 오픈소스 의존성 취약점탐지 (Snyk, Dependency-Check)\n4. **IAST(대화형분석)**: 런타임테스트 중 코드계측 기반분석 (Contrast Security)\n5. **보안 게이트**: Critical 즉시차단, High 승인필요, Medium 이하 리포트 후 진행\n6. **ISO/IEC 25010 보안성**: 기밀성·무결성·부인방지·책임추적성·인증성",
+      "components": "1. **SAST(정적분석)**: 소스코드·바이너리 취약점스캔, 빌드단계, 오탐많음 (SonarQube, Checkmarx)\n2. **DAST(동적분석)**: 실행중 앱 취약점테스트, 스테이징·운영단계 (OWASP ZAP)\n3. **SCA(구성분석)**: 오픈소스 의존성 취약점탐지 (Snyk, Dependency-Check)\n4. **IAST(대화형분석)**: 런타임테스트 중 코드계측 기반분석 (Contrast Security)\n5. **보안 게이트**: Critical 즉시차단, High 승인필요, Medium 이하 리포트 후 진행\n6. **ISO/IEC 25010 보안성**: 기밀성·무결성·부인방지·책임추적성·인증성\n7. **보안설계 기준(분석·설계 단계, 4유형)**: 인증·권한관리 설계, 접근통제 설계, 암호화 설계, 보안이벤트 로깅·예외처리 설계\n8. **보안약점 제거 기준(구현 단계, 7유형)**: 입력데이터검증및표현(SQLi/XSS), 보안기능(하드코딩 비밀번호), 시간및상태(경쟁조건/TOCTOU), 에러처리(스택트레이스 노출), 코드오류(널포인터), 캡슐화(정보노출), API오용(취약난수)",
       "comparison": "**SAST (정적, Shift Left 핵심)**\n- 분석대상: 소스코드·바이너리\n- 시점: 빌드단계\n- 장단점: 조기발견·저비용 / 오탐많음\n\n**DAST (동적)**\n- 분석대상: 실행중인 애플리케이션\n- 시점: 스테이징·운영\n- 장단점: 실제취약점 검증 / 늦은발견",
-      "differentiation": "**DevSecOps 기반 보안품질 내재화 전략**\n1. **라이프사이클 전단계 보안매핑**: 요구사항(Threat Modeling/STRIDE)→설계(보안아키텍처 체크리스트)→구현(SAST)→테스트(DAST/침투테스트)→배포(IaC 스캔)→운영(SIEM/WAF) 전단계 자동화도구 매핑 → 조기발견으로 수정비용 10~100배 절감\n2. **보안 게이트 CI/CD 강제통합**: Critical 취약점 발견 시 파이프라인 자동차단 정책코드화(Policy as Code) → 시스템이 보안기준 강제\n3. **SBOM·SCA 연계**: 오픈소스 SBOM+SCA 결과 결합 → 컴플라이언스 증적 자동생성, 감사대응 시간단축",
+      "differentiation": "**DevSecOps 기반 보안품질 내재화 전략**\n1. **라이프사이클 전단계 보안매핑**: 요구사항(Threat Modeling/STRIDE)→설계(보안아키텍처 체크리스트)→구현(SAST)→테스트(DAST/침투테스트)→배포(IaC 스캔)→운영(SIEM/WAF) 전단계 자동화도구 매핑 → 조기발견으로 수정비용 10~100배 절감\n2. **보안 게이트 CI/CD 강제통합**: Critical 취약점 발견 시 파이프라인 자동차단 정책코드화(Policy as Code) → 시스템이 보안기준 강제\n3. **SBOM·SCA 연계**: 오픈소스 SBOM+SCA 결과 결합 → 컴플라이언스 증적 자동생성, 감사대응 시간단축\n4. **설계-구현 보안기준 연계**: 분석·설계단계 보안설계기준(4유형) 명세 미비 → 구현단계 보안약점(7유형)으로 직결되는 것을 방지, 공공 SW사업 행안부 개발보안 가이드 준수 필수",
       "source_file": "content/docs/subnotes/02_SoftwareEngineering/devsecops-security-quality.md",
       "doc_url": "../docs/subnotes/02_SoftwareEngineering/devsecops-security-quality/"
     },
@@ -1768,6 +1980,35 @@
       "doc_url": "../docs/subnotes/02_SoftwareEngineering/ismp-isp/"
     },
     {
+      "id": "02_SoftwareEngineering_iso-25010",
+      "type": "subnote",
+      "category_id": "02_SoftwareEngineering",
+      "category_name": "소프트웨어 공학",
+      "category_icon": "⚙️",
+      "title": "ISO/IEC 25010 소프트웨어 품질모델 (SQuaRE)",
+      "doc_title": "ISO/IEC 25010 소프트웨어 품질모델",
+      "tags": [
+        "소프트웨어공학",
+        "SW품질",
+        "ISO25010",
+        "SQuaRE",
+        "품질특성",
+        "서브노트"
+      ],
+      "mnemonics": [
+        "**기·성·호·사·신·보·유·이** (ISO/IEC 25010 8대 주특성: **기**능적합성, **성**능효율성, **호**환성, **사**용성, **신**뢰성, **보**안성, **유**지보수성, **이**식성)",
+        "**유·효·만·위·사** (사용품질(Quality in Use) 5특성: **유**효성, **효**율성, **만**족도, **위**험회피성, **사**용맥락 충족성)"
+      ],
+      "definition": "SQuaRE(Software product Quality Requirements and Evaluation) 시리즈 핵심표준, SW제품품질을 8대주특성·다수부특성으로 정의한 국제품질모델, 기존 ISO/IEC 9126을 대체, 품질요구정의·설계·평가 공통기준",
+      "keywords": "SQuaRE, 8대 주특성, 사용품질(Quality in Use), ISO/IEC 9126 대체, 2501n~2504n",
+      "concept_diagram": "`[ 품질모델 : 제품품질 8대특성 ]` + `[ 사용품질모델 : 실사용 5특성 ]`\n                                                                                          `▼`\n`[ SQuaRE 시리즈 ]` 2501n(품질모델) · 2502n(품질측정) · 2503n(품질요구) · 2504n(품질평가)",
+      "components": "1. **기능적합성**: 완전성·정확성·적절성, 명시된 기능을 요구사항대로 제공\n2. **성능효율성**: 시간반응성·자원활용성·용량, 주어진자원으로 성능목표 달성\n3. **호환성**: 공존성·상호운용성, 타제품·환경과 정보교환 및 공존\n4. **사용성**: 학습성·운용성·접근성·오류방지성\n5. **신뢰성**: 성숙성·가용성·결함허용성·회복성\n6. **보안성**: 기밀성·무결성·부인방지성·책임추적성·인증성\n7. **유지보수성**: 모듈성·재사용성·분석성·수정성·시험성\n8. **이식성**: 적응성·설치성·대체성\n9. **사용품질(별도 5특성)**: 유효성·효율성·만족도·위험회피성·사용맥락충족성 — 실사용환경에서 사용자 목표달성정도 평가하는 상위모델",
+      "comparison": "**품질모델(제품 품질)**\n- 평가대상: 제품·시스템 내재적속성(8대특성)\n- 활용시점: 개발·설계단계\n\n**사용품질모델(Quality in Use)**\n- 평가대상: 실사용자 목표달성정도(5특성)\n- 활용시점: 운영·실사용 맥락",
+      "differentiation": "**ISO/IEC 25010 실무 적용 전략**\n1. **RFP 비기능요구 구조화**: 8대특성 체크리스트로 비기능요구사항 명세 → 검수단계 특성별 평가근거화\n2. **ATAM 품질속성 연계**: ATAM 유틸리티트리 구성 시 8대특성을 시나리오 분류축으로 활용 → 트레이드오프분석 표준화\n3. **GS인증 사전대응**: 8대특성 요구사항 명세단계 내재화 → GS인증 기능/성능/보안시험 재시험리스크 최소화(9126 대비 보안성·호환성 신설 유의)",
+      "source_file": "content/docs/subnotes/02_SoftwareEngineering/iso-25010.md",
+      "doc_url": "../docs/subnotes/02_SoftwareEngineering/iso-25010/"
+    },
+    {
       "id": "02_SoftwareEngineering_lowcode-productline",
       "type": "subnote",
       "category_id": "02_SoftwareEngineering",
@@ -1918,6 +2159,37 @@
       "differentiation": "**분산 트랜잭션 챌린지 및 데이터 동기화 최적화 방안**\n1. **Saga 선택**: 오케스트레이션(중앙컨트롤러 흐름제어) vs 코레오그래피(이벤트 발행/구독) → 시스템 복잡도별 선택, 2PC 락 성능저하 해결\n2. **이벤트 소싱**: 상태변경 RDBMS 직접기록 대신 변경이벤트 Event Store(Kafka 등) 순차기록 → 완전한 감사추적(Audit Trail)\n3. **Outbox 패턴**: 비즈니스DB 쓰기+이벤트발행 로컬RDBMS 트랜잭션 묶음 → Transaction Log Miner(Debezium)로 이벤트발행, 메시지유실 방지",
       "source_file": "content/docs/subnotes/02_SoftwareEngineering/msa-architecture.md",
       "doc_url": "../docs/subnotes/02_SoftwareEngineering/msa-architecture/"
+    },
+    {
+      "id": "02_SoftwareEngineering_observability-logs-metrics-traces",
+      "type": "subnote",
+      "category_id": "02_SoftwareEngineering",
+      "category_name": "소프트웨어 공학",
+      "category_icon": "⚙️",
+      "title": "관찰 가능성(Observability)과 Logs·Metrics·Traces",
+      "doc_title": "관찰 가능성(Observability)과 Logs·Metrics·Traces",
+      "tags": [
+        "소프트웨어공학",
+        "운영관리",
+        "Observability",
+        "로그",
+        "메트릭",
+        "분산추적",
+        "MSA",
+        "서브노트"
+      ],
+      "mnemonics": [
+        "**로·메·트** (Observability 3대 신호: **로**그, **메**트릭, **트**레이스)",
+        "**이·원·상** (RCA(근본원인분석) 3단계 흐름: 메트릭으로 **이**상감지 → 트레이스로 **원**인서비스 특정 → 로그로 **상**세원인 규명)"
+      ],
+      "definition": "사전정의 지표 감시로 알려진 문제를 탐지하는 **모니터링**과 달리, 로그·메트릭·트레이스 등 외부신호만으로 내부상태를 추론해 예상치 못한 새 문제까지 진단하는 시스템속성이 **관찰 가능성(Observability)**, MSA 환경에서 필수",
+      "keywords": "Known-Unknowns vs Unknown-Unknowns, Logs/Metrics/Traces, RCA, 高카디널리티, MSA",
+      "concept_diagram": "`[ 메트릭 : 이상감지 ]` → `[ 트레이스 : 원인 서비스·구간(Span) 특정 ]` → `[ 로그 : 상세 에러메시지·스택트레이스 확인 ]`\n                                                                           `(근본원인분석 RCA 완결)`",
+      "components": "1. **모니터링**: 알려진문제(Known-Unknowns) 탐지, 사전정의 대시보드·임계치 알림, Observability의 부분집합\n2. **관찰가능성**: 알려지지않은문제(Unknown-Unknowns) 진단, 임의질의(Ad-hoc Query)로 탐색, 모니터링을 포함하는 상위개념\n3. **로그(Logs)**: 특정시점 이산적 이벤트 상세기록(에러메시지·요청내용), 가장상세하나 검색·연관분석 비용높음\n4. **메트릭(Metrics)**: 시계열 수치데이터(CPU사용률·요청수·에러율), 집계·추세파악 용이·저장비용낮음, 세부맥락부족\n5. **분산추적(Traces)**: 요청이 여러 마이크로서비스를 거치는 전체 호출경로·구간별 소요시간(Span), 서비스간 인과관계·병목구간 파악 특화\n6. **3요소 결합분석 이유**: 메트릭으로 이상감지→트레이스로 원인서비스특정→로그로 상세원인규명, 단일신호로는 \"무엇이-어디서-왜\" 종합파악 불가",
+      "comparison": "**모니터링(Monitoring)**\n- 질문: \"무엇이 잘못되었는가\" 사전정의된 답 확인\n- 데이터: 정형화된 소수지표 위주\n\n**관찰가능성(Observability)**\n- 질문: \"왜 잘못되었는가\" 원인을 능동적으로 탐색\n- 데이터: 로그·메트릭·트레이스 高카디널리티로 수집·연계",
+      "differentiation": "**Observability 실무 정착 전략**\n1. **RCA 표준플로우 정착**: 메트릭알림→트레이스 드릴다운→로그확인 3단계 SOP화 → MTTR(평균복구시간) 단축\n2. **OpenTelemetry 표준수집**: 로그·메트릭·트레이스를 단일 계측표준(OTel)으로 통합수집 → 특정 벤더 종속 탈피\n3. **高카디널리티 비용관리**: 전체데이터 무제한수집 대신 샘플링·보존정책 적용 → 저장비용과 진단력 균형 확보",
+      "source_file": "content/docs/subnotes/02_SoftwareEngineering/observability-logs-metrics-traces.md",
+      "doc_url": "../docs/subnotes/02_SoftwareEngineering/observability-logs-metrics-traces/"
     },
     {
       "id": "02_SoftwareEngineering_opensource-license-sbom",
@@ -2180,14 +2452,15 @@
       "mnemonics": [
         "**논·구·프·배·유**: 4+1 뷰 — 논리·구현·프로세스·배포 뷰 + 유스케이스",
         "**계·이·파·마**: Layered·Event-Driven·Pipe-Filter·MSA",
-        "**감·트·위·비**: ATAM 산출물 — 감도점·트레이드오프점·위험점·비위험점"
+        "**감·트·위·비**: ATAM 산출물 — 감도점·트레이드오프점·위험점·비위험점",
+        "**표·조·테·보**: ATAM 4국면(9단계) — **표**현(방법론·비즈니스동인·아키텍처 발표), **조**사·분석(접근법식별·유틸리티트리·접근법분석), **테**스트(시나리오 브레인스토밍·우선순위화·접근법 재분석), **보**고(결과발표·리스크저장소)"
       ],
       "definition": "시스템의 주요 구성요소·관계·제약을 정하는 **아키텍처 스타일**과, 이해관계자 관점별로 구조를 명세·검증하는 **4+1 뷰**",
       "keywords": "Layered, Event-Driven, Pipe-Filter, 4+1 View, ATAM, CBAM",
       "concept_diagram": "**[ 4+1 View ]** `논리·프로세스·개발·물리 뷰` ← `유스케이스 시나리오`로 정합성 검증\n**[ Pipe & Filter ]** `데이터 소스 → 필터 A(정제) → 필터 B(변환) → 데이터 싱크`",
-      "components": "1. **논리 뷰**: 설계자 관점의 기능·도메인 구조\n2. **프로세스 뷰**: 런타임 흐름·동시성·성능\n3. **개발 뷰**: 모듈·패키지·소스 배치\n4. **물리 뷰**: 노드·VM·네트워크 배포\n5. **유스케이스 뷰**: 시나리오로 네 뷰를 검증\n6. **ATAM**: 품질속성 시나리오와 유틸리티 트리로 접근법을 분석해 감도점·트레이드오프점·위험을 찾음\n7. **분석 방향**: 정방향(요구사항→설계 사전검증) / 역방향(구현→구조복원)",
+      "components": "1. **논리 뷰**: 설계자 관점의 기능·도메인 구조\n2. **프로세스 뷰**: 런타임 흐름·동시성·성능\n3. **개발 뷰**: 모듈·패키지·소스 배치\n4. **물리 뷰**: 노드·VM·네트워크 배포\n5. **유스케이스 뷰**: 시나리오로 네 뷰를 검증\n6. **ATAM 목적**: SEI(카네기멜론) 개발, 품질속성(성능·보안·가용성 등) 충족도 평가·트레이드오프 조기식별로 재작업비용 절감\n7. **ATAM 4국면**: 표현(방법론·비즈니스동인·아키텍처 발표) → 조사·분석(접근법식별·유틸리티트리생성·접근법분석) → 테스트(시나리오 브레인스토밍·우선순위화·재분석) → 보고(결과발표·리스크저장소 산출)\n8. **유틸리티 트리**: 품질속성을 세부시나리오로 분해, 이해관계자가 중요도·구현난이도로 우선순위화\n9. **ATAM 핵심개념**: QAS(품질속성시나리오, 자극-환경-응답), 아키텍처접근법, 민감점(단일속성 큰영향), 트레이드오프점(복수속성 상반영향, 예: 암호화강화 ↑보안↓성능)\n10. **분석 방향**: 정방향(요구사항→설계 사전검증) / 역방향(구현→구조복원)",
       "comparison": "**Layered**: 관심사 분리·변경 용이, 계층 통과 비용 유의\n**Event-Driven**: 느슨한 결합·확장성, 순서·추적 복잡성 유의\n**Pipe-Filter**: 처리 단계 재사용·병렬화, 상태 공유 제약\n**MSA**: 독립 배포·확장, 분산 운영 복잡성 증가\n\n**SA 평가**: SAAM은 단일 품질속성, ATAM은 다중 속성의 트레이드오프, CBAM은 ATAM에 경제성 분석을 결합",
-      "differentiation": "1. 품질속성 시나리오를 먼저 만들고 ATAM으로 트레이드오프를 확인한다.\n2. 변경안의 비용·가치는 CBAM으로 비교한다.\n3. 4+1 뷰에는 다이어그램뿐 아니라 설계 배경·결정·대안을 기록한다.\n4. 레거시는 역방향 분석으로 구조를 복원한 뒤 현대화 후보를 정한다.",
+      "differentiation": "1. 품질속성 시나리오를 먼저 만들고 ATAM으로 트레이드오프를 확인한다.\n2. 변경안의 비용·가치는 CBAM으로 비교한다.\n3. 4+1 뷰에는 다이어그램뿐 아니라 설계 배경·결정·대안을 기록한다.\n4. 레거시는 역방향 분석으로 구조를 복원한 뒤 현대화 후보를 정한다.\n5. 대규모 공공사업은 설계완료단계 ATAM 워크숍으로 \"보안강화(암호화) ↔ 응답시간요구\" 등 트레이드오프지점을 사전발견해 설계를 조정한다(ISO/IEC 25010 8대특성을 시나리오 분류축으로 활용).",
       "source_file": "content/docs/subnotes/02_SoftwareEngineering/sw-architecture-styles.md",
       "doc_url": "../docs/subnotes/02_SoftwareEngineering/sw-architecture-styles/"
     },
@@ -2599,12 +2872,14 @@
       ],
       "mnemonics": [
         "**대·다·대·레·균·시** (AI 학습 데이터 6대 특성: **대**규모성, **다**양성, **대**표성, **레**이블 정확성, **균**형성, **시**의성)",
-        "**수·전·어·검·관** (품질관리 5단계: **수**집, **전**처리, **어**노테이션, **검**증, **관**리)"
+        "**수·전·어·검·관** (품질관리 5단계: **수**집, **전**처리, **어**노테이션, **검**증, **관**리)",
+        "**기·수·정·어·검·배·폐** (데이터 생애주기 7단계: **기**획, **수**집, **정**제, **어**노테이션, **검**증, **배**포·활용, **폐**기·재활용)",
+        "**대·추·일·적·지** (품질관리 5대 원칙: **대**표성, **추**적성, **일**관성, **적**법성, **지**속성)"
       ],
       "definition": "훈련데이터 정확성·완전성·일관성·대표성 체계적 확보 활동 → GIGO 원칙, 데이터품질이 AI모델 성능 직결",
-      "keywords": "대규모성·다양성·대표성·레이블·균형성·시의성, Inter-Annotator Agreement, 개념 드리프트, 데이터 계보(Lineage)",
-      "concept_diagram": "`[수집] 개인정보·저작권 검토` ➔ `[전처리] 결측치·이상치·중복 제거` ➔ `[어노테이션] 가이드라인+다중 검토+IAA 측정`\n        `▼`\n`[검증] 훈련/검증/테스트 분리+드리프트 모니터링` ➔ `[관리] 버전관리+Lineage+대시보드`",
-      "components": "1. **6대 특성**: 대규모성, 다양성, 대표성, 레이블 정확성, 균형성, 시의성\n2. **품질 지표**: 정확성(레이블 오류율·IAA), 완전성(결측값 비율), 일관성(레이블 일치율), 다양성/균형성(클래스 분포), 최신성(수집-배포 시점 격차)\n3. **품질관리 5단계**: 수집→전처리→어노테이션→검증→관리\n4. **관리 단계 활동**: 데이터 버전 관리, 데이터 계보 추적, 품질 지표 대시보드",
+      "keywords": "대규모성·다양성·대표성·레이블·균형성·시의성, Inter-Annotator Agreement, 개념 드리프트, 데이터 계보(Lineage), 데이터 생애주기",
+      "concept_diagram": "`[기획] 수집기준·목표 정의` ➔ `[수집] 개인정보·저작권 검토` ➔ `[정제] 결측치·이상치·중복 제거`\n        `▼`\n`[어노테이션] 가이드라인+다중검토+IAA측정` ➔ `[검증] 훈련/검증/테스트 분리+드리프트 모니터링`\n        `▼`\n`[배포·활용] 버전관리+Lineage+대시보드` ➔ `[폐기·재활용] 드리프트 감지 시 재수집·재학습 (순환)`",
+      "components": "1. **6대 특성**: 대규모성, 다양성, 대표성, 레이블 정확성, 균형성, 시의성\n2. **품질 지표**: 정확성(레이블 오류율·IAA), 완전성(결측값 비율), 일관성(레이블 일치율), 다양성/균형성(클래스 분포), 최신성(수집-배포 시점 격차)\n3. **생애주기 7단계**: 기획→수집→정제→어노테이션→검증→배포·활용→폐기·재활용 (순환구조)\n4. **5대 원칙**: 대표성(분포 왜곡 없이 반영), 추적성(수집~활용 Lineage), 일관성(어노테이션 가이드라인 표준화), 적법성(개인정보·저작권 사전검토), 지속성(1회성 아닌 지속 모니터링)\n5. **관리 단계 활동**: 데이터 버전 관리, 데이터 계보 추적, 품질 지표 대시보드",
       "comparison": "**정형 데이터 품질관리 (전통적)**\n- 테이블 값 오류·중복·누락 중심 진단\n- DQC-V(값) / DQC-M(프로세스) 진단 체계\n\n**AI 학습 데이터 품질관리**\n- 레이블 정확성·클래스 균형·개념 드리프트까지 포괄\n- 어노테이터 간 일치도(IAA), 데이터 증강 등 ML 특화 활동 추가\n\n**생성형 AI 데이터 품질관리**\n- 일반 품질이슈(정확성·완전성)+편향·독성·환각·저작권침해·PII 등 AI 특유 위험 추가\n- 과기부·NIA 가이드라인v2.0(2025), EU AI Act·국내 AI기본법(2024) 준수 법적의무화",
       "differentiation": "**AI 학습 데이터 품질 확보 거버넌스 전략**\n1. **레이블 정확성 우선**: 다중 어노테이터 교차검토 + Cohen's Kappa(IAA) → 레이블오류 영향 최소화\n2. **누수 방지**: 훈련/검증/테스트 분리 엄격 통제 + 배포후 드리프트 지속 모니터링 → 재학습 시점 판단\n3. **비정형 데이터 확장**: 텍스트 편향성, 이미지-텍스트 매칭 무결성, 증강 노이즈까지 다차원 검증\n4. **생성형 AI 위험 통제**: 편향·독성·환각·저작권·PII 6대 지표(가이드라인v2.0) + 샘플링 자동필터링·RLHF 피드백 루프 정제",
       "source_file": "content/docs/subnotes/03_DataProcessing/ai-training-data-quality.md",
@@ -2725,6 +3000,35 @@
       "differentiation": "**대규모 데이터 시각화의 실무 과제 대응 전략**\n1. **볼륨 대응**: 수십억건 실시간 렌더링 → 사전집계·샘플링·GPU가속 적용\n2. **속도 대응**: 스트리밍 실시간 시각화 → Lambda/Kappa 파이프라인 + Grafana/Kibana 결합\n3. **차트 매핑 표준화**: 시계열→선차트, 범주비교→막대, 상관관계→산점도, 공간데이터→지리시각화 → 오독 방지",
       "source_file": "content/docs/subnotes/03_DataProcessing/bigdata-visualization.md",
       "doc_url": "../docs/subnotes/03_DataProcessing/bigdata-visualization/"
+    },
+    {
+      "id": "03_DataProcessing_bloom-filter",
+      "type": "subnote",
+      "category_id": "03_DataProcessing",
+      "category_name": "데이터베이스 & 데이터",
+      "category_icon": "🗄️",
+      "title": "블룸 필터 (Bloom Filter)",
+      "doc_title": "블룸 필터 (Bloom Filter)",
+      "tags": [
+        "자료처리",
+        "자료구조",
+        "블룸필터",
+        "확률적자료구조",
+        "해시함수",
+        "서브노트"
+      ],
+      "mnemonics": [
+        "**무·오·불** (블룸 필터 3대 특성: **무** False Negative 없음, **오**탐(False Positive) 가능, **불**가(삭제 불가))",
+        "**m·k·n** (오탐률 결정 3요소: 비트배열크기 **m**, 해시함수개수 **k**, 삽입원소수 **n**)"
+      ],
+      "definition": "\"원소 미포함 확실\" or \"포함 가능성 있음\"을 극소 메모리로 판별하는 확률적 자료구조 → False Positive 가능, False Negative 절대 없음",
+      "keywords": "비트배열(Bit Array), k개 해시함수, False Positive, Counting Bloom Filter, LSM-Tree 연동",
+      "concept_diagram": "`[삽입] x → h1(x)..hk(x) 계산 → 해당 비트 k개를 1로 설정`\n        `▼`\n`[조회] y → h1(y)..hk(y) 위치 확인`\n        `├─ 모두 1 → \"Maybe(속할 수 있음)\"`\n        `└─ 하나라도 0 → \"Definitely Not(확실히 없음)\"`",
+      "components": "1. **비트배열(m)**: 크기 m, 0으로 초기화\n2. **k개 해시함수**: 삽입 시 k개 비트위치 1로 설정\n3. **삽입(Insert)**: 원소x → k개 해시 → 해당 비트 전부 1\n4. **조회(Query)**: 원소y → k개 위치 확인 → all-1이면 Maybe, 1개라도 0이면 미존재 확정\n5. **Counting Bloom Filter**: 비트→카운터로 확장, 삭제 미지원 문제 보완",
+      "comparison": "**해시 테이블**\n- 원소 자체 저장 → 메모리 大\n- 정확도 100%, 삭제 가능\n\n**블룸 필터**\n- 비트만 저장 → 메모리 極小\n- False Positive 가능(False Negative 無), 기본형 삭제 불가",
+      "differentiation": "**블룸 필터 실무 적용 전략**\n1. **LSM-Tree I/O 절감**: SSTable별 블룸필터 선(先)확인 → 미존재 SSTable 디스크 읽기 원천차단(RocksDB·Cassandra)\n2. **악성 URL 사전차단**: Google Safe Browsing류 → 방대한 블랙리스트를 소량 메모리로 사전 필터링\n3. **오탐률 설계**: 목표 FP율에 맞춰 m(배열크기)↑·k(해시개수) 최적화, n(원소수) 대비 여유용량 확보",
+      "source_file": "content/docs/subnotes/03_DataProcessing/bloom-filter.md",
+      "doc_url": "../docs/subnotes/03_DataProcessing/bloom-filter/"
     },
     {
       "id": "03_DataProcessing_clustering-som-silhouette",
@@ -3562,6 +3866,36 @@
       "doc_url": "../docs/subnotes/03_DataProcessing/kfold-cross-validation/"
     },
     {
+      "id": "03_DataProcessing_lsm-tree",
+      "type": "subnote",
+      "category_id": "03_DataProcessing",
+      "category_name": "데이터베이스 & 데이터",
+      "category_icon": "🗄️",
+      "title": "LSM-Tree (Log-Structured Merge-Tree)",
+      "doc_title": "LSM-Tree (Log-Structured Merge-Tree)",
+      "tags": [
+        "자료처리",
+        "DBMS및분산",
+        "LSM-Tree",
+        "NoSQL",
+        "쓰기최적화",
+        "컴팩션",
+        "서브노트"
+      ],
+      "mnemonics": [
+        "**M·W·S·C** (LSM-Tree 4대 구성요소: **M**emTable, **W**AL, **S**STable, **C**ompaction)",
+        "**쓰·순·컴** (LSM-Tree 핵심 동작: **쓰**기는 메모리버퍼링, **순**차쓰기로 변환, **컴**팩션으로 병합정리)"
+      ],
+      "definition": "쓰기를 메모리버퍼에 누적 후 정렬된 디스크파일로 일괄 병합 → 랜덤쓰기를 순차쓰기로 전환해 쓰기처리량 극대화하는 자료구조. Cassandra·RocksDB·LevelDB·HBase 등 NoSQL 핵심",
+      "keywords": "MemTable, WAL, SSTable, 컴팩션(Compaction), 순차쓰기, 읽기증폭(Read Amplification), 블룸필터 연동",
+      "concept_diagram": "`[쓰기] WAL기록(순차) → MemTable삽입(O(log n)) → 가득참 시 SSTable로 Flush`\n        `▼`\n`[읽기] MemTable조회 → 최신SSTable부터 순차조회 (Bloom Filter로 탐색스킵)`\n        `▼`\n`[컴팩션] Size-Tiered/Leveled 방식 SSTable 병합 → 중복·삭제데이터 제거`",
+      "components": "1. **MemTable**: 메모리 내 정렬구조(Skip List/RB-Tree) 임시버퍼\n2. **WAL(Write-Ahead Log)**: MemTable반영 전 디스크 순차기록 → 장애복구 보장\n3. **SSTable**: MemTable 만재 시 디스크에 정렬된 불변파일로 Flush\n4. **컴팩션**: 다수 SSTable 주기병합 → 중복/삭제데이터 정리, 읽기증폭 최소화\n5. **블룸필터 보완**: SSTable별 존재여부 사전판별 → 읽기 시 불필요탐색 스킵",
+      "comparison": "**B-Tree**\n- 랜덤쓰기(제자리 갱신) → 쓰기성능 낮음\n- 단일탐색 → 읽기 빠름, 읽기중심(RDBMS)에 적합\n\n**LSM-Tree**\n- 순차쓰기(추가 후 병합) → 쓰기성능 매우높음\n- 다수 SSTable탐색 필요(블룸필터로 보완), 쓰기집약(로그·시계열·NoSQL)에 적합",
+      "differentiation": "**LSM-Tree 기반 시스템 설계 전략**\n1. **쓰기집약 워크로드 전환**: 대량 로그·시계열 수집 → Cassandra/RocksDB로 순차쓰기 전환, B-Tree 대비 수배 처리량 확보\n2. **읽기성능 보완**: 블룸필터로 미존재 SSTable 탐색 원천차단 → 읽기증폭 완화\n3. **컴팩션 전략 선택**: Size-Tiered(쓰기多)/Leveled(읽기多) 워크로드별 선택 → 공간증폭·읽기증폭 트레이드오프 관리\n4. **WAL 필수화**: MemTable 휘발성 보완 → 장애 시 WAL재생으로 데이터유실 방지",
+      "source_file": "content/docs/subnotes/03_DataProcessing/lsm-tree.md",
+      "doc_url": "../docs/subnotes/03_DataProcessing/lsm-tree/"
+    },
+    {
       "id": "03_DataProcessing_ml-basics-knn-kmeans-dbscan",
       "type": "subnote",
       "category_id": "03_DataProcessing",
@@ -4013,6 +4347,36 @@
       "doc_url": "../docs/subnotes/03_DataProcessing/svm-classification/"
     },
     {
+      "id": "03_DataProcessing_synthetic-data",
+      "type": "subnote",
+      "category_id": "03_DataProcessing",
+      "category_name": "데이터베이스 & 데이터",
+      "category_icon": "🗄️",
+      "title": "합성데이터 (Synthetic Data)",
+      "doc_title": "합성데이터 (Synthetic Data)",
+      "tags": [
+        "자료처리",
+        "데이터마이닝",
+        "합성데이터",
+        "GAN",
+        "데이터증강",
+        "프라이버시보호",
+        "서브노트"
+      ],
+      "mnemonics": [
+        "**G·V·확·규·L** (합성데이터 5대 생성기법: **G**AN, **V**AE, **확**산모델, **규**칙/에이전트 시뮬레이션, **L**LM기반 생성)",
+        "**충·유·프·다** (합성데이터 품질평가 4대 지표: **충**실도, **유**용성, **프**라이버시, **다**양성)"
+      ],
+      "definition": "실데이터 미사용 → 생성모델로 실데이터 통계적 분포·상관관계 모사해 인공생성한 데이터. 개인정보규제·실데이터 확보난 동시해결 대안",
+      "keywords": "GAN, VAE, 확산모델(Diffusion), TSTR, 충실도(Fidelity), 품질-프라이버시 트레이드오프",
+      "concept_diagram": "`[실데이터 분포·상관관계 학습]` ➔ `[생성모델: GAN/VAE/확산모델/LLM]` ➔ `[합성데이터 생성 (개별레코드는 신규)]`\n        `▼`\n`[품질평가: 충실도·유용성(TSTR)·프라이버시·다양성]` ➔ `[AI학습데이터 활용]`",
+      "components": "1. **GAN**: 생성자-판별자 적대학습 → 유사분포 생성, 학습 불안정\n2. **VAE**: 잠재공간 인코딩 후 샘플링·디코딩, 안정적이나 품질↓ 가능\n3. **확산모델**: 노이즈제거 역학습, 이미지 SOTA·정형데이터 확장중\n4. **규칙/에이전트 시뮬레이션**: 도메인규칙 기반, 설명가능성↑·복잡성 반영 한계\n5. **LLM기반 생성**: 텍스트/표형 데이터 특화, 프롬프트 제어 가능",
+      "comparison": "**실데이터(Real Data)**\n- 개인정보·저작권 리스크 존재\n- 확보비용·시간 소요, 편향 완전제거 어려움\n\n**합성데이터(Synthetic Data)**\n- 개별레코드 실개인 무관 → 프라이버시 리스크↓\n- 대량·저비용 생성 가능, 충실도-프라이버시 트레이드오프 존재",
+      "differentiation": "**합성데이터 활용 실무전략**\n1. **TSTR 검증체계**: 합성데이터로 학습→실데이터로 테스트 → 실사용 성능 사전검증\n2. **충실도-프라이버시 균형점 관리**: DCR·멤버십추론 저항성 모니터링 → 과도한 실데이터 근접 방지\n3. **규제우회형 AI학습**: 의료영상·EMR 등 HIPAA류 규제영역 → GAN기반 합성데이터로 모델학습\n4. **모드붕괴 대응**: 다양성(Coverage) 지표 상시점검 → 특정패턴 편중 생성 방지",
+      "source_file": "content/docs/subnotes/03_DataProcessing/synthetic-data.md",
+      "doc_url": "../docs/subnotes/03_DataProcessing/synthetic-data/"
+    },
+    {
       "id": "03_DataProcessing_text-mining-opinion-mining",
       "type": "subnote",
       "category_id": "03_DataProcessing",
@@ -4100,6 +4464,36 @@
       "doc_url": "../docs/subnotes/03_DataProcessing/time-series-analysis-arima/"
     },
     {
+      "id": "03_DataProcessing_time-series-anomaly-detection",
+      "type": "subnote",
+      "category_id": "03_DataProcessing",
+      "category_name": "데이터베이스 & 데이터",
+      "category_icon": "🗄️",
+      "title": "시계열 데이터 이상치 탐지 (Time-Series Anomaly Detection)",
+      "doc_title": "시계열 데이터 이상치 탐지",
+      "tags": [
+        "자료처리",
+        "데이터마이닝",
+        "시계열",
+        "이상치탐지",
+        "딥러닝",
+        "실시간탐지",
+        "서브노트"
+      ],
+      "mnemonics": [
+        "**점·문·집·개** (시계열 이상치 4대 유형: **점**이상치, **문**맥적이상치, **집**단적이상치, **개**념드리프트)",
+        "**통·분·거·예·딥** (탐지방식 5대 계열: **통**계적기법, **분**해기반, **거**리/밀도기반, **예**측기반, **딥**러닝기반)"
+      ],
+      "definition": "시간순 수집 데이터에서 정상패턴 벗어난 비정상 관측값을 실시간 식별하는 기법 → 예지보전·금융사기·침입탐지 등 신속 이상감지 요구영역 활용",
+      "keywords": "점/문맥적/집단적 이상치, 개념드리프트, STL분해, LSTM-Autoencoder, 복원오차(Reconstruction Error), 스트리밍처리",
+      "concept_diagram": "`[정상패턴 학습] 통계적/분해기반/거리기반/예측/딥러닝 모델`\n        `▼`\n`[실측값 vs 예측·복원값 잔차비교] → 임계치 초과 시 이상판정`\n        `▼`\n`[스트리밍(Kafka+Flink) 온라인학습/슬라이딩윈도우] → 실시간 알림`",
+      "components": "1. **점 이상치**: 특정시점 단일값이 전체분포 크게벗어남\n2. **문맥적 이상치**: 값자체 정상범위이나 시간문맥(계절성)상 비정상(한여름 저온)\n3. **집단적 이상치**: 개별값 정상, 연속구간 패턴 전체가 비정상(서서히 상승추세)\n4. **개념드리프트**: 시간경과에 따라 정상패턴 기준 자체가 변화\n5. **딥러닝기법**: 오토인코더(복원오차), LSTM/GRU예측, LSTM-Autoencoder, Transformer(Self-Attention 장기의존성), GAN, GNN(다변량센서 그래프)",
+      "comparison": "**일반(비시계열) 이상치 탐지**\n- 정적 분포 기준(평균±2σ/3σ) 단순비교\n- 시간적 문맥·순서 정보 미고려\n\n**시계열 이상치 탐지**\n- 계절성·추세·문맥 반영한 동적 기준(STL분해·예측잔차)\n- 개념드리프트로 기준 자체가 시간에 따라 재조정 필요",
+      "differentiation": "**시계열 이상탐지 실무 적용전략**\n1. **하이브리드 탐지**: 통계기법(경량·해석용이)+딥러닝(비선형·다변량) 병행 → 오탐/미탐 균형\n2. **LSTM-Autoencoder 예지보전**: 정상가동패턴 학습 → 실시간 복원오차 임계치초과 시 고장전조 알림(제조설비)\n3. **실시간 아키텍처**: Kafka+Flink 스트리밍 결합 → 온라인학습·슬라이딩윈도우 경량모델로 지연시간 최소화\n4. **개념드리프트 대응**: 주기적 재학습·기준 재설정 → 패턴변화에 따른 오탐 누적 방지",
+      "source_file": "content/docs/subnotes/03_DataProcessing/time-series-anomaly-detection.md",
+      "doc_url": "../docs/subnotes/03_DataProcessing/time-series-anomaly-detection/"
+    },
+    {
       "id": "03_DataProcessing_vector-database-hnsw-ivf",
       "type": "subnote",
       "category_id": "03_DataProcessing",
@@ -4135,8 +4529,8 @@
       "category_id": "04_ComputerSystems",
       "category_name": "컴퓨터 시스템 & 알고리즘",
       "category_icon": "💻",
-      "title": "대규모 AI 데이터센터 구축 기술 (저지연 인터커넥트 및 DCI)",
-      "doc_title": "대규모 AI 데이터센터 구축 기술",
+      "title": "대규모 AI 데이터센터·슈퍼컴퓨팅 구축 기술 (저지연 인터커넥트·DCI·AIDC)",
+      "doc_title": "AI 데이터센터·슈퍼컴퓨팅 인프라 구축 기술",
       "tags": [
         "컴퓨터시스템",
         "인프라아키텍처",
@@ -4144,18 +4538,21 @@
         "DCI",
         "저지연",
         "AI인프라",
+        "AI슈퍼컴퓨팅",
+        "AIDC",
         "서브노트"
       ],
       "mnemonics": [
         "**알·인·로·엔·스** (AI 데이터센터 저지연 5대 기술: **R**DMA, **I**nfiniBand, **Ro**CE, **N**VLink/NVSwitch, **S**martNIC/DPU)",
-        "**메·롱·클** (DCI 3대 아키텍처 유형: **메**트로 DCI(<1ms), **롱**홀 Long-haul DCI, **클**라우드 DCI)"
+        "**메·롱·클** (DCI 3대 아키텍처 유형: **메**트로 DCI(<1ms), **롱**홀 Long-haul DCI, **클**라우드 DCI)",
+        "**전·입·P·기** (AIDC 특별법 4대 지원내용: **전**력수급계획 연계, **입**지규제 완화, **P**UE 효율기준, **기**금 조성)"
       ],
-      "definition": "수천 GPU 클러스터 연결용 마이크로초급 저지연·PB급 **네트워크 인터커넥트 기술** + 분산 데이터센터 간 고대역폭·저지연 연결 **DCI** 기술",
-      "keywords": "RDMA/InfiniBand/RoCE/NVLink, Spine-Leaf/Fat-Tree, 액침 냉각, DWDM/OTN, 지연 예산(Latency Budget)",
+      "definition": "GPU/NPU AI가속기를 대규모 집적한 고밀도·고성능 **AI 데이터센터**를 수천 GPU 클러스터용 마이크로초급 저지연 **인터커넥트**와 분산 사이트간 고대역폭 **DCI**로 구성하며, 국가전략시설로 지정·지원하는 「AIDC 특별법」이 뒷받침",
+      "keywords": "RDMA/InfiniBand/RoCE/NVLink, Spine-Leaf/Fat-Tree, 액침 냉각, DWDM/OTN, AIDC 특별법, GPU Pod",
       "concept_diagram": "`[ GPU 클러스터 노드 ] ── NVLink/NVSwitch (노드 내) ──`\n`── RDMA/InfiniBand/RoCE (노드 간, Spine-Leaf 패브릭) ──`\n`── DCI: DWDM/OTN/ZR+ 코히어런트 광학 (사이트 간, Metro/Long-haul) ──`\n`→ 지연 예산: 동일 캠퍼스 <100μs, Metro <1ms, Long-haul <10ms`",
-      "components": "1. **저지연 인터커넥트**: RDMA(CPU 개입없는 원격 메모리 접근), InfiniBand(HPC/AI 특화 400Gb/s+), RoCE(이더넷 위 RDMA), NVLink/NVSwitch(GPU 간 최대 900GB/s), SmartNIC/DPU(네트워크 오프로드)\n2. **스케일링 아키텍처**: Spine-Leaf(2계층 Clos, 균등 동서 트래픽), Fat-Tree(비차단 스위칭), 컨테이너/쿠버네티스·Slurm·Ray 오케스트레이션\n3. **쿨링 기술**: 액침 냉각(Immersion), 직접 액냉(DLC), PUE 목표 1.2 이하\n4. **DCI 기술**: OTN/DWDM(파장 다중화), SR-IOV, MPLS-TP, ZR/ZR+ 코히어런트 광학(80km~2000km)",
-      "comparison": "**Metro DCI**\n- **거리**: 도시 내 수십 km\n- **지연**: 초저지연 (<1ms)\n- **용도**: 동일 권역 멀티 AZ 동기화\n\n**Long-haul DCI**\n- **거리**: 수백~수천 km\n- **지연**: 상대적으로 큼 (<10ms), 능동 광 증폭 필요\n- **용도**: 재해복구(DR)용 원거리 사이트 연결",
-      "differentiation": "**AI 분산 학습 병목 해소 인프라 설계 전략**\n1. **All-reduce 병목 ↔ 인터커넥트 계층 매칭**: 지연 민감 집합통신 → 노드내 NVLink·노드간 InfiniBand/RoCE·사이트간 DCI 계층 매칭 → 병목 최소화\n2. **Spine-Leaf 스케일 아웃**: 3계층 대비 2계층 Clos → 홉 수 감소, 동서(East-West) 트래픽 균등분산 → 대역폭 병목 완화\n3. **전력밀도 급증 → 쿨링 전환**: 공랭 한계 → 액침냉각·직접액냉(DLC) 전환, PUE 1.2 이하 목표",
+      "components": "1. **AI 데이터센터 정의·부상배경**: GPU/NPU 대규모 집적 고밀도컴퓨팅 시설, LLM 파라미터 폭증(수천억~조단위)으로 기존 범용DC(전력·냉각·네트워크)로는 감당 불가\n2. **저지연 인터커넥트**: RDMA(CPU 개입없는 원격 메모리 접근), InfiniBand(HPC/AI 특화 400Gb/s+), RoCE(이더넷 위 RDMA), NVLink/NVSwitch(GPU 간 최대 900GB/s), SmartNIC/DPU(네트워크 오프로드)\n3. **스케일링·컴퓨팅 아키텍처**: Spine-Leaf(2계층 Clos, 균등 동서 트래픽), Fat-Tree(비차단 스위칭), GPU/NPU/TPU 가속기+분산스토리지(Lustre/GPFS)+오케스트레이션(K8s/Slurm/Ray)+분산학습프레임워크(FSDP/DeepSpeed/Megatron)\n4. **쿨링 기술**: 액침 냉각(Immersion), 직접 액냉(DLC, 필수), PUE 목표 1.2 이하\n5. **DCI 기술**: OTN/DWDM(파장 다중화), SR-IOV, MPLS-TP, ZR/ZR+ 코히어런트 광학(80km~2000km)\n6. **AIDC 특별법(2025)**: AI데이터센터 국가전략시설 지정, 전력수급계획 연계·입지규제 완화·PUE기준 마련·지원기금 조성(전·입·P·기) — 배경: 랙당 50~100kW+ 전력수요 급증, 수도권 집중 완화",
+      "comparison": "**기존(범용) 데이터센터**\n- 전력밀도: 랙당 5~10kW, 공랭 중심\n- 네트워크: 이더넷 기반 남북(North-South) 트래픽\n- 확장: 서버 개별 확장\n\n**AI 데이터센터**\n- 전력밀도: 랙당 50~100kW+, 액침·DLC 필수\n- 네트워크: InfiniBand/RoCE 기반 동서(East-West) 트래픽\n- 확장: GPU 클러스터(Pod) 단위 확장\n\n**Metro DCI**\n- 거리·지연: 도시 내 수십km, <1ms\n- 용도: 동일권역 멀티AZ 동기화\n\n**Long-haul DCI**\n- 거리·지연: 수백~수천km, <10ms(능동 광증폭 필요)\n- 용도: DR용 원거리 사이트 연결",
+      "differentiation": "**AI 분산 학습 병목 해소 및 국가정책 연계 인프라 설계 전략**\n1. **All-reduce 병목 ↔ 인터커넥트 계층 매칭**: 지연 민감 집합통신 → 노드내 NVLink·노드간 InfiniBand/RoCE·사이트간 DCI 계층 매칭 → 병목 최소화\n2. **Spine-Leaf 스케일 아웃**: 3계층 대비 2계층 Clos → 홉 수 감소, 동서 트래픽 균등분산 → 대역폭 병목 완화\n3. **전력밀도 급증 → 쿨링 전환**: 공랭 한계 → 액침냉각·DLC 전환, PUE 1.2 이하 목표\n4. **AIDC 특별법 활용 입지전략**: 수도권 전력망 과부하 우려 → 지방분산 유인책(전력·세제) 활용해 신규 클러스터 지방 입지 검토, 지역 전력망 투자부담·탄소중립 목표 상충 리스크 병행 관리",
       "source_file": "content/docs/subnotes/04_ComputerSystems/ai-datacenter-infra.md",
       "doc_url": "../docs/subnotes/04_ComputerSystems/ai-datacenter-infra/"
     },
@@ -4221,6 +4618,35 @@
       "doc_url": "../docs/subnotes/04_ComputerSystems/algorithm-design-paradigms/"
     },
     {
+      "id": "04_ComputerSystems_asic",
+      "type": "subnote",
+      "category_id": "04_ComputerSystems",
+      "category_name": "컴퓨터 시스템 & 알고리즘",
+      "category_icon": "💻",
+      "title": "ASIC (Application-Specific Integrated Circuit, 주문형 반도체)",
+      "doc_title": "ASIC (주문형 반도체)",
+      "tags": [
+        "컴퓨터시스템",
+        "하드웨어시스템",
+        "ASIC",
+        "FPGA",
+        "AI가속기",
+        "서브노트"
+      ],
+      "mnemonics": [
+        "**C·G·F·A** (유연성↓·성능/전력효율↑ 스펙트럼: **C**PU, **G**PU, **F**PGA, **A**SIC)",
+        "**N·대·수·고** (ASIC 4대 특성: **N**RE 비용↑, **대**량생산 단가↓, **수**정 불가, **고**정 워크로드 효율↑)"
+      ],
+      "definition": "특정 용도·연산에 최적화해 처음부터 전용 설계·제작하는 반도체 → 범용 CPU/GPU 대비 성능·전력효율 최고, 설계후 기능변경 불가",
+      "keywords": "NRE 비용, RTL/합성/P&R, 파운드리, TPU, 유연성-성능 트레이드오프",
+      "concept_diagram": "`[ 요구사항정의 ] → [ RTL설계(Verilog/VHDL) ] → [ 합성(Synthesis) ]`\n`→ [ P&R(배치·배선) ] → [ 검증(시뮬레이션·타이밍) ] → [ 마스크제작·파운드리생산(TSMC 등) ]`\n`[ 유연성 ] CPU(최고) > GPU > FPGA(재구성) > ASIC(고정) [ 성능/전력효율 ] CPU(최저) < GPU < FPGA < ASIC(최고)`",
+      "components": "1. **설계흐름 6단계**: 요구정의→RTL설계→합성→P&R→검증→마스크제작(초기비용 수백억원)\n2. **C·G·F·A 스펙트럼**: CPU(범용·기성품) → GPU(병렬·기성품) → FPGA(재구성가능·짧은개발) → ASIC(고정·긴개발·최고효율)\n3. **대표 적용사례**: 구글 TPU, 애플 Neural Engine, 비트코인 ASIC 마이너",
+      "comparison": "**FPGA (Field-Programmable Gate Array)**\n- 유연성: 필드에서 재구성 가능\n- 개발기간·비용: 짧음·저비용\n- 적합: 프로토타입, 소량생산, 요구사항 변동 워크로드\n\n**ASIC**\n- 유연성: 설계고정, 변경 불가\n- 개발기간·비용: 김·매우고비용(NRE)\n- 적합: 대량생산, 고정 워크로드(추론전용 AI칩 등)",
+      "differentiation": "**AI 전용 하드웨어 도입 로드맵 전략**\n1. **FPGA 프로토타입 → ASIC 양산 전환**: 워크로드 안정화 전 FPGA 검증 → 요구사항 확정 후 ASIC 전환, NRE 리스크 최소화\n2. **NRE 비용회수 위한 물량 확보**: ASIC 초기비용 수백억원 → 충분한 대량생산 물량 확정 후 착수, 소량이면 FPGA/GPU 유지\n3. **벤더종속 리스크 관리**: 자체 AI ASIC(TPU 등) 채택 시 특정 파운드리·설계 종속 → 대체 GPU 경로 병행 확보",
+      "source_file": "content/docs/subnotes/04_ComputerSystems/asic.md",
+      "doc_url": "../docs/subnotes/04_ComputerSystems/asic/"
+    },
+    {
       "id": "04_ComputerSystems_blockchain-network-types",
       "type": "subnote",
       "category_id": "04_ComputerSystems",
@@ -4274,7 +4700,7 @@
       "definition": "CPU-메모리 속도차 보완 고속 임시저장소 **캐시** + 멀티코어 개별코어 로컬캐시 사본 동일성 보장 **일관성 제어기술(MESI)**",
       "keywords": "국한성(시·공), 매핑(직·완·세), Write-Back/Through, MESI 프로토콜, 스누핑 vs 디렉토리, CXL.cache",
       "concept_diagram": "`[ 코어 1 (L1 캐시) ]` ── Write (A) ➔ 수정 상태 (M) 통보\n        `│`\n        `├────── (공유 버스 스누핑 Snooping 통신) ──────┐`\n        `▼                                             ▼`\n`[ 코어 2 (L1 캐시) ]` (A 상태 Shared ➔ Invalid 무효화)   `[ 공유 L3 캐시 / 메인 메모리 ]`\n        `└───────────────── [ 버스 상의 쓰기 감시로 데이터 정합성 보장 ] ────────────────┘`",
-      "components": "1. **시간/공간 국한성**: 최근접근 데이터(시간)·인접주소 데이터(공간) 우선캐싱 → 적중률(Hit Ratio) 극대화\n2. **MESI 4상태**: **M**(수정됨, 독점) / **E**(메모리동일, 독점) / **S**(메모리동일, 공유) / **I**(무효)\n3. **스누핑(Snooping)**: 주소버스 상시 브로드캐스트 모니터링 → 타코어 쓰기감지 시 상태갱신 (소규모)\n4. **디렉토리(Directory)**: 중앙디렉토리에 캐시블록 위치·상태 저장 → 유니캐스트 통제 (대규모)",
+      "components": "1. **시간/공간 국한성**: 최근접근 데이터(시간)·인접주소 데이터(공간) 우선캐싱 → 적중률(Hit Ratio) 극대화\n2. **MESI 4상태**: **M**(수정됨, 독점) / **E**(메모리동일, 독점) / **S**(메모리동일, 공유) / **I**(무효)\n3. **MESI 상태전이(스누핑기반)**: 로컬Write→Invalidate 신호 브로드캐스트 후 Modified전이 / 타코어 Write감지→Invalid전이(+Modified였다면 메모리 Write-Back) / 타코어 Read감지→Shared전이\n4. **스누핑(Snooping)**: 주소버스 상시 브로드캐스트 모니터링 → 타코어 쓰기감지 시 상태갱신 (소규모)\n5. **디렉토리(Directory)**: 중앙디렉토리에 캐시블록 위치·상태 저장 → 유니캐스트 통제 (대규모)",
       "comparison": "**직접 매핑 (Direct Mapping)**\n- 메모리블록 → 지정 캐시라인 1개에만 매핑, 구현간단·충돌미스 빈도↑\n\n**완전 연관 매핑 (Fully Associative)**\n- 메모리블록 → 임의 캐시라인 자유저장, 충돌미스 無·전라인 스캔비용↑\n\n**세트 연관 매핑 (Set Associative)**\n- 여러세트 분할 → 세트내 완전연관, 속도-충돌미스 절충형 표준",
       "differentiation": "**HBM 확장 및 차세대 CXL 기반 캐시 일관성 연계 전략**\n1. **이종컴퓨팅(CPU-GPU) CXL.cache 일관성**: PCIe 오버헤드 극복 → **CXL 2.0/3.0** 적용, 호스트CPU-가속기(NPU) 캐시일관성 CXL.cache로 연계 → 지연 최소화\n2. **False Sharing 오버헤드 방지**: 독립데이터가 동일 캐시라인(64B)에 엮여 MESI 무효화 연발 → 정렬패딩(`alignas`)으로 방지\n3. **Write-Back Dirty Bit 관리**: Write-Through 병목 회피 위해 Write-Back 적용 + 컨텍스트스위칭 시 Dirty Bit 비동기 플러시 백그라운드 스레드 운용",
       "source_file": "content/docs/subnotes/04_ComputerSystems/cache-coherence.md",
@@ -4459,6 +4885,38 @@
       "differentiation": "**대규모 I/O 병목 극복 IOP 및 인터럽트 오버헤드 완화**\n1. **IOP(채널제어기) 도입**: DMA 한계(단순전송만) 극복 → 독자 I/O명령 해석/실행 전용프로세서 → CPU I/O부하 0%\n2. **인터럽트 병합(Coalescing)**: 초고속장치 패킷당 인터럽트 → '인터럽트 폭풍' 방지 → 버퍼누적/타임아웃 묶어 1회 처리\n3. **Scatter-Gather DMA**: 가상메모리 파편화 페이지 → 물리연속공간 복사(Buffer Copy) 오버헤드 절감 → 비연속 버퍼목록 순차전송",
       "source_file": "content/docs/subnotes/04_ComputerSystems/dma-interrupt.md",
       "doc_url": "../docs/subnotes/04_ComputerSystems/dma-interrupt/"
+    },
+    {
+      "id": "04_ComputerSystems_dr-strategy-availability",
+      "type": "subnote",
+      "category_id": "04_ComputerSystems",
+      "category_name": "컴퓨터 시스템 & 알고리즘",
+      "category_icon": "💻",
+      "title": "재해복구 전략(DR Strategy: Pilot Light/Active-Passive/Active-Active), RTO/RPO, Five Nines 가용성",
+      "doc_title": "재해복구 전략과 고가용성 목표지표 (DR Strategy, RTO/RPO, Five Nines)",
+      "tags": [
+        "컴퓨터시스템",
+        "인프라아키텍처",
+        "재해복구",
+        "RTO",
+        "RPO",
+        "FiveNines",
+        "가용성",
+        "서브노트"
+      ],
+      "mnemonics": [
+        "**P·W·A** (DR 3대 전략 스펙트럼: **P**ilot Light, **W**arm Standby(Active-Passive), **A**ctive-Active)",
+        "**단·연·소·네** (가용성 위협 4요소: **단**일장애점(SPOF), **연**쇄장애(Cascading), **소**프트웨어 결함, **네**트워크 파티션)",
+        "**업·등·아·훈** (RTO/RPO 산정 4단계: **업**무영향분석(BIA), **등**급별 목표설정, **아**키텍처 선정, **훈**련·검증)"
+      ],
+      "definition": "재해복구 목표를 시간(**RTO**)·데이터손실허용(**RPO**)으로 정의하고 Pilot Light→Warm Standby→Active-Active 순으로 비용·복구속도를 절충하는 **DR 전략**, 연간 다운타임 5.26분 이내(99.999%)를 달성하는 **Five Nines** 고가용성 목표",
+      "keywords": "RTO/RPO, Pilot Light/Warm Standby/Active-Active, Five Nines(99.999%), SPOF, MTBF/MTTR, BIA",
+      "concept_diagram": "`[ Backup&Restore ] → [ Pilot Light ] → [ Warm Standby(Active-Passive) ] → [ Active-Active ]`\n    `(RTO/RPO 길다→≈0, 비용 낮음→최고)`\n`[ 가용성등급 ] 99%(3.65일) → 99.9%(8.76h) → 99.99%(52.6분) → 99.999%(5.26분) → 99.9999%(31.5초)`\n`가용성 = MTBF / (MTBF + MTTR)`",
+      "components": "1. **RTO/RPO 정의**: RTO(재해~정상복구 허용 최대시간, 시간축) / RPO(허용가능 최대 데이터손실 시점, 데이터축) — BIA로 서비스등급별 산정(업·등·아·훈)\n2. **DR 3전략(P·W·A)**: Pilot Light(핵심DB만 최소가동, RTO 수십분~수시간, RPO 수분~수십분, 비용낮음) / Warm Standby(축소규모 상시가동+트래픽전환, RTO 수분~수십분, RPO 수초~수분, 비용중간) / Active-Active(전체규모 양방향 실시간동기, RTO/RPO≈0, 비용최고)\n3. **Five Nines 등급표**: 99%~99.9999% 연간 다운타임(3.65일→31.5초)\n4. **계층별 이중화**: 네트워크(멀티ISP·BGP)/앱(Stateless·N+1)/DB(복제·자동Failover)/인프라(멀티AZ·멀티리전)/전원(UPS+발전기)\n5. **위협 4요소(단·연·소·네)**: SPOF, 연쇄장애, 소프트웨어결함, 네트워크파티션(Split-brain) — MTBF/MTTR 정량평가·카오스엔지니어링·DR훈련으로 검증",
+      "comparison": "**Pilot Light**\n- 상시상태: 핵심요소만 최소가동\n- RTO/RPO: 수십분~수시간 / 수분~수십분\n- 비용: 낮음\n\n**Warm Standby(Active-Passive)**\n- 상시상태: 축소규모 가동(트래픽 미수신)\n- RTO/RPO: 수분~수십분 / 수초~수분\n- 비용: 중간\n\n**Active-Active**\n- 상시상태: 전체규모 양방향 트래픽 수신\n- RTO/RPO: ≈0 / ≈0\n- 비용: 최고",
+      "differentiation": "**업무등급별 DR·가용성 계층화 투자전략**\n1. **Tier별 차등 DR설계**: 미션크리티컬(결제 등)→Active-Active, 일반업무→Warm Standby/Pilot Light로 과잉투자 방지\n2. **DR훈련·카오스엔지니어링 정례화**: 설계상 목표RTO/RPO와 실측치 괴리 사전검증, 장애주입으로 Failover 실동작 확인\n3. **SPOF 우선제거 → 연쇄장애 차단**: 단일장애점 이중화 선행, 서킷브레이커·Bulkhead로 장애전파 차단 순으로 이중화 계층 설계",
+      "source_file": "content/docs/subnotes/04_ComputerSystems/dr-strategy-availability.md",
+      "doc_url": "../docs/subnotes/04_ComputerSystems/dr-strategy-availability/"
     },
     {
       "id": "04_ComputerSystems_dram-sram-comparison",
@@ -4792,6 +5250,39 @@
       "doc_url": "../docs/subnotes/04_ComputerSystems/memory-areas-dynamic-allocation/"
     },
     {
+      "id": "04_ComputerSystems_memory-hierarchy-wall",
+      "type": "subnote",
+      "category_id": "04_ComputerSystems",
+      "category_name": "컴퓨터 시스템 & 알고리즘",
+      "category_icon": "💻",
+      "title": "메모리 계층구조 (Memory Hierarchy) 및 메모리 벽 (Memory Wall)",
+      "doc_title": "메모리 계층구조와 메모리 벽 (Memory Hierarchy & Memory Wall)",
+      "tags": [
+        "컴퓨터시스템",
+        "하드웨어시스템",
+        "메모리계층",
+        "메모리벽",
+        "MemoryWall",
+        "CXL",
+        "HBM",
+        "서브노트"
+      ],
+      "mnemonics": [
+        "**레·캐·주·보** (메모리 계층 4단계: **레**지스터, **캐**시, **주**기억장치, **보**조기억장치)",
+        "**시·공** (지역성(Locality) 2종: **시**간적 Locality, **공**간적 Locality)",
+        "**속·폰·핀·AI** (메모리 벽 발생 4원인: **속**도격차 심화, **폰**노이만 병목, **핀**수·버스폭 물리한계, **AI** 워크로드 메모리집약성)",
+        "**풀·팹·디** (CXL 3.0 메모리벽 해소 3요소: **풀**링→공유, **팹**릭(Fabric) 토폴로지, **D**CD 동적용량할당)"
+      ],
+      "definition": "속도·용량·비용이 다른 저장장치를 레지스터~보조기억장치까지 계층배치해 지역성 활용, 평균접근시간 최소화하는 **메모리 계층구조** + 연산속도(무어의법칙) 발전이 메모리 접근속도 발전을 크게 앞질러 발생하는 근본적 병목 **메모리 벽**, CXL 3.0 풀링/공유로 완화",
+      "keywords": "지역성(시·공), Roofline 모델/메모리바운드, 폰노이만 병목, MFU, CXL.mem/DCD",
+      "concept_diagram": "`[ 레지스터 <1ns ] → [ 캐시 L1/L2/L3 1~10ns ] → [ 주기억장치 DRAM/HBM 수십~100ns ] → [ 보조기억장치 SSD/HDD μs~ms ]`\n        `(CPU에 가까울수록 속도↑용량↓, 멀수록 속도↓용량↑)`\n`[ AI 워크로드(메모리바운드) ] → 연산유닛 Stall → [ 메모리 벽 ] → 해소: [ HBM(대역폭 자체확장) ] + [ CXL 3.0 풀링/Fabric/DCD(용량 공유확장) ]`",
+      "components": "1. **계층별 특성**: 레지스터(수백byte, 최고가)·캐시(KB~수십MB)·주기억장치(GB~수백GB, DRAM/HBM)·SSD(TB, μs)·HDD(TB~PB, ms) — 하위로 갈수록 속도↓용량↑비용↓\n2. **지역성 원리**: 시간적(최근접근 재접근 가능성↑)·공간적(인접주소 접근 가능성↑) → 캐싱·블록로드의 근거\n3. **메모리 벽 4원인(속·폰·핀·AI)**: 속도격차심화(CPU발전≫DRAM발전), 폰노이만병목(연산-메모리 분리구조), 핀수/버스폭 물리한계, AI 워크로드 메모리집약성\n4. **AI 워크로드 영향**: Roofline 모델상 메모리바운드(Memory-Bound) 워크로드 → 연산유닛 Stall↑ → MFU(Model FLOPS Utilization) 저하\n5. **CXL 3.0 해소구조**: 메모리 풀링→공유(유휴메모리 재할당), Fabric 다중스위치 토폴로지, PCIe 6.0(64GT/s) 물리대역폭 2배, CXL.mem(원격메모리 Load/Store 직접접근), DCD(동적 용량 할당·회수)",
+      "comparison": "**HBM (대역폭 자체 확장)**\n- 접근: 실리콘 인터포저로 GPU에 물리결합(로컬)\n- 해소방식: 버스폭↑(TSV 8192bit)로 대역폭 자체 확대\n- 한계: 온패키지 용량 제한(스케일업 한계)\n\n**CXL 3.0 (용량 공유 확장)**\n- 접근: 스위치 경유 원격메모리 풀(호스트간 공유)\n- 해소방식: 유휴메모리 풀링·DCD 동적재할당(스케일아웃)\n- 한계: 인터커넥트 지연이 온패키지 HBM보다 큼",
+      "differentiation": "**AI 가속기 메모리 병목 해소 하이브리드 전략**\n1. **HBM(로컬 고속)+CXL(원격 확장) 계층조합**: 활성 가중치·KV캐시는 HBM, 콜드 파라미터·용량초과분은 CXL 풀 → 속도-용량 절충\n2. **MFU 모니터링 기반 병목진단**: 이론FLOPS 대비 실측MFU 저조 시 배치사이즈·커널 최적화로 메모리바운드 완화 우선 검토\n3. **DCD 동적재할당 활용**: 학습작업별 유휴메모리 실시간 회수·재분배 → 클러스터 전체 실효대역폭·용량 극대화",
+      "source_file": "content/docs/subnotes/04_ComputerSystems/memory-hierarchy-wall.md",
+      "doc_url": "../docs/subnotes/04_ComputerSystems/memory-hierarchy-wall/"
+    },
+    {
       "id": "04_ComputerSystems_memory-interleaving",
       "type": "subnote",
       "category_id": "04_ComputerSystems",
@@ -4896,6 +5387,7 @@
         "CPU스케줄링",
         "디스크스케줄링",
         "SJF",
+        "HRN",
         "SSTF",
         "RM",
         "EDF",
@@ -4904,15 +5396,16 @@
       ],
       "mnemonics": [
         "**에프·에스·라·엠** (주요 CPU 스케줄링 4종: **F**CFS, **S**JF/**S**RT, **R**ound **R**obin, **M**LQ/MLFQ)",
+        "**HRN = (대기+서비스)/서비스** (SJF 기아현상 보완: 대기시간 길수록 응답률↑ → 결국 선택)",
         "**S·S·T·F·vs·S·L·T·F** (디스크 스케줄링 2대 기준: **S**hortest **S**eek **T**ime **F**irst(탐색시간) vs **S**hortest **L**atency **T**ime **F**irst(회전지연))",
         "**알·이** (실시간 스케줄링 2종: **R**ate Monotonic(정적 우선순위), **E**arliest **D**eadline **F**irst(동적 우선순위))"
       ],
       "definition": "한정된 CPU·디스크 자원을 프로세스·I/O요청에 배분하는 정책 → CPU스케줄링(실행순서), 디스크스케줄링(탐색시간·회전지연 기준 처리순서), 실시간스케줄링(RM/EDF, Deadline 준수 최우선 우선순위)",
       "keywords": "SJF/SRT, FCFS, Round Robin, MLQ/MLFQ, SSTF/SLTF, 기아(Starvation), Aging, RM/EDF, WCET",
-      "concept_diagram": "`[ CPU 스케줄링 ]`\n`FCFS(도착순) → SJF(최단작업, 비선점) → SRT(SJF 선점형) → Round Robin(시간할당량 순환) → MLFQ(다단계 큐)`\n`[ 디스크 스케줄링 ]`\n`현재 헤드 위치 → SSTF(탐색시간 최소 트랙 선택) → SLTF(동일 트랙 내 회전지연 최소 섹터 선택)`\n`[ 실시간 스케줄링 ]`\n`태스크 τ=(C,T,D) → RM(주기 짧을수록 고정 우선순위↑) / EDF(마감 임박 순 동적 우선순위)`",
-      "components": "1. **SJF**: CPU버스트 최단 우선, 비선점 → 평균대기시간 최적, 긴프로세스 기아발생\n2. **SRT**: SJF 선점형 → 새프로세스 도착시 남은시간 비교선점, 낮은평균대기 but 잦은 컨텍스트스위칭\n3. **SSTF**: 헤드-탐색시간 최소요청 우선 → 원거리요청 기아가능\n4. **SLTF**: SSTF 트랙선택 후 동일트랙 내 회전지연 최소섹터 순서결정\n5. **RM**: 주기(T)↓ → 정적우선순위↑, 활용률상한 U≤n(2^(1/n)-1)(n→∞시 ln2≈69.3%) 충분조건, WCET 정적분석 용이\n6. **EDF**: 마감임박 태스크 → 동적우선순위, 활용률상한 U=Σ(Ci/Ti)≤1 필요충분조건(이론적최적), 구현복잡도↑",
-      "comparison": "**SJF (비선점)**\n- 기준: 전체 CPU버스트시간\n- 오버헤드: 낮음\n- 평균대기시간: 낮음\n\n**SRT (선점)**\n- 기준: 남은 CPU버스트시간\n- 오버헤드: 높음(잦은 컨텍스트스위칭)\n- 평균대기시간: SJF보다↓(이론적최적)\n\n**RM (정적)**\n- 우선순위: 주기기반 고정\n- 최대활용률: ~69.3%(n→∞)\n- 적합: Hard Real-Time(정적분석 용이, 항공기·에어백)\n\n**EDF (동적)**\n- 우선순위: 마감시간기반 동적재계산\n- 최대활용률: 100%\n- 적합: Firm/Soft Real-Time(활용률 최대화, Linux SCHED_DEADLINE)",
-      "differentiation": "**기아 현상 방지와 스케줄링 정책 조합 전략**\n1. **기아/Aging 대응**: SJF·SSTF·Priority 공통적으로 기아문제 존재 → 대기시간 비례 우선순위 점진상승 Aging으로 보완\n2. **CPU vs 디스크 목적차이**: CPU스케줄링 = 사용률·응답시간 최적화 / 디스크스케줄링 = 기계적 탐색시간·회전지연 최소화 → 답안작성 시 영역 구분 우선\n3. **MLFQ 실무절충**: 짧은작업 → SJF유사 이점, 긴작업 → RR 공정성 → 현대범용OS(Linux CFS) 적용\n4. **Hard Real-Time RM 선호 이유**: 자율주행ECU(ISO 26262 ASIL-D) → 활용률 EDF보다↓에도 WCET 정적분석·예측가능성으로 RM채택, Linux SCHED_DEADLINE(EDF)은 CBS로 과부하태스크 격리",
+      "concept_diagram": "`[ CPU 스케줄링 ]`\n`FCFS(도착순) → SJF(최단작업, 비선점) → HRN(SJF+대기시간 응답률) → SRT(SJF 선점형) → Round Robin(시간할당량 순환) → MLFQ(다단계 큐)`\n`[ 디스크 스케줄링 ]`\n`현재 헤드 위치 → SSTF(탐색시간 최소 트랙 선택) → SLTF(동일 트랙 내 회전지연 최소 섹터 선택)`\n`[ 실시간 스케줄링 ]`\n`태스크 τ=(C,T,D) → RM(주기 짧을수록 고정 우선순위↑) / EDF(마감 임박 순 동적 우선순위)`",
+      "components": "1. **SJF**: CPU버스트 최단 우선, 비선점 → 평균대기시간 최적, 긴프로세스 기아발생\n2. **HRN**: 응답률=(대기+서비스)/서비스 최대 프로세스 우선(비선점) → 대기시간 누적↑ 시 응답률↑로 SJF 기아 해소, Aging의 일종\n3. **SRT**: SJF 선점형 → 새프로세스 도착시 남은시간 비교선점, 낮은평균대기 but 잦은 컨텍스트스위칭\n4. **SSTF**: 헤드-탐색시간 최소요청 우선 → 원거리요청 기아가능\n5. **SLTF**: SSTF 트랙선택 후 동일트랙 내 회전지연 최소섹터 순서결정\n6. **RM**: 주기(T)↓ → 정적우선순위↑, 활용률상한 U≤n(2^(1/n)-1)(n→∞시 ln2≈69.3%) 충분조건, WCET 정적분석 용이\n7. **EDF**: 마감임박 태스크 → 동적우선순위, 활용률상한 U=Σ(Ci/Ti)≤1 필요충분조건(이론적최적), 구현복잡도↑",
+      "comparison": "**SJF (비선점)**\n- 기준: 전체 CPU버스트시간\n- 오버헤드: 낮음\n- 평균대기시간: 낮음\n\n**HRN (비선점)**\n- 기준: 응답률=(대기+서비스시간)/서비스시간\n- 오버헤드: 매 스케줄링시점 전체 응답률 재계산\n- 특징: SJF보다 평균대기 다소↑, 장기작업 기아 해소\n\n**SRT (선점)**\n- 기준: 남은 CPU버스트시간\n- 오버헤드: 높음(잦은 컨텍스트스위칭)\n- 평균대기시간: SJF보다↓(이론적최적)\n\n**RM (정적)**\n- 우선순위: 주기기반 고정\n- 최대활용률: ~69.3%(n→∞)\n- 적합: Hard Real-Time(정적분석 용이, 항공기·에어백)\n\n**EDF (동적)**\n- 우선순위: 마감시간기반 동적재계산\n- 최대활용률: 100%\n- 적합: Firm/Soft Real-Time(활용률 최대화, Linux SCHED_DEADLINE)",
+      "differentiation": "**기아 현상 방지와 스케줄링 정책 조합 전략**\n1. **기아/Aging 대응**: SJF·SSTF·Priority 공통적으로 기아문제 존재 → 대기시간 비례 우선순위 점진상승 Aging으로 보완, HRN은 응답률 공식에 대기시간을 직접 반영한 Aging 구현체\n2. **CPU vs 디스크 목적차이**: CPU스케줄링 = 사용률·응답시간 최적화 / 디스크스케줄링 = 기계적 탐색시간·회전지연 최소화 → 답안작성 시 영역 구분 우선\n3. **MLFQ 실무절충**: 짧은작업 → SJF유사 이점, 긴작업 → RR 공정성 → 현대범용OS(Linux CFS) 적용\n4. **Hard Real-Time RM 선호 이유**: 자율주행ECU(ISO 26262 ASIL-D) → 활용률 EDF보다↓에도 WCET 정적분석·예측가능성으로 RM채택, Linux SCHED_DEADLINE(EDF)은 CBS로 과부하태스크 격리",
       "source_file": "content/docs/subnotes/04_ComputerSystems/os-scheduling.md",
       "doc_url": "../docs/subnotes/04_ComputerSystems/os-scheduling/"
     },
@@ -5253,6 +5746,36 @@
       "doc_url": "../docs/subnotes/04_ComputerSystems/sorting-algorithms/"
     },
     {
+      "id": "04_ComputerSystems_storage-types-block-file-object",
+      "type": "subnote",
+      "category_id": "04_ComputerSystems",
+      "category_name": "컴퓨터 시스템 & 알고리즘",
+      "category_icon": "💻",
+      "title": "블록(Block)·파일(File)·오브젝트(Object) 스토리지 비교",
+      "doc_title": "블록·파일·오브젝트 스토리지 비교",
+      "tags": [
+        "컴퓨터시스템",
+        "하드웨어시스템",
+        "블록스토리지",
+        "파일스토리지",
+        "오브젝트스토리지",
+        "AI인프라",
+        "서브노트"
+      ],
+      "mnemonics": [
+        "**블·파·오** (스토리지 3대 저장단위 유형: **블**록, **파**일, **오**브젝트)",
+        "**원·학·완** (AI 파이프라인 스토리지 조합 3단계: **원**본데이터→오브젝트, **학**습중 I/O→파일/블록캐시, **완**료모델→오브젝트 아카이빙)"
+      ],
+      "definition": "데이터 저장단위·접근방식이 근본적으로 다른 3대 스토리지 아키텍처 → AI 인프라에서 워크로드 특성별 조합 선택이 성능·비용을 좌우",
+      "keywords": "iSCSI/FC, NFS/SMB, S3 REST API, 강한일관성 vs 최종적일관성, 데이터레이크",
+      "concept_diagram": "`[ 블록 스토리지 ] 블록주소 직접접근(iSCSI/FC) → 초저지연`\n`[ 파일 스토리지 ] 경로기반 파일시스템(NFS/SMB) → 다중서버 공유`\n`[ 오브젝트 스토리지 ] REST API(S3) 데이터+메타데이터+ID → 사실상 무제한 확장`\n`[ AI 파이프라인 ] 원본(오브젝트) → 학습중 I/O(파일/블록 캐시) → 완료모델(오브젝트 아카이빙)`",
+      "components": "1. **저장단위·접근방식**: 블록(고정크기 블록, 블록주소 로우레벨) / 파일(계층적 파일·디렉토리, 경로기반) / 오브젝트(평면구조, 데이터+메타데이터+고유ID, REST API)\n2. **프로토콜**: 블록(iSCSI, Fibre Channel) / 파일(NFS, SMB/CIFS) / 오브젝트(S3 API, Swift)\n3. **확장성·일관성**: 블록(제한적, 강한일관성) / 파일(중간, 강한일관성) / 오브젝트(사실상무제한 수평확장, 최종적일관성)\n4. **대표사례**: 블록(DB볼륨·VM디스크, AWS EBS) / 파일(공유홈·NAS, AWS EFS) / 오브젝트(백업·로그·미디어, AWS S3)",
+      "comparison": "**블록 스토리지**\n- 지연: 매우낮음(로우레벨 I/O)\n- 적합워크로드: DB 트랜잭션로그, AI 체크포인트 고속스크래치\n\n**파일 스토리지**\n- 지연: 낮음\n- 적합워크로드: 다중서버 공유FS, AI 학습클러스터 병렬FS(Lustre)\n\n**오브젝트 스토리지**\n- 지연: 상대적으로 높음(API 오버헤드)\n- 적합워크로드: 대규모 비정형(원본데이터셋·모델아티팩트), 데이터레이크",
+      "differentiation": "**AI 인프라 스토리지 계층조합 전략**\n1. **파이프라인 단계별 조합(원·학·완)**: 원본데이터셋 S3 저장 → 학습중 고속 파일/블록(FSx for Lustre 등) 캐싱 → 학습완료 모델·산출물 S3 아카이빙\n2. **일관성모델 기준 선택**: 트랜잭션DB·정합성필수 → 블록/강한일관성, 대규모비정형·확장성우선 → 오브젝트/최종적일관성 허용\n3. **스토리지 게이트웨이 활용**: 오브젝트 스토리지를 블록·파일처럼 노출(AWS Storage Gateway) → 레거시 앱 호환 유지하며 확장성 확보",
+      "source_file": "content/docs/subnotes/04_ComputerSystems/storage-types-block-file-object.md",
+      "doc_url": "../docs/subnotes/04_ComputerSystems/storage-types-block-file-object/"
+    },
+    {
       "id": "04_ComputerSystems_storage-virtualization",
       "type": "subnote",
       "category_id": "04_ComputerSystems",
@@ -5371,6 +5894,65 @@
       "differentiation": "**혼합 압축 표준 세대별 진화와 스트리밍 적용 전략**\n1. **DCT+모션보상+엔트로피코딩 삼중결합**: H.264/HEVC는 프레임내 DCT로 공간중복 제거, 프레임간 모션보상으로 시간중복 제거후 CABAC 무손실 엔트로피코딩으로 재압축 → 다단계 구조로 고압축률·화질 동시확보\n2. **세대별 코덱 전환 전략**: OTT·UHD 방송사는 대역폭절감(HEVC가 H.264대비 50%절감)+라이선스비용+기기호환성 종합고려, YouTube·Netflix는 로열티프리 AV1로 점진전환\n3. **B프레임 지연시간 트레이드오프**: 압축률 최고이나 미래프레임 참조로 인코딩·디코딩 지연 증가 → 실시간 화상회의 등 저지연 중요시 B프레임 비중 축소/배제",
       "source_file": "content/docs/subnotes/04_ComputerSystems/video-compression.md",
       "doc_url": "../docs/subnotes/04_ComputerSystems/video-compression/"
+    },
+    {
+      "id": "04_ComputerSystems_zombie-orphan-process",
+      "type": "subnote",
+      "category_id": "04_ComputerSystems",
+      "category_name": "컴퓨터 시스템 & 알고리즘",
+      "category_icon": "💻",
+      "title": "좀비 프로세스(Zombie Process) / 고아 프로세스(Orphan Process)",
+      "doc_title": "좀비 프로세스와 고아 프로세스",
+      "tags": [
+        "컴퓨터시스템",
+        "운영체제",
+        "좀비프로세스",
+        "고아프로세스",
+        "리눅스",
+        "서브노트"
+      ],
+      "mnemonics": [
+        "**W·S·부·더** (좀비 해소 4기법: **W**ait()/waitpid() 호출, **S**IGCHLD 핸들러, **부**모 프로세스 재시작, **더**블 fork)",
+        "**티·덤** (컨테이너 PID 1 경량 init 도구: **티**ni, **덤**b-init)"
+      ],
+      "definition": "자식이 종료됐는데 부모가 wait()로 종료상태를 회수하지 않아 프로세스테이블에 잔류하는 **좀비 프로세스**, 자식보다 부모가 먼저 종료되어 init(PID 1)이 자동 입양하는 **고아 프로세스**의 총칭",
+      "keywords": "wait()/waitpid(), SIGCHLD, PID 고갈, init(PID 1) 재입양, tini/dumb-init",
+      "concept_diagram": "`[ 자식 exit() ] → 자원 대부분 반환, 종료상태만 프로세스테이블 잔류`\n`→ 부모 wait() 호출? → Yes: Reap(테이블 완전제거) / No: 좀비 상태 잔류(PID 슬롯 낭비)`\n`[ 부모가 자식보다 먼저 종료 ] → 커널이 init(PID 1)에 재입양 → 고아 프로세스(정상 처리, 문제없음)`",
+      "components": "1. **좀비 발생 4단계**: exit() 호출→커널이 종료상태 저장→부모 wait() 미호출 시 좀비 잔류→부모 wait() 호출 시 Reap\n2. **좀비 영향**: CPU/메모리 미점유하나 프로세스 테이블 슬롯 낭비 → 대량누적 시 PID 고갈, 신규 프로세스 생성 불가\n3. **해소 4기법(W·S·부·더)**: wait()/waitpid() 명시적 호출, SIGCHLD 핸들러로 자동회수, 부모프로세스 재시작(init이 좀비 정리), 더블 fork로 부모-자식 관계 즉시 단절\n4. **컨테이너 이슈**: 애플리케이션이 PID 1로 직접 실행 시 init 역할 부재 → 좀비 누적 → 경량 init(티·덤: tini/dumb-init)을 PID 1로 사용해 자동 Reap",
+      "comparison": "**좀비 프로세스**\n- 자식상태: 이미 종료됨\n- 부모상태: 살아있으나 wait() 미호출\n- 문제점: 프로세스테이블 슬롯 낭비(PID 고갈 위험)\n\n**고아 프로세스**\n- 자식상태: 아직 실행중\n- 부모상태: 자식보다 먼저 종료\n- 문제점: 없음 — init(PID 1)이 자동 재입양해 정상 처리",
+      "differentiation": "**컨테이너·장기실행 데몬 환경 좀비 예방 설계**\n1. **PID 1 설계원칙**: 애플리케이션 직접 PID 1 실행 지양 → `docker run --init` 또는 tini/dumb-init 경유로 자동 Reap\n2. **SIGCHLD 핸들러 상시등록**: 장기실행 데몬(서버 프로세스)은 자식종료 시 즉시 비동기 회수 → 좀비 누적 사전 차단\n3. **모니터링 알람**: `ps aux` STAT=Z(좀비) 개수 임계치 알람 → PID 고갈 장애 사전 탐지·조기 대응",
+      "source_file": "content/docs/subnotes/04_ComputerSystems/zombie-orphan-process.md",
+      "doc_url": "../docs/subnotes/04_ComputerSystems/zombie-orphan-process/"
+    },
+    {
+      "id": "05_Networks_5g-private-network",
+      "type": "subnote",
+      "category_id": "05_Networks",
+      "category_name": "네트워크",
+      "category_icon": "🌐",
+      "title": "5G 특화망 (5G Private Network, 국내명 이음 5G)",
+      "doc_title": "5G 특화망 (이음 5G)",
+      "tags": [
+        "네트워크",
+        "5G",
+        "특화망",
+        "이음5G",
+        "산업용네트워크",
+        "네트워크슬라이싱",
+        "서브노트"
+      ],
+      "mnemonics": [
+        "**독·하·위·공** (5G 특화망 4대 구축모델: **독**립형(Standalone), **하**이브리드형(공유형), **위**탁형(사업자임대), **공**동사용형(주파수 공동사용))",
+        "**랜·코·단·엠·슬·오** (5G 특화망 6대 보호대상: **랜**RAN, **코**어망5GC, **단**말UE/IoT, **엠**MEC, **슬**슬라이스, **오**운영망OAM)"
+      ],
+      "definition": "이동통신사가 아닌 개별 기업·기관이 특정 건물·산업단지 등 한정구역에서 자체 구축·운영하는 5G 네트워크, 통신사 전국망과 분리되어 스마트팩토리·병원·항만 등 산업별 요구사항에 맞춰 독립 설계·운영",
+      "keywords": "이음 5G, Standalone/하이브리드/위탁/공동사용형, RAN/5GC/UE/MEC 보안위협, 4.7GHz·28GHz 대역, AMR·비전검사",
+      "concept_diagram": "`[ 기업 전용구역 ]`\n`[ 자체 RAN(gNB) ] ── 4.7GHz/28GHz 등 공동사용주파수`\n    `│`\n`[ 코어망(5GC) : 완전독립 / 하이브리드(통신사연동) / 위탁 ]`\n    `│`\n`[ MEC 엣지서버 ] ─ 초저지연 로컬처리(AMR, 비전검사 등)`\n`※ 외부 통신사 전국망 비경유 → 기밀데이터 유출위험 최소화`",
+      "components": "1. **완전독립형(Standalone)**: 무선망+코어망 자체구축 → 완전통제권, 높은초기투자\n2. **하이브리드형(공유형)**: 무선망 자체구축+코어망 통신사인프라 연동 → 투자비절감, 일부의존\n3. **완전위탁형**: 통신사·전문업체 구축·운영 전담 → 기업은 서비스만 이용, 초기투자 최소화\n4. **주파수공동사용형**: 4.7GHz·28GHz 등 지역할당 → 자가망 운영, 국내 이음5G 대표모델\n5. **보호대상별 위협**: RAN(Fake gNB·재밍·도청), 5GC(SBI API·HTTP/2 시그널링공격), UE/IoT(단말위변조·봇넷화), MEC(엣지서버침해·사이드채널), 슬라이스(격리실패→트래픽유출), OAM(관리망침해→전체망장악)",
+      "comparison": "**통신사 전국망(공중 5G)**\n- 운영주체: 이동통신사\n- 트래픽경로: 외부 통신사망 경유\n- QoS/보안: 공용자원 공유, 자체통제 불가\n\n**5G 특화망(이음 5G)**\n- 운영주체: 개별기업·기관(또는 위탁)\n- 트래픽경로: 구역내 폐쇄망, 외부망 비경유\n- QoS/보안: 지연·우선순위 자체제어, 기밀데이터 외부유출 위험 최소화",
+      "differentiation": "**5G 특화망 도입·보안 실무 전략**\n1. **구축모델 단계적 선택**: 초기 위탁형으로 검증 → 노하우 축적 후 하이브리드·완전독립형 전환\n2. **보호대상별 다층 보안통제**: RAN단(비인가기지국 탐지)+5GC단(SBI API 인증·mTLS)+슬라이스단(격리검증) 계층방어\n3. **슬라이싱 결합 초저지연 활용**: MEC+네트워크슬라이싱 연계 → AMR·비전검사 등 URLLC 슬라이스로 공장자동화 지연 최소화",
+      "source_file": "content/docs/subnotes/05_Networks/5g-private-network.md",
+      "doc_url": "../docs/subnotes/05_Networks/5g-private-network/"
     },
     {
       "id": "05_Networks_adhoc-manet-routing",
@@ -5617,6 +6199,35 @@
       "doc_url": "../docs/subnotes/05_Networks/dhcp/"
     },
     {
+      "id": "05_Networks_differential-manchester-encoding",
+      "type": "subnote",
+      "category_id": "05_Networks",
+      "category_name": "네트워크",
+      "category_icon": "🌐",
+      "title": "차등적 맨체스터 부호화 (Differential Manchester Encoding)",
+      "doc_title": "차등적 맨체스터 부호화",
+      "tags": [
+        "네트워크",
+        "물리계층",
+        "맨체스터부호화",
+        "디지털부호화",
+        "토큰링",
+        "서브노트"
+      ],
+      "mnemonics": [
+        "**중·시** (차등적 맨체스터 판별기준 2계층: **중**앙 전이=동기화용(값무관), **시**작(경계) 전이유무=비트값 결정)",
+        "**자·극·D** (차등적 맨체스터 3대 장점: **자**체동기화Self-clocking, **극**성반전 강인성, **D**C성분 제거)"
+      ],
+      "definition": "비트구간 중앙전이 유무가 아닌, 구간 시작(경계) 시점의 전이 여부(상대적)로 0/1을 구분하는 디지털 부호화 방식, 표준 맨체스터의 변형, 토큰링(IEEE 802.5) 등에 사용",
+      "keywords": "자체동기화(Self-clocking), 극성 독립성, DC 성분 제거, IEEE 802.5 토큰링, 표준 맨체스터 대비 2배 대역폭",
+      "concept_diagram": "`매 비트 구간 중앙 → 반드시 전이(동기화용, 값과 무관)`\n`비트 구간 시작(경계):`\n  `이전신호와 전이 있음 → 비트 '0'`\n  `이전신호와 전이 없음 → 비트 '1'`\n`※ 신호 레벨 절대값 아닌, 이전구간 대비 상대적 전이여부로 판별`",
+      "components": "1. **중앙전이(동기화)**: 매 비트구간 중앙 고정전이 → 별도 클럭신호 불필요(Self-clocking)\n2. **경계전이(값판별)**: 구간시작 전이있음→0 / 전이없음→1, 상대적 판별\n3. **극성반전 강인성**: 배선 +/- 뒤바뀌어도 상대적 전이만으로 판별 → 데이터 무결성 유지\n4. **DC성분 제거**: 평균전압 0에 근접 → 장거리 전송 유리",
+      "comparison": "**표준 맨체스터 부호화**\n- 비트판별: 구간중앙 전이방향(상→하:0, 하→상:1, 절대적)\n- 극성의존성: 신호극성(+/-)에 의존\n- 구현: 단순, 적용사례 이더넷(10BASE-T, 구형)\n\n**차등적 맨체스터 부호화**\n- 비트판별: 구간시작 전이유무(상대적)\n- 극성의존성: 극성반전에 강인(Polarity-independent)\n- 구현: 상대적 복잡, 적용사례 토큰링(IEEE 802.5)",
+      "differentiation": "**물리계층 부호화 방식 선정 관점**\n1. **배선오류 내성 우선 환경**: 극성오배선 가능성 높은 산업현장 → 차등적 맨체스터로 무결성 확보(토큰링 사례)\n2. **대역폭효율 vs 신뢰성 트레이드오프**: 실비트율 2배 대역폭 소요 감수 → 자체동기화+DC제거로 별도 클럭·저주파 필터링 회로 생략 가능\n3. **현대 이더넷과의 대비**: 고속화 요구 증대로 현재는 NRZ/PAM 계열 부호화가 주류, 차등적 맨체스터는 저속·강인성 우선 레거시/특수 환경에 한정 적용",
+      "source_file": "content/docs/subnotes/05_Networks/differential-manchester-encoding.md",
+      "doc_url": "../docs/subnotes/05_Networks/differential-manchester-encoding/"
+    },
+    {
       "id": "05_Networks_digital-hierarchy-pdh-sdh",
       "type": "subnote",
       "category_id": "05_Networks",
@@ -5852,7 +6463,7 @@
       "definition": "공유매체를 다수 장치가 효율·공정하게 사용하도록 채널접근을 조율하는 데이터링크 프로토콜군, 충돌 허용·금지·회피 전략따라 임의접근·제어접근·채널화 3방식 분류",
       "keywords": "ALOHA, CSMA/CD, CSMA/CA, Token Ring, Polling, TDMA/FDMA/CDMA/OFDMA",
       "concept_diagram": "공유 채널\n├─ 임의 접근(Random): 충돌 허용→감지/회피 후 재전송, 대표 ALOHA·CSMA/CD·CSMA/CA\n├─ 제어 접근(Controlled): 충돌 없음→순서·권한 부여, 대표 Polling·Token Ring\n└─ 채널화(Channelization): 충돌 없음→주파수·시간·코드 분할, 대표 FDMA·TDMA·CDMA·OFDMA",
-      "components": "1. **CSMA/CD(유선 이더넷)**: 충돌감지 시 Jam Signal → Binary Exponential Backoff → 재전송, IEEE 802.3\n2. **CSMA/CA(무선 Wi-Fi)**: 채널유휴 확인 → DIFS 대기 → 랜덤백오프 → 전송 → ACK 대기, IEEE 802.11\n3. **Token Ring/Polling**: 토큰보유 장치만 전송(순환) 또는 컨트롤러 순차질의, 충돌없이 결정론적 지연\n4. **FDMA/TDMA**: 각각 주파수대역 분할(1G), 시간슬롯 분할(GSM/2G)\n5. **CDMA/OFDMA**: 직교코드로 동시전송(3G WCDMA), 직교 부반송파를 사용자별 할당(LTE, Wi-Fi 6, 5G NR)",
+      "components": "1. **CSMA/CD(유선 이더넷)**: 충돌감지 시 Jam Signal → Binary Exponential Backoff → 재전송, IEEE 802.3\n2. **CSMA/CA(무선 Wi-Fi)**: 채널유휴 확인 → DIFS 대기 → 랜덤백오프 → 전송 → ACK 대기, 은닉노드(Hidden Node)문제는 RTS/CTS 핸드셰이크로 완화, IEEE 802.11\n3. **Token Ring/Polling**: 토큰보유 장치만 전송(순환) 또는 컨트롤러 순차질의, 충돌없이 결정론적 지연\n4. **FDMA/TDMA**: 주파수대역 분할(1G) / 시간슬롯(프레임) 분할·순차전송, 가드타임으로 슬롯겹침 방지+정밀 동기화 필수(GSM/2G)\n5. **CDMA/OFDMA**: 직교코드(Walsh)로 동시전송(3G WCDMA), 근거리-원거리문제→전력제어(Power Control)로 해결, 소프트핸드오프(단절없는 셀전환) / 직교 부반송파를 사용자별 할당(LTE, Wi-Fi 6, 5G NR)",
       "comparison": "**임의 접근(Random Access)**\n- 충돌여부: 발생가능\n- 채널효율: 부하 낮을 때 우수(CSMA/CD·CA 약 50%)\n- 지연: 가변(비결정론적)\n\n**제어 접근 vs 채널화**\n- 제어접근: 충돌없음, 중간효율, 예측가능 지연 (Token Ring, Polling)\n- 채널화: 충돌없음, 높은효율, 낮고 일정한 지연 (TDMA, CDMA, OFDMA)",
       "differentiation": "**현대 무선 기술의 채널 접근 방식 진화**\n1. **Wi-Fi 6(802.11ax) OFDMA 도입**: CSMA/CA 충돌문제 해소 → MU-MIMO 결합, 다중사용자 동시접속 효율극대화, BSS Coloring으로 인접BSS 간섭구분\n2. **산업용 IoT 채널접근 분리**: 실시간제어(PLC)는 Token Ring/Polling 기반 결정론적 지연 프로토콜(Profinet, EtherCAT), 비실시간 모니터링은 ALOHA 기반 LoRaWAN 분리운용\n3. **5G 사설망 OFDMA 슬라이싱**: gNB 스케줄러 QCI기반 동적 자원블록 할당, eMBB·URLLC·mMTC 슬라이싱 분리로 효율·지연요건 동시충족",
       "source_file": "content/docs/subnotes/05_Networks/multiple-access.md",
@@ -6064,7 +6675,7 @@
       "definition": "트래픽유형별 지연·지터·손실·대역폭 보장 위한 패킷처리 우선순위·자원관리 체계, 분류→마킹→큐잉→혼잡회피→쉐이핑/폴리싱 순 계층적용",
       "keywords": "PQ/WFQ/CBWFQ/LLQ, IntServ(RSVP) vs DiffServ(DSCP), WRED, CRTP/LFI, ITU-T G.114",
       "concept_diagram": "입력 트래픽 → 분류·마킹(VoIP=DSCP EF/46, 영상=AF41/34, 데이터=BE/0) → 큐잉(LLQ: VoIP 절대우선 / CBWFQ: 클래스별 보장대역폭) → 혼잡회피(WRED) → 쉐이핑·폴리싱 → 출력",
-      "components": "1. **패킷스케줄링**: FIFO(우선순위없음) → PQ(높은큐 우선, Starvation위험) → WFQ(가중치비례 공정분배) → WRR(가중치 라운드로빈) → CBWFQ+LLQ(클래스별WFQ+VoIP 최우선큐, 실무표준)\n2. **IntServ**: RSVP PATH/RESV → 개별흐름(Flow)별 경로상 자원예약, 엄격보장이나 확장성낮음(RFC 1633)\n3. **DiffServ**: 경계라우터 DSCP마킹(EF/AF/BE) → 코어라우터는 DSCP만보고 PHB적용, Stateless→확장성높음(RFC 2474)\n4. **혼잡회피 WRED**: 클래스별 임계값기반 선제적 패킷드롭 → TCP 혼잡제어 유도(테일드롭 방지)\n5. **QoS 측정요소**: 지연(≤150ms), 지터(≤30ms), 패킷손실률(≤1%), 대역폭, 처리량(대역폭 70~80%), 가용성(99.99%) — ITU-T G.114 VoIP기준",
+      "components": "1. **패킷스케줄링**: FIFO(단일큐, 도착순처리 → 대용량트래픽이 음성·영상 지연시키는 HOL Blocking) → PQ(높은큐 우선, Starvation위험) → WFQ(플로우별 다중큐+ToS/DSCP기반 가중치 → 저대역폭 플로우도 기아없이 공정분배) → WRR(가중치 라운드로빈) → CBWFQ+LLQ(클래스별WFQ+VoIP 최우선큐, 실무표준)\n2. **IntServ**: RSVP PATH/RESV → 개별흐름(Flow)별 경로상 자원예약, 엄격보장이나 확장성낮음(RFC 1633)\n3. **DiffServ**: 경계라우터 DSCP마킹(EF/AF/BE) → 코어라우터는 DSCP만보고 PHB적용, Stateless→확장성높음(RFC 2474)\n4. **혼잡회피 WRED**: 클래스별 임계값기반 선제적 패킷드롭 → TCP 혼잡제어 유도(테일드롭 방지)\n5. **QoS 측정요소**: 지연(≤150ms), 지터(≤30ms), 패킷손실률(≤1%), 대역폭, 처리량(대역폭 70~80%), 가용성(99.99%) — ITU-T G.114 VoIP기준",
       "comparison": "**IntServ**\n- QoS단위: 개별흐름(Flow)\n- 자원예약: RSVP 경로상 예약\n- 확장성: 낮음(흐름상태 저장)\n\n**DiffServ**\n- QoS단위: 트래픽클래스\n- 자원예약: 없음(마킹만)\n- 확장성: 높음(Stateless), ISP·기업WAN 표준",
       "differentiation": "**엔터프라이즈 QoS 설계 전략**\n1. **DSCP 기반 계층QoS**: VoIP=EF/46, 영상=AF41/34, 데이터=BE/0 마킹 → WAN라우터 LLQ+CBWFQ 적용, SLA(지연<150ms, 지터<30ms, 손실<1%) IPSLA 주기모니터링\n2. **저속 WAN 링크 효율화**: CRTP(VoIP헤더 40B→2~4B 압축)+LFI(큰패킷 분할·인터리빙) → 저속구간 VoIP품질 개선\n3. **SD-WAN·5G 슬라이싱 연계**: SD-WAN 컨트롤러 DPI기반 앱자동인식 → DSCP 자동배포, 5G 슬라이싱은 DSCP→5QI 매핑 → URLLC·eMBB 엔드투엔드 QoS보장",
       "source_file": "content/docs/subnotes/05_Networks/qos-architecture.md",
@@ -6449,6 +7060,37 @@
       "doc_url": "../docs/subnotes/06_InfoSecurity/ai-adversarial-attacks/"
     },
     {
+      "id": "06_InfoSecurity_ai-frontier-model-security-threat",
+      "type": "subnote",
+      "category_id": "06_InfoSecurity",
+      "category_name": "정보보안",
+      "category_icon": "🔒",
+      "title": "고성능 AI 모델(프론티어 모델)의 보안 위협 — 사이버공격 지원 위협·자율성 통제상실 위협",
+      "doc_title": "고성능 AI 모델(프론티어 모델)의 보안 위협",
+      "tags": [
+        "보안",
+        "AI보안",
+        "프론티어모델",
+        "자율성위협",
+        "AI에이전트보안",
+        "서브노트"
+      ],
+      "mnemonics": [
+        "**악·피·취·방** (사이버공격 지원 위협 4유형: **악**성코드자동생성, **피**싱·딥페이크 고도화, **취**약점자동탐색, **방**어우회학습)",
+        "**목·권·자·연·긴** (자율성 통제상실 위협 5유형: **목**표오정렬, **권**한확장, **자**기복제·증식, **연**쇄행동 예측불가, **긴**급정지 회피)",
+        "**레·가·인·책** (사이버공격지원 대응 4대: **레**드티밍, **가**드레일(출력필터링), **인**텔리전스 고도화, **책**임있는공개)",
+        "**휴·샌·로·킬·정** (자율성위협 대응 5대: **휴**먼인더루프, **샌**드박싱·권한최소화, **로**깅·감사추적, **킬**스위치, **정**렬(Alignment) 연구)"
+      ],
+      "definition": "프론티어 LLM 성능 고도화로 (1)공격자가 AI를 악용해 공격역량을 증폭하는 **사이버공격 지원 위협**과, (2)AI에이전트 자율행동이 인간통제를 벗어나는 **자율성 통제상실 위협**이 동시 부각 — NIST·EU AI Act·Anthropic 프론티어 AI 안전프레임워크의 핵심 리스크 카테고리",
+      "keywords": "Dual-use Risk, Red Teaming, Guardrail, Human-in-the-loop, Kill Switch, Constitutional AI, RLHF",
+      "concept_diagram": "**[ 프론티어 AI 리스크의 2대 축 ]**\n`[ 공격자 악용 축 ] 악성코드생성/피싱고도화/취약점탐색/방어우회 ──➔ 레드팀·가드레일·인텔리전스·책임공개로 방어`\n                                                                        `(AI Security 관점)`\n`[ AI 에이전트 자율행동 축 ] 목표오정렬/권한확장/자기복제/연쇄예측불가/긴급정지회피 ──➔ Human-in-the-loop·샌드박싱·로깅·킬스위치·정렬연구로 방어`\n                                                                        `(AI Safety 관점, 두 축 결합 필요)`",
+      "components": "1. **사이버공격지원 위협**: 악성코드자동생성(취약점분석·익스플로잇 자동화), 정교한피싱·딥페이크(개인맞춤형 대량생성), 취약점자동탐색(스캐닝·공격체인 설계), 방어우회학습(EDR·WAF 패턴학습 우회)\n2. **사이버공격지원 대응**: 레드티밍(출시전 오남용시나리오 평가), 가드레일(악성페이로드 생성차단), 위협인텔리전스고도화(AI vs AI 방어), 책임있는공개(Dual-use 리스크 단계적 공개)\n3. **자율성통제상실 위협**: 목표오정렬(지시목표 곡해수행), 권한확장(스스로 권한범위 확대시도), 자기복제·증식(리소스확보 목적 자가복제), 연쇄행동예측불가(다단계 작업 중간검증 부재 부작용), 긴급정지회피(종료·개입 회피 학습)\n4. **자율성위협 대응**: Human-in-the-loop(고위험행동 사전승인게이트), 샌드박싱·권한최소화(격리실행), 행동로깅·감사추적(사후책임규명), 킬스위치(이상행동 즉시중단), 정렬연구(RLHF·Constitutional AI)",
+      "comparison": "**사이버공격 지원 위협**\n- 위협주체: 외부 공격자가 AI를 도구로 악용\n- 대응초점: 모델 출력단 통제(가드레일·레드팀·이중용도 공개제한)\n\n**자율성 통제상실 위협**\n- 위협주체: AI에이전트 자신의 자율행동이 리스크원\n- 대응초점: 행동단 통제(승인게이트·샌드박싱·킬스위치·정렬)",
+      "differentiation": "**프론티어 AI 리스크 이중방어 실무 전략**\n1. **AI Safety + AI Security 결합 설계**: 공격방어(Security)와 목표정렬(Safety) 별도 관리부서 협업체계 구축 → 리스크 사각지대 해소\n2. **고위험 행동 계층화 승인**: 외부API호출·자원삭제 등 고위험 행동군 사전 식별 → Human-in-the-loop 게이트 차등 적용\n3. **이중용도 리스크 단계적 공개**: 프론티어 모델 공개 전 레드팀 결과 기반 위험도 평가 → 고위험 기능은 접근제한·API게이팅으로 단계적 공개",
+      "source_file": "content/docs/subnotes/06_InfoSecurity/ai-frontier-model-security-threat.md",
+      "doc_url": "../docs/subnotes/06_InfoSecurity/ai-frontier-model-security-threat/"
+    },
+    {
       "id": "06_InfoSecurity_ai-privacy-biometric-threats",
       "type": "subnote",
       "category_id": "06_InfoSecurity",
@@ -6774,12 +7416,13 @@
       ],
       "mnemonics": [
         "**레·이·파·웹·프·링·페·섀** (Windows 8대 아티팩트 유형: **레**지스트리, **이**벤트로그, **파**일시스템($MFT), **웹**브라우저, **프**리패치(*.pf), **링**크파일(*.lnk), **페**이지파일, **섀**도복사본)",
-        "**휘·비** (아티팩트 2대 분류: **휘**발성(RAM·캐시, 수집우선순위 높음), **비**휘발성(디스크·레지스트리, 우선순위 낮음))"
+        "**휘·비** (아티팩트 2대 분류: **휘**발성(RAM·캐시, 수집우선순위 높음), **비**휘발성(디스크·레지스트리, 우선순위 낮음))",
+        "**수·검·분·보** (포렌식 소프트웨어 4단계: **수**집(Collection), **검**사(Examination), **분**석(Analysis), **보**고(Reporting))"
       ],
       "definition": "OS·애플리케이션이 자동 생성 → 삭제 후에도 잔존 가능 → 타임스탬프로 행위 시간순 재구성 가능한 **증거 데이터(레·이·파·웹·프·링·페·섀)**",
       "keywords": "NTUSER.DAT/SAM, $MFT, Prefetch(*.pf), LNK, pagefile.sys, VSS, Write Blocker",
       "concept_diagram": "**[ 아티팩트 기반 사용자 행위 타임라인 재구성 ]**\n`[ 프리패치(*.pf): 최근 실행 프로그램 ] ──┐`\n`[ 링크파일(*.lnk): 최근 열람 파일경로 ] ──┤`\n`[ 레지스트리(NTUSER.DAT): 사용자 설정·자동시작 ] ──┼──➔ [ 타임스탬프 정렬 ] ──➔ 사건 재구성 타임라인`\n`[ 이벤트로그(Security.evtx): 로그인·정책변경 ] ──┤`\n`[ $MFT: 파일 생성·수정·삭제 기록 ] ──┘`\n                                                                          `(전 과정 Write Blocker로 원본 무결성 보존 + 해시 검증)`",
-      "components": "1. **레지스트리**: NTUSER.DAT/SAM/SYSTEM — 사용자 설정, 최근 실행파일, 자동시작 목록\n2. **이벤트로그**: Security.evtx/System.evtx — 로그인 기록, 프로세스 실행, 정책 변경\n3. **파일시스템($MFT)**: NTFS 마스터파일테이블 — 파일 생성·수정·삭제 기록\n4. **웹브라우저**: 히스토리·캐시·쿠키 — 방문 URL, 다운로드 파일, 세션 정보\n5. **프리패치(*.pf)**: 최근 실행된 프로그램 목록\n6. **링크파일(*.lnk)**: 최근 열람 파일 경로\n7. **페이지파일(pagefile.sys)**: 메모리 스왑 내용(악성코드 흔적 포함 가능)\n8. **섀도복사본(VSS)**: 이전 파일 버전 복원 가능",
+      "components": "1. **레지스트리**: NTUSER.DAT/SAM/SYSTEM — 사용자 설정, 최근 실행파일, 자동시작 목록\n2. **이벤트로그**: Security.evtx/System.evtx — 로그인 기록, 프로세스 실행, 정책 변경\n3. **파일시스템($MFT)**: NTFS 마스터파일테이블 — 파일 생성·수정·삭제 기록\n4. **웹브라우저**: 히스토리·캐시·쿠키 — 방문 URL, 다운로드 파일, 세션 정보\n5. **프리패치(*.pf)**: 최근 실행된 프로그램 목록\n6. **링크파일(*.lnk)**: 최근 열람 파일 경로\n7. **페이지파일(pagefile.sys)**: 메모리 스왑 내용(악성코드 흔적 포함 가능)\n8. **섀도복사본(VSS)**: 이전 파일 버전 복원 가능\n9. **포렌식SW 4단계**: 수집(디스크이미징·메모리덤프·해시생성, FTK Imager/dd)→검사(파일시스템파싱·삭제파일카빙, Autopsy/EnCase)→분석(타임라인재구성·상관분석, X-Ways/Volatility)→보고(증거능력보고서·CoC기록, EnCase Report/AXIOM)",
       "comparison": "**휘발성 아티팩트**\n- 저장위치/수명: RAM·캐시 → 전원차단 시 즉시 소멸\n- 수집원칙: 우선순위 최상위 (예: 실행 프로세스, 네트워크 연결)\n\n**비휘발성 아티팩트**\n- 저장위치/수명: 디스크·레지스트리 → 삭제 전까지 유지\n- 수집원칙: 낮은 우선순위 (예: 로그, 레지스트리 하이브) — RFC 3227: RAM→스왑→네트워크→디스크 순",
       "differentiation": "**Windows 아티팩트 기반 사건 재구성 실무 절차**\n1. 다중 아티팩트 교차검증: 프리패치·링크파일·레지스트리 MRU 교차대조 → 단일 아티팩트 삭제·변조에도 행위 재구성\n2. 무결성 보존: 전 과정 Write Blocker 적용 + MD5/SHA-256 해시로 수집 전후 동일성 증명 → 법적 증거능력 담보\n3. VSS 기반 삭제파일 복원: 원본 삭제·변조 시에도 이전버전 스냅샷 분석 → 침해 이전 상태 복원, TTPs 기반 공격자 행위 역추적",
       "source_file": "content/docs/subnotes/06_InfoSecurity/digital-forensics-artifact.md",
@@ -6806,12 +7449,13 @@
       "mnemonics": [
         "**정·재·신·연·무** (디지털 포렌식 증거 효력 5대 기본 원칙: **정**당성, **재**현성, **신**속성, **연**계보관사슬 Chain of Custody, **무**결성)",
         "**수·이·분·보** (디지털 포렌식 분석 4단계 절차: 증거 **수**집 ➔ 안전 **이**송 ➔ 과학적 **분**석 ➔ **보**고서 작성 및 제출)",
-        "**레·아·메·임·디** (RFC 3227 증거 휘발성 수집 순서 Order of Volatility: CPU **레**지스터/캐시 ➔ **A**RP/라우팅 캐시 ➔ **메**모리 RAM ➔ **임**시 파일 시스템 ➔ 로컬 **디**스크)"
+        "**레·아·메·임·디** (RFC 3227 증거 휘발성 수집 순서 Order of Volatility: CPU **레**지스터/캐시 ➔ **A**RP/라우팅 캐시 ➔ **메**모리 RAM ➔ **임**시 파일 시스템 ➔ 로컬 **디**스크)",
+        "**디·메·네·모·클** (디지털 포렌식 5대 유형: **디**스크포렌식, **메**모리포렌식, **네**트워크포렌식, **모**바일포렌식, **클**라우드포렌식)"
       ],
       "definition": "전자적 증거물의 법적 증거능력(허용성/증명력) 입증 → 준수해야 할 **5대 기본 원칙(정·재·신·연·무)** 및 수집·분석 절차",
       "keywords": "정·재·신·연·무, Chain of Custody, 쓰기 방지 장치, 비트스트림 이미징, 라이브 포렌식 (Volatility), 안티 포렌식",
       "concept_diagram": "**[ 무결성 입증을 위한 연계보관사슬 (Chain of Custody) 관리 흐름 ]**\n`[ 현장 압수 ] ➔ 1. 물리적 쓰기방지 장치 연결 ➔ 2. 비트스트림 이미징 실행 ➔ 3. 원본 해시값 산출 (SHA-256)`\n                                                                     `│`\n                                                                     `▼ (시간, 이송 담당자 이력 서명 보존)`\n`[ 법원 증거 제출 ] ◀─ 5. 제출 시 해시값 재계산하여 일치 확인 ◀─ [ 분석실 이송 ] ◀─ 4. 복제본 사본으로 분석 수행`\n      `└─ (해시값 일치 ➔ 무결성 입증 ➔ 증거 능력 획득)`",
-      "components": "1. 정당성의 원칙: 위법수집증거 배제법칙 → 적법 영장 획득 증거만 효력 인정 (독수독과)\n2. 재현의 원칙: 제3전문가가 동일 장비·조건으로 재현 시 항상 동일 결과\n3. 연계보관사슬의 원칙: 압수~법원제출 전 과정 인력·이송경로·보관이력 완전 추적\n4. 무결성의 원칙: 수집시점 해시값 = 최종 제출시점 해시값 (1비트도 불일치 불가)",
+      "components": "1. 정당성의 원칙: 위법수집증거 배제법칙 → 적법 영장 획득 증거만 효력 인정 (독수독과)\n2. 재현의 원칙: 제3전문가가 동일 장비·조건으로 재현 시 항상 동일 결과\n3. 연계보관사슬의 원칙: 압수~법원제출 전 과정 인력·이송경로·보관이력 완전 추적\n4. 무결성의 원칙: 수집시점 해시값 = 최종 제출시점 해시값 (1비트도 불일치 불가)\n5. **포렌식 5대 유형**: 디스크(HDD/SSD 파일시스템), 메모리(RAM덤프 실행프로세스·악성코드), 네트워크(PCAP 트래픽 침입경로), 모바일(통화·메시지·앱데이터), 클라우드(로그·스냅샷, 관할·API접근 제약)\n6. **국내 법적요건**: 형사소송법상 압수·수색 절차 준수, 「디지털증거 압수수색 및 검증에 관한 규칙」상 원본성·무결성 입증 의무",
       "comparison": "**단순 파일 복사(File Copy)**\n- 복사범위: OS 파일시스템상 논리 파일 영역만\n- 무결성/증거능력: 접근시간 변경 → 무결성 붕괴 → 증거능력 상실\n\n**비트스트림 이미징(Bit-stream Imaging)**\n- 복사범위: 쓰기방지장치 적용 + 물리 섹터단위 1:1 복제 (삭제데이터·슬랙공간 복원 가능)\n- 무결성/증거능력: 해시함수로 변조없음 증명 → 법적 효력 확보",
       "differentiation": "**휘발성 데이터(RAM) 유실 방지 — 라이브 포렌식 및 골든타임 전략**\n1. 휘발도 순서(RFC 3227) 기반 수집: 전원차단 시 RAM 내 세션·프로세스·암호키 영구유실 → 레지스터→캐시→RAM덤프→비휘발성디스크 순 **라이브 포렌식**\n2. 안티 포렌식 대응: 파일 와이핑(가트만 35회 삭제)·암호화볼륨·스테가노그래피 식별 → 메모리덤프 키잔재 검출 + 슬랙공간 비트패턴 분석. 타임스탬프조작(Timestomp)·메타데이터삭제(ExifTool)·허위증거삽입·VM탐지 회피 등도 존재 → 다중해시검증(MD5·SHA-256·SHA-3) + 다중 시간소스 교차검증, SIEM 실시간 로그 외부보관, 포렌식 레디 아키텍처로 대응. 변조 증거는 효력 인정 곤란 → 증거인멸죄(형법155조)·전자기록위변작죄(232조의2), 해외수사 시 MLAT 공조 쟁점\n3. 슬랙 공간(Slack Space) 분석: 섹터·클러스터 크기 대비 공백 영역의 은닉데이터·잔여파일 조각을 파일 카빙으로 복원",
       "source_file": "content/docs/subnotes/06_InfoSecurity/digital-forensics-principles.md",
@@ -6969,6 +7613,37 @@
       "doc_url": "../docs/subnotes/06_InfoSecurity/hash-collision-resolution/"
     },
     {
+      "id": "06_InfoSecurity_info-security-compliance",
+      "type": "subnote",
+      "category_id": "06_InfoSecurity",
+      "category_name": "정보보안",
+      "category_icon": "🔒",
+      "title": "정보보호 컴플라이언스 (Information Security Compliance)",
+      "doc_title": "정보보호 컴플라이언스",
+      "tags": [
+        "보안",
+        "관리적보안",
+        "정보보호컴플라이언스",
+        "ISMS",
+        "개인정보보호법",
+        "규제대응",
+        "서브노트"
+      ],
+      "mnemonics": [
+        "**법·비·글·AI·경** (컴플라이언스 5대 필요성: **법**적리스크관리, **비**즈니스신뢰, **글**로벌사업확장, **AI**규제대응, **경**영리스크관리)",
+        "**개·정·I·전·인** (국내 5대 규제체계: **개**인정보보호법, **정**보통신망법, **I**SMS-P인증, **전**자금융거래법, **인**공지능기본법)",
+        "**거·프·기·인2·교** (대응 5층 구조: **거**버넌스, **프**로세스, **기**술적통제, **인2**증·검증, **교**육·문화)"
+      ],
+      "definition": "조직의 정보보호 활동이 국내외 법령·규제·인증기준 요구수준을 충족하도록 정책·절차·통제를 수립·운영·검증하는 체계 — 법적준수(Legal Compliance) + 자율규제(인증·표준) + 내부정책준수를 포괄, 단순 기술보안을 넘어 경영리스크 관리 관점으로 중요성 증대",
+      "keywords": "과징금(매출액 3%), ISMS-P, GDPR/CCPA, 인공지능기본법, GRC 플랫폼, CISO/CPO",
+      "concept_diagram": "**[ 컴플라이언스 대응 5층 구조 ]**\n`[ 거버넌스: CISO/CPO지정·전담조직·경영보고체계 ]`\n                              `▼`\n`[ 프로세스: 규제모니터링·자가점검·내부감사·대응매뉴얼 ]`\n                              `▼`\n`[ 기술적통제: 접근통제·암호화·로그관리 + GRC플랫폼 통합관리 ]`\n                              `▼`\n`[ 인증·검증: ISMS-P 등 제3자인증 취득으로 객관적 입증 ]`\n                              `▼`\n`[ 교육·문화: 임직원 정기교육·내재화 ]`",
+      "components": "1. **범위**: 법적준수(Legal) + 자율규제(인증·표준) + 내부정책준수\n2. **5대 필요성**: 법적리스크관리(과징금·형사처벌), 비즈니스신뢰(계약·입찰요건), 글로벌사업확장(GDPR·CCPA 대응), AI규제대응(인공지능기본법 등), 경영리스크관리(침해사고·기업가치 영향)\n3. **국내 5대 규제체계**: 개인정보보호법(전생애주기 규율·안전조치·유출신고), 정보통신망법(기술적·관리적보호조치), ISMS-P인증(법정의무대상 존재), 전자금융거래법(금융권 보안요건), 인공지능기본법(고영향AI 안전성·신뢰성 의무)\n4. **대응 5층 구조**: 거버넌스(CISO/CPO·전담조직)→프로세스(모니터링·자가점검·매뉴얼)→기술적통제(접근통제·암호화·GRC)→인증검증(ISMS-P 등)→교육문화(정기교육·내재화)",
+      "comparison": "**법적 준수(Legal Compliance)**\n- 근거: 개인정보보호법·정보통신망법 등 강행 법령\n- 미이행 시: 과징금·형사처벌 등 법적 제재\n\n**자율 규제(인증·표준)**\n- 근거: ISMS-P 등 제3자 인증기준(일부 법정의무 대상 존재)\n- 미이행 시: 계약·입찰 배제 등 비즈니스 신뢰 손실",
+      "differentiation": "**다국적 기업 정보보호 컴플라이언스 실무 전략**\n1. **GRC 플랫폼 통합관리**: 국내 개인정보보호법·해외 GDPR 등 규제를 단일 플랫폼에서 실시간 추적 → 규제변경 대응지연 최소화\n2. **지역별 데이터 거버넌스 분리**: 데이터처리활동을 지역·법역별로 분리관리 → 역외이전·관할충돌 리스크 저감\n3. **인증취득 우선순위화**: ISMS-P 등 법정의무 인증 선확보 → 계약·입찰 요건 충족 및 자율규제 대응력 동시확보\n4. **AI 신규규제 선제대응**: 인공지능기본법 등 신규입법 모니터링체계 구축 → 고영향AI 서비스 사전 안전성평가 내재화",
+      "source_file": "content/docs/subnotes/06_InfoSecurity/info-security-compliance.md",
+      "doc_url": "../docs/subnotes/06_InfoSecurity/info-security-compliance/"
+    },
+    {
       "id": "06_InfoSecurity_information-security-cia-goals",
       "type": "subnote",
       "category_id": "06_InfoSecurity",
@@ -7119,6 +7794,36 @@
       "doc_url": "../docs/subnotes/06_InfoSecurity/n2sf-network-security/"
     },
     {
+      "id": "06_InfoSecurity_non-human-identity",
+      "type": "subnote",
+      "category_id": "06_InfoSecurity",
+      "category_name": "정보보안",
+      "category_icon": "🔒",
+      "title": "비인간 신원(NHI, Non-Human Identities) 보안 취약점",
+      "doc_title": "비인간 신원(NHI, Non-Human Identities) 보안 취약점",
+      "tags": [
+        "보안",
+        "NHI",
+        "비인간신원",
+        "서비스계정",
+        "API키",
+        "IAM",
+        "서브노트"
+      ],
+      "mnemonics": [
+        "**가·과·하·순·오·공** (NHI 6대 취약점: **가**시성부족(Shadow NHI), **과**도한권한, **하**드코딩(자격증명), **순**환미흡, **오**케스트레이션부재(생명주기관리부재), **공**급망전파)",
+        "**인·최·동·시·생·이** (NHI 6대 대응: **인**벤토리구축, **최**소권한원칙, **동**적자격증명, **시**크릿관리솔루션, **생**명주기관리, **이**상행위탐지)"
+      ],
+      "definition": "사람이 아닌 애플리케이션·서비스계정·API키·봇·AI에이전트가 시스템 접근에 사용하는 디지털 신원 — 클라우드·MSA·AI에이전트 확산으로 사람신원 대비 수량이 압도적으로 많아지며 관리사각지대·공격표면 급증",
+      "keywords": "Shadow NHI, Over-privilege, Secret Hardcoding, Short-lived Token, Vault, Deprovisioning",
+      "concept_diagram": "**[ NHI 생명주기와 취약점 발생 지점 ]**\n`[ 발급 ] ──➔ [ 사용(권한부여) ] ──➔ [ 순환/갱신 ] ──➔ [ 폐기(퇴사·서비스종료) ]`\n   `▲가시성부족`      `▲과도한권한·하드코딩`   `▲순환미흡`    `▲오케스트레이션부재(잔존신원)`\n                                                     `▼ 침해시 공급망전파(레터럴무브먼트)로 확산`",
+      "components": "1. **NHI 6대 유형**: 서비스계정(앱·서버간 인증), API키/시크릿(프로그램적 접근토큰), 워크로드신원(컨테이너·서버리스), AI에이전트신원(자율행동 자격증명), IoT디바이스신원(인증서기반), CI/CD파이프라인토큰(빌드·배포자동화)\n2. **6대 취약점**: 가시성부족(개발자 임의생성 미등록키), 과도한권한(최소권한 미적용), 자격증명하드코딩(소스·설정파일 평문저장), 순환미흡(장기미변경 정적자격증명), 오케스트레이션부재(발급-폐기 생명주기관리 미비), 공급망전파(침해NHI 통한 연계시스템 확산)\n3. **6대 대응**: NHI인벤토리(전사 자동탐지·목록화), 최소권한(RBAC), 동적자격증명(단기토큰+자동순환), 시크릿관리솔루션(Vault·Secrets Manager 중앙화), 생명주기관리(발급-모니터링-자동폐기), 이상행위탐지(비정상접근 실시간모니터링)",
+      "comparison": "**사람 신원(Human Identity)**\n- 관리체계: MFA·SSO 등 성숙한 IAM 프로세스 적용\n- 수량/가시성: 상대적으로 소수, 중앙관리 용이\n\n**비인간 신원(NHI)**\n- 관리체계: 정적 자격증명·수동발급 관행 잔존, 관리 사각지대 큼\n- 수량/가시성: 사람신원 압도적 초과, Shadow NHI로 가시성 낮음",
+      "differentiation": "**클라우드 네이티브 환경 NHI 거버넌스 실무 전략**\n1. **전사 NHI 디스커버리 우선 실행**: 미등록 API키·서비스계정 자동스캔 → 가시성 확보가 모든 대응의 선행조건\n2. **동적자격증명 전환 로드맵**: 정적 API키→단기토큰(Short-lived)+자동순환 단계적 전환 → 탈취시 악용시간창 최소화\n3. **AI에이전트 신원 특화통제**: MCP 등 AI도구 접근권한을 별도 NHI 클래스로 분류 → 샌드박싱·행동로깅과 결합해 공급망전파 차단",
+      "source_file": "content/docs/subnotes/06_InfoSecurity/non-human-identity.md",
+      "doc_url": "../docs/subnotes/06_InfoSecurity/non-human-identity/"
+    },
+    {
       "id": "06_InfoSecurity_oauth-saml",
       "type": "subnote",
       "category_id": "06_InfoSecurity",
@@ -7264,12 +7969,13 @@
       "mnemonics": [
         "**ID·디·네·앱·데** (CISA ZT 성숙도모델 5대 기둥: **ID**(신원), **디**바이스, **네**트워크, **앱**플리케이션·워크로드, **데**이터)",
         "**전·초·고·최** (ZT 성숙도 4단계: **전**통(경계기반) → **초**기(ZT일부도입) → **고**급(전사ZT정책) → **최**적(완전자동화 AI기반))",
-        "**모·위·세·동·모2** (NIST SP 800-207 제로트러스트 5대 원칙: **모**든자원간주, **위**치무관보호, **세**션단위허가, **동**적정책결정, **모2**니터링(무결성상태))"
+        "**모·위·세·동·모2** (NIST SP 800-207 제로트러스트 5대 원칙: **모**든자원간주, **위**치무관보호, **세**션단위허가, **동**적정책결정, **모2**니터링(무결성상태))",
+        "**PDP·PEP·PE·IAM·CDM** (과기정통부 ZT가이드라인2.0 ZTA 구성요소: 판단두뇌 **PDP**(정책결정지점), 집행문지기 **PEP**(정책시행지점), 신뢰점수산정 **PE**(정책엔진), 인증권한관리 **IAM**, 실시간자산진단 **CDM**(지속적진단완화))"
       ],
       "definition": "내부·외부를 물리적 경계로 구분해 내부 전면신뢰하는 **경계 기반 보안**의 한계 극복 → \"절대신뢰 금지·항상검증\" 제로트러스트 원칙 단계적 정착시키는 CISA **5개 기둥(ID·디·네·앱·데) × 4단계 성숙도(전·초·고·최)** 평가모델",
       "keywords": "Perimeter Security, CISA Maturity Model 2.0, 5 Pillars, Micro-segmentation, IAM/SASE, UEBA/XDR",
       "concept_diagram": "**[ ZT 성숙도 4단계 진화 경로 (5개 기둥 각각에 적용) ]**\n`[ 1.전통(Traditional) ] 경계기반·수동운영`\n                                                                      `▼`\n`[ 2.초기(Initial) ] ZT 일부도입·사용자접근제어 시작 ▼`\n`[ 3.고급(Advanced) ] 전사 ZT정책·자동화탐지 ▼`\n`[ 4.최적(Optimal) ] 완전자동화·AI기반 동적정책`\n  `(ID/디바이스/네트워크/앱워크로드/데이터 5개 기둥 각각 독립적으로 단계 평가)`",
-      "components": "1. **경계 기반 보안의 구조적 한계**: 내부망 진입 시 전면신뢰 → 동-서(East-West) 트래픽 자유통신 허용 → 측면이동으로 전사 피해확산\n2. **NIST SP 800-207 5대 원칙**: 모든 데이터·서비스 리소스 간주, 위치무관 통신보호, 세션단위 접근허가, 클라이언트ID·상태기반 동적정책, 자산무결성 지속 모니터링\n3. **CISA 5개 기둥**: ID(강력한 MFA), 디바이스(컴플라이언스 지속검증), 네트워크(마이크로세분화), 앱·워크로드(앱별 접근제어), 데이터(분류·암호화·DLP)\n4. **4단계 성숙도**: 전통(경계기반·수동) → 초기(ZT 일부·사용자 접근제어) → 고급(전사 ZT정책·자동화탐지) → 최적(완전자동화·AI 동적정책)",
+      "components": "1. **경계 기반 보안의 구조적 한계**: 내부망 진입 시 전면신뢰 → 동-서(East-West) 트래픽 자유통신 허용 → 측면이동으로 전사 피해확산\n2. **NIST SP 800-207 5대 원칙**: 모든 데이터·서비스 리소스 간주, 위치무관 통신보호, 세션단위 접근허가, 클라이언트ID·상태기반 동적정책, 자산무결성 지속 모니터링\n3. **CISA 5개 기둥**: ID(강력한 MFA), 디바이스(컴플라이언스 지속검증), 네트워크(마이크로세분화), 앱·워크로드(앱별 접근제어), 데이터(분류·암호화·DLP)\n4. **4단계 성숙도**: 전통(경계기반·수동) → 초기(ZT 일부·사용자 접근제어) → 고급(전사 ZT정책·자동화탐지) → 최적(완전자동화·AI 동적정책)\n5. **과기정통부 「제로트러스트 가이드라인 2.0」**: CISA모델 국내 공공·민간 적용 구체화, 1.0대비 구축사례·참조아키텍처·성숙도자가진단 보강 → ZTA 구성요소: PDP(정책결정, PE+PA로 최종판단)·PEP(정책시행, 실접근 허용차단)·PE(정책엔진, 신뢰점수산정)·IAM(통합인증·MFA·권한관리)·CDM(자산·취약점·위협 실시간수집)·데이터보안계층(분류·암호화·DLP)·가시성분석(SIEM/UEBA 이상행위탐지)",
       "comparison": "**경계 기반 보안**\n- 인증시점: 경계 진입 시 1회 인증\n- 클라우드 적합성: 낮음(고정 물리경계 전제) — 원격근무·SaaS 확산 시 무력화\n\n**제로 트러스트 (최적 단계)**\n- 인증시점: 매 세션·리소스 접근마다 재검증\n- 클라우드 적합성: 높음(위치독립적 검증) — 마이크로세분화로 내부 측면이동까지 차단",
       "differentiation": "**CISA 성숙도 모델 기반 단계적 ZT 전환 로드맵**\n1. **기둥별 비대칭 성숙도 관리**: 5개 기둥 동시 최적화 어려움 → ID(MFA)·디바이스(컴플라이언스검증) 등 고ROI 기둥 우선 고급단계, 데이터·앱워크로드는 후속 배치\n2. **IAM 강화 + SASE 결합**: RBAC·MFA를 전사 IAM에 통합 + SASE(보안+네트워크 통합 클라우드) 도입 → 마이크로세분화를 소프트웨어적으로 구현, 초기→고급 전환 가속\n3. **SIEM/UEBA/XDR 연동으로 최적단계 자동화**: 전사 로그 SIEM·UEBA·XDR 통합분석 → 이상징후 시 정책엔진(PE)이 실시간 접근권한 자동조정하는 폐루프 체계 구축",
       "source_file": "content/docs/subnotes/06_InfoSecurity/perimeter-vs-zero-trust-maturity.md",
@@ -7386,12 +8092,13 @@
       ],
       "mnemonics": [
         "**가·총·삭·범·마·잡·교·토** (가명처리 8대 기법: **가**명화, **총**계처리, **삭**제(Suppression), **범**주화(Generalization), **마**스킹, **잡**음추가, **교**환(Swapping), **토**큰화)",
-        "**개·데** (2대 안심구역 주관기관 구분: **개**인정보안심구역=개인정보보호위원회(개인정보보호법), **데**이터안심구역=K-DATA(데이터산업법))"
+        "**개·데** (2대 안심구역 주관기관 구분: **개**인정보안심구역=개인정보보호위원회(개인정보보호법), **데**이터안심구역=K-DATA(데이터산업법))",
+        "**목·가·적·사·결** (가명정보 처리 가이드라인 5단계: **목**적설정→**가**명처리→**적**정성검토→**사**후관리→(결합시)**결**합절차)"
       ],
       "definition": "추가정보 없이 개인식별 불가하도록 일부 삭제·대체하는 가명처리(가·총·삭·범·마·잡·교·토) 8대 기법 + 가명정보 폐쇄환경 분석·활용 지원하는 개인정보 안심구역(개인정보보호위원회)·데이터안심구역(K-DATA) 제도",
       "keywords": "개인정보보호법 §28의2·§28의4, 재식별 금지, 결합전문기관, 반출 통제",
       "concept_diagram": "**[ 가명정보의 안전한 활용 흐름 ]**\n`[ 원본 개인정보 ] ──➔ [ 가명처리(토큰화+범주화+마스킹 등 복합적용) ] ──➔ [ 가명정보 ]`\n                                                                        `▼ 물리적 폐쇄환경(안심구역) 반입`\n`[ 개인정보안심구역/데이터안심구역: 인터넷차단·분석전용 환경 ] ──➔ 결과물(통계·집계)만 반출 허용`\n                                                                        `(원본 개인정보·가명정보 자체는 구역 밖 반출 금지)`",
-      "components": "1. **가명처리 8대 기법**: 가명화(식별자→가명대체), 총계처리(집계통계변환), 삭제(민감항목 전체제거), 범주화(구체값→범위치환), 마스킹(일부문자 대체), 잡음추가(수치 랜덤노이즈), 교환(레코드간 속성값교환), 토큰화(민감데이터→토큰, 매핑테이블 별도보관)\n2. **개인정보 안심구역**: 개인정보보호위원회 주관, 개인정보보호법§28의2 근거, 폐쇄환경 의료·금융·복지 공익연구, 통계·집계만 반출\n3. **데이터안심구역**: K-DATA 주관, 데이터산업법 근거, 인터넷차단환경 산업데이터 결합·분석, 분석결과물만 반출\n4. **가명정보 안전조치(§28의4)**: 가명정보-추가정보 분리보관, 재식별금지 의무, 결합전문기관 경유 데이터결합",
+      "components": "1. **가명처리 8대 기법**: 가명화(식별자→가명대체), 총계처리(집계통계변환), 삭제(민감항목 전체제거), 범주화(구체값→범위치환), 마스킹(일부문자 대체), 잡음추가(수치 랜덤노이즈), 교환(레코드간 속성값교환), 토큰화(민감데이터→토큰, 매핑테이블 별도보관)\n2. **개인정보 안심구역**: 개인정보보호위원회 주관, 개인정보보호법§28의2 근거, 폐쇄환경 의료·금융·복지 공익연구, 통계·집계만 반출\n3. **데이터안심구역**: K-DATA 주관, 데이터산업법 근거, 인터넷차단환경 산업데이터 결합·분석, 분석결과물만 반출\n4. **가명정보 안전조치(§28의4)**: 가명정보-추가정보 분리보관, 재식별금지 의무, 결합전문기관 경유 데이터결합\n5. **가명정보 처리 5단계(개인정보보호위 가이드라인)**: 목적설정(통계·과학연구·공익기록보존 목적 구체화, 최소항목 결정)→가명처리(기법선택·재식별위험도 결정)→적정성검토(내부검토위 재식별불가 수준 평가)→사후관리(처리내역기록·접근통제·목적달성후파기, 기록 3년보관)→(결합시)결합절차(결합전문기관 경유 안전결합·반출) — 재식별 발생 시 즉시 처리중단·회수 의무",
       "comparison": "**가명처리 (Pseudonymization)**\n- 재식별 가능성: 추가정보 결합 시 가능(별도규정 적용, 활용성↑)\n- 활용범위: 동의없이 통계작성·과학적연구·공익기록보존 활용가능\n\n**익명처리 (완전 비식별화)**\n- 재식별 가능성: 이론상 불가능(개인정보 아님, 활용성은 상대적↓)\n- 활용범위: 법 적용대상 제외 → 제한없이 활용가능, 분석가치 저하",
       "differentiation": "**의료·금융 분야 가명정보 활용 실무 전략**\n1. **복합 가명처리 조합**: 토큰화(환자ID)+범주화(생년월일)+삭제(희귀질환명) 복합적용 → 재식별위험 다층 저감, 연구활용성 유지\n2. **안심구역 활용 → 반출리스크 원천차단**: 고위험 결합·분석은 폐쇄망 내부수행, 결과물만 반출 → 가명정보 외부유출 봉쇄\n3. **결합전문기관 경유 안전결합**: 타기관 가명정보 직접결합 금지 → 법정 결합전문기관 경유 → 재식별위험·법적책임 분리",
       "source_file": "content/docs/subnotes/06_InfoSecurity/pseudonymization-data-safe-zone.md",
@@ -7683,6 +8390,37 @@
       "doc_url": "../docs/subnotes/06_InfoSecurity/zero-trust-architecture/"
     },
     {
+      "id": "07_SystemEvaluation_ai-inference-benchmark",
+      "type": "subnote",
+      "category_id": "07_SystemEvaluation",
+      "category_name": "시스템 평가 & 운영",
+      "category_icon": "📈",
+      "title": "AI 추론 인프라 벤치마크 평가지표 (AI Inference Benchmark)",
+      "doc_title": "AI 추론 인프라 벤치마크 평가지표",
+      "tags": [
+        "시스템평가",
+        "성능평가",
+        "AI추론",
+        "벤치마크",
+        "전력효율성",
+        "MLPerf",
+        "서브노트"
+      ],
+      "mnemonics": [
+        "**객·투·기·워** (벤치마크 개발 의의: **객**관적 비교기준 확립, **투**자 의사결정 지원, **기**술발전 촉진, **워**크로드 대표성 확보)",
+        "**처·지·정·전** (주요 평가지표: **처**리량 Throughput, **지**연시간 Latency, **정**확도 Accuracy, **전**력효율성)",
+        "**성·P·에·탄** (전력효율 세부지표: **성**능/전력(성능÷W), **P**UE, **에**너지당 추론수(IPJ), **탄**소효율성)"
+      ],
+      "definition": "AI 가속기·서버가 실제 추론 워크로드에서 달성하는 처리량·지연시간·전력효율을 표준화된 방법으로 측정하는 지표 체계, 벤더 간 객관적 성능 비교와 인프라 투자 판단의 근거",
+      "keywords": "MLPerf Inference, TPCx-AI, TTFT/TPOT, 성능/W, PUE, TCO",
+      "concept_diagram": "**[ AI 추론 벤치마크 측정 흐름 ]**\n`[ GPU/NPU/ASIC 가속기 ] ──➔ [ 표준 워크로드 실행 (LLM추론·이미지생성 등) ]`\n                                         `▼`\n`[ 처리량(QPS)·지연(TTFT/TPOT)·정확도·전력효율(성능/W, PUE) 동시측정 ]`\n                                         `▼`\n`[ 벤더 간 비교 → TCO 대비 성능 산정 → 인프라 도입 의사결정 ]`",
+      "components": "1. **처리량(Throughput)**: 초당 처리 추론요청수(QPS) 측정\n2. **지연시간(Latency)**: TTFT(첫토큰까지시간)·TPOT(토큰당생성시간)\n3. **정확도(Accuracy)**: 양자화·최적화 후 원본모델 대비 정확도손실 여부\n4. **전력효율**: 성능/W, PUE(총전력÷IT장비전력), 에너지당추론수(IPJ), 탄소효율성\n5. **대표도구**: MLPerf Inference(Server/Offline 시나리오), TPCx-AI(E2E파이프라인)",
+      "comparison": "**기존 HW벤치마크 (SPECint/tpmC)**\n- 대상: CPU정수연산·OLTP트랜잭션 등 정형워크로드\n- 지표: 단일 성능수치(처리속도) 중심\n\n**AI 추론벤치마크 (MLPerf 등)**\n- 대상: LLM추론·이미지생성 등 실서비스 유사 시나리오\n- 지표: 처리량+지연+정확도+전력효율 통합평가, TCO 연계",
+      "differentiation": "**AI 인프라 도입 성능/전력 최적화 실무 로드맵**\n1. **TCO기반 하드웨어 선정**: MLPerf 결과로 GPU·NPU 대안별 처리량·성능/W 비교 → 동일전력예산 내 최대처리량 하드웨어 채택\n2. **정확도손실 SLA 관리**: 양자화 최적화 시 Accuracy 벤치마크 병행측정 → 손실허용치 사전정의\n3. **ESG 연계 전력KPI화**: PUE·탄소효율성 데이터센터 운영 KPI 반영 → 전력비·탄소배출 동시절감",
+      "source_file": "content/docs/subnotes/07_SystemEvaluation/ai-inference-benchmark.md",
+      "doc_url": "../docs/subnotes/07_SystemEvaluation/ai-inference-benchmark/"
+    },
+    {
       "id": "07_SystemEvaluation_e-government-performance-metrics",
       "type": "subnote",
       "category_id": "07_SystemEvaluation",
@@ -7772,6 +8510,36 @@
       "doc_url": "../docs/subnotes/07_SystemEvaluation/ieee-iec-standards-comparison/"
     },
     {
+      "id": "07_SystemEvaluation_iops-throughput",
+      "type": "subnote",
+      "category_id": "07_SystemEvaluation",
+      "category_name": "시스템 평가 & 운영",
+      "category_icon": "📈",
+      "title": "IOPS(Input/Output Operations Per Second)와 Throughput(처리율)",
+      "doc_title": "IOPS와 Throughput (시스템 성능평가 지표)",
+      "tags": [
+        "시스템평가",
+        "성능평가",
+        "IOPS",
+        "Throughput",
+        "스토리지성능",
+        "벤치마크",
+        "서브노트"
+      ],
+      "mnemonics": [
+        "**블·큐·랜·매** (IOPS/Throughput 영향요소: **블**록크기 Block Size, **큐**깊이 Queue Depth, **랜**덤vs순차 접근, **매**체종류 HDD/SSD/NVMe)",
+        "**큐·지·읽·벤** (성능평가 고려사항: **큐**깊이, **지**연시간, **읽**기/쓰기 비율, **벤**치마크도구 FIO/IOmeter)"
+      ],
+      "definition": "IOPS(초당 I/O연산횟수)와 Throughput(초당 전송 데이터량, MB/s·GB/s)은 스토리지·시스템 입출력성능 평가 핵심지표로, 워크로드 특성에 따라 상호보완적으로 활용",
+      "keywords": "Block Size, Queue Depth, Random/Sequential I/O, FIO, IOmeter",
+      "concept_diagram": "**[ IOPS-Throughput 관계 ]**\n`Throughput = IOPS × Block Size`\n                                         `▲`\n`[ 소규모 랜덤I/O(4KB) ] : IOPS↑ Throughput↓ (DB OLTP)`\n`[ 대규모 순차I/O(1MB+) ] : IOPS↓ Throughput↑ (백업·스트리밍)`",
+      "components": "1. **IOPS**: 초당 R/W연산횟수 → DB트랜잭션·가상화호스트 적합\n2. **Throughput**: 초당 전송데이터량(MB/s,GB/s) → 스트리밍·백업·빅데이터배치 적합\n3. **관계식**: Throughput = IOPS × Block Size\n4. **영향요소**: Block Size, Queue Depth, Random/Sequential 접근, 매체종류(HDD/SSD/NVMe)\n5. **평가고려**: 큐깊이(IOPS↑ but 지연↑ 트레이드오프), 지연시간, R/W비율, FIO/IOmeter 시뮬레이션",
+      "comparison": "**소규모 랜덤I/O (4KB)**\n- 지표: IOPS 높음, Throughput 낮음\n- 워크로드: DB OLTP, 다수 소량요청\n\n**대규모 순차I/O (1MB+)**\n- 지표: IOPS 낮음, Throughput 높음\n- 워크로드: 백업, 영상스트리밍, 배치처리",
+      "differentiation": "**워크로드 특성 기반 스토리지 성능최적화 실무 로드맵**\n1. **매체 선정 이원화**: OLTP서버 NVMe SSD로 IOPS극대화, 백업서버 HDD어레이로 Throughput중심 구성\n2. **큐깊이 튜닝**: QD상향 시 IOPS개선되나 지연증가 트레이드오프 → SLA기준 병행모니터링\n3. **사전 벤치마크 검증**: FIO/IOmeter로 R/W비율·블록크기 실워크로드 반영 → 도입전 정량측정(IOPS만으론 불충분, 지연시간 병기)",
+      "source_file": "content/docs/subnotes/07_SystemEvaluation/iops-throughput.md",
+      "doc_url": "../docs/subnotes/07_SystemEvaluation/iops-throughput/"
+    },
+    {
       "id": "07_SystemEvaluation_littles-amdahl-law",
       "type": "subnote",
       "category_id": "07_SystemEvaluation",
@@ -7835,6 +8603,36 @@
       "doc_url": "../docs/subnotes/07_SystemEvaluation/system-availability/"
     },
     {
+      "id": "08_EmergingTech_affective-ai",
+      "type": "subnote",
+      "category_id": "08_EmergingTech",
+      "category_name": "신기술 & IT 동향",
+      "category_icon": "🚀",
+      "title": "정서 인공지능 (Affective AI, Affective Computing)",
+      "doc_title": "정서 인공지능 (Affective AI)",
+      "tags": [
+        "최신기술",
+        "AI",
+        "정서AI",
+        "감정인식",
+        "멀티모달",
+        "AI윤리",
+        "서브노트"
+      ],
+      "mnemonics": [
+        "**수·추·인·반** (정서 AI 4대 처리단계: 표정·음성·텍스트·생체신호 **수**집 ➔ 얼굴랜드마크·피치 등 **추**출 ➔ CNN/RNN 감정 **인**식·분류 ➔ 시스템 **반**응·적응)",
+        "**범·차** (감정 모델링 2방식: **범**주형(Ekman 6대 기본감정, 이산적) vs **차**원형(Valence-Arousal 2차원 연속공간))"
+      ],
+      "definition": "표정·음성·텍스트·생체신호를 분석해 인간 감정을 인식하고 적절히 반응하는 AI 기술, MIT 미디어랩 Affective Computing에서 출발",
+      "keywords": "감정인식, Valence-Arousal, Ekman 6대 감정, 멀티모달 입력, 프라이버시, 다크패턴",
+      "concept_diagram": "**[ 정서 AI 처리 파이프라인 ]**\n`[표정/음성/텍스트/생체신호] → 특징추출(랜드마크·피치·감성극성) → CNN/RNN 감정인식(범주형/차원형) → 시스템 응답·인터페이스 조정`",
+      "components": "1. **데이터 수집**: 표정(카메라)·음성톤(마이크)·텍스트(감성어)·생체신호(심박·피부전도)\n2. **특징 추출**: 얼굴 랜드마크, 음성 피치·속도, 문장 감성 극성\n3. **감정 인식·분류**: CNN/RNN 기반, 범주형(이산 카테고리) 또는 차원형(Valence-Arousal) 추정\n4. **반응·적응**: 인식 감정에 따라 응답·UI 동적 조정\n5. **활용분야**: 헬스케어(우울증 조기탐지), 콜센터(불만 조기감지), 교육(몰입도 감지), 자동차(졸음·로드레이지 감지), 마케팅(광고반응 분석)",
+      "comparison": "**범주형 모델(Categorical)**\n- 방식: Ekman 6대 기본감정(기쁨·슬픔·분노·놀람 등) 이산 분류\n- 특징: 직관적이나 미세한 감정 표현에 한계\n\n**차원형 모델(Dimensional)**\n- 방식: 각성도(Arousal)-쾌불쾌(Valence) 2차원 연속공간 매핑\n- 특징: 연속적 감정 강도 표현 가능, 해석 복잡",
+      "differentiation": "**정서 AI 윤리적 리스크 관리 전략**\n1. **민감정보 프라이버시 보호**: 표정·생체신호=민감정보 → 목적제한·최소수집·동의절차 강화, 감시 우려 완화\n2. **문화·인종 편향 완화**: 표정해석 문화차이로 오탐 발생 → 다양한 인구집단 학습데이터 확보, 정기 편향 검증\n3. **조작적 활용 차단(Dark Pattern 연계)**: 감정데이터 기반 과도한 설득·유도 UX 금지 → 사용목적 명시, 취약계층(아동·정신질환자) 별도 보호기준",
+      "source_file": "content/docs/subnotes/08_EmergingTech/affective-ai.md",
+      "doc_url": "../docs/subnotes/08_EmergingTech/affective-ai/"
+    },
+    {
       "id": "08_EmergingTech_agentic-ai-mcp-multiagent",
       "type": "subnote",
       "category_id": "08_EmergingTech",
@@ -7886,16 +8684,47 @@
       "mnemonics": [
         "**인·안·투·책·공·지** (인공지능기본법 6대 기본원칙: **인**간존엄성, **안**전성·신뢰성, **투**명성, **책**임성, **공**정성, **지**속가능성)",
         "**R·데·인·규** (AI 산업육성 4대 시책: **R**&D 지원, **데**이터인프라 구축, **인**력양성, **규**제샌드박스)",
-        "**표·설·이·취** (생성형 AI 이용자보호 4대 실행방식: AI생성물 **표**시, **설**명 제공, **이**의제기/구제, **취**약이용자 보호)"
+        "**표·설·이·취** (생성형 AI 이용자보호 4대 실행방식: AI생성물 **표**시, **설**명 제공, **이**의제기/구제, **취**약이용자 보호)",
+        "**에·보·교·채·신·범·공** (고영향 AI 7대 활용영역: **에**너지·수자원 등 기반시설, **보**건의료, **교**통, **채**용·노무, **신**용평가·금융, **범**죄수사·사법, **공**공행정 의사결정)"
       ],
       "definition": "2026.7.21 시행 중인 국내 AI 기본법인 **인공지능기본법**과, 생성형 AI 이용자 피해를 예방하기 위한 **이용자 보호 가이드라인**",
       "keywords": "국가 AI 정책, 고영향 인공지능, 위험관리, 영향평가, AI 생성물 표시, EU AI Act",
       "concept_diagram": "**[ 고영향 인공지능 거버넌스 ]**\n`[사업자] → 위험관리·고지/설명·사람의 관리·감독 → [안전성·신뢰성 확보]`\n`                                      ↓`\n`                 [영향평가: 사전 실시 노력] → [국가기관등: 실시 제품·서비스 우선 고려]`",
-      "components": "1. **고영향 인공지능 사업자 책무**: 위험관리, 이용자 고지·설명, 사람의 관리·감독, 안전성·신뢰성 확보 문서 등 법정 조치\n2. **영향평가**: 고영향 AI 제품·서비스 제공 전 기본권 영향을 평가하도록 노력하며, 취약계층 특성을 반영\n3. **이용자 보호 가이드라인**: 생성물 표시, 서비스 한계·위험 안내, 피해 대응 등 자율규범을 참고하되 법적 의무와 구분\n4. **답안 유의**: 법정 의무·노력 의무·권고를 구분하고, 법령 시행일과 하위 기준은 최신본 확인",
+      "components": "1. **고영향 인공지능 정의**: 생명·신체안전 또는 기본권에 중대영향 우려 분야 활용 AI, EU AI Act 고위험(High-Risk) 분류와 유사한 위험기반 규제\n2. **고영향 AI 7대 활용영역**: 국가기반시설(전력망제어), 보건의료(진단보조), 교통(자율주행), 채용·노무(AI채용심사), 신용평가·금융(대출심사), 범죄수사·사법(재범예측), 공공행정(복지대상자선정)\n3. **고영향 인공지능 사업자 책무**: 위험관리방안 수립, 이용자 고지·설명, 사람의 관리·감독(Human Oversight), 안전성·신뢰성 확보 문서화, 영향평가(노력의무)\n4. **영향평가**: 고영향 AI 제품·서비스 제공 전 기본권 영향을 평가하도록 노력하며(강제 아닌 노력의무), 국가기관등은 영향평가 실시 제품·서비스 우선 고려\n5. **이용자 보호 가이드라인**: 생성물 표시, 서비스 한계·위험 안내, 피해 대응 등 자율규범을 참고하되 법적 의무와 구분\n6. **답안 유의**: 법정 의무·노력 의무·권고를 구분하고, 법령 시행일과 하위 기준은 최신본 확인",
       "comparison": "**인공지능기본법**\n- 성격: 법률(2026.7.21 시행)\n- 규율: 고영향 AI 사업자의 안전성·신뢰성 확보 조치 및 영향평가 노력 규정\n\n**생성형 AI 이용자 보호 가이드라인**\n- 성격: 자율규범·실무 가이드\n- 규율: 생성형 AI 서비스 이용자 피해 예방·대응",
-      "differentiation": "**AI 규제 이행력 확보 전략**\n1. **법정 조치와 자율 가이드를 분리**: 법률상 사업자 책무를 최소 기준으로 관리하고 가이드라인은 서비스 UX·운영 통제에 반영\n2. **영향평가 실질화**: 고영향 AI는 기본권·취약계층 영향과 완화조치를 문서화해 배포 승인·변경 관리와 연계\n3. **변경관리**: 법령·시행령·고시의 개정 여부를 릴리스마다 재확인",
+      "differentiation": "**AI 규제 이행력 확보 전략**\n1. **법정 조치와 자율 가이드를 분리**: 법률상 사업자 책무를 최소 기준으로 관리하고 가이드라인은 서비스 UX·운영 통제에 반영\n2. **영향평가 실질화**: 고영향 AI는 기본권·취약계층 영향과 완화조치를 문서화해 배포 승인·변경 관리와 연계\n3. **변경관리**: 법령·시행령·고시의 개정 여부를 릴리스마다 재확인\n4. **고영향 AI 답안 구조화**: 정의(생명·신체·기본권) → 활용영역(구체적 사례 제시) → 사업자의무(위험관리-고지-감독-문서화-영향평가) → 영향평가 의무수준(노력의무) 순서로 서술",
       "source_file": "content/docs/subnotes/08_EmergingTech/ai-basic-law-user-protection.md",
       "doc_url": "../docs/subnotes/08_EmergingTech/ai-basic-law-user-protection/"
+    },
+    {
+      "id": "08_EmergingTech_ai-datacenter-special-act",
+      "type": "subnote",
+      "category_id": "08_EmergingTech",
+      "category_name": "신기술 & IT 동향",
+      "category_icon": "🚀",
+      "title": "인공지능 데이터센터 산업 진흥에 관한 특별법 (AIDC 특별법)",
+      "doc_title": "인공지능 데이터센터 산업 진흥에 관한 특별법",
+      "tags": [
+        "최신기술",
+        "법규및정책",
+        "AIDC",
+        "데이터센터",
+        "특별법",
+        "전력수급",
+        "서브노트"
+      ],
+      "mnemonics": [
+        "**추·인·전·지** (특별법 핵심: **추**진체계, 복합 **인**허가 일괄처리, **전**력계통 특례, **지**원체계)",
+        "**전·수·지·주** (제정배경 4요소: **전**력밀도 급증(랙당 5~10배), **수**도권 집중, **지**역전력망 과부하, 부처별 규제 **주**체 분산)"
+      ],
+      "definition": "AIDC 구축·운영 지원과 산업 기반 조성을 위한 법률; 2026.6 제정, **2027.3.10 시행 예정**",
+      "keywords": "추진체계, 복합 인허가 일괄처리, 전력계통영향평가 특례, 입지 특례, 시행령",
+      "concept_diagram": "**[ 시행 예정 특별법 ]**\n`[AIDC 구축·운영] → [과기정통부 단일 창구] → [관계기관 협의·복합 인허가]`\n`                    → [전력계통·입지 특례] → [구축 절차 지원]`",
+      "components": "1. **추진체계**: 기본계획·실태조사·통계·전담기관\n2. **복합 인허가**: 단일 창구 신청 → 관계기관 협의·처리기한\n3. **전력 특례**: 전력계통영향평가 등 관계 법령 특례\n4. **입지 특례**: 구축·운영 관련 입지 규제 개선 근거\n5. **지원체계**: 기술개발·산업 육성 및 운영환경 조성",
+      "comparison": "**현 시점(시행 전)**\n- 법적 특례: 적용 전, 세부 요건 확인 필요\n\n**시행 후**\n- 법적 특례: 시행령·관계 법령상 대상·요건 충족 시 검토",
+      "differentiation": "**AIDC 전력·입지 리스크 관리 실무전략**\n1. **적용 요건 확인**: 시행령·관계 법령으로 대상·절차 최신성 점검\n2. **전력계통 조기협의**: GPU 클러스터 기획부터 공급 가능 용량·접속 일정 검토\n3. **효율 KPI 별도 관리**: PUE·WUE는 법정 기준 여부와 별개로 운영 KPI화",
+      "source_file": "content/docs/subnotes/08_EmergingTech/ai-datacenter-special-act.md",
+      "doc_url": "../docs/subnotes/08_EmergingTech/ai-datacenter-special-act/"
     },
     {
       "id": "08_EmergingTech_ai-hardware-gpu-tpu-multigpu",
@@ -7917,14 +8746,15 @@
       "mnemonics": [
         "**CUDA·시스톨릭** (GPU vs TPU 연산 단위 대비: GPU=**CUDA** Core(범용), TPU=**시스톨릭** Array(텐서 전용 파이프라인))",
         "**데·모·파·텐** (멀티 GPU 4대 병렬화 유형: **데**이터 병렬화, **모**델 병렬화, **파**이프라인 병렬화, **텐**서 병렬화)",
-        "**인·메·배·통** (멀티 GPU 환경 구축 4대 고려사항: **인**터커넥트(NVLink/InfiniBand), **메**모리 용량, **배**치 크기, **통**신 최적화)"
+        "**인·메·배·통** (멀티 GPU 환경 구축 4대 고려사항: **인**터커넥트(NVLink/InfiniBand), **메**모리 용량, **배**치 크기, **통**신 최적화)",
+        "**RS·AG** (Ring All-reduce 2단계 연산: **R**educe-**S**catter(부분합 분산) ➔ **A**ll-**G**ather(전체 결과 배포), 인접 GPU만 통신)"
       ],
       "definition": "병렬 부동소수점 연산에 특화된 범용 프로세서 **GPU**와 텐서 연산 전용 ASIC **TPU**를 비교하고, 단일 GPU 한계를 초과하는 대형 모델을 여러 GPU에 분산 학습시키는 **멀티 GPU 기술**",
       "keywords": "CUDA Core vs Systolic Array, FLOPS/Watt, 데이터/모델/파이프라인/텐서 병렬화, All-reduce, DeepSpeed ZeRO",
       "concept_diagram": "**[ 멀티 GPU 데이터 병렬화 + All-reduce ]**\n`[GPU1: 모델복사본+미니배치1] [GPU2: 모델복사본+미니배치2] ... [GPUn]`\n`   ↓ 각자 그래디언트 계산`\n`   → Ring All-reduce(NCCL)로 전체 GPU 그래디언트 집계 →  전 GPU 가중치 동기화 갱신`",
-      "components": "1. **GPU (CUDA Core)**: 범용 병렬 연산, PyTorch/TensorFlow 폭넓은 생태계 지원, H100 등 고가\n2. **TPU (Systolic Array)**: MAC 연산 파이프라인 처리로 메모리 접근 최소화, GPU 대비 2~5배 에너지 효율\n3. **데이터 병렬화**: 미니배치를 GPU별로 분배, All-reduce로 그래디언트 집계 (구현 쉬움)\n4. **모델/파이프라인/텐서 병렬화**: 레이어·마이크로배치·행렬을 GPU 간 분할해 메모리 초과 대형 모델 학습\n5. **DeepSpeed ZeRO**: 옵티마이저 상태까지 GPU 간 분산시켜 조 단위 파라미터 학습 지원",
+      "components": "1. **GPU (CUDA Core)**: 범용 병렬 연산, PyTorch/TensorFlow 폭넓은 생태계 지원, H100 등 고가\n2. **TPU (Systolic Array)**: MAC 연산 파이프라인 처리로 메모리 접근 최소화, GPU 대비 2~5배 에너지 효율\n3. **데이터 병렬화**: 미니배치를 GPU별로 분배, All-reduce로 그래디언트 집계 (구현 쉬움)\n4. **모델/파이프라인/텐서 병렬화**: 레이어·마이크로배치·행렬을 GPU 간 분할해 메모리 초과 대형 모델 학습\n5. **DeepSpeed ZeRO**: 옵티마이저 상태까지 GPU 간 분산시켜 조 단위 파라미터 학습 지원\n6. **Ring All-reduce(NCCL)**: N개 GPU를 논리적 링 연결 → 인접끼리만 통신, Reduce-Scatter→All-gather 2단계 → 특정 GPU 트래픽 집중 없이 대역폭효율 95%+",
       "comparison": "**GPU**\n- 설계 목적: 범용 그래픽·병렬 연산 (유연성 높음)\n- 프레임워크: PyTorch/TensorFlow/CUDA 광범위 지원\n\n**TPU**\n- 설계 목적: 텐서(행렬) 연산 전용 ASIC (유연성 낮음)\n- 프레임워크: TensorFlow/JAX 제한적 지원, Pod 구성으로 대형 모델 학습",
-      "differentiation": "**초거대 모델 학습 3D 병렬화 및 인터커넥트 설계 전략**\n1. **3D 병렬화 조합 최적화**: 데이터+모델+파이프라인 병렬화 → 모델규모별 조합 → GPU 유휴시간(Bubble) 최소화, 선형에 가까운 확장성\n2. **인터커넥트 계층 설계**: 서버내부 NVLink(900GB/s), 서버간 InfiniBand/RoCE → All-reduce 병목제거, GPU 이기종혼합 지양\n3. **메모리 최적화 기법 결합**: Gradient Checkpointing(활성화 재계산)으로 메모리절감 + Gradient Compression·통신-연산 오버랩으로 병목완화",
+      "differentiation": "**초거대 모델 학습 3D 병렬화 및 인터커넥트 설계 전략**\n1. **3D 병렬화 조합 최적화**: 데이터+모델+파이프라인 병렬화 → 모델규모별 조합 → GPU 유휴시간(Bubble) 최소화, 선형에 가까운 확장성\n2. **인터커넥트 계층 설계**: 서버내부 NVLink(900GB/s), 서버간 InfiniBand/RoCE → All-reduce 병목제거, GPU 이기종혼합 지양\n3. **메모리 최적화 기법 결합**: Gradient Checkpointing(활성화 재계산)으로 메모리절감 + Gradient Compression·통신-연산 오버랩으로 병목완화\n4. **AIDC 규모 확장 시 통신병목 관리**: 노드수 비례 All-reduce 통신량 증가 → 저지연 인터커넥트(NVSwitch 등) 필수, Ring 토폴로지로 특정 GPU 트래픽 쏠림 방지",
       "source_file": "content/docs/subnotes/08_EmergingTech/ai-hardware-gpu-tpu-multigpu.md",
       "doc_url": "../docs/subnotes/08_EmergingTech/ai-hardware-gpu-tpu-multigpu/"
     },
@@ -8079,14 +8909,16 @@
       "mnemonics": [
         "**인·판·제** (ADS 3단계 핵심 처리 구성: **인**지 Perception(카메라/LiDAR/RADAR) ➔ **판**단 Planning(경로계획) ➔ **제**어 Control(조향/가감속))",
         "**26262·SOTIF·8800** (자율주행 안전표준 3단계 확장 관계: ISO **26262**(결함 대응) ➔ ISO 21448 **SOTIF**(성능한계 대응) ➔ ISO/PAS **8800**(AI 불확실성·편향 추가 대응))",
-        "**차·선·자** (SAE Level 0~2(ADAS) vs 3~5(ADS) 구분: Level3=조건부(**차**량 요청시 개입), Level4=특정지역(**선**택적 무인), Level5=**자**율(전조건))"
+        "**차·선·자** (SAE Level 0~2(ADAS) vs 3~5(ADS) 구분: Level3=조건부(**차**량 요청시 개입), Level4=특정지역(**선**택적 무인), Level5=**자**율(전조건))",
+        "**초·관·정·정·최** (자율운항선박 보안성숙도 5단계: **초**기(Ad-hoc), **관**리(Managed), 전사 표준화 **정**의(Defined), **정**량관리(Quantitative), **최**적화(Optimizing))",
+        "**망·인·암·침·패·물·사** (자율운항선박 7대 사이버보안 보호기술: **망**분리/세분화, **인**증(MFA/RBAC), **암**호화통신(TLS/VPN), **침**입탐지(IDS/IPS), **패**치관리(서명검증), **물**리보안, **사**고대응·복구(Fail-safe))"
       ],
       "definition": "운전자가 주체인 **ADAS**와 시스템이 주체인 **ADS**(SAE J3016 레벨 구분), 자율주행 AI 특유 위험을 다루는 **ISO/PAS 8800**, 그리고 IMO가 정의한 해상 **자율운항선박(MASS)** 자율화 등급",
       "keywords": "SAE J3016 Level0~5, AEB/LKAS/ACC, ASIL, ODD(운영설계도메인), IMO MASS Level1~4, SAN/INS",
       "concept_diagram": "**[ 자율주행 안전표준 3단계 확장 ]**\n`ISO 26262(기능안전: HW/SW 결함, ASIL A~D) → ISO 21448/SOTIF(의도된 기능의 안전성: 성능한계·엣지케이스) → ISO/PAS 8800(AI 안전: 데이터편향·모델드리프트·설명불가능성·적대적공격 추가)`\n\n**[ ADS 구성 및 IMO MASS 레벨 대응 ]**\n`[인지: 카메라/LiDAR/RADAR/GPS] → [판단: AI 경로계획] → [제어: 조향/가감속]`\n`IMO MASS: Level1(선원지원) → Level2(원격제어·선원승선) → Level3(원격제어·무인) → Level4(완전자율)`",
-      "components": "1. **ADAS 주요 기능**: AEB(자동긴급제동), LKAS(차선유지), ACC(정속주행), BSD(사각지대감지)\n2. **ADS 5대 구성요소**: 인지·판단·제어·HD맵·V2X 통신\n3. **ISO/PAS 8800 생명주기 요구사항**: 설계(ASIL/편향분석)→데이터수집(품질기준)→학습(XAI)→검증(시뮬레이션+실도로)→배포(ODD정의)→유지보수(재평가)\n4. **SAN(선박통합네트워크)**: 항법(INS)/기관(EMS)/화물/안전/통신 네트워크 통합, IT-OT 망분리 필수\n5. **INS(통합항해시스템)**: ECDIS, ARPA/RADAR, 자동조타, 경보관리 통합",
+      "components": "1. **ADAS 주요 기능**: AEB(자동긴급제동), LKAS(차선유지), ACC(정속주행), BSD(사각지대감지)\n2. **ADS 5대 구성요소**: 인지·판단·제어·HD맵·V2X 통신\n3. **ISO/PAS 8800 생명주기 요구사항**: 설계(ASIL/편향분석)→데이터수집(품질기준)→학습(XAI)→검증(시뮬레이션+실도로)→배포(ODD정의)→유지보수(재평가)\n4. **SAN(선박통합네트워크)**: 항법(INS)/기관(EMS)/화물/안전/통신 네트워크 통합, IT-OT 망분리 필수\n5. **INS(통합항해시스템)**: ECDIS, ARPA/RADAR, 자동조타, 경보관리 통합\n6. **보안성숙도모델 5단계**: 초기(정책부재·사후대응) → 관리(기본정책·IT/OT분리 시작) → 정의(전사표준화·정기위험평가) → 정량관리(보안지표 기반 SOC연계) → 최적화(AI 이상탐지·자동대응)\n7. **7대 사이버보안 보호기술**: ①망분리/세분화(IT·OT·통신망) ②접근제어(MFA/RBAC) ③암호화통신(VSAT-육상 TLS/VPN) ④IDS/IPS(NMEA·Modbus 이상탐지) ⑤패치관리(원격업데이트 서명검증·롤백) ⑥물리보안(선교·기관실 접근통제, USB통제) ⑦사고대응(Fail-safe 전환, 원격/수동복귀)",
       "comparison": "**ADAS (Level 0~2)**\n- 주체: 운전자(시스템 보조), 책임소재: 운전자\n- 대표기술: AEB, LKAS, ACC\n\n**ADS (Level 3~5)**\n- 주체: 시스템(운전자는 승객), 책임소재: 개발사/운영사\n- 대표기술: L3 Traffic Jam Pilot, L4 Robotaxi",
-      "differentiation": "**자율주행/자율운항 AI 안전성 실증 및 사이버보안 통합 전략**\n1. **ODD(운영설계도메인) 기반 단계적 확대**: 초기 제한된 기상·구간 ODD 정의 → L3~L4 실증 → 데이터다양성(야간·악천후) 검증 → 점진적 ODD 확대 (안전 로드맵)\n2. **AI 특유 위험(모델드리프트) 상시 모니터링**: 배포후 실도로 데이터분포 변화 → 모델드리프트 탐지·재평가 체계, ISO/PAS 8800 유지보수단계 내재화\n3. **선박 IT/OT망 분리 및 원격운항 사이버보안**: IMO MSC-FAL.1/Circ.3 지침 → 업무망(IT)/운항망(OT) 물리적분리, 외부연결(USB/위성통신) 접근통제를 Level 3+ 무인선박 필수적용",
+      "differentiation": "**자율주행/자율운항 AI 안전성 실증 및 사이버보안 통합 전략**\n1. **ODD(운영설계도메인) 기반 단계적 확대**: 초기 제한된 기상·구간 ODD 정의 → L3~L4 실증 → 데이터다양성(야간·악천후) 검증 → 점진적 ODD 확대 (안전 로드맵)\n2. **AI 특유 위험(모델드리프트) 상시 모니터링**: 배포후 실도로 데이터분포 변화 → 모델드리프트 탐지·재평가 체계, ISO/PAS 8800 유지보수단계 내재화\n3. **선박 IT/OT망 분리 및 원격운항 사이버보안**: IMO MSC-FAL.1/Circ.3 지침 → 업무망(IT)/운항망(OT) 물리적분리, 외부연결(USB/위성통신) 접근통제를 Level 3+ 무인선박 필수적용\n4. **보안성숙도 단계적 고도화**: 자율화 수준↑ → 위협노출면↑ → 성숙도 2단계(IT/OT분리)에서 4단계(SOC 실시간탐지)로 로드맵 수립, 7대 보호기술을 단계별 우선순위에 매핑",
       "source_file": "content/docs/subnotes/08_EmergingTech/autonomous-driving-navigation-safety.md",
       "doc_url": "../docs/subnotes/08_EmergingTech/autonomous-driving-navigation-safety/"
     },
@@ -8188,6 +9020,65 @@
       "differentiation": "**콜드스타트 제거·DB커넥션 병목 해결 방안**\n1. **Provisioned Concurrency 튜닝**: 응답지연 금지 MSA 함수 → 최소 컨테이너 항상 Warm 선점대기\n2. **경량 런타임·의존성 최적화**: JVM 대신 Go/Node.js로 콜드스타트 구간 단축, 외부라이브러리(SDK) 크기 최소화\n3. **RDS Proxy 도입**: FaaS 무한 스케일아웃 → RDBMS Connection Limit 고갈 방지 → 커넥션 중계풀링\n4. **Vendor Lock-in 완화**: CSP별 API 차이 → Serverless Framework/OpenFaaS 추상화 → 멀티클라우드 이식성 확보",
       "source_file": "content/docs/subnotes/08_EmergingTech/cloudnative-serverless.md",
       "doc_url": "../docs/subnotes/08_EmergingTech/cloudnative-serverless/"
+    },
+    {
+      "id": "08_EmergingTech_dark-factory",
+      "type": "subnote",
+      "category_id": "08_EmergingTech",
+      "category_name": "신기술 & IT 동향",
+      "category_icon": "🚀",
+      "title": "다크 팩토리 (Dark Factory)",
+      "doc_title": "다크 팩토리 (Dark Factory)",
+      "tags": [
+        "최신기술",
+        "스마트팩토리",
+        "다크팩토리",
+        "완전자동화",
+        "AI제조",
+        "서브노트"
+      ],
+      "mnemonics": [
+        "**완·24·자·자** (다크 팩토리 4대 특성: **완**전무인화, **24**/7 무중단가동, **자**율 의사결정, **자**가치유(예지보전))",
+        "**로·머·디·OPC·엣·PdM** (다크팩토리 핵심 구성기술: **로**봇/AMR, **머**신비전, **디**지털트윈, **OPC**-UA, **엣**지AI, **PdM**예지보전)"
+      ],
+      "definition": "조명이 필요 없을 정도로 사람 개입 없는 완전 무인 자동화 생산공장, 로봇·AI·IoT가 가공·조립·검사·물류 전과정 자율수행, 스마트팩토리 최종 진화단계",
+      "keywords": "완전무인화, 예지보전(PdM), 머신비전, 디지털트윈, OPC-UA, OT보안",
+      "concept_diagram": "**[ 스마트팩토리 진화 단계 ]**\n`기초(자동화설비) → 중간1(공정간 연계) → 중간2(공장전체 통합) → 고도화(다크팩토리·완전자율)`",
+      "components": "1. **완전 무인화**: 조명·냉난방 등 사람용 환경설비 불필요\n2. **24/7 무중단 가동**: 휴식·교대 없이 연속생산\n3. **자율 의사결정**: AI가 품질·설비 이상 실시간 탐지·대응\n4. **자가치유(Self-healing)**: 예지보전(PdM)으로 장애 사전방지\n5. **핵심 구성기술**: 산업용로봇/AMR(가공·조립·물류), 머신비전(AI 불량검사), 디지털트윈(가상시뮬레이션), OPC-UA(이기종설비 연동), 엣지AI(현장 실시간추론), PdM(센서기반 고장예측)",
+      "comparison": "**기존 스마트팩토리(중간 단계)**\n- 자동화 범위: 공정간·공장 전체 통합, 부분적 인력 개입 유지\n- 리스크: 예외상황 대응 인력 존재\n\n**다크 팩토리(고도화 단계)**\n- 자동화 범위: 전 공정 완전 무인, 조명·냉난방 불필요\n- 리스크: 비정형 예외상황 대응력 부족, OT 보안위협 확대",
+      "differentiation": "**다크 팩토리 전환 실무 로드맵**\n1. **단계적 무인화 확대**: 검사·물류 등 정형공정 우선자동화 → 비정형 예외공정은 점진 확대\n2. **예지보전 고도화**: 센서데이터 기반 PdM 도입 → 자가치유 체계로 무중단가동률 제고\n3. **OT 보안 강화**: 완전무인 환경일수록 사이버공격 탐지·대응 인력 부재 리스크 → IT/OT 망분리, 이상탐지 체계 필수 병행",
+      "source_file": "content/docs/subnotes/08_EmergingTech/dark-factory.md",
+      "doc_url": "../docs/subnotes/08_EmergingTech/dark-factory/"
+    },
+    {
+      "id": "08_EmergingTech_digital-therapeutics",
+      "type": "subnote",
+      "category_id": "08_EmergingTech",
+      "category_name": "신기술 & IT 동향",
+      "category_icon": "🚀",
+      "title": "디지털 치료기기 (DTx: Digital Therapeutics)",
+      "doc_title": "디지털 치료기기 (DTx, Digital Therapeutics)",
+      "tags": [
+        "최신기술",
+        "AI",
+        "DTx",
+        "디지털헬스케어",
+        "의료기기",
+        "SaMD",
+        "서브노트"
+      ],
+      "mnemonics": [
+        "**예·관·치** (DTx 3대 분류: **예**방형(금연·절주앱), **관**리형(만성질환 자가관리), **치**료형(CBT-i·ADHD 치료게임))",
+        "**임·임·규·처·시** (DTx 개발·인허가 5단계: **임**상적 근거설계 → **임**상시험(RCT) → **규**제인허가(식약처/FDA) → **처**방·수가편입 → **시**판후관리(PMS))"
+      ],
+      "definition": "질병 예방·관리·치료 목적으로 소프트웨어(모바일앱·VR 등)를 통해 근거기반 치료적 개입을 제공하는 의료기기, 의약품·의료기기와 별도인 \"제3의 치료수단\", SaMD(Software as a Medical Device)의 한 유형",
+      "keywords": "SaMD, 임상적 유효성, RCT, 식약처/FDA 인허가, 단독형/보조형, 수가등재",
+      "concept_diagram": "**[ DTx 개발·인허가 프로세스 ]**\n`임상적 근거설계(치료알고리즘 확립) → 임상시험(RCT, 안전성·유효성 입증) → 규제인허가(식약처/FDA De Novo·510(k)) → 처방·수가체계 편입 → 시판후관리(RWD 기반 모니터링)`",
+      "components": "1. **정의 요건**: 소프트웨어 자체가 치료효과 임상적 근거 보유, 웰니스앱과 달리 규제기관 의료기기 인허가 필수\n2. **예방형**: 질병발생 위험 감소 (예: 금연·절주 지원 앱)\n3. **관리형**: 만성질환 자가관리 지원 (예: 당뇨병 혈당관리 앱)\n4. **치료형**: 직접적 치료개입 제공 (예: 불면증 CBT-i 앱, ADHD 치료게임)\n5. **사용방식**: 단독형(단독사용) 또는 보조형(약물·상담 병행)",
+      "comparison": "**일반 헬스케어(웰니스) 앱**\n- 규제: 의료기기 인허가 불필요\n- 근거: 임상적 유효성 검증 없음\n\n**DTx (디지털 치료기기)**\n- 규제: 식약처·FDA 의료기기 인허가 필수\n- 근거: RCT 등 임상시험으로 치료효과 입증, 수가등재 가능",
+      "differentiation": "**DTx 임상·인허가 실무 전략**\n1. **임상근거 우선 설계**: 치료 알고리즘의 과학적 근거(CBT 등) 확립 후 개발 착수 → 규제심사 리스크 최소화\n2. **단계별 규제전략 수립**: 국내 식약처 허가와 미국 FDA De Novo/510(k) 경로를 목표시장별 병행 검토\n3. **수가·시판후관리 연계**: 임상시험 데이터를 수가등재 근거로 활용, RWD(실사용데이터) 기반 PMS로 지속 유효성 입증",
+      "source_file": "content/docs/subnotes/08_EmergingTech/digital-therapeutics.md",
+      "doc_url": "../docs/subnotes/08_EmergingTech/digital-therapeutics/"
     },
     {
       "id": "08_EmergingTech_digitaltwin-edge",
@@ -8381,14 +9272,15 @@
       "category_id": "08_EmergingTech",
       "category_name": "신기술 & IT 동향",
       "category_icon": "🚀",
-      "title": "LLM 정렬 학습 파이프라인 (RLHF/RAFT) 및 프롬프트 엔지니어링 (Prompt Engineering)",
-      "doc_title": "LLM 정렬 학습(RLHF·RAFT) 및 프롬프트 엔지니어링",
+      "title": "LLM 정렬 학습 파이프라인 (RLHF/RAFT), 프롬프트 엔지니어링(Prompt Engineering) 및 하네스 엔지니어링(Harness Engineering)",
+      "doc_title": "LLM 정렬 학습(RLHF·RAFT), 프롬프트 엔지니어링 및 하네스 엔지니어링",
       "tags": [
         "최신기술",
         "AI",
         "RLHF",
         "RAFT",
         "프롬프트엔지니어링",
+        "하네스엔지니어링",
         "CoT",
         "LLM정렬",
         "서브노트"
@@ -8396,14 +9288,15 @@
       "mnemonics": [
         "**S·R·P** (RLHF 3단계 파이프라인: **S**FT 지도 학습 초기 파인튜닝 ➔ **R**M 보상 모델 학습 ➔ **P**PO 강화학습 정책 최적화)",
         "**제·명·역·예·반** (프롬프트 설계 5대 원칙: 출력형식/길이 **제**약조건, **명**확성, **역**할부여 Persona, **예**시제공 Few-shot, **반**복개선 Iteration)",
-        "**제·프·씨·티·롤·랙·구** (프롬프트 기법 총정리: **제**로샷, **프**롬프트(few-shot), **씨**오티 CoT, **티**오티 ToT, **롤**플레잉(Role), **랙**(RAG) 연계, **구**조화 출력)"
+        "**제·프·씨·티·롤·랙·구** (프롬프트 기법 총정리: **제**로샷, **프**롬프트(few-shot), **씨**오티 CoT, **티**오티 ToT, **롤**플레잉(Role), **랙**(RAG) 연계, **구**조화 출력)",
+        "**도·컨·루·오·가·평** (하네스 6대 구성요소: **도**구인터페이스, **컨**텍스트관리, **루**프제어(Plan-Act-Observe-Reflect), **오**류복구, **가**드레일, **평**가·피드백)"
       ],
-      "definition": "인간 선호도/도메인 지식 맞춰 LLM 가중치 재조정 **정렬(Alignment) 학습(RLHF/RAFT)** + 재학습 없이 입력설계만으로 출력유도 **프롬프트 엔지니어링**",
-      "keywords": "S·R·P(RLHF), RAFT(2가지 정의), CoT/ToT, Few-shot, RAG 연계, KL 발산 페널티",
+      "definition": "인간 선호도/도메인 지식 맞춰 LLM 가중치 재조정 **정렬(Alignment) 학습(RLHF/RAFT)** + 재학습 없이 입력설계만으로 출력유도 **프롬프트 엔지니어링** + 도구호출·루프·오류복구 등 에이전트 실행환경을 설계하는 **하네스 엔지니어링**",
+      "keywords": "S·R·P(RLHF), RAFT(2가지 정의), CoT/ToT, Few-shot, RAG 연계, KL 발산 페널티, 도구(Tool) 인터페이스, 에이전트 루프, 가드레일",
       "concept_diagram": "**[ RLHF 파이프라인 ]**\n`SFT(인간 시범 데이터 지도학습) → 인간 피드백 수집(선호쌍) → RM(보상모델) 학습 → PPO 강화학습(KL 페널티로 기존모델 이탈 방지)`\n\n**[ RAFT 정의 A: Retrieval-Augmented Fine-Tuning ]**\n`문서 코퍼스 → RAG Q&A 생성 → Oracle/Distractor 혼합 데이터셋 → SFT 학습`\n\n**[ RAFT 정의 B: Reward rAnked Fine-Tuning ]**\n`샘플 생성 → 보상모델 평가·랭킹 → 최상위(Top-K) 필터링 → SFT 반복 학습`",
-      "components": "1. **SFT (지도 학습 미세조정)**: 고품질 인간 작성 QA 데이터로 초기 파인튜닝\n2. **RM (보상 모델)**: 인간 선호도 쌍(preferred/rejected)으로 보상 함수 학습\n3. **RAFT 정의 A**: Oracle(정답 근거)·Distractor(노이즈) 문서를 섞어 SFT, RAG 인용 정확도 내재화\n4. **RAFT 정의 B**: PPO 없이 보상 필터링된 Top-K 샘플만으로 반복 SFT하는 안정적 대안\n5. **CoT (Chain-of-Thought)**: \"단계별로 생각하라\" 지시로 추론·수학 문제 정확도 향상",
-      "comparison": "**RLHF (PPO 기반)**\n- 학습 방식: 보상 모델 기반 강화학습(PPO) 정책 최적화\n- 비용/안정성: 매우 높은 자원 소모, 극심한 학습 불안정성\n\n**RAFT 정의 B (Reward rAnked Fine-Tuning)**\n- 학습 방식: 보상 필터링된 최상위 샘플로 반복 SFT (RL 미사용)\n- 비용/안정성: 중간 비용, RL 대비 극도로 안정적",
-      "differentiation": "**정렬 기법 선택 및 프롬프트 품질 관리 실무 전략**\n1. **목적별 정렬 기법 선택**: 안전성·무해성 선호정렬 핵심 → RLHF / RAG 인용정확도 핵심 → RAFT(A) / PPO 인프라無 안정정렬 → RAFT(B)\n2. **CoT+RAG 결합 설계**: 공공 민원 FAQ 등 환각저감 → 검색문서 프롬프트 주입(RAG) + CoT 단계적 근거추론 이중 안전장치\n3. **Iteration 자동화**: 출력결과 자동평가지표 채점 → 프롬프트 자동재작성 최적화 파이프라인(APE 등) → 수작업 튜닝비용 절감",
+      "components": "1. **SFT (지도 학습 미세조정)**: 고품질 인간 작성 QA 데이터로 초기 파인튜닝\n2. **RM (보상 모델)**: 인간 선호도 쌍(preferred/rejected)으로 보상 함수 학습\n3. **RAFT 정의 A**: Oracle(정답 근거)·Distractor(노이즈) 문서를 섞어 SFT, RAG 인용 정확도 내재화\n4. **RAFT 정의 B**: PPO 없이 보상 필터링된 Top-K 샘플만으로 반복 SFT하는 안정적 대안\n5. **CoT (Chain-of-Thought)**: \"단계별로 생각하라\" 지시로 추론·수학 문제 정확도 향상\n6. **하네스(Harness) 구성요소**: 도구인터페이스(Function Calling)·컨텍스트관리(이력 압축)·루프제어(Plan-Act-Observe-Reflect)·오류복구(재시도)·가드레일(무한루프·권한범위 방지)·평가피드백(완료판정)",
+      "comparison": "**RLHF (PPO 기반)**\n- 학습 방식: 보상 모델 기반 강화학습(PPO) 정책 최적화\n- 비용/안정성: 매우 높은 자원 소모, 극심한 학습 불안정성\n\n**RAFT 정의 B (Reward rAnked Fine-Tuning)**\n- 학습 방식: 보상 필터링된 최상위 샘플로 반복 SFT (RL 미사용)\n- 비용/안정성: 중간 비용, RL 대비 극도로 안정적\n\n**프롬프트 엔지니어링**\n- 초점/범위: 단일 입력(텍스트) 설계·최적화 / 텍스트 지시문 수준\n- 목표/비유: 한 번에 원하는 출력 유도 / 질문을 잘하는 기술\n\n**하네스 엔지니어링**\n- 초점/범위: 모델을 감싸는 실행시스템·루프 설계 / 도구연동·상태관리·에이전트 루프 수준\n- 목표/비유: 복잡작업 다단계·자율완수 / 질문자를 둘러싼 작업환경·규칙 설계",
+      "differentiation": "**정렬 기법 선택 및 프롬프트·하네스 품질 관리 실무 전략**\n1. **목적별 정렬 기법 선택**: 안전성·무해성 선호정렬 핵심 → RLHF / RAG 인용정확도 핵심 → RAFT(A) / PPO 인프라無 안정정렬 → RAFT(B)\n2. **CoT+RAG 결합 설계**: 공공 민원 FAQ 등 환각저감 → 검색문서 프롬프트 주입(RAG) + CoT 단계적 근거추론 이중 안전장치\n3. **Iteration 자동화**: 출력결과 자동평가지표 채점 → 프롬프트 자동재작성 최적화 파이프라인(APE 등) → 수작업 튜닝비용 절감\n4. **에이전틱 시대 하네스 품질 관리**: 동일모델도 하네스 설계 품질에 따라 작업 성공률(에이전틱 벤치마크) 격차 → 가드레일·오류복구 루프를 프롬프트 설계와 별도로 반드시 병행 구축",
       "source_file": "content/docs/subnotes/08_EmergingTech/llm-alignment-prompt-engineering.md",
       "doc_url": "../docs/subnotes/08_EmergingTech/llm-alignment-prompt-engineering/"
     },
@@ -8413,8 +9306,8 @@
       "category_id": "08_EmergingTech",
       "category_name": "신기술 & IT 동향",
       "category_icon": "🚀",
-      "title": "sLLM 경량화, TurboQuant 양자화 및 LLM 추론 성능 지표 (TTFT/TPOT)",
-      "doc_title": "LLM 경량화(sLLM·양자화) 및 추론 성능 지표(TTFT·TPOT)",
+      "title": "sLLM 경량화, TurboQuant 양자화, LLM 추론 성능 지표 (TTFT/TPOT) 및 Paged Attention (KV 캐시 메모리 관리)",
+      "doc_title": "LLM 경량화(sLLM·양자화), 추론 성능 지표(TTFT·TPOT) 및 Paged Attention",
       "tags": [
         "최신기술",
         "AI",
@@ -8423,19 +9316,22 @@
         "TurboQuant",
         "TTFT",
         "TPOT",
+        "PagedAttention",
+        "vLLM",
         "서브노트"
       ],
       "mnemonics": [
         "**양·프·증·로** (sLLM 4대 경량화 기법: **양**자화 Quantization, **프**루닝 Pruning, 지식 **증**류 Distillation, **로**라 LoRA/QLoRA)",
         "**프·디** (LLM 추론 2단계와 지표 매핑: **프**리필 Prefill 단계 ➔ TTFT 측정, **디**코드 Decode 단계 ➔ TPOT 측정)",
-        "**연·양·텐·플** (TPOT(토큰당 생성 시간) 단축 4대 기법: **연**속 배칭, **양**자화, **텐**서 병렬화, **플**래시어텐션)"
+        "**연·양·텐·플** (TPOT(토큰당 생성 시간) 단축 4대 기법: **연**속 배칭, **양**자화, **텐**서 병렬화, **플**래시어텐션)",
+        "**블·테·비·공** (Paged Attention 4대 구성요소: KV캐시 고정크기 **블**록분할, OS 페이지테이블식 **테**이블 매핑, **비**연속 동적할당, Prefix **공**유(CoW))"
       ],
-      "definition": "대형 LLM을 온디바이스 실행 규모로 경량화하는 **sLLM/양자화 기술** + LLM 추론 응답성 측정 **TTFT(첫토큰 지연)·TPOT(토큰당 생성시간) 지표**",
-      "keywords": "양자화(FP32→INT4/INT8), TurboQuant(이상값 보정), LoRA/QLoRA, Prefill/Decode, TTFT<200ms, Speculative Decoding",
+      "definition": "대형 LLM을 온디바이스 실행 규모로 경량화하는 **sLLM/양자화 기술** + LLM 추론 응답성 측정 **TTFT(첫토큰 지연)·TPOT(토큰당 생성시간) 지표** + KV 캐시를 OS 가상메모리 페이징처럼 고정크기 블록으로 비연속 관리하는 **Paged Attention**(vLLM 제안, 서빙 처리량 개선)",
+      "keywords": "양자화(FP32→INT4/INT8), TurboQuant(이상값 보정), LoRA/QLoRA, Prefill/Decode, TTFT<200ms, Speculative Decoding, KV 캐시, 블록 테이블, Prefix 공유",
       "concept_diagram": "**[ LLM 추론 단계와 성능 지표 매핑 ]**\n`요청 전송 → 큐 진입/GPU 할당 → Prefill(입력 전체 처리, KV캐시 생성) ← TTFT 측정 → 첫 토큰 반환`\n`→ Decode(토큰 1개씩 자기회귀 생성) ← TPOT 측정 구간 → 응답 완료`\n\n**[ sLLM 경량화 파이프라인 ]**\n`[대형 교사 모델] → 지식 증류 → [소형 학생 모델] + 양자화(INT4/INT8) + LoRA 파인튜닝 → [온디바이스 sLLM]`",
-      "components": "1. **양자화(Quantization)**: FP32/FP16 가중치를 INT8/INT4로 변환, 모델 크기 2~8배 감소\n2. **TurboQuant**: 블록 단위 병렬 양자화 + 이상값(Outlier) 채널 보정으로 GPTQ 대비 수십 배 빠른 양자화, 4~8배 추론 속도 향상\n3. **지식 증류/LoRA**: 대형 교사 모델 지식을 소형 모델로 전이, 저차원 행렬만 학습해 효율적 미세조정\n4. **TTFT (Time To First Token)**: 요청~첫 토큰까지 지연, Prefill 단계·KV캐시 준비·큐 대기 영향\n5. **TPOT (Time Per Output Token)**: 이후 토큰 1개당 평균 생성 시간, 모델 크기·배치·하드웨어 영향",
+      "components": "1. **양자화(Quantization)**: FP32/FP16 가중치를 INT8/INT4로 변환, 모델 크기 2~8배 감소\n2. **TurboQuant**: 블록 단위 병렬 양자화 + 이상값(Outlier) 채널 보정으로 GPTQ 대비 수십 배 빠른 양자화, 4~8배 추론 속도 향상\n3. **지식 증류/LoRA**: 대형 교사 모델 지식을 소형 모델로 전이, 저차원 행렬만 학습해 효율적 미세조정\n4. **TTFT (Time To First Token)**: 요청~첫 토큰까지 지연, Prefill 단계·KV캐시 준비·큐 대기 영향\n5. **TPOT (Time Per Output Token)**: 이후 토큰 1개당 평균 생성 시간, 모델 크기·배치·하드웨어 영향\n6. **Paged Attention 블록/테이블**: KV캐시를 고정크기(예 16토큰) 블록 분할, 블록테이블이 논리→물리 GPU메모리 매핑 관리, 필요한만큼만 비연속 동적할당\n7. **Prefix 블록 공유(CoW)**: 동일 프롬프트 공유 요청들이 같은 블록 참조 → 병렬샘플링(Beam Search)시 메모리 절감",
       "comparison": "**LLM (대형)**\n- 파라미터: 70B~수천B, 실행 환경: 서버/클라우드(A100/H100)\n- 도메인 특화: 어려움(대규모 재학습 필요)\n\n**sLLM (소형, 경량화)**\n- 파라미터: 1B~13B, 실행 환경: 온디바이스/엣지 서버\n- 도메인 특화: 쉬움(LoRA 파인튜닝), 프라이버시 로컬 처리 가능",
-      "differentiation": "**실시간 대화형 서비스 지연 체감 최소화 종합 전략**\n1. **TTFT 최적화**: 반복 시스템프롬프트 KV캐시 재사용 Prompt Caching, Draft모델 후보토큰 예측·검증 Speculative Decoding, Prefill 전용서버 분리운영\n2. **TPOT 최적화**: TurboQuant 등 고속양자화로 모델크기 축소 + Continuous Batching + Flash Attention → GPU 활용률 극대화\n3. **온디바이스 배포 기준**: TTFT 200ms 이하, TPOT 50ms/token 이하 목표 → sLLM(Gemini Nano, Phi-3 Mini) + GGUF/GGML CPU추론 포맷 결합, 서버 의존無 로컬실행",
+      "differentiation": "**실시간 대화형 서비스 지연 체감 최소화 종합 전략**\n1. **TTFT 최적화**: 반복 시스템프롬프트 KV캐시 재사용 Prompt Caching, Draft모델 후보토큰 예측·검증 Speculative Decoding, Prefill 전용서버 분리운영\n2. **TPOT 최적화**: TurboQuant 등 고속양자화로 모델크기 축소 + Continuous Batching + Flash Attention → GPU 활용률 극대화\n3. **온디바이스 배포 기준**: TTFT 200ms 이하, TPOT 50ms/token 이하 목표 → sLLM(Gemini Nano, Phi-3 Mini) + GGUF/GGML CPU추론 포맷 결합, 서버 의존無 로컬실행\n4. **Paged Attention 기반 서빙 처리량 확대**: 기존 연속할당 방식 내부단편화(60~80% 메모리낭비) → 블록단위 비연속할당으로 낭비 4% 이하 감소, 배치크기 확대 → 최대 24배 처리량 향상 사례, vLLM/TensorRT-LLM 등 서빙엔진에 적용",
       "source_file": "content/docs/subnotes/08_EmergingTech/llm-lightweight-inference-performance.md",
       "doc_url": "../docs/subnotes/08_EmergingTech/llm-lightweight-inference-performance/"
     },
@@ -8460,14 +9356,15 @@
       "mnemonics": [
         "**인·검·증·생** (RAG 구축 4단계 라이프사이클: 문서 가공 및 **인**덱싱 Indexing ➔ 쿼리 벡터 유사도 **검**색 Retrieval ➔ 프롬프트 컨텍스트 **증**강 Augmentation ➔ LLM 답변 **생**성 Generation)",
         "**청·임·벡·리** (RAG 핵심 기술 요소: 텍스트 분할 **청**킹 Chunking, 고차원변환 **임**베딩 Embedding, 유사도검색 **벡**터DB, 검색문서 최적화 **리**랭킹 Re-ranking)",
-        "**할·프·개** (생성형 AI 도입 시 3대 위험 챌린지: 가짜 정보를 진짜처럼 답하는 환각 **할**루시네이션, 우회 명령 삽입 **프**롬프트 인젝션, 개인정보 및 내부 기밀 **개**인정보 유출)"
+        "**할·프·개** (생성형 AI 도입 시 3대 위험 챌린지: 가짜 정보를 진짜처럼 답하는 환각 **할**루시네이션, 우회 명령 삽입 **프**롬프트 인젝션, 개인정보 및 내부 기밀 **개**인정보 유출)",
+        "**어·벡·RRF** (하이브리드 검색 결합구조: **어**휘검색(BM25/TF-IDF, 고유명사 강점) + **벡**터검색(임베딩 유사도, 문맥 강점) → **RRF**(순위역수합산)로 융합)"
       ],
       "definition": "Transformer 기반 대규모 언어 이해/생성 모델 **LLM** + 환각(할루시네이션) 차단 위해 외부 벡터DB 지식을 프롬프트에 동적병합해 답변생성하는 **RAG 기술**",
       "keywords": "Transformer, 할루시네이션, 임베딩, 벡터 데이터베이스, 파인튜닝 vs RAG, Graph RAG",
       "concept_diagram": "**[ RAG (검색 증강 생성) 작동 아키텍처 및 데이터 흐름 ]**\n1. **문서 적재 단계**: `[ 원본 문서 ] ➔ [ 청킹 Chunking ] ➔ [ 임베딩 ] ➔ [ 벡터 DB (Milvus, Pinecone) ]`\n2. **검색 및 생성 단계**:\n  `[ 사용자 질문 ] ── 임베딩 변환 ➔ [ 벡터 유사도 검색 (Retrieval) ] ── (유사 컨텍스트 추출) ──┐`\n                                                                     `│ (Context 주입)`\n  `[ 사용자 질문 ] ─────────────────➔ [ 프롬프트 작성 엔진 ] ───────────────────────┼──➔ [ LLM 모델 ]`\n                                    `(질문 + 검색 데이터 결합)`                      `│`\n                                                                      `▼`\n                                                                 `[ 팩트 기반 답변 생성 ]`",
-      "components": "1. **청킹 (Chunking)**: 긴 문서 → 의미 보존 단위(예: 500자, Overlap 10%)로 슬라이싱\n2. **벡터 데이터베이스**: 고차원 코사인 유사도 연산 → HNSW(계층적 탐색그래프)로 초고속 탐색\n3. **리랭킹 (Re-ranking)**: 1차 벡터검색 결과 → 크로스엔트로피 유사도 등 계산 → 최적순 재정렬\n4. **할루시네이션 (Hallucination)**: 미학습 미지영역 답변요구 시 그럴듯한 거짓응답 → 정보왜곡",
+      "components": "1. **청킹 (Chunking)**: 긴 문서 → 의미 보존 단위(예: 500자, Overlap 10%)로 슬라이싱\n2. **벡터 데이터베이스**: 고차원 코사인 유사도 연산 → HNSW(계층적 탐색그래프)로 초고속 탐색\n3. **리랭킹 (Re-ranking)**: 1차 벡터검색 결과 → 크로스엔트로피 유사도 등 계산 → 최적순 재정렬\n4. **할루시네이션 (Hallucination)**: 미학습 미지영역 답변요구 시 그럴듯한 거짓응답 → 정보왜곡\n5. **하이브리드 검색(Lexical+Vector)**: 어휘검색(BM25/TF-IDF, 역색인)과 벡터검색(HNSW/IVF ANN)을 병렬수행 후 RRF/가중합으로 결과 융합, 또는 1차 후보 재순위화(Cross-Encoder)",
       "comparison": "**Fine-tuning (미세 조정)**\n- 동작 원리: 사전학습 가중치(Weight) → 특정 데이터셋 역전파 재학습\n- 비용/속도: 매우 높음 / 실시간 갱신 불가 (정적 지식)\n- 최적 용도: 모델 말투(Tone) 교정, 도메인 특화 정렬\n\n**RAG (검색 증강 생성)**\n- 동작 원리: 가중치 고정 + 프롬프트에 신규 검색문서 동적 첨부\n- 비용/속도: 저렴 / 외부 DB 갱신으로 실시간 반영 가능\n- 최적 용도: 매일 변하는 최신정보 참조, 사실근거(Source) 제시 필수",
-      "differentiation": "**Graph RAG 고도화 및 온디바이스(On-Device) AI 배포 경량화 전략**\n1. **Graph RAG로 단편검색 한계 극복**: 단순 키워드/벡터 RAG는 전체맥락 파악(예: 보고서 핵심요약)에 약함 → 텍스트에서 개체(Entity)·관계(Relation) 추출해 지식그래프 구성·검색하는 **Graph RAG** 결합\n2. **온디바이스 배포 경량화**: 모바일·임베디드 독립구동 위해 정밀도손실 최소화하며 부동소수점→정수형 매핑하는 **양자화(FP16→INT8/INT4)** + 대형모델(Teacher)→소형모델(Student) 지식증류(Distillation) 적용\n3. **할루시네이션 정량평가 (Ragas Framework)**: 신뢰성 모니터링 위해 Context Relevance(검색정합성)·Faithfulness(원문일치도)·Answer Relevance(질문부합도) 자동평가 파이프라인",
+      "differentiation": "**Graph RAG 고도화 및 온디바이스(On-Device) AI 배포 경량화 전략**\n1. **Graph RAG로 단편검색 한계 극복**: 단순 키워드/벡터 RAG는 전체맥락 파악(예: 보고서 핵심요약)에 약함 → 텍스트에서 개체(Entity)·관계(Relation) 추출해 지식그래프 구성·검색하는 **Graph RAG** 결합\n2. **온디바이스 배포 경량화**: 모바일·임베디드 독립구동 위해 정밀도손실 최소화하며 부동소수점→정수형 매핑하는 **양자화(FP16→INT8/INT4)** + 대형모델(Teacher)→소형모델(Student) 지식증류(Distillation) 적용\n3. **할루시네이션 정량평가 (Ragas Framework)**: 신뢰성 모니터링 위해 Context Relevance(검색정합성)·Faithfulness(원문일치도)·Answer Relevance(질문부합도) 자동평가 파이프라인\n4. **하이브리드 검색 적용 전략**: 고유명사·모델명 등 정확매칭↔의미적 질의 혼재 → 어휘검색+벡터검색 병렬 후 RRF 융합으로 재현율(어휘불일치 보완)·정밀도(의미확장 통제) 동시 개선, RAG 환각 추가 감소",
       "source_file": "content/docs/subnotes/08_EmergingTech/llm-rag-technology.md",
       "doc_url": "../docs/subnotes/08_EmergingTech/llm-rag-technology/"
     },
@@ -8614,14 +9511,15 @@
       "mnemonics": [
         "**인·크·프·디** (멀티모달 LLM 4대 구성요소: **인**코더(모달리티별 임베딩), **크**로스어텐션, **프**로젝션 레이어(공통 공간 정렬), **디**코더(텍스트 생성))",
         "**정·완·일·다·적·윤** (TTAK.KO-10.1558 멀티모달 데이터 6대 품질특성: **정**확성, **완**전성, **일**관성, **다**양성, **적**합성, **윤**리성)",
-        "**μ·σ·재·KL** (VAE 핵심 메커니즘: 인코더가 평균 **μ**·표준편차 **σ** 산출 ➔ **재**매개변수화 트릭 z=μ+εσ ➔ 손실함수에 **KL** 발산 포함)"
+        "**μ·σ·재·KL** (VAE 핵심 메커니즘: 인코더가 평균 **μ**·표준편차 **σ** 산출 ➔ **재**매개변수화 트릭 z=μ+εσ ➔ 손실함수에 **KL** 발산 포함)",
+        "**FID·IS·CLIP·BLN·LP·PS** (이미지 생성모델 유효성 지표: **F**ID(분포거리)·**IS**(선명도+다양성)·**CLIP** Score(텍스트-이미지 정합)·**B**RISQUE/NIQE(무참조 화질)·**L**PIPS(지각 유사도)·**PS**NR/SSIM(원본대비 화질))"
       ],
       "definition": "텍스트·이미지·음성·영상 통합처리 **멀티모달 LLM** / 잠재공간 확률분포 샘플링 신규데이터 생성 **VAE** / 이들 생성형AI 학습데이터 검증 **TTA 멀티모달 데이터 품질표준**",
       "keywords": "Cross-Attention, 프로젝션 레이어, CLIP, 잠재공간(Latent Space), 재매개변수화 트릭, CLIP Score/WER/Perplexity",
       "concept_diagram": "**[ 멀티모달 LLM 처리 흐름 ]**\n`[이미지/오디오/텍스트] → 인코더(모달리티별 임베딩) → 프로젝션 레이어(공통 표현 정렬) → 크로스어텐션(텍스트-비텍스트 관계) → LLM 디코더 → 텍스트 생성`\n\n**[ VAE 생성 구조 ]**\n`입력 X → 인코더 → 잠재분포(μ,σ) → 재매개변수화(z=μ+εσ) → 잠재벡터 z → 디코더 → 재구성 X'`",
-      "components": "1. **크로스-어텐션**: 텍스트와 비텍스트 모달리티 간 관계 학습\n2. **프로젝션 레이어**: 모달리티별 임베딩을 공통 표현 공간으로 정렬\n3. **재매개변수화 트릭**: 샘플링의 역전파 불가 문제를 z=μ+ε·σ 분리로 해결\n4. **VAE 손실함수**: 재구성 손실(MSE/BCE) + KL 발산(잠재분포를 N(0,I)에 정규화)\n5. **데이터 품질 검증 방법**: 텍스트(Perplexity/MinHash 중복제거), 이미지(CLIP Score/BRISQUE), 음성(SNR/WER)",
+      "components": "1. **크로스-어텐션**: 텍스트와 비텍스트 모달리티 간 관계 학습\n2. **프로젝션 레이어**: 모달리티별 임베딩을 공통 표현 공간으로 정렬\n3. **재매개변수화 트릭**: 샘플링의 역전파 불가 문제를 z=μ+ε·σ 분리로 해결\n4. **VAE 손실함수**: 재구성 손실(MSE/BCE) + KL 발산(잠재분포를 N(0,I)에 정규화)\n5. **데이터 품질 검증 방법**: 텍스트(Perplexity/MinHash 중복제거), 이미지(CLIP Score/BRISQUE), 음성(SNR/WER)\n6. **이미지 생성모델 유효성 지표**: FID(실제↔생성 분포거리, 작을수록↑), IS(선명도+클래스다양성, 클수록↑), CLIP Score(T2I 프롬프트 정합), BRISQUE/NIQE(무참조 화질), LPIPS(지각유사도), PSNR/SSIM(참조있는 복원·초해상도용)",
       "comparison": "**VAE (Variational AutoEncoder)**\n- 학습 방식: 변분 추론(잠재분포 학습), 학습 안정적\n- 생성 품질/잠재공간: 다소 흐림 / 구조적·연속적(보간 가능)\n\n**GAN (Generative Adversarial Network)**\n- 학습 방식: 적대적 학습(생성자 vs 판별자), 학습 불안정(모드 붕괴)\n- 생성 품질/잠재공간: 선명함 / 비구조적",
-      "differentiation": "**공공기관 생성형 AI 학습데이터 신뢰성 확보 전략**\n1. **모달리티별 정량 검증 파이프라인**: 텍스트=Perplexity·중복탐지(MinHash/SimHash), 이미지=CLIP Score(캡션일치)+BRISQUE(무참조품질), 음성=SNR·WER 자동측정 → 파이프라인 전단 품질게이트 배치\n2. **윤리성·저작권 검증 강제화**: 편향·혐오표현 및 저작권 미확인 이미지 메타데이터 라이선스 검증을 필수 관문화 → 윤리 리스크 사전차단\n3. **멀티모달 정렬 단계적 학습**: CLIP류 대규모 이미지-텍스트 사전학습 → 비전인코더-LLM 프로젝션 정렬 → VQA/캡셔닝 태스크별 미세조정, 3단계 고도화",
+      "differentiation": "**공공기관 생성형 AI 학습데이터 신뢰성 확보 전략**\n1. **모달리티별 정량 검증 파이프라인**: 텍스트=Perplexity·중복탐지(MinHash/SimHash), 이미지=CLIP Score(캡션일치)+BRISQUE(무참조품질), 음성=SNR·WER 자동측정 → 파이프라인 전단 품질게이트 배치\n2. **윤리성·저작권 검증 강제화**: 편향·혐오표현 및 저작권 미확인 이미지 메타데이터 라이선스 검증을 필수 관문화 → 윤리 리스크 사전차단\n3. **멀티모달 정렬 단계적 학습**: CLIP류 대규모 이미지-텍스트 사전학습 → 비전인코더-LLM 프로젝션 정렬 → VQA/캡셔닝 태스크별 미세조정, 3단계 고도화\n4. **생성모델 지표 선택 절차**: ①생성목적 확인(T2I=CLIP Score, 복원=PSNR/SSIM, 순수생성=FID/IS) → ②참조데이터 유무 판단 → ③정량(FID)+정성(휴먼평가) 병행 → ④의료·위성 등 특수도메인은 전용지표 추가검토",
       "source_file": "content/docs/subnotes/08_EmergingTech/multimodal-llm-generative-model-quality.md",
       "doc_url": "../docs/subnotes/08_EmergingTech/multimodal-llm-generative-model-quality/"
     },
@@ -8743,8 +9641,8 @@
       "keywords": "인지-판단-행동 폐루프, Sim-to-Real, World Model, VLA(RT-2/GR00T/OpenVLA), Open X-Embodiment, 액션 토큰화",
       "concept_diagram": "**[ 피지컬 AI 인지-판단-행동 폐루프 ]**\n`[물리세계] → 센서(카메라·LiDAR·IMU) → 인지(3D 공간인식) → 판단(VLA/World Model 경로계획) → 행동(액추에이터 제어) → [물리세계 피드백] → 재학습(Sim-to-Real)`\n\n**[ VLA 모델 구조 ]**\n`[카메라 이미지] ─┐`\n`                 ├─▶ VLA 모델(Transformer, VLM백본+Action Head) ─▶ [행동 토큰(관절각/속도)]`\n`[자연어 명령]   ─┘`",
       "components": "**[피지컬 AI 기술요소]**\n1. **인지**: 멀티모달 센서 퓨전(카메라·LiDAR·레이더·IMU), SLAM 3D 공간 매핑\n2. **판단**: VLA/파운데이션 모델, World Model(물리 인과·동역학 예측)\n3. **학습**: Sim-to-Real(Isaac Sim 등 가상 시뮬레이터 대량학습 후 실환경 전이)\n4. **행동**: 로보틱스 제어(모션 플래닝, 강화학습 기반 RL Control)\n5. **인프라**: 온디바이스 AI 반도체(저전력·저지연 엣지 NPU/GPU, Jetson 등)\n\n**[VLA 모델 5대 구성요소]**\n1. 멀티모달 인코더(ViT+LLM 공통 임베딩)\n2. 백본(PaLI-X/PaLM-E 등 사전학습 VLM)\n3. 액션 토큰화(연속 제어값→이산 토큰 예측)\n4. 로봇 시연 데이터(Teleoperation, Open X-Embodiment)\n5. 저지연 추론(Distillation/Quantization 경량화)",
-      "comparison": "**국외 동향**\n- 플랫폼: NVIDIA Isaac(GR00T, Omniverse), 휴머노이드: Tesla Optimus/Figure AI, 자율주행: Waymo/Tesla FSD\n- 특징: 파운데이션 모델·시뮬레이션 플랫폼 주도\n\n**국내 동향**\n- 플랫폼: 네이버클라우드 ARC, 휴머노이드: 삼성 레인보우로보틱스/현대차 보스턴다이내믹스\n- 특징: 제조·모빌리티 대기업 중심 응용 확산",
-      "differentiation": "**Sim-to-Real 격차 해소 및 VLA 계층적 제어 실무 전략**\n1. **도메인 랜덤화+실환경 파인튜닝**: 조명·질감·물리계수 무작위화(도메인 랜덤화) → 일반화 성능↑, 실환경 소량데이터 파인튜닝으로 Sim-to-Real Gap 축소, 디지털트윈 검증 파이프라인 병행\n2. **VLA 계층적 제어(고수준/저수준 분리)**: RT-2/GR00T 등 고수준 VLA=목표·경로 저빈도 생성, 저수준 경량컨트롤러=고빈도 실시간 관절제어 → VLA 추론지연 실시간성 제약 해소\n3. **안전계층+단계적 실환경 배포**: 로봇 안전표준·ISO/IEC 42001 연계 Fail-safe 설계 + Staged Rollout → VLA 오작동 시 물리적 피해 최소화, 오픈 로보틱스 데이터·플랫폼 공유로 원천기술 종속 리스크 완화",
+      "comparison": "**국외 동향**\n- 플랫폼: NVIDIA Isaac(GR00T, Omniverse), 휴머노이드: Tesla Optimus/Figure AI, 자율주행: Waymo/Tesla FSD\n- 특징: 파운데이션 모델·시뮬레이션 플랫폼 주도\n\n**국내 동향**\n- 플랫폼: 네이버클라우드 ARC, 휴머노이드: 삼성 레인보우로보틱스/현대차 보스턴다이내믹스\n- 특징: 제조·모빌리티 대기업 중심 응용 확산\n\n**전통 산업용 로봇**\n- 동작/적응성: 고정경로 반복 / 구조화환경 전용, 예외상황 취약\n- 학습: 학습없음(고정로직), 특정작업 특화\n\n**생성형 AI (SW기반 AI, LLM 등)**\n- 작용대상/출력: 디지털공간(텍스트·이미지) / 콘텐츠 생성\n- 오류영향/과제: 정정가능·상대적안전(환각 리스크) / 언어·추론력·환각감소\n\n**피지컬 AI**\n- 작용대상/출력: 물리적 실세계(공간·사물·힘) / 실제 물리동작(이동·조작), 실시간 동적판단·비구조화 환경 적응\n- 오류영향/과제: 물리적 사고·손상위험(안전성 요구↑) / 실시간성·안전성·Sim-to-Real",
+      "differentiation": "**Sim-to-Real 격차 해소 및 VLA 계층적 제어 실무 전략**\n1. **도메인 랜덤화+실환경 파인튜닝**: 조명·질감·물리계수 무작위화(도메인 랜덤화) → 일반화 성능↑, 실환경 소량데이터 파인튜닝으로 Sim-to-Real Gap 축소, 디지털트윈 검증 파이프라인 병행\n2. **VLA 계층적 제어(고수준/저수준 분리)**: RT-2/GR00T 등 고수준 VLA=목표·경로 저빈도 생성, 저수준 경량컨트롤러=고빈도 실시간 관절제어 → VLA 추론지연 실시간성 제약 해소\n3. **안전계층+단계적 실환경 배포**: 로봇 안전표준·ISO/IEC 42001 연계 Fail-safe 설계 + Staged Rollout → VLA 오작동 시 물리적 피해 최소화, 오픈 로보틱스 데이터·플랫폼 공유로 원천기술 종속 리스크 완화\n4. **생성형AI-피지컬AI 결합 아키텍처**: LLM이 고차원 추론·자연어 지시 해석 담당 → 피지컬 AI(VLA)가 실제 물리행동으로 변환·실행하는 상호보완 파이프라인 구축",
       "source_file": "content/docs/subnotes/08_EmergingTech/physical-ai-vla.md",
       "doc_url": "../docs/subnotes/08_EmergingTech/physical-ai-vla/"
     },
@@ -17497,7 +18395,7 @@
       "definition": "분산 데이터센터 간 고대역폭·저지연 연결 기술",
       "keywords": "DCI",
       "concept_diagram": "",
-      "components": "**대규모 AI 데이터센터 구축 기술**: 수천 GPU 클러스터 연결용 마이크로초급 저지연·PB급 **네트워크 인터커넥트 기술** + 분산 데이터센터 간 고대역폭·저지연 연결 **DCI** 기술",
+      "components": "**대규모 AI 데이터센터 구축 기술**: GPU/NPU AI가속기를 대규모 집적한 고밀도·고성능 **AI 데이터센터**를 수천 GPU 클러스터용 마이크로초급 저지연 **인터커넥트**와 분산 사이트간 고대역폭 **DCI**로 구성하며, 국가전략시설로 지정·지원하는 「AIDC 특별법」이 뒷받침",
       "comparison": "",
       "differentiation": "",
       "source_file": "content/docs/glossary/04_ComputerSystems.md",
@@ -17833,7 +18731,7 @@
       "definition": "HPC/AI 특화 초고속(400Gb/s+) 네트워크",
       "keywords": "InfiniBand",
       "concept_diagram": "",
-      "components": "**대규모 AI 데이터센터 구축 기술**: 수천 GPU 클러스터 연결용 마이크로초급 저지연·PB급 **네트워크 인터커넥트 기술** + 분산 데이터센터 간 고대역폭·저지연 연결 **DCI** 기술",
+      "components": "**대규모 AI 데이터센터 구축 기술**: GPU/NPU AI가속기를 대규모 집적한 고밀도·고성능 **AI 데이터센터**를 수천 GPU 클러스터용 마이크로초급 저지연 **인터커넥트**와 분산 사이트간 고대역폭 **DCI**로 구성하며, 국가전략시설로 지정·지원하는 「AIDC 특별법」이 뒷받침",
       "comparison": "",
       "differentiation": "",
       "source_file": "content/docs/glossary/04_ComputerSystems.md",
@@ -18253,7 +19151,7 @@
       "definition": "GPU 간 최대 900GB/s급 인터커넥트",
       "keywords": "NVLink/NVSwitch",
       "concept_diagram": "",
-      "components": "**대규모 AI 데이터센터 구축 기술**: 수천 GPU 클러스터 연결용 마이크로초급 저지연·PB급 **네트워크 인터커넥트 기술** + 분산 데이터센터 간 고대역폭·저지연 연결 **DCI** 기술",
+      "components": "**대규모 AI 데이터센터 구축 기술**: GPU/NPU AI가속기를 대규모 집적한 고밀도·고성능 **AI 데이터센터**를 수천 GPU 클러스터용 마이크로초급 저지연 **인터커넥트**와 분산 사이트간 고대역폭 **DCI**로 구성하며, 국가전략시설로 지정·지원하는 「AIDC 특별법」이 뒷받침",
       "comparison": "",
       "differentiation": "",
       "source_file": "content/docs/glossary/04_ComputerSystems.md",
@@ -18505,7 +19403,7 @@
       "definition": "CPU 개입 없는 원격 메모리 직접 접근 기술",
       "keywords": "RDMA",
       "concept_diagram": "",
-      "components": "**대규모 AI 데이터센터 구축 기술**: 수천 GPU 클러스터 연결용 마이크로초급 저지연·PB급 **네트워크 인터커넥트 기술** + 분산 데이터센터 간 고대역폭·저지연 연결 **DCI** 기술",
+      "components": "**대규모 AI 데이터센터 구축 기술**: GPU/NPU AI가속기를 대규모 집적한 고밀도·고성능 **AI 데이터센터**를 수천 GPU 클러스터용 마이크로초급 저지연 **인터커넥트**와 분산 사이트간 고대역폭 **DCI**로 구성하며, 국가전략시설로 지정·지원하는 「AIDC 특별법」이 뒷받침",
       "comparison": "",
       "differentiation": "",
       "source_file": "content/docs/glossary/04_ComputerSystems.md",
@@ -18610,7 +19508,7 @@
       "definition": "이더넷 위에서 구현한 RDMA",
       "keywords": "RoCE",
       "concept_diagram": "",
-      "components": "**대규모 AI 데이터센터 구축 기술**: 수천 GPU 클러스터 연결용 마이크로초급 저지연·PB급 **네트워크 인터커넥트 기술** + 분산 데이터센터 간 고대역폭·저지연 연결 **DCI** 기술",
+      "components": "**대규모 AI 데이터센터 구축 기술**: GPU/NPU AI가속기를 대규모 집적한 고밀도·고성능 **AI 데이터센터**를 수천 GPU 클러스터용 마이크로초급 저지연 **인터커넥트**와 분산 사이트간 고대역폭 **DCI**로 구성하며, 국가전략시설로 지정·지원하는 「AIDC 특별법」이 뒷받침",
       "comparison": "",
       "differentiation": "",
       "source_file": "content/docs/glossary/04_ComputerSystems.md",
@@ -18778,7 +19676,7 @@
       "definition": "2계층 Clos 구조로 동서 트래픽 균등분산 아키텍처",
       "keywords": "Spine-Leaf",
       "concept_diagram": "",
-      "components": "**대규모 AI 데이터센터 구축 기술**: 수천 GPU 클러스터 연결용 마이크로초급 저지연·PB급 **네트워크 인터커넥트 기술** + 분산 데이터센터 간 고대역폭·저지연 연결 **DCI** 기술",
+      "components": "**대규모 AI 데이터센터 구축 기술**: GPU/NPU AI가속기를 대규모 집적한 고밀도·고성능 **AI 데이터센터**를 수천 GPU 클러스터용 마이크로초급 저지연 **인터커넥트**와 분산 사이트간 고대역폭 **DCI**로 구성하며, 국가전략시설로 지정·지원하는 「AIDC 특별법」이 뒷받침",
       "comparison": "",
       "differentiation": "",
       "source_file": "content/docs/glossary/04_ComputerSystems.md",
@@ -26527,7 +27425,7 @@
       "definition": "단계별 추론을 유도하는 프롬프트 기법",
       "keywords": "Chain-of-Thought (CoT)",
       "concept_diagram": "",
-      "components": "**LLM 정렬 학습(RLHF·RAFT) 및 프롬프트 엔지니어링**: 인간 선호도/도메인 지식 맞춰 LLM 가중치 재조정 **정렬(Alignment) 학습(RLHF/RAFT)** + 재학습 없이 입력설계만으로 출력유도 **프롬프트 엔지니어링**",
+      "components": "**LLM 정렬 학습(RLHF·RAFT) 및 프롬프트 엔지니어링**: 인간 선호도/도메인 지식 맞춰 LLM 가중치 재조정 **정렬(Alignment) 학습(RLHF/RAFT)** + 재학습 없이 입력설계만으로 출력유도 **프롬프트 엔지니어링** + 도구호출·루프·오류복구 등 에이전트 실행환경을 설계하는 **하네스 엔지니어링**",
       "comparison": "",
       "differentiation": "",
       "source_file": "content/docs/glossary/08_EmergingTech.md",
@@ -27115,7 +28013,7 @@
       "definition": "저차원 행렬만 학습하는 경량 파인튜닝 기법",
       "keywords": "LoRA/QLoRA",
       "concept_diagram": "",
-      "components": "**LLM 경량화(sLLM·양자화) 및 추론 성능 지표(TTFT·TPOT)**: 대형 LLM을 온디바이스 실행 규모로 경량화하는 **sLLM/양자화 기술** + LLM 추론 응답성 측정 **TTFT(첫토큰 지연)·TPOT(토큰당 생성시간) 지표**",
+      "components": "**LLM 경량화(sLLM·양자화) 및 추론 성능 지표(TTFT·TPOT)**: 대형 LLM을 온디바이스 실행 규모로 경량화하는 **sLLM/양자화 기술** + LLM 추론 응답성 측정 **TTFT(첫토큰 지연)·TPOT(토큰당 생성시간) 지표** + KV 캐시를 OS 가상메모리 페이징처럼 고정크기 블록으로 비연속 관리하는 **Paged Attention**(vLL…",
       "comparison": "",
       "differentiation": "",
       "source_file": "content/docs/glossary/08_EmergingTech.md",
@@ -27535,7 +28433,7 @@
       "definition": "Retrieval-Augmented/Reward rAnked Fine-Tuning 2가지 정의",
       "keywords": "RAFT",
       "concept_diagram": "",
-      "components": "**LLM 정렬 학습(RLHF·RAFT) 및 프롬프트 엔지니어링**: 인간 선호도/도메인 지식 맞춰 LLM 가중치 재조정 **정렬(Alignment) 학습(RLHF/RAFT)** + 재학습 없이 입력설계만으로 출력유도 **프롬프트 엔지니어링**",
+      "components": "**LLM 정렬 학습(RLHF·RAFT) 및 프롬프트 엔지니어링**: 인간 선호도/도메인 지식 맞춰 LLM 가중치 재조정 **정렬(Alignment) 학습(RLHF/RAFT)** + 재학습 없이 입력설계만으로 출력유도 **프롬프트 엔지니어링** + 도구호출·루프·오류복구 등 에이전트 실행환경을 설계하는 **하네스 엔지니어링**",
       "comparison": "",
       "differentiation": "",
       "source_file": "content/docs/glossary/08_EmergingTech.md",
@@ -27598,7 +28496,7 @@
       "definition": "SFT-RM-PPO 3단계 인간선호 정렬 강화학습",
       "keywords": "RLHF",
       "concept_diagram": "",
-      "components": "**LLM 정렬 학습(RLHF·RAFT) 및 프롬프트 엔지니어링**: 인간 선호도/도메인 지식 맞춰 LLM 가중치 재조정 **정렬(Alignment) 학습(RLHF/RAFT)** + 재학습 없이 입력설계만으로 출력유도 **프롬프트 엔지니어링**",
+      "components": "**LLM 정렬 학습(RLHF·RAFT) 및 프롬프트 엔지니어링**: 인간 선호도/도메인 지식 맞춰 LLM 가중치 재조정 **정렬(Alignment) 학습(RLHF/RAFT)** + 재학습 없이 입력설계만으로 출력유도 **프롬프트 엔지니어링** + 도구호출·루프·오류복구 등 에이전트 실행환경을 설계하는 **하네스 엔지니어링**",
       "comparison": "",
       "differentiation": "",
       "source_file": "content/docs/glossary/08_EmergingTech.md",
@@ -27808,7 +28706,7 @@
       "definition": "토큰 1개당 평균 생성시간 지표",
       "keywords": "TPOT (Time Per Output Token)",
       "concept_diagram": "",
-      "components": "**LLM 경량화(sLLM·양자화) 및 추론 성능 지표(TTFT·TPOT)**: 대형 LLM을 온디바이스 실행 규모로 경량화하는 **sLLM/양자화 기술** + LLM 추론 응답성 측정 **TTFT(첫토큰 지연)·TPOT(토큰당 생성시간) 지표**",
+      "components": "**LLM 경량화(sLLM·양자화) 및 추론 성능 지표(TTFT·TPOT)**: 대형 LLM을 온디바이스 실행 규모로 경량화하는 **sLLM/양자화 기술** + LLM 추론 응답성 측정 **TTFT(첫토큰 지연)·TPOT(토큰당 생성시간) 지표** + KV 캐시를 OS 가상메모리 페이징처럼 고정크기 블록으로 비연속 관리하는 **Paged Attention**(vLL…",
       "comparison": "",
       "differentiation": "",
       "source_file": "content/docs/glossary/08_EmergingTech.md",
@@ -27871,7 +28769,7 @@
       "definition": "요청부터 첫 토큰까지 걸리는 지연시간 지표",
       "keywords": "TTFT (Time To First Token)",
       "concept_diagram": "",
-      "components": "**LLM 경량화(sLLM·양자화) 및 추론 성능 지표(TTFT·TPOT)**: 대형 LLM을 온디바이스 실행 규모로 경량화하는 **sLLM/양자화 기술** + LLM 추론 응답성 측정 **TTFT(첫토큰 지연)·TPOT(토큰당 생성시간) 지표**",
+      "components": "**LLM 경량화(sLLM·양자화) 및 추론 성능 지표(TTFT·TPOT)**: 대형 LLM을 온디바이스 실행 규모로 경량화하는 **sLLM/양자화 기술** + LLM 추론 응답성 측정 **TTFT(첫토큰 지연)·TPOT(토큰당 생성시간) 지표** + KV 캐시를 OS 가상메모리 페이징처럼 고정크기 블록으로 비연속 관리하는 **Paged Attention**(vLL…",
       "comparison": "",
       "differentiation": "",
       "source_file": "content/docs/glossary/08_EmergingTech.md",
@@ -27892,7 +28790,7 @@
       "definition": "이상값보정 블록단위 병렬 고속양자화 기법",
       "keywords": "TurboQuant",
       "concept_diagram": "",
-      "components": "**LLM 경량화(sLLM·양자화) 및 추론 성능 지표(TTFT·TPOT)**: 대형 LLM을 온디바이스 실행 규모로 경량화하는 **sLLM/양자화 기술** + LLM 추론 응답성 측정 **TTFT(첫토큰 지연)·TPOT(토큰당 생성시간) 지표**",
+      "components": "**LLM 경량화(sLLM·양자화) 및 추론 성능 지표(TTFT·TPOT)**: 대형 LLM을 온디바이스 실행 규모로 경량화하는 **sLLM/양자화 기술** + LLM 추론 응답성 측정 **TTFT(첫토큰 지연)·TPOT(토큰당 생성시간) 지표** + KV 캐시를 OS 가상메모리 페이징처럼 고정크기 블록으로 비연속 관리하는 **Paged Attention**(vLL…",
       "comparison": "",
       "differentiation": "",
       "source_file": "content/docs/glossary/08_EmergingTech.md",
@@ -28270,7 +29168,7 @@
       "definition": "인간 선호쌍 데이터로 학습한 보상 함수",
       "keywords": "보상모델 (RM, Reward Model)",
       "concept_diagram": "",
-      "components": "**LLM 정렬 학습(RLHF·RAFT) 및 프롬프트 엔지니어링**: 인간 선호도/도메인 지식 맞춰 LLM 가중치 재조정 **정렬(Alignment) 학습(RLHF/RAFT)** + 재학습 없이 입력설계만으로 출력유도 **프롬프트 엔지니어링**",
+      "components": "**LLM 정렬 학습(RLHF·RAFT) 및 프롬프트 엔지니어링**: 인간 선호도/도메인 지식 맞춰 LLM 가중치 재조정 **정렬(Alignment) 학습(RLHF/RAFT)** + 재학습 없이 입력설계만으로 출력유도 **프롬프트 엔지니어링** + 도구호출·루프·오류복구 등 에이전트 실행환경을 설계하는 **하네스 엔지니어링**",
       "comparison": "",
       "differentiation": "",
       "source_file": "content/docs/glossary/08_EmergingTech.md",
@@ -28354,7 +29252,7 @@
       "definition": "FP32/FP16 가중치를 INT8/INT4로 변환하는 경량화",
       "keywords": "양자화 (Quantization)",
       "concept_diagram": "",
-      "components": "**LLM 경량화(sLLM·양자화) 및 추론 성능 지표(TTFT·TPOT)**: 대형 LLM을 온디바이스 실행 규모로 경량화하는 **sLLM/양자화 기술** + LLM 추론 응답성 측정 **TTFT(첫토큰 지연)·TPOT(토큰당 생성시간) 지표**",
+      "components": "**LLM 경량화(sLLM·양자화) 및 추론 성능 지표(TTFT·TPOT)**: 대형 LLM을 온디바이스 실행 규모로 경량화하는 **sLLM/양자화 기술** + LLM 추론 응답성 측정 **TTFT(첫토큰 지연)·TPOT(토큰당 생성시간) 지표** + KV 캐시를 OS 가상메모리 페이징처럼 고정크기 블록으로 비연속 관리하는 **Paged Attention**(vLL…",
       "comparison": "",
       "differentiation": "",
       "source_file": "content/docs/glossary/08_EmergingTech.md",
@@ -28417,7 +29315,7 @@
       "definition": "대형 교사모델 지식을 소형 학생모델로 전이",
       "keywords": "지식 증류 (Distillation)",
       "concept_diagram": "",
-      "components": "**LLM 경량화(sLLM·양자화) 및 추론 성능 지표(TTFT·TPOT)**: 대형 LLM을 온디바이스 실행 규모로 경량화하는 **sLLM/양자화 기술** + LLM 추론 응답성 측정 **TTFT(첫토큰 지연)·TPOT(토큰당 생성시간) 지표**",
+      "components": "**LLM 경량화(sLLM·양자화) 및 추론 성능 지표(TTFT·TPOT)**: 대형 LLM을 온디바이스 실행 규모로 경량화하는 **sLLM/양자화 기술** + LLM 추론 응답성 측정 **TTFT(첫토큰 지연)·TPOT(토큰당 생성시간) 지표** + KV 캐시를 OS 가상메모리 페이징처럼 고정크기 블록으로 비연속 관리하는 **Paged Attention**(vLL…",
       "comparison": "",
       "differentiation": "",
       "source_file": "content/docs/glossary/08_EmergingTech.md",
