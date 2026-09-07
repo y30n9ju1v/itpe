@@ -125,7 +125,13 @@ def parse_subnote_file(filepath, cat_id):
     }
     return card
 
-def parse_glossary_file(filepath):
+def truncate(text, limit):
+    text = text.strip()
+    if len(text) <= limit:
+        return text
+    return text[:limit].rstrip() + "…"
+
+def parse_glossary_file(filepath, subnote_lookup):
     with open(filepath, 'r', encoding='utf-8') as f:
         content = f.read()
     
@@ -149,6 +155,7 @@ def parse_glossary_file(filepath):
                 defn = parts[1].strip()
                 doc_url = ""
                 related_note = ""
+                related_context = ""
                 if len(parts) >= 3:
                     ref_part = parts[2].strip()
                     m_ref = re.search(r'\[(.*?)\]\(\{\{<\s*relref\s*"([^"]+)"\s*>\}\}\)', ref_part)
@@ -156,6 +163,18 @@ def parse_glossary_file(filepath):
                         related_note = m_ref.group(1)
                         ref_path = m_ref.group(2).strip('/')
                         doc_url = f"../{ref_path}/"
+                        # ref_path looks like "docs/subnotes/<cat_id>/<slug>";
+                        # match it back to the parsed subnote card so the
+                        # glossary entry can show *why* the term matters,
+                        # not just a bare link to it.
+                        ref_parts = ref_path.split('/')
+                        if len(ref_parts) >= 2:
+                            subnote_id = f"{ref_parts[-2]}_{ref_parts[-1]}"
+                            subnote = subnote_lookup.get(subnote_id)
+                            if subnote and subnote.get("definition"):
+                                related_context = (
+                                    f"**{related_note}**: {truncate(subnote['definition'], 160)}"
+                                )
                 if term and defn:
                     cards.append({
                         "id": f"glossary_{cat_id}_{len(cards)}",
@@ -170,7 +189,7 @@ def parse_glossary_file(filepath):
                         "definition": defn,
                         "keywords": term,
                         "concept_diagram": "",
-                        "components": f"연관 서브노트: {related_note}" if related_note else "",
+                        "components": related_context or (f"연관 서브노트: {related_note}" if related_note else ""),
                         "comparison": "",
                         "differentiation": "",
                         "source_file": os.path.relpath(filepath, WORKSPACE_ROOT),
@@ -193,6 +212,7 @@ def main():
                         all_cards.append(card)
 
     print(f"Parsed {len(all_cards)} subnote flashcards.")
+    subnote_lookup = {c["id"]: c for c in all_cards}
 
     # 2. Parse Glossary
     glossary_cards_count = 0
@@ -200,7 +220,7 @@ def main():
         for fname in sorted(os.listdir(GLOSSARY_DIR)):
             if fname.endswith('.md'):
                 fpath = os.path.join(GLOSSARY_DIR, fname)
-                g_cards = parse_glossary_file(fpath)
+                g_cards = parse_glossary_file(fpath, subnote_lookup)
                 all_cards.extend(g_cards)
                 glossary_cards_count += len(g_cards)
 

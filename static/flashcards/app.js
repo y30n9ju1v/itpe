@@ -196,6 +196,7 @@ document.addEventListener('DOMContentLoaded', () => {
     backDefinition: document.getElementById('card-back-definition'),
     backKeywordsCloud: document.getElementById('card-back-keywords-cloud'),
     backComponents: document.getElementById('card-back-components'),
+    backComponentsLabel: document.getElementById('block-components-label'),
     backComparison: document.getElementById('card-back-comparison'),
     backDifferentiation: document.getElementById('card-back-differentiation'),
     blockKeywords: document.getElementById('block-keywords'),
@@ -696,8 +697,12 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // Components
+    // Glossary cards reuse this block for "which topic this term belongs
+    // to" instead of a multi-part exam-answer breakdown, so the heading
+    // needs to say that rather than "구성요소".
     if (card.components) {
       el.blockComponents.style.display = 'block';
+      el.backComponentsLabel.textContent = card.type === 'glossary' ? '연관 서브노트 핵심' : '주요 구성요소 및 내용';
       el.backComponents.innerHTML = formatDetailContent(card.components);
     } else {
       el.blockComponents.style.display = 'none';
