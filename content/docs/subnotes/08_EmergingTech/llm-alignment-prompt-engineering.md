@@ -18,7 +18,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **LLM 정렬 학습 파이프라인 (RLHF/RAFT), 프롬프트 엔지니어링(Prompt Engineering) 및 하네스 엔지니어링(Harness Engineering)** |
-| **정의** | 인간 선호와 도메인 지식에 맞춰 LLM 가중치를 조정하는 **정렬 학습(RLHF·RAFT)**, 재학습 없이 입력 설계로 출력을 유도하는 **프롬프트 엔지니어링**, 도구 호출·오류 복구 등 에이전트 실행환경을 설계하는 **하네스 엔지니어링**이다. |
+| **정의** | 인간 선호에 맞춰 LLM을 정렬하는 **RLHF**, 동명이의어인 **RAFT**(보상 순위 기반 정렬 vs RAG 문맥 통합 파인튜닝), 입력 설계로 출력을 유도하는 **프롬프트 엔지니어링**, 에이전트 실행환경을 설계하는 **하네스 엔지니어링**이다. |
 | **키워드** | S·R·P(RLHF), RAFT(2가지 정의), CoT/ToT, Few-shot, RAG 연계, KL 발산 페널티, 도구(Tool) 인터페이스, 에이전트 루프, 가드레일 |
 | **개념도** | **[ RLHF 파이프라인 ]**<br>`SFT(인간 시범 데이터 지도학습) → 인간 피드백 수집(선호쌍) → RM(보상모델) 학습 → PPO 강화학습(KL 페널티로 기존모델 이탈 방지)`<br><br>**[ RAFT 정의 A: Retrieval-Augmented Fine-Tuning ]**<br>`문서 코퍼스 → RAG Q&A 생성 → Oracle/Distractor 혼합 데이터셋 → SFT 학습`<br><br>**[ RAFT 정의 B: Reward rAnked Fine-Tuning ]**<br>`샘플 생성 → 보상모델 평가·랭킹 → 최상위(Top-K) 필터링 → SFT 반복 학습` |
 | **구성요소** | 1. **SFT (지도 학습 미세조정)**: 고품질 인간 작성 QA 데이터로 초기 파인튜닝<br>2. **RM (보상 모델)**: 인간 선호도 쌍(preferred/rejected)으로 보상 함수 학습<br>3. **RAFT 정의 A**: Oracle(정답 근거)·Distractor(노이즈) 문서를 섞어 SFT, RAG 인용 정확도 내재화<br>4. **RAFT 정의 B**: PPO 없이 보상 필터링된 Top-K 샘플만으로 반복 SFT하는 안정적 대안<br>5. **CoT (Chain-of-Thought)**: "단계별로 생각하라" 지시로 추론·수학 문제 정확도 향상<br>6. **하네스(Harness) 구성요소**: 도구인터페이스(Function Calling)·컨텍스트관리(이력 압축)·루프제어(Plan-Act-Observe-Reflect)·오류복구(재시도)·가드레일(무한루프·권한범위 방지)·평가피드백(완료판정) |

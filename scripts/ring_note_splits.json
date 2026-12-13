@@ -3,10 +3,10 @@
     {
       "title": "사업연속성계획 (BCP, Business Continuity Planning)",
       "definition": "재해·장애 발생 시 조직의 **핵심 업무를 무중단 또는 최소 시간 내 복구**하여 비즈니스 연속성을 보장하는 **통합 관리 계획(ISO 22301)**이다. 예방·대비·대응·복구의 전 주기를 포괄한다.",
-      "keywords": "ISO 22301, RTO/RPO, MTPD/MBCO, 공공 정보시스템 3등급(최·우·일)",
+      "keywords": "ISO 22301, RTO/RPO, MTPD/MBCO, 공공 정보시스템 4등급(A1~A4)",
       "mnemonics": [
         "**알·티·엠·비** (BCP 4대 핵심지표: **R**TO 복구시간, **R**PO 복구시점, **M**TPD 최대허용중단, M**B**CO 최소연속성목표)",
-        "**최·우·일** (공공 정보시스템 3등급: **최**우선(1등급) → **우**선(2등급) → **일**반(3등급))"
+        "**국·대·행·일** (공공 정보시스템 A1~A4: **국**가핵심·**대**국민필수·**행**정중요·국민행정**일**반)"
       ]
     },
     {
@@ -859,11 +859,11 @@
   ],
   "08_EmergingTech_llm-alignment-prompt-engineering": [
     {
-      "title": "LLM 정렬 학습 (RLHF · RAFT)",
-      "definition": "**RLHF**는 **SFT(지도 파인튜닝) → RM(보상모델) → PPO(강화학습)** 3단계로 LLM 출력을 인간 선호·윤리에 정렬하는 기법이며(KL 발산 페널티 적용), **RAFT**는 RAG 검색 문맥을 학습 단계에 통합해 도메인 추론력을 높인다.",
-      "keywords": "SFT/RM/PPO, KL 발산 페널티, DPO, RAFT(Retrieval-Augmented Fine-Tuning)",
+      "title": "LLM 정렬 학습 (RLHF · RAFT 2종)",
+      "definition": "**RLHF**는 **SFT → RM → PPO** 3단계로 인간 선호에 정렬(KL 페널티 적용)하는 기법이다. **RAFT**는 동명이의어로, ① **보상순위 정렬(Reward rAnked Fine-Tuning)**과 ② **RAG 문맥 통합 파인튜닝(Retrieval-Augmented Fine-Tuning)**을 구분해 암기해야 한다.",
+      "keywords": "SFT/RM/PPO, KL 발산 페널티, DPO, RAFT(보상순위 vs RAG파인튜닝)",
       "mnemonics": [
-        "**S·R·P** (RLHF 3단계: **S**FT 파인튜닝 → **R**M 보상모델 → **P**PO 강화학습 최적화)"
+        "**S·R·P** (RLHF 3단계: **S**FT 파인튜닝 → **R**M 보상모델 → **P**PO 강화학습)"
       ]
     },
     {

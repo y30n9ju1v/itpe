@@ -16,8 +16,93 @@ from pathlib import Path
 WORKSPACE_ROOT = Path(__file__).resolve().parent.parent
 DATA_JSON = WORKSPACE_ROOT / "static" / "flashcards" / "data.json"
 SPLITS_JSON = WORKSPACE_ROOT / "scripts" / "ring_note_splits.json"
+PRIORITIES_JSON = WORKSPACE_ROOT / "scripts" / "ring_note_priorities.json"
 OUT_DIR = WORKSPACE_ROOT / "static" / "resources" / "ring-notes"
 TMP_HTML_DIR = Path("/tmp/itpe-ring-notes-html")
+
+TITLE_OVERRIDES: dict[str, str] = {
+    "01_InfoStrategy_coso-iso31000-risk-governance": "내부통제 COSO · ISO 31000",
+    "01_InfoStrategy_project-program-portfolio-pmbok__1": "IT 프로젝트 관리 (PMBOK)",
+    "01_InfoStrategy_project-program-portfolio-pmbok__2": "프로젝트·프로그램·포트폴리오",
+    "01_InfoStrategy_rfp-proposal": "제안요청서(RFP) 목차·요구사항",
+    "01_InfoStrategy_stakeholder-management-salience-model": "이해관계자 관리 · Salience 모델",
+    "01_InfoStrategy_startup-data-analysis": "스타트업 분석 (Funnel·Cohort·VDT)",
+    "01_InfoStrategy_strategy-analysis-frameworks__1": "경영환경 분석 (SWOT·STP·3C·PEST)",
+    "01_InfoStrategy_task-change-management": "공공SW 과업변경 기준·절차",
+    "02_SoftwareEngineering_ai-generated-code-license-risk": "AI 생성 코드·오픈소스 라이선스",
+    "02_SoftwareEngineering_information-hiding": "SW 설계 원리 (추상화·정보은닉·모듈화)",
+    "02_SoftwareEngineering_super-app-mini-app": "슈퍼앱과 미니앱 아키텍처",
+    "02_SoftwareEngineering_sw-maintenance-3r__1": "Lehman 진화 법칙 · ISO 14764",
+    "02_SoftwareEngineering_sw-maintenance-3r__2": "SW 유지보수 3R (역·재·재)",
+    "03_DataProcessing_dataops-vs-devops": "DataOps와 DevOps 비교",
+    "03_DataProcessing_dw-ldw-dimensional-modeling": "LDW·DW 다차원 모델링 (Star/Snowflake)",
+    "03_DataProcessing_nosql-types-modeling__1": "NoSQL 4대 유형 · Query-Driven",
+    "03_DataProcessing_sna-social-network-analysis": "소셜 네트워크 분석 (SNA·중심성)",
+    "03_DataProcessing_spatial-database-gis": "공간 DB · 연산자 · R-Tree",
+    "03_DataProcessing_text-mining-opinion-mining": "텍스트 마이닝 · 오피니언 마이닝",
+    "04_ComputerSystems_algorithm-design-paradigms": "알고리즘 설계기법 · 그래프 순회",
+    "04_ComputerSystems_dr-strategy-availability": "DR 전략 · RTO/RPO · Five Nines",
+    "04_ComputerSystems_os-synchronization__1": "프로세스 동기화 · 임계영역",
+    "04_ComputerSystems_parallel-computing-npu__1": "병렬 컴퓨팅 · Flynn 분류",
+    "04_ComputerSystems_server-network-redundancy": "서버·네트워크 이중화 (L4/공공망)",
+    "06_InfoSecurity_access-control-secure-os__1": "접근통제 4유형 (MAC·DAC·RBAC·ABAC)",
+    "06_InfoSecurity_access-control-secure-os__2": "Secure OS · Bell-LaPadula",
+    "06_InfoSecurity_ai-privacy-biometric-threats": "AI 프라이버시 · 안면인식 · 딥페이크",
+    "06_InfoSecurity_asn1-ber-der-encoding": "ASN.1 인코딩 · BER/DER/CER",
+    "06_InfoSecurity_ciphertext-attack-hash-function": "암호문 공격 4유형 · Rainbow Table",
+    "06_InfoSecurity_digital-forensics-artifact": "디지털 포렌식 아티팩트 (Windows)",
+    "06_InfoSecurity_hash-collision-resolution": "해시함수 · 충돌·오버플로우 해결",
+    "06_InfoSecurity_information-security-cia-goals": "정보보안 3대 목적 (CIA 트라이어드)",
+    "06_InfoSecurity_model-inversion-membership-inference": "AI 모델 전도 · 멤버십 추론 공격",
+    "06_InfoSecurity_ot-ics-security-purdue-62443": "OT/ICS 보안 (Purdue · IEC 62443)",
+    "06_InfoSecurity_owasp-llm-top10-prompt-injection": "OWASP LLM Top 10 · 프롬프트 인젝션",
+    "06_InfoSecurity_perimeter-vs-zero-trust-maturity": "경계 보안 vs 제로트러스트 2.0",
+    "06_InfoSecurity_privacy-governance-pbd-pia-iso__2": "ISO 29100 · ISO 27701 (개인정보)",
+    "06_InfoSecurity_sandbox-and-whitebox": "샌드박스와 화이트박스",
+    "06_InfoSecurity_transport-layer-security-ssl-ipsec-vpn": "전송계층 보안 (SSL/TLS·IPSec·VPN)",
+    "06_InfoSecurity_wifi-security-network-devices": "네트워크 보안장비 · 무선랜 보안",
+    "07_SystemEvaluation_iops-throughput": "IOPS와 Throughput 성능지표",
+    "08_EmergingTech_ai-basic-law-user-protection": "인공지능기본법 · 이용자 보호",
+    "08_EmergingTech_ai-datacenter-special-act": "AI 데이터센터 산업 진흥 특별법",
+    "08_EmergingTech_ai-hardware-gpu-tpu-multigpu": "AI 학습 하드웨어 (GPU·TPU·분산)",
+    "08_EmergingTech_ai-risk-governance-standards__2": "ISO/IEC 42001 (AIMS)",
+    "08_EmergingTech_autonomous-driving-navigation-safety__1": "자율주행 ADAS/ADS (SAE J3016)",
+    "08_EmergingTech_autonomous-driving-navigation-safety__2": "자율주행 안전표준 (26262·SOTIF·8800)",
+    "08_EmergingTech_autonomous-driving-navigation-safety__3": "IMO 자율운항선박(MASS)·보안",
+    "08_EmergingTech_cloud-service-model-multicloud": "클라우드 유형 · 멀티클라우드",
+    "08_EmergingTech_hyperparameter-tuning-bayesian-optimization": "하이퍼파라미터 · 베이지안 최적화",
+    "08_EmergingTech_intelligent-edge-ondevice-ai": "지능형 엣지 · 온디바이스 AI",
+    "08_EmergingTech_large-scale-ai-public-sector": "초거대 AI · 공공부문 LLM 가이드",
+    "08_EmergingTech_large-sw-proposal-evaluation": "조달청 제안서평가 · 대형SW 전문평가",
+    "08_EmergingTech_llm-lightweight-inference-performance__1": "sLLM 경량화 · 양자화 (LoRA)",
+    "08_EmergingTech_llm-lightweight-inference-performance__3": "Paged Attention (vLLM KV 캐시)",
+    "08_EmergingTech_mcts-ai-fundamental-limits": "MCTS · 차원의 저주 · 모라벡 역설",
+    "08_EmergingTech_ml-pipeline-mlops-aiops-llmops": "ML 파이프라인 · MLOps·LLMOps",
+    "08_EmergingTech_multimodal-llm-generative-model-quality__3": "생성형 AI 학습데이터 품질검증",
+    "08_EmergingTech_national-ai-computing-center": "국가AI컴퓨팅센터 구축·운영",
+    "08_EmergingTech_physical-ai-vla": "피지컬 AI와 VLA 모델",
+    "08_EmergingTech_public-cloud-procurement-safety-review": "공공 클라우드 조달 · CSAP 검토",
+    "08_EmergingTech_rpa-hyperautomation": "RPA와 하이퍼오토메이션",
+    "08_EmergingTech_vpp-ai-optimization-rl-gnn-timeseries": "VPP향 AI 최적화 (RL·GNN·시계열)",
+}
+
+
+def compact_title(card_id: str, title: str) -> str:
+    """Shorten overly long card titles so distinguishing words are never lost to ellipsis."""
+    if card_id in TITLE_OVERRIDES:
+        return TITLE_OVERRIDES[card_id]
+    s = title.strip()
+    if len(s) <= 23:
+        return s
+    s = re.sub(r"\(([A-Za-z0-9\-/· ]{2,14}),\s*[A-Za-z]+\s+[^)]{4,}\)", r"(\1)", s)
+    if re.search(r"[가-힣]", re.sub(r"\([^)]*\)", "", s)):
+        s = re.sub(r"\s*\([A-Za-z][A-Za-z0-9\s\-/&,.]{9,}\)", "", s)
+    s = re.sub(r":\s*필요성,\s*기법,\s*발전\s*방안$", "", s)
+    s = re.sub(r"\s*총론과\s*수행\s*단계$", "", s)
+    s = re.sub(r"의\s*개념과\s*원칙,\s*적용\s*프로세스$", "", s)
+    s = re.sub(r"\s*\((?:[^)]{22,})\)$", "", s)
+    s = re.sub(r"\s+", " ", s).strip()
+    return s
 
 
 def clean_latex_math(text: str) -> str:
@@ -148,21 +233,14 @@ def compact_mnemonic(item: str) -> str:
     return s
 
 
-def parse_mnemonics(mnemonics: list[str], max_items: int = 2) -> list[str]:
+def parse_mnemonics(mnemonics: list[str], max_items: int = 1) -> list[str]:
     if not mnemonics:
         return []
     out: list[str] = []
-    total_chars = 0
     for item in mnemonics[:max_items]:
         cleaned = compact_mnemonic(item)
-        if not cleaned:
-            continue
-        plain_len = len(clean_plain(cleaned))
-        # Always include 1st mnemonic; include 2nd only if both fit cleanly in <= 115 chars
-        if out and (total_chars + plain_len > 115):
-            break
-        out.append(md_inline_to_html(cleaned))
-        total_chars += plain_len
+        if cleaned:
+            out.append(md_inline_to_html(cleaned))
     return out
 
 
@@ -182,25 +260,31 @@ def parse_keyword_pills(kw_text: str, max_pills: int = 5) -> list[str]:
     return pills
 
 
-def render_study_card(card: dict, card_num: str = "") -> str:
+def render_study_card(card: dict, card_num: str = "", priority: str = "") -> str:
     if card.get("is_empty"):
         return """
         <div class="card card-empty">
           <div class="punch-hole"></div>
           <div class="card-header">
-            <span class="card-title-empty">메모</span>
-            <div class="checks"><span class="check-box"></span><span class="check-box"></span><span class="check-box"></span></div>
+            <span class="card-title-empty">메모 · ①이해 ②두음현출 ③백지재현 · A필수 B중요 C직전</span>
+            <div class="checks"><span class="check-box">1</span><span class="check-box">2</span><span class="check-box">3</span></div>
           </div>
           <div class="empty-grid"></div>
         </div>"""
 
-    title = html.escape(card.get("doc_title") or card.get("title", ""))
+    raw_title = card.get("doc_title") or card.get("title", "")
+    title = html.escape(compact_title(card.get("ring_id", ""), raw_title))
     kw_raw = card.get("keywords", "")
     def_html = short_definition(card.get("definition", ""), kw_text=kw_raw, max_len=185)
     pills = parse_keyword_pills(kw_raw, max_pills=5)
-    mnemonic_items = parse_mnemonics(card.get("mnemonics") or [], max_items=2)
+    mnemonic_items = parse_mnemonics(card.get("mnemonics") or [], max_items=1)
 
     num_badge = f'<span class="card-num">{card_num}</span>' if card_num else ""
+    tier_badge = (
+        f'<span class="tier-badge tier-{priority.lower()}">{priority}</span>'
+        if priority in ("A", "B", "C")
+        else ""
+    )
     pills_html = "".join(f'<span class="kw-pill">{p}</span>' for p in pills)
     kw_block = f'<div class="kw-wrap">{pills_html}</div>' if pills_html else ""
     if mnemonic_items:
@@ -214,11 +298,12 @@ def render_study_card(card: dict, card_num: str = "") -> str:
       <div class="punch-hole"></div>
       <div class="card-header">
         {num_badge}
+        {tier_badge}
         <span class="card-title">{title}</span>
         <div class="checks">
-          <span class="check-box"></span>
-          <span class="check-box"></span>
-          <span class="check-box"></span>
+          <span class="check-box">1</span>
+          <span class="check-box">2</span>
+          <span class="check-box">3</span>
         </div>
       </div>
       <div class="study-body">
@@ -332,17 +417,40 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       right: 14.2mm;
     }}
     .card-num {{
-      font-size: 7.8pt;
+      font-size: 7.4pt;
       font-weight: 800;
       color: #ffffff;
       background: #334155;
-      padding: 0.4mm 1.4mm;
-      border-radius: 0.8mm;
+      padding: 0.35mm 1.25mm;
+      border-radius: 0.7mm;
       flex-shrink: 0;
-      letter-spacing: 0.02em;
+      letter-spacing: 0.01em;
+    }}
+    .tier-badge {{
+      font-size: 7.2pt;
+      font-weight: 800;
+      padding: 0.3mm 1.15mm;
+      border-radius: 0.7mm;
+      flex-shrink: 0;
+      line-height: 1.1;
+    }}
+    .tier-a {{
+      color: #be123c;
+      background: #ffe4e6;
+      border: 0.2mm solid #fda4af;
+    }}
+    .tier-b {{
+      color: #1d4ed8;
+      background: #dbeafe;
+      border: 0.2mm solid #93c5fd;
+    }}
+    .tier-c {{
+      color: #475569;
+      background: #f1f5f9;
+      border: 0.2mm solid #cbd5e1;
     }}
     .card-title {{
-      font-size: 10.6pt;
+      font-size: 10.4pt;
       font-weight: 800;
       color: #0f172a;
       white-space: nowrap;
@@ -352,22 +460,28 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       min-width: 0;
     }}
     .card-title-empty {{
-      font-size: 8pt;
+      font-size: 6.8pt;
       font-weight: 700;
-      color: #94a3b8;
+      color: #64748b;
     }}
     .checks {{
       display: flex;
       align-items: center;
-      gap: 1.1mm;
+      gap: 0.9mm;
       flex-shrink: 0;
     }}
     .check-box {{
-      display: inline-block;
-      width: 2.5mm;
-      height: 2.5mm;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 2.8mm;
+      height: 2.8mm;
       border: 0.25mm solid #94a3b8;
       border-radius: 0.4mm;
+      font-size: 5.2pt;
+      font-weight: 700;
+      color: #94a3b8;
+      line-height: 1;
     }}
 
     /* 본문: 토픽명·정의가 주인공(70%+), 키워드·두음은 맨 아래 슬림 보조 */
@@ -415,12 +529,12 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       white-space: nowrap;
     }}
     .mnemonic-box {{
-      font-size: 6.7pt;
-      line-height: 1.24;
-      color: #475569;
+      font-size: 7.6pt;
+      line-height: 1.25;
+      color: #334155;
       background: #fefce8;
-      border-left: 0.65mm solid #eab308;
-      padding: 0.35mm 1.15mm;
+      border-left: 0.7mm solid #eab308;
+      padding: 0.45mm 1.25mm;
       border-radius: 0.4mm;
       flex-shrink: 0;
     }}
@@ -434,12 +548,9 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       -webkit-line-clamp: 2;
       -webkit-box-orient: vertical;
     }}
-    .m-row + .m-row {{
-      margin-top: 0.25mm;
-    }}
     .m-row::before {{
       content: "🧠 ";
-      font-size: 6.3pt;
+      font-size: 7.0pt;
     }}
 
     /* 빈 여분 카드 */
@@ -463,6 +574,11 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 def main() -> None:
     data = json.loads(DATA_JSON.read_text(encoding="utf-8"))
     splits = json.loads(SPLITS_JSON.read_text(encoding="utf-8")) if SPLITS_JSON.exists() else {}
+    priorities = (
+        json.loads(PRIORITIES_JSON.read_text(encoding="utf-8"))
+        if PRIORITIES_JSON.exists()
+        else {}
+    )
     categories = data["categories"]
     cards_by_cat: dict[str, list[dict]] = {cid: [] for cid in categories}
     split_count = 0
@@ -473,8 +589,9 @@ def main() -> None:
         card_id = card.get("id", "")
         if card_id in splits:
             split_count += 1
-            for sub in splits[card_id]:
+            for s_idx, sub in enumerate(splits[card_id], start=1):
                 cards_by_cat[cid].append({
+                    "ring_id": f"{card_id}__{s_idx}",
                     "category_id": cid,
                     "doc_title": sub["title"],
                     "title": sub["title"],
@@ -483,7 +600,9 @@ def main() -> None:
                     "mnemonics": sub.get("mnemonics", []),
                 })
         else:
-            cards_by_cat[cid].append(card)
+            c_copy = dict(card)
+            c_copy["ring_id"] = card_id
+            cards_by_cat[cid].append(c_copy)
     print(f"Applied {split_count} bundled-topic splits from {SPLITS_JSON.name}")
 
     TMP_HTML_DIR.mkdir(parents=True, exist_ok=True)
@@ -496,16 +615,19 @@ def main() -> None:
         total += count
 
         cat_prefix = cid.split("_")[0]
-        numbered = [(c, f"{cat_prefix}-{idx:02d}") for idx, c in enumerate(cards, start=1)]
+        numbered = [
+            (c, f"{cat_prefix}-{idx:02d}", priorities.get(c.get("ring_id", ""), "B"))
+            for idx, c in enumerate(cards, start=1)
+        ]
         rem = len(numbered) % 20
         if rem:
-            numbered.extend([({"is_empty": True}, "") for _ in range(20 - rem)])
+            numbered.extend([({"is_empty": True}, "", "") for _ in range(20 - rem)])
 
         pages: list[str] = []
         for page_idx, i in enumerate(range(0, len(numbered), 10)):
             chunk = numbered[i : i + 10]
             cls = "page-front" if (page_idx % 2 == 0) else "page-back"
-            cards_html = "".join(render_study_card(c, num) for c, num in chunk)
+            cards_html = "".join(render_study_card(c, num, prio) for c, num, prio in chunk)
             pages.append(f'<div class="page {cls}">{cards_html}</div>')
 
         html_path = TMP_HTML_DIR / f"{cid}.html"
