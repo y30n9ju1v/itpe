@@ -141,7 +141,7 @@ def md_inline_to_html(text: str) -> str:
     text = re.sub(r"\s+", " ", text).strip()
     text = text.replace("`", "")
     text = html.escape(text)
-    text = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", text)
+    text = re.sub(r"\*\*((?:(?!\*\*).)+)\*\*", r"<strong>\1</strong>", text)
     return text
 
 
