@@ -8,6 +8,7 @@ Each 105x59.4mm card shows only what matters for fast memorization at readable s
 4. Key exam keywords as clean pills/tags
 """
 
+import argparse
 import html
 import json
 import re
@@ -67,7 +68,7 @@ TITLE_OVERRIDES: dict[str, str] = {
     "08_EmergingTech_ai-hardware-gpu-tpu-multigpu": "AI 학습 하드웨어 (GPU·TPU·분산)",
     "08_EmergingTech_ai-risk-governance-standards__2": "ISO/IEC 42001 (AIMS)",
     "08_EmergingTech_autonomous-driving-navigation-safety__1": "자율주행 ADAS/ADS (SAE J3016)",
-    "08_EmergingTech_autonomous-driving-navigation-safety__2": "자율주행 안전표준 (26262·SOTIF·8800)",
+    "08_EmergingTech_autonomous-driving-navigation-safety__2": "자율주행 안전표준 (SOTIF·ISO 8800)",
     "08_EmergingTech_autonomous-driving-navigation-safety__3": "IMO 자율운항선박(MASS)·보안",
     "08_EmergingTech_cloud-service-model-multicloud": "클라우드 유형 · 멀티클라우드",
     "08_EmergingTech_hyperparameter-tuning-bayesian-optimization": "하이퍼파라미터 · 베이지안 최적화",
@@ -571,7 +572,36 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 """
 
 
+def write_deck_html(numbered: list[tuple[dict, str, str]], out_path: Path, doc_title: str) -> int:
+    """Pad deck to a multiple of 20 (full double-sided sheets) and write HTML."""
+    padded = list(numbered)
+    rem = len(padded) % 20
+    if rem:
+        padded.extend([({"is_empty": True}, "", "") for _ in range(20 - rem)])
+    pages: list[str] = []
+    for page_idx, i in enumerate(range(0, len(padded), 10)):
+        chunk = padded[i : i + 10]
+        cls = "page-front" if (page_idx % 2 == 0) else "page-back"
+        cards_html = "".join(render_study_card(c, num, prio) for c, num, prio in chunk)
+        pages.append(f'<div class="page {cls}">{cards_html}</div>')
+    out_path.write_text(
+        HTML_TEMPLATE.format(doc_title=doc_title, pages_html="\n".join(pages)),
+        encoding="utf-8",
+    )
+    return len(pages)
+
+
 def main() -> None:
+    parser = argparse.ArgumentParser(description="Generate A4 10-up double-sided study ring-note HTMLs.")
+    parser.add_argument(
+        "--tier",
+        choices=["all", "a", "ab"],
+        default="all",
+        help="Filter cards by priority tier: all (default, also builds 00_Essential_TierA), a, or ab",
+    )
+    args = parser.parse_args()
+    allowed_tiers = {"all": {"A", "B", "C"}, "a": {"A"}, "ab": {"A", "B"}}[args.tier]
+
     data = json.loads(DATA_JSON.read_text(encoding="utf-8"))
     splits = json.loads(SPLITS_JSON.read_text(encoding="utf-8")) if SPLITS_JSON.exists() else {}
     priorities = (
@@ -603,41 +633,46 @@ def main() -> None:
             c_copy = dict(card)
             c_copy["ring_id"] = card_id
             cards_by_cat[cid].append(c_copy)
-    print(f"Applied {split_count} bundled-topic splits from {SPLITS_JSON.name}")
+    print(f"Applied {split_count} bundled-topic splits from {SPLITS_JSON.name} (mode={args.tier.upper()})")
 
     TMP_HTML_DIR.mkdir(parents=True, exist_ok=True)
     OUT_DIR.mkdir(parents=True, exist_ok=True)
+    # Clean stale HTMLs in temp dir before writing
+    for old in TMP_HTML_DIR.glob("*.html"):
+        old.unlink()
 
     total = 0
+    tier_counts = {"A": 0, "B": 0, "C": 0}
+    essential_a_deck: list[tuple[dict, str, str]] = []
+
     for cid in sorted(cards_by_cat.keys()):
         cards = list(cards_by_cat[cid])
-        count = len(cards)
-        total += count
-
         cat_prefix = cid.split("_")[0]
-        numbered = [
+        full_numbered = [
             (c, f"{cat_prefix}-{idx:02d}", priorities.get(c.get("ring_id", ""), "B"))
             for idx, c in enumerate(cards, start=1)
         ]
-        rem = len(numbered) % 20
-        if rem:
-            numbered.extend([({"is_empty": True}, "", "") for _ in range(20 - rem)])
+        for _, _, prio in full_numbered:
+            if prio in tier_counts:
+                tier_counts[prio] += 1
+        essential_a_deck.extend(item for item in full_numbered if item[2] == "A")
 
-        pages: list[str] = []
-        for page_idx, i in enumerate(range(0, len(numbered), 10)):
-            chunk = numbered[i : i + 10]
-            cls = "page-front" if (page_idx % 2 == 0) else "page-back"
-            cards_html = "".join(render_study_card(c, num, prio) for c, num, prio in chunk)
-            pages.append(f'<div class="page {cls}">{cards_html}</div>')
-
-        html_path = TMP_HTML_DIR / f"{cid}.html"
+        filtered = [item for item in full_numbered if item[2] in allowed_tiers]
+        if not filtered:
+            continue
+        total += len(filtered)
+        suffix = "" if args.tier == "all" else f"_{args.tier.upper()}"
+        html_path = TMP_HTML_DIR / f"{cid}{suffix}.html"
         doc_title = categories[cid].get("name", cid)
-        html_path.write_text(
-            HTML_TEMPLATE.format(doc_title=doc_title, pages_html="\n".join(pages)),
-            encoding="utf-8",
-        )
-        print(f"HTML ready: {cid} ({count} subnotes, {len(pages)} pages / {len(pages)//2} sheets)")
-    print(f"Total subnote cards: {total}")
+        page_count = write_deck_html(filtered, html_path, doc_title)
+        print(f"HTML ready: {cid}{suffix} ({len(filtered)} cards, {page_count} pages / {page_count//2} sheets)")
+
+    if args.tier == "all" and essential_a_deck:
+        a_path = TMP_HTML_DIR / "00_Essential_TierA.html"
+        a_pages = write_deck_html(essential_a_deck, a_path, "필수 암기 링노트 (A등급)")
+        print(f"HTML ready: 00_Essential_TierA ({len(essential_a_deck)} A-tier cards, {a_pages} pages / {a_pages//2} sheets)")
+
+    print(f"Total rendered cards: {total} | Tier totals: {tier_counts}")
 
 
 if __name__ == "__main__":
