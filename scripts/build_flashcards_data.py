@@ -4,7 +4,6 @@ import json
 
 WORKSPACE_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SUBNOTES_DIR = os.path.join(WORKSPACE_ROOT, "content", "docs", "subnotes")
-GLOSSARY_DIR = os.path.join(WORKSPACE_ROOT, "content", "docs", "glossary")
 OUTPUT_JSON = os.path.join(WORKSPACE_ROOT, "static", "flashcards", "data.json")
 
 CATEGORY_MAP = {
@@ -125,82 +124,10 @@ def parse_subnote_file(filepath, cat_id):
     }
     return card
 
-def truncate(text, limit):
-    text = text.strip()
-    if len(text) <= limit:
-        return text
-    return text[:limit].rstrip() + "…"
-
-def parse_glossary_file(filepath, subnote_lookup):
-    with open(filepath, 'r', encoding='utf-8') as f:
-        content = f.read()
-    
-    filename = os.path.basename(filepath)
-    cat_num = filename.split('_')[0] if '_' in filename else "01"
-    cat_id = None
-    for k in CATEGORY_MAP.keys():
-        if k.startswith(cat_num):
-            cat_id = k
-            break
-    if not cat_id:
-        cat_id = "01_InfoStrategy"
-
-    cards = []
-    lines = content.split('\n')
-    for line in lines:
-        if line.strip().startswith('|') and not '---' in line and not '용어' in line:
-            parts = [p.strip() for p in line.strip().split('|')[1:-1]]
-            if len(parts) >= 2:
-                term = parts[0].strip()
-                defn = parts[1].strip()
-                doc_url = ""
-                related_note = ""
-                related_context = ""
-                if len(parts) >= 3:
-                    ref_part = parts[2].strip()
-                    m_ref = re.search(r'\[(.*?)\]\(\{\{<\s*relref\s*"([^"]+)"\s*>\}\}\)', ref_part)
-                    if m_ref:
-                        related_note = m_ref.group(1)
-                        ref_path = m_ref.group(2).strip('/')
-                        doc_url = f"../{ref_path}/"
-                        # ref_path looks like "docs/subnotes/<cat_id>/<slug>";
-                        # match it back to the parsed subnote card so the
-                        # glossary entry can show *why* the term matters,
-                        # not just a bare link to it.
-                        ref_parts = ref_path.split('/')
-                        if len(ref_parts) >= 2:
-                            subnote_id = f"{ref_parts[-2]}_{ref_parts[-1]}"
-                            subnote = subnote_lookup.get(subnote_id)
-                            if subnote and subnote.get("definition"):
-                                related_context = (
-                                    f"**{related_note}**: {truncate(subnote['definition'], 160)}"
-                                )
-                if term and defn:
-                    cards.append({
-                        "id": f"glossary_{cat_id}_{len(cards)}",
-                        "type": "glossary",
-                        "category_id": cat_id,
-                        "category_name": CATEGORY_MAP.get(cat_id, {}).get("name", cat_id),
-                        "category_icon": CATEGORY_MAP.get(cat_id, {}).get("icon", "📖"),
-                        "title": term,
-                        "doc_title": term,
-                        "tags": ["용어집"],
-                        "mnemonics": [],
-                        "definition": defn,
-                        "keywords": term,
-                        "concept_diagram": "",
-                        "components": related_context or (f"연관 서브노트: {related_note}" if related_note else ""),
-                        "comparison": "",
-                        "differentiation": "",
-                        "source_file": os.path.relpath(filepath, WORKSPACE_ROOT),
-                        "doc_url": doc_url
-                    })
-    return cards
-
 def main():
     all_cards = []
-    
-    # 1. Parse Subnotes
+
+    # Parse Subnotes
     for cat_id in CATEGORY_MAP.keys():
         cat_dir = os.path.join(SUBNOTES_DIR, cat_id)
         if os.path.exists(cat_dir):
@@ -212,19 +139,6 @@ def main():
                         all_cards.append(card)
 
     print(f"Parsed {len(all_cards)} subnote flashcards.")
-    subnote_lookup = {c["id"]: c for c in all_cards}
-
-    # 2. Parse Glossary
-    glossary_cards_count = 0
-    if os.path.exists(GLOSSARY_DIR):
-        for fname in sorted(os.listdir(GLOSSARY_DIR)):
-            if fname.endswith('.md'):
-                fpath = os.path.join(GLOSSARY_DIR, fname)
-                g_cards = parse_glossary_file(fpath, subnote_lookup)
-                all_cards.extend(g_cards)
-                glossary_cards_count += len(g_cards)
-
-    print(f"Parsed {glossary_cards_count} glossary flashcards.")
     print(f"Total cards: {len(all_cards)}")
 
     os.makedirs(os.path.dirname(OUTPUT_JSON), exist_ok=True)

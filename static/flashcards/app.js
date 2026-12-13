@@ -77,7 +77,7 @@ document.addEventListener('DOMContentLoaded', () => {
     bookmarks: loadBookmarks(),
     readCompleted: loadReadCompleted(),
     selectedCategory: 'all',
-    selectedType: 'all', // 'all', 'subnote', 'glossary', 'bookmark'
+    selectedType: 'all', // 'all', 'subnote', 'bookmark', 'unread'
     currentMode: 'study', // Desktop default; phones start in the compact flashcard view.
     studyView: 'step', // 'all' (전체 펼쳐보기) or 'step' (능동 회상)
     currentStep: 1, // 1~5
@@ -501,8 +501,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function nextStudyStep() {
     if (state.studyView === 'step') {
-      // Skip steps that have nothing to show for this card (common for glossary
-      // entries, which only ever populate the definition block) instead of landing
+      // Skip steps that have nothing to show for this card instead of landing
       // on a visually empty step.
       let next = state.currentStep;
       while (next < 5) {
@@ -697,12 +696,9 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // Components
-    // Glossary cards reuse this block for "which topic this term belongs
-    // to" instead of a multi-part exam-answer breakdown, so the heading
-    // needs to say that rather than "구성요소".
     if (card.components) {
       el.blockComponents.style.display = 'block';
-      el.backComponentsLabel.textContent = card.type === 'glossary' ? '연관 서브노트 핵심' : '주요 구성요소 및 내용';
+      el.backComponentsLabel.textContent = '주요 구성요소 및 내용';
       el.backComponents.innerHTML = formatDetailContent(card.components);
     } else {
       el.blockComponents.style.display = 'none';

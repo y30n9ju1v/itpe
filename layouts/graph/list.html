@@ -121,7 +121,7 @@ const COLOR_MAP = {
 
 function getColor(node) {
   const parts = node.id.split("/");
-  const cat = parts[0] === "notes" ? parts[1] : parts[0];
+  const cat = parts[0] === "past-exams" ? parts[1] : parts[0];
   return COLOR_MAP[cat] || "#aaa";
 }
 
