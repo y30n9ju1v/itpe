@@ -23,6 +23,9 @@ jobs:
           submodules: recursive
           fetch-depth: 0
 
+      - name: Install Dart Sass
+        run: sudo snap install dart-sass
+
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
