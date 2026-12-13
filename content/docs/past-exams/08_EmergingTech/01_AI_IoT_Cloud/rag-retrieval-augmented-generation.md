@@ -3,8 +3,8 @@ title: "RAG (검색 증강 생성, Retrieval Augmented Generation)"
 date: 2026-05-09T07:09:12+09:00
 tags: ["peim", "pecs", "최신기술", "AI", "RAG", "LLM", "벡터DB", "환각방지"]
 draft: false
-exam_peim: ["134회"]
-exam_pecs: ["137회"]
+exam_peim: ["134회", "139회"]
+exam_pecs: ["135회", "137회"]
 ---
 
 ## 개요
@@ -88,6 +88,7 @@ RAG(Retrieval Augmented Generation)는 LLM의 응답 생성 시 외부 지식 �
 ## 참고 기출
 
 - 134회 1교시 13번 (PEIM)
+- 135회 1교시 12번 (PECS)
 - 137회 1교시 8번 (PECS)
 - 139회 1교시 3번 (PEIM)
 - 139회 2교시 2번 (PEIM)
