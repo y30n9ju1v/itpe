@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **ARP(Address Resolution Protocol)** |
-| **정의** | IP주소 브로드캐스트 질의 → MAC주소 획득 데이터링크 계층 주소변환 프로토콜, IP→MAC 매핑을 ARP 캐시에 임시저장해 반복질의 방지 |
+| **정의** | IP 주소를 브로드캐스트로 질의해 대응하는 MAC 주소를 획득하는 데이터링크 계층 주소 변환 프로토콜이다. 확보한 IP-MAC 매핑을 ARP 캐시에 임시 저장해 불필요한 반복 질의를 방지한다. |
 | **키워드** | ARP Request/Reply, Gratuitous ARP, RARP, ARP Spoofing/Redirect, DAI(Dynamic ARP Inspection), NDP(IPv6) |
 | **개념도** | A(192.168.1.10) → ARP Request(브로드캐스트 "192.168.1.20의 MAC은?") → B(192.168.1.20) → ARP Reply(유니캐스트 "MAC: AA:BB:CC:DD:EE:FF") → [ARP 캐시 저장: TTL 동안 보관] |
 | **구성요소** | 1. **ARP 동작**: IP→MAC 브로드캐스트 질의 → 유니캐스트 응답, `arp -a`로 캐시 확인<br>2. **RARP**: MAC→IP 역변환(디스크리스 부팅용), 현재 DHCP로 대체<br>3. **Gratuitous ARP**: 자신 IP-MAC 능동 브로드캐스트 → IP충돌 감지 + 캐시 일괄갱신<br>4. **ARP Spoofing**: 비인가 ARP Reply 반복전송 → A·GW 캐시조작 → MITM(도청·수정·차단)<br>5. **ARP Redirect**: 공격자가 GW 위장 → 서브넷 전체 ARP Reply 발송 → 영향범위 확대 |

@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **형상관리(Configuration Management)와 기준선(Baseline)** |
-| **정의** | SW 전생명주기 산출물(형상항목) 변경을 체계관리 → 무결성·추적성 보장하는 프로세스 **형상관리**, 검토·승인된 특정시점 형상항목 집합인 **기준선**은 이후 변경의 기준점 |
+| **정의** | **형상관리**는 소프트웨어 전 생명주기 산출물(형상항목)의 변경을 체계적으로 관리해 무결성과 추적성을 보장하는 프로세스이다. 검토·승인된 특정 시점의 형상항목 집합인 **기준선**은 이후 변경의 기준점이 된다. |
 | **키워드** | 형상항목(CI), CCB, 변경요청(CR), 기능/할당/제품 기준선, 형상 감사, Git/SVN |
 | **개념도** | `[ 변경요청(CR) ]` → `[ 영향도 분석 ]` → `[ CCB 검토/승인 ]` → `[ 구현 ]` → `[ 검증 ]` → `[ 기준선 갱신 ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▲`<br>`[ 기능 기준선(SRS) ]` → `[ 할당 기준선(설계서) ]` → `[ 제품 기준선(소스·실행파일) ]` |
 | **구성요소** | 1. **형상항목(CI)**: 소스코드·설계문서·테스트케이스·빌드스크립트 등 관리대상 단위<br>2. **형상 식별**: 형상항목 목록·ID 정의, 계층구조화<br>3. **형상 통제**: CR → 검토 → 승인/거부 → 구현<br>4. **형상 상태기록**: 이력·상태를 형상관리DB에 문서화<br>5. **형상 감사**: 기준선-실제형상 일치여부 검증<br>6. **CCB**: 변경승인 의사결정기구 |

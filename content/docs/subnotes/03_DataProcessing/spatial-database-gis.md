@@ -17,7 +17,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **공간 데이터베이스(Spatial Database), 공간 연산자(Spatial Operator), R-Tree 계열 공간 인덱스** |
-| **정의** | 점·선·면 등 기하학적 공간 객체(Geometry)·위상관계(Topology)를 OGC Simple Features 표준 기반 저장·조회·분석하는 전문 DB - 위상관계 판별하는 OGC 표준 공간 연산자(Equals/Intersects/Contains/Distance/Touches) + MBR 계층 그룹화로 질의 효율화하는 R-Tree/R+-Tree/R*-Tree 인덱스 포함 |
+| **정의** | 점·선·면 등 공간 객체(Geometry)와 위상관계를 OGC Simple Features 표준으로 저장·분석하는 전문 DB이다. OGC 공간 연산자와 MBR 계층 기반의 R-Tree·R+-Tree·R*-Tree 인덱스를 포함한다. |
 | **키워드** | OGC Simple Features, Geometry(Point/LineString/Polygon), MBR, DE-9IM, ST_Intersects/ST_Contains, R-Tree/R+-Tree/R*-Tree, PostGIS |
 | **개념도** | `[공간 데이터베이스]` = `[공간 데이터 저장모델: Point/Line/Polygon]` + `[공간 인덱스: R-Tree(MBR 기반)]` + `[공간 함수: ST_*]`<br>&nbsp;&nbsp;&nbsp;&nbsp;`▼ (공간 쿼리 처리)`<br>`[1단계 필터: R-Tree로 MBR만 비교, 후보 추출(False Positive 포함)]` ➔ `[2단계 정밀판별: DE-9IM으로 실제 기하 계산, 정확한 결과 반환]`<br>&nbsp;&nbsp;&nbsp;&nbsp;`▼ (R-Tree 계층 구조)`<br>`[루트: MBR1, MBR2] → [내부노드: MBR3~6] → [리프: 실제 객체]` |
 | **구성요소** | 1. **공간 객체 계층(OGC Simple Features)**: Geometry 추상클래스 하위 - Point(단일 좌표)·LineString(연결 좌표 시퀀스, 도로·강)·Polygon(닫힌 면, 구역·건물)<br>2. **공간 DB 3대 구성**: 저장모델(Point/Line/Polygon), 공간 인덱스(R-Tree, MBR 기반), 공간 함수(ST_Intersects, ST_Contains, ST_Distance 등)<br>3. **5대 공간 연산자(이·인·컨·디·터)**: Equals(기하학적 동일)·Intersects(어떤 방식으로든 교차)·Contains(A가 B 완전포함)·Distance(거리 계산)·Touches(경계만 접촉) — 모두 DE-9IM 패턴으로 위상관계 정의<br>4. **공간 연산자 2단계 처리(필·정)**: 필터 단계(R-Tree로 MBR만 비교 → 후보 집합 추출, 빠르지만 False Positive 포함) → 정밀 판별 단계(DE-9IM으로 실제 기하 정밀계산, 정확한 결과)<br>5. **R-Tree 계열**: MBR 계층 그룹화한 균형 트리(모든 리프 동일 깊이), 삽입 시 MBR 면적 최소화 기준 노드 선택 |

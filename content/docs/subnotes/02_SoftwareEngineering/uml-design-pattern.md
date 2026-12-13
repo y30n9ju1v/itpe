@@ -18,7 +18,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **객체지향 설계 원칙 (SOLID), UML 모델링 및 GoF 디자인 패턴** |
-| **정의** | 고품질 객체지향 설계 **5대 원칙(SOLID)** + 시스템 구조/동적행위 시각화 표준모델링언어 **UML** + 반복 설계문제 해결 **GoF 디자인패턴(생·구·행)** 종합 설계기술 |
+| **정의** | 고품질 객체지향 설계를 위한 **5대 원칙(SOLID)**, 시스템 구조와 동적 행위를 시각화하는 표준 모델링 언어 **UML**, 반복되는 설계 문제를 해결하는 **GoF 디자인 패턴(생·구·행)**을 아우르는 종합 설계 기술이다. |
 | **키워드** | SOLID, 정적/동적 UML, 생·구·행 디자인 패턴, 프록시 패턴, DI/IoC, Spring AOP |
 | **개념도** | `[ 클라이언트 ]` ➔ `[ 프록시 (대리자) ]` ── 인터페이스 동일 구현<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`│ (권한 체크 / 로깅 / 캐싱 부가 기능 수행)`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▼ 접근 제어`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`[ 실제 대상 객체 (Real Subject) ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`[ 구조 패턴 중 '프록시 패턴(Proxy Pattern)' 예시 ]` |
 | **구성요소** | 1. **SOLID 5대 원칙**: SRP(단일책임), OCP(확장개방/변경폐쇄), LSP(서브타입 치환성), ISP(인터페이스 분리), DIP(추상화 의존)<br>2. **정적 UML**: 클래스(정적관계), 컴포넌트(구현모듈 단위), 배치(하드웨어 토폴로지)<br>3. **동적 UML**: 유스케이스(기능요구사항), 시퀀스(시간별 메시지흐름), 상태(객체상태 전이)<br>4. **GoF 생성 패턴(5개)**: Singleton, Factory Method, Abstract Factory, Builder, Prototype<br>5. **GoF 구조 패턴(7개)**: Adapter, Bridge, Composite, Decorator, Facade, Flyweight, Proxy<br>6. **GoF 행위 패턴(11개)**: Strategy, Observer, Template Method, State, Command, Iterator 등<br>7. **프록시 패턴 4대 유형**: 가상 프록시(Virtual-고비용 객체 지연초기화, 예 이미지로딩), 보호 프록시(Protection-접근권한 제어), 원격 프록시(Remote-타 주소공간 대리, 예 gRPC Stub), 캐싱 프록시(Caching-결과캐싱 성능향상) |

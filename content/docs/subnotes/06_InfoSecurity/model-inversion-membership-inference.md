@@ -17,7 +17,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **AI 시스템 취약점 분류체계 및 모델 전도 공격(Model Inversion Attack)** |
-| **정의** | AI 취약점 3단계(학·추·인) 분류체계 + **모델 전도 공격**: 모델 출력(예측·신뢰도) 역분석 → 학습데이터 민감정보 재구성 (모델의 데이터 "기억" 성질 악용) |
+| **정의** | AI 시스템의 학습·추론·인프라 3단계 취약점 분류체계와, 모델이 학습 데이터를 기억하는 성질을 악용해 예측값·신뢰도 출력을 역분석함으로써 민감한 학습 데이터를 재구성하는 모델 전도·멤버십 추론 공격이다. |
 | **키워드** | Data Poisoning, Backdoor, Adversarial Examples, Model Inversion, Membership Inference, 화이트박스/블랙박스, Fredrikson 2015 |
 | **개념도** | **[ 모델 전도 공격 동작 흐름 ]**<br>`[ 공격자 ] ──➔ [ 쿼리: 다양한 입력값 반복 전송 ] ──➔ [ AI 모델(안면인식 등) ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`│ 출력: 예측 클래스 + 신뢰도 점수`<br>`[ 공격자 ] ◀── 역추론 최적화(Fredrikson 기법) ◀── [ 학습 이미지 근사 복원 ]` |
 | **구성요소** | 1. **학습 단계**: 데이터 중독(악의적 샘플 주입 → 모델 편향), 백도어 공격(특정 트리거 은닉 학습)<br>2. **추론 단계**: 적대적 예제(미세 노이즈 → 오분류), 모델 전도(출력→학습데이터 복원), 멤버십 추론(데이터 학습포함 여부 판별), 모델 추출(쿼리 반복 → 모델 복제)<br>3. **인프라·공급망**: 오염된 공개 사전학습 모델(허깅페이스 등), 양자화·압축 과정 백도어 삽입<br>4. **화이트박스 공격**: 파라미터·그래디언트 직접 접근 — 내부자/연구 시나리오<br>5. **블랙박스 공격**: API 응답(신뢰도 점수)만으로 역추론 — 최상위 클래스만 반환하는 정보최소화가 효과적 방어 |

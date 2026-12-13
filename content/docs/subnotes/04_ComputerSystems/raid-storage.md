@@ -17,7 +17,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **저장장치 중복 배열 (RAID, Redundant Array of Independent Disks) 및 Write Penalty** |
-| **정의** | 복수 독립 물리디스크 논리적 통합 → 데이터분산(Striping)+오류정정(Parity)으로 **디스크 I/O속도·가용성 신뢰도 극대화하는 다중화 기술** |
+| **정의** | 복수의 독립된 물리 디스크를 논리적으로 통합하는 저장장치 다중화 기술이다. 데이터 분산(Striping)과 오류 정정(Parity)을 결합해 디스크 I/O 속도와 가용성·신뢰도를 높인다. |
 | **키워드** | Striping / Mirroring / Parity, RAID 0/1/5/6, RAID 10, Write Penalty, SSD RAID Wear-out |
 | **개념도** | **[ RAID 5 (분산 패리티) ]** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**[ RAID 6 (이중 분산 패리티) ]**<br>디스크1 &nbsp;&nbsp;&nbsp;&nbsp; 디스크2 &nbsp;&nbsp;&nbsp;&nbsp; 디스크3 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;디스크1 &nbsp;&nbsp;&nbsp;&nbsp; 디스크2 &nbsp;&nbsp;&nbsp;&nbsp; 디스크3 &nbsp;&nbsp;&nbsp;&nbsp; 디스크4<br>`[Block A1] [Block A2] [Parity A] (A행 패리티)` &nbsp;&nbsp;&nbsp;`[Block A1] [Block A2] [Parity AP] [Parity AQ] (A행 이중패리티)`<br>`[Block B1] [Parity B] [Block B2]` &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`[Block B1] [Parity BP] [Parity BQ] [Block B2]`<br>`[Parity C] [Block C1] [Block C2]` &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`[Parity CP] [Parity CQ] [Block C1] [Block C2]` |
 | **구성요소** | 1. **스트라이핑(Striping)**: 데이터 블록단위 분할 → 복수디스크 분산저장 → 병렬I/O<br>2. **미러링(Mirroring)**: 유실방지 → 동일 복사본 2개 이상 디스크에 동시 100% 기록<br>3. **패리티(Parity)**: 소실복구용 → XOR 비트연산으로 오류정정정보 도출<br>4. **Write Penalty**: RAID 5/6 → 1블록 쓰기마다 기존데이터/패리티 읽기→재계산→쓰기 → 병목유발 |

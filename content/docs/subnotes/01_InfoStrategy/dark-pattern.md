@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **다크패턴 (Dark Pattern)** |
-| **정의** | UI/UX 설계 → 의도치 않은 행동(불필요구매·개인정보제공·해지방해) 유도 → 기업이익 편취하는 기만적 설계기법, 개인정보보호법·공정거래법 위반 직결 |
+| **정의** | 다크패턴은 교묘한 UI/UX 설계로 사용자의 불필요한 구매, 개인정보 제공, 해지 방해 등 의도치 않은 행동을 유도해 기업 이익을 편취하는 기만적 설계 기법이다. 이는 개인정보보호법과 공정거래법 위반으로 직결된다. |
 | **키워드** | 기만적 UI/UX, 숨겨진 구독, 로치모텔, 확인수치심, GDPR, 전자상거래법 |
 | **개념도** | `[ 사용자 화면 ] ──기만적 설계(숨·확·속·바·가·사·우·숨)──➔ [ 의도치 않은 행동(구매/동의/해지실패) ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▼`<br>`[ 대응(기·정·설) ] ──➔ [ 규제(개인정보보호법·GDPR·공정위 가이드라인) ]` |
 | **구성요소** | 1. **숨겨진 구독**: 무료체험 후 자동 유료전환<br>2. **확인 수치심(Confirmshaming)**: 거부 선택지에 죄책감 문구<br>3. **속임수 질문**: 이중부정 등 혼란스러운 레이블<br>4. **바퀴벌레 트랩(Roach Motel)**: 가입은 쉽고 해지는 극도로 복잡<br>5. **가짜 긴박감**: 인위적 마감·희소성 표시<br>6. **사생활 주커링**: 개인정보 공유 기본값 설정<br>7. **우선 강조(Misdirection)**: 특정 선택지 시각적 유도<br>8. **숨겨진 비용**: 결제 마지막 단계에 추가비용 노출 |

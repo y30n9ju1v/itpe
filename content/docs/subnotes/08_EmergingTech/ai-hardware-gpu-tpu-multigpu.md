@@ -18,7 +18,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **AI 학습 전용 프로세서 (GPU/TPU) 및 딥러닝 멀티 GPU 분산학습 기술** |
-| **정의** | 병렬 부동소수점 연산에 특화된 범용 프로세서 **GPU**와 텐서 연산 전용 ASIC **TPU**를 비교하고, 단일 GPU 한계를 초과하는 대형 모델을 여러 GPU에 분산 학습시키는 **멀티 GPU 기술** |
+| **정의** | 병렬 부동소수점 연산에 특화된 범용 프로세서 **GPU**와 텐서 연산 전용 ASIC인 **TPU**의 특성을 비교하고, 단일 GPU 한계를 넘는 대형 모델을 여러 GPU에 분산 학습시키는 **멀티 GPU 기술**이다. |
 | **키워드** | CUDA Core vs Systolic Array, FLOPS/Watt, 데이터/모델/파이프라인/텐서 병렬화, All-reduce, DeepSpeed ZeRO |
 | **개념도** | **[ 멀티 GPU 데이터 병렬화 + All-reduce ]**<br>`[GPU1: 모델복사본+미니배치1] [GPU2: 모델복사본+미니배치2] ... [GPUn]`<br>`   ↓ 각자 그래디언트 계산`<br>`   → Ring All-reduce(NCCL)로 전체 GPU 그래디언트 집계 →  전 GPU 가중치 동기화 갱신` |
 | **구성요소** | 1. **GPU (CUDA Core)**: 범용 병렬 연산, PyTorch/TensorFlow 폭넓은 생태계 지원, H100 등 고가<br>2. **TPU (Systolic Array)**: MAC 연산 파이프라인 처리로 메모리 접근 최소화, GPU 대비 2~5배 에너지 효율<br>3. **데이터 병렬화**: 미니배치를 GPU별로 분배, All-reduce로 그래디언트 집계 (구현 쉬움)<br>4. **모델/파이프라인/텐서 병렬화**: 레이어·마이크로배치·행렬을 GPU 간 분할해 메모리 초과 대형 모델 학습<br>5. **DeepSpeed ZeRO**: 옵티마이저 상태까지 GPU 간 분산시켜 조 단위 파라미터 학습 지원<br>6. **Ring All-reduce(NCCL)**: N개 GPU를 논리적 링 연결 → 인접끼리만 통신, Reduce-Scatter→All-gather 2단계 → 특정 GPU 트래픽 집중 없이 대역폭효율 95%+ |

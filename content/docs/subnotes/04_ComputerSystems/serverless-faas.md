@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **서버리스 컴퓨팅 (Serverless Computing) / FaaS (Function as a Service)** |
-| **정의** | 서버 인프라 관리 없이 함수(Function) 단위 코드 실행하는 클라우드 모델 → 제공자가 프로비저닝·스케일링·가용성 자동관리, 실행 자원만 과금(Pay-per-use) |
+| **정의** | 개발자가 서버 인프라를 직접 관리하지 않고 함수(Function) 단위로 코드를 실행하는 클라우드 모델이다. 제공자가 프로비저닝·스케일링을 자동 관리하며 실행한 자원만큼 과금(Pay-per-use)한다. |
 | **키워드** | FaaS, IaaS/PaaS/CaaS 비교, 콜드 스타트, 이벤트 트리거, Pay-per-use, AWS Lambda |
 | **개념도** | `[ 이벤트 트리거(HTTP·메시지·스케줄) ] ➔ [ FaaS 플랫폼: 함수 컨테이너 자동 생성(0→N) ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▼`<br>`[ 함수 실행(실행시간·메모리 과금) ] ➔ [ 외부 저장소(상태 비저장이므로 DB/S3 등 필요) ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▲ (첫 호출 시 콜드 스타트 지연 수백ms~수초)` |
 | **구성요소** | 1. **인프라 추상화**: 서버 프로비저닝·패치·관리 불필요<br>2. **이벤트 기반 실행**: HTTP·메시지·스케줄 트리거 → 자동 실행<br>3. **자동 스케일링**: 요청 수 따라 0→N개 인스턴스 자동확장<br>4. **사용량 기반 과금**: 실행시간·메모리 기준, 유휴비용 없음<br>5. **서비스 모델 계층**: IaaS(OS·미들웨어 직접관리, EC2) → PaaS(앱코드만, Elastic Beanstalk) → CaaS(컨테이너, EKS/GKE) → **FaaS(함수코드만, Lambda)** |

@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **IPv6(Internet Protocol version 6)** |
-| **정의** | 128비트 주소체계, 사실상 무한 주소공간+보안·QoS·자동설정 기본탑재한 차세대 IP, IPv4 주소고갈·헤더복잡성·보안한계 근본해결 설계 |
+| **정의** | 128비트 주소 체계로 사실상 무한한 주소 공간을 제공하며 보안·QoS·자동설정을 기본 탑재한 차세대 인터넷 프로토콜이다. IPv4의 주소 고갈과 헤더 복잡성, 보안 한계를 근본적으로 해결한다. |
 | **키워드** | 128비트 주소, 고정 40바이트 헤더, 확장 헤더 체인, PMTUD, 이중스택/터널링/NAT64, SLAAC |
 | **개념도** | IPv6 고정 헤더(40B): Version(4)｜Traffic Class(8)｜Flow Label(20) / Payload Length(16)｜Next Header(8)｜Hop Limit(8) / Source(128) / Destination(128)<br>확장 헤더 체인: IPv6헤더 → [Hop-by-Hop] → [Routing] → [Fragment] → TCP/UDP |
 | **구성요소** | 1. **헤더 필드**: Traffic Class(QoS분류, IPv4 TOS 대응), Flow Label(동일흐름 식별), Hop Limit(IPv4 TTL 동일) / IPv4 대비 체크섬·단편화필드·IHL·Options 제거<br>2. **패킷 단편화**: IPv4는 라우터/호스트 모두 단편화(MTU 기본 576B), IPv6는 송신호스트만 단편화 → 라우터 초과 시 드롭+ICMPv6 "Packet Too Big" 응답, PMTUD 필수(MTU 기본 1,280B)<br>3. **이중 스택**: IPv4+IPv6 동시운용, DNS 응답따라 자동선택<br>4. **터널링**: IPv6 패킷 → IPv4 캡슐화(6in4, 6to4, Teredo, ISATAP)<br>5. **NAT64+DNS64**: IPv6전용 호스트 → NAT64 경유 IPv4 서버접근, DNS64가 AAAA 부재 시 A레코드 합성응답 |

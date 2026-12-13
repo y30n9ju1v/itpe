@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **AI 생성 코드·오픈웨이트(Open-weight) 모델의 오픈소스 라이선스 리스크** |
-| **정의** | 생성형AI 학습코드베이스 기반 코드생성·오픈웨이트모델 활용 시 원본오픈소스 라이선스 의무(고지·소스공개·동일조건배포) 승계여부 불분명 → 컴플라이언스 리스크 발생 |
+| **정의** | 생성형 AI가 학습한 코드베이스 기반 코드 생성이나 오픈웨이트 모델 활용 시, 원본 오픈소스 라이선스 의무(고지·소스 공개·동일조건 배포)의 승계 여부가 불분명해 발생하는 컴플라이언스 리스크이다. |
 | **키워드** | License Contamination, Provenance, Copyleft, 오픈웨이트(Llama/Gemma), SBOM, SCA, SPDX |
 | **개념도** | `[ 정책 수립 ]` → `[ 코드생성단계 검증 (사전) ]` → `[ 커밋단계 스캔 (CI/CD) ]` → `[ SBOM 생성·관리 ]` → `[ 정기 감사 ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▲ Copyleft 코드 혼입 시 병합 차단(게이트)` |
 | **구성요소** | 1. **Permissive(MIT/Apache 2.0)**: 저작권고지 유지의무, 고지누락 시 침해소지<br>2. **Copyleft(GPL/AGPL)**: 파생물 동일라이선스 공개의무, 학습데이터 혼입 시 생성코드 GPL오염<br>3. **오픈웨이트모델 라이선스**: 상업이용제한·재배포조건 모델별상이(Llama/Gemma), 파인튜닝·임베딩 시 위반가능<br>4. **핵심위험 3가지**: 출처불투명성(추적불가), 라이선스오염(암묵적혼입), 저작권귀속 법적불확실성<br>5. **컴플라이언스 점검항목**: 코드유사도검사(Clone Detection), 라이선스자동식별(SPDX 태깅), SBOM작성, 모델출처확인, 재배포조건 체크리스트화 |

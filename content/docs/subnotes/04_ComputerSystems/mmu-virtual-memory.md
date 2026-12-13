@@ -17,7 +17,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **가상 메모리 (Virtual Memory) 및 메모리 관리 유닛 (MMU, Memory Management Unit)** |
-| **정의** | 물리 메모리의 한계를 극복하기 위해 보조기억장치를 확장 활용하는 **가상 메모리 기술**과, 가상-물리 주소를 하드웨어적으로 고속 변환하고 불법 접근을 보호하는 **MMU 장치** |
+| **정의** | 물리 메모리의 용량 한계를 극복하기 위해 보조기억장치를 확장 활용하는 **가상 메모리 기술**과, 가상·물리 주소를 하드웨어로 고속 변환하고 불법 접근을 막는 **MMU 장치**이다. |
 | **키워드** | Paging/Segmentation, 내부/외부 단편화, TLB 캐시, Page Fault, 쓰래싱 (Thrashing), Segmentation Fault |
 | **개념도** | `[ CPU (가상 주소 Virtual Address) ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;`│`<br>&nbsp;&nbsp;&nbsp;&nbsp;`├─ [ TLB 캐시 검색 (고속 변환 버퍼) ] ── Hit ──➔ [ 물리 주소 (RAM) 액세스 ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;`▼ Miss`<br>`[ MMU (Page Table Walk) ] ➔ [ Page Table (RAM 적재) ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;`│`<br>&nbsp;&nbsp;&nbsp;&nbsp;`└─➔ [ Page Fault (페이지 결함 인터럽트) ] ➔ [ OS 스왑 아웃/인 구동 (LRU 등) ] ➔ [ 스왑디스크 ]` |
 | **구성요소** | 1. **MMU (하드웨어)**: 가상→물리주소 고속변환, 침범탐지(Protection Register), 다중레벨 페이지워킹<br>2. **TLB (Translation Lookaside Buffer)**: MMU 내장, 최근 변환된 페이지테이블 엔트리 캐싱 연상메모리<br>3. **페이징 (Paging)**: 가상/물리 주소공간을 고정크기(예 4KB) 분할관리, 내부단편화 가능<br>4. **세그멘테이션 (Segmentation)**: 코드·데이터·스택 등 논리단위(가변크기) 분할관리, 외부단편화 가능 |

@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **멀티미디어 스트리밍 프로토콜 (RTMP/HLS/DASH/RTSP/WebRTC/SRT)** |
-| **정의** | 오디오·영상 데이터를 실시간(Live)·주문형(VOD)으로 전송하는 통신규약, 전송계층·지연요구·플랫폼호환성에 따라 상이한 프로토콜 사용 |
+| **정의** | 오디오와 영상 데이터를 실시간(Live) 또는 주문형(VOD)으로 전송하기 위한 네트워크 통신 규약이다. 전송 계층 특성, 허용 지연 시간, 플랫폼 호환성에 따라 적합한 프로토콜을 선택한다. |
 | **키워드** | RTMP, HLS(m3u8), DASH(mpd), RTSP/RTP, WebRTC(SRTP), SRT, ABR(어댑티브 비트레이트) |
 | **개념도** | **[ OTT 스트리밍 파이프라인 ]**<br>`[ 인코더 ] ──RTMP(인제스트, TCP)──➔ [ 스트리밍 서버 ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▼ 트랜스코딩(1080p/720p/480p)`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`[ CDN ] ──HLS(.m3u8)/DASH(.mpd)──➔ [ 클라이언트 (ABR 알고리즘) ]`<br>`(실시간 참여) [ 시청자 ] ◀──WebRTC(P2P, UDP/SRTP)──▶ [ 시청자 ]` |
 | **구성요소** | 1. **RTMP**: TCP기반, 1~3초 지연, Adobe Flash 기반 저지연 인제스트(OBS→서버 업로드)<br>2. **HLS**: HTTP/TCP기반, 10~30초 지연, Apple 개발, ts/m4s 세그먼트+m3u8 매니페스트로 VOD·라이브 전송<br>3. **DASH**: HTTP/TCP기반, MPEG 표준 어댑티브 비트레이트, mpd 매니페스트<br>4. **RTSP**: TCP/UDP기반, 1초 미만 지연, RTP로 데이터전송하는 제어 프로토콜(IP카메라·IPTV)<br>5. **WebRTC**: UDP(SRTP)기반, 200ms 미만 지연, P2P·브라우저내장·종단간 암호화(화상회의)<br>6. **SRT**: UDP기반, 0.1~1초 지연, ARQ 기반 패킷손실 복구, 방송 원격제작 활용 |

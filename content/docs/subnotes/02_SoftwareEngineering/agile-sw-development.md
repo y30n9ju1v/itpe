@@ -18,7 +18,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **애자일 개발방법론 (Agile Software Development)** |
-| **정의** | 고불확실성 환경 → 짧은 개발주기(Sprint) 반복, 작동SW 신속인도 + 고객피드백 상시반영하는 **고객/인간 중심 개발방법론** |
+| **정의** | 불확실성이 높은 환경에서 짧은 개발 주기(Sprint)를 반복하며 작동하는 소프트웨어를 신속히 인도하고, 고객 피드백을 상시 반영하는 **고객·인간 중심 개발방법론**이다. |
 | **키워드** | 애자일 4대 선언, 스크럼(계·스·일·데·회), XP(용·단·의·피·존), 대규모 애자일(SAFe), CBD vs Agile |
 | **개념도** | `[제품 백로그]` (요구사항 우선순위화)<br>&nbsp;&nbsp;&nbsp;&nbsp;`│`<br>&nbsp;&nbsp;&nbsp;&nbsp;`▼`<br>`[스프린트 계획회의]` ➔ `[스프린트 (1~4주)]` (일일 데일리 스크럼 15분) ➔ `[잠재적 인도 가능 제품]`<br>&nbsp;&nbsp;&nbsp;&nbsp;`▲&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│`<br>&nbsp;&nbsp;&nbsp;&nbsp;`└───────────────── [리뷰 및 회고] ──────────────────────┘` |
 | **구성요소** | 1. **스크럼 3대 역할**: PO(백로그관리), SM(장애제거), 개발팀<br>2. **스크럼 5대 의식**: 스프린트계획, 스프린트(수행), 일일스크럼, 리뷰(데모), 회고<br>3. **XP 5대 가치**: 용기·단순성·의사소통·피드백·존중<br>4. **XP 실천법**: TDD, 짝프로그래밍, 리팩토링, 공동소유권, CI<br>5. **TDD 사이클**: ①Red(실패테스트 선작성, 인터페이스 명확화) → ②Green(최소구현, 중복 임시허용) → ③Refactor(스멜제거·가독성↑, 회귀방지) — 테스트코드=살아있는 명세서<br>6. **SAFe**: Portfolio→Large Solution→Program→Team 전사확장 프레임워크<br>7. **장점**: 빠른피드백, 변경수용, 리스크조기발견, 팀자율성, 고객만족, 투명성<br>8. **단점**: 문서부족, 스코프크리프, 대규모팀 한계, 고객참여 필수, 장기계획 불확실, 팀역량 의존 |

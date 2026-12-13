@@ -15,7 +15,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **CPU 주소지정방식 (Addressing Mode)** |
-| **정의** | 명령어 내 피연산자(Operand) 필드 해석 → 실데이터 저장 유효주소(EA, Effective Address) 결정 규칙집합, 방식별 메모리접근 횟수·주소범위 상이 |
+| **정의** | 명령어 내 피연산자(Operand) 필드를 해석해 실제 데이터가 저장된 유효주소(EA)를 결정하는 규칙 집합이다. 선택 방식에 따라 메모리 접근 횟수와 표현 가능한 주소 범위가 달라진다. |
 | **키워드** | 유효주소(EA), Immediate/Direct/Indirect, PC Relative, Base/Indexed, RISC vs CISC |
 | **개념도** | `[Opcode] [Operand]` → 주소지정방식 적용 → `유효주소(EA) 결정` → `실제 데이터 획득`<br>`즉시: EA=피연산자 자체(0회 접근)` → `직접: EA=Operand(1회)` → `간접: EA=M[Operand](2회↑)` → `인덱스: EA=Index+Offset` |
 | **구성요소** | 1. **비메모리 접근**: Immediate(즉시, 상수내장), Register(레지스터값 자체)<br>2. **메모리 직접/간접**: Direct(EA=Operand), Indirect(EA=M[Operand]), Register Indirect(EA=M[Register], C언어 `*ptr`)<br>3. **변위(Displacement) 방식**: PC Relative(EA=PC+Offset, 분기·PIC), Base Register(EA=Base+Offset, 세그먼트), Indexed(EA=Index+Offset, 배열접근)<br>4. **RISC vs CISC 설계철학**: RISC(ARM/RISC-V)=Load/Store만 허용, 연산은 레지스터간 수행 / CISC(x86)=연산명령어도 메모리 직접접근 허용 |

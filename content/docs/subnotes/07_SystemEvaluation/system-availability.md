@@ -17,7 +17,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **시스템 신뢰성 (Reliability) 및 고가용성 (HA, High Availability) 가동율 평가** |
-| **정의** | 오작동없이 연속동작하는 신뢰도 + 장애대비 즉시복구되는 가용성 → **MTBF/MTTR 기반 정량평가, 직/병렬 수학적 가동율 산출** |
+| **정의** | 시스템이 오작동 없이 연속 동작하는 성질인 신뢰도와 장애 발생 시 즉시 복구되어 정상 가동되는 가용성을 평가하는 기법이다. MTBF·MTTR을 기반으로 정량 평가하며 직렬·병렬 구성의 가동률을 수학적으로 산출한다. |
 | **키워드** | MTBF, MTTF, MTTR, 가용율 공식 (A), 직렬 vs 병렬 신뢰성, SRE (사이트 신뢰성 공학), 에러 버짓 (Error Budget) |
 | **개념도** | **[ 시스템 고장 및 복구 생명주기 타임라인과 가용성 수식 구조 ]**<br>`├─────── 가동 동작 (UP) ───────┤ (고장 발생) ├── 수리 (DOWN) ──┤ (복구 완료) ├────── 가동 동작 (UP) ──────┤`<br>`│◀──────────  MTTF  ──────────▶│◀─────  MTTR  ─────▶│◀──────────  MTTF  ──────────▶│`<br>`│◀───────────────────────────────────────  MTBF  ──────────────────────────────────────▶│`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**[ 가중 신뢰성 계산 구조 ]**<br>&nbsp;&nbsp;&nbsp;&nbsp;`[ 직렬 구조 : A ➔ B ] ➔ 가동율 = A * B` &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`[ 병렬 이중화 구조 (Parallel) ] ➔ 가동율 = 1 - (1 - A)(1 - B)` |
 | **구성요소** | 1. **MTTF**: 평균고장시간, 수리불가 장비수명 또는 최초고장까지 평균동작시간<br>2. **MTTR**: 평균수리시간, 고장시점→탐지→복구완료 소요시간 평균<br>3. **MTBF**: 평균고장간격, $MTBF = MTTF + MTTR$, 고장~다음고장 사이시간<br>4. **고가용성(HA)**: Active-Active 클러스터링, 무중단 백업장치 → 다운타임 수분이내 제어 |

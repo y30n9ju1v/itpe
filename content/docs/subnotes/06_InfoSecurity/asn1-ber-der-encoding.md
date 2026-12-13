@@ -17,7 +17,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **ASN.1 Tag 인코딩(Long-form Tag Number Encoding)과 BER·DER·CER 비교** |
-| **정의** | 플랫폼 독립적 데이터구조 기술언어 ASN.1의 TLV 구조 중 태그번호 31 이상 표현 **Long-form Tag Encoding** 방식 + 바이트스트림 생성규칙 **BER·DER·CER**의 X.509 인증서 적용 |
+| **정의** | 플랫폼 독립적 데이터 구조 기술언어 ASN.1의 TLV 구조에서 태그 번호 31 이상을 표현하는 Long-form Tag 인코딩 방식과, X.509 인증서 등에 쓰이는 바이트 스트림 인코딩 규칙(BER·DER·CER)이다. |
 | **키워드** | TLV, Long-form Tag, BER/DER/CER, X.509, 유일성(Uniqueness), CVE-2019-0880 |
 | **개념도** | **[ Long-form Tag Number Encoding 디코딩 절차 ]**<br>`Tag 바이트: [클래스 2bit][구성여부 1bit][태그번호 5bit]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▼ 하위5비트=11111(0x1F) 이면 Long-form`<br>`예시(태그번호256): [1F] [82] [00]`<br>&nbsp;&nbsp;`1F: Long-form 표시 ➔ 82: MSB=1(계속),하위7bit=0000010 ➔ 00: MSB=0(종료),하위7bit=0000000`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▼ 하위7bit 연결`<br>&nbsp;&nbsp;&nbsp;&nbsp;`0000010_0000000 = 256 (태그번호 확정)` |
 | **구성요소** | 1. **TLV 구조**: Tag(타입식별)-Length(데이터길이)-Value(실제데이터) 순서 ASN.1 기본 인코딩 단위<br>2. **Short-form Tag**: 태그번호 0~30, 1바이트 표현<br>3. **Long-form Tag**: 태그번호 31 이상 — 첫바이트 하위5비트=11111 시작 → 이후 바이트 MSB로 연속여부 표시 → 하위7비트씩 연결해 번호 산출<br>4. **BER**: 정형/부정형 길이 모두허용 → 인코딩 방법 다수(유일성 미보장)<br>5. **DER**: 유일 인코딩 방법만 허용(최소바이트 길이 강제) → X.509 인증서·전자서명 필수<br>6. **CER**: DER처럼 유일 + 부정형 길이 허용 → 스트리밍 최적화(LDAP·대용량 메시지) |

@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **MODBUS 프로토콜 (산업 제어 통신 표준)** |
-| **정의** | 1979년 Modicon 개발 산업용 직렬통신 프로토콜, PLC·센서·액추에이터 등 ICS/SCADA 장치간 데이터교환용 마스터-슬레이브 방식 오픈표준 |
+| **정의** | 1979년 Modicon이 개발한 산업용 직렬 통신 오픈 표준 프로토콜이다. PLC·센서·액추에이터 등 ICS·SCADA 장치 간 데이터를 교환하기 위해 마스터-슬레이브 방식으로 동작한다. |
 | **키워드** | 마스터-슬레이브, RTU/ASCII/TCP, Coil/Discrete Input/Holding/Input Register, Function Code, OT 보안 |
 | **개념도** | **[ MODBUS 마스터-슬레이브 폴링 구조 ]**<br>`[ 마스터 (SCADA/HMI) ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;`│ 요청 (Function Code + 주소)`<br>&nbsp;&nbsp;&nbsp;&nbsp;`▼`<br>`[ 슬레이브 1 (PLC) ] [ 슬레이브 2 (센서) ] ... [ 슬레이브 N (최대 247개) ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;`└─ RS-232/485(RTU/ASCII) 또는 이더넷 TCP 502포트로 응답 회신` |
 | **구성요소** | 1. **마스터-슬레이브 구조**: 마스터 1대가 요청 시작 → 최대 247개 슬레이브 응답<br>2. **MODBUS RTU/ASCII**: RS-232/485 직렬기반, RTU=바이너리(최다사용), ASCII=사람이 읽기쉬운 인코딩<br>3. **MODBUS TCP/IP**: 이더넷(TCP 502포트) 기반, 현대공장 주류방식<br>4. **레지스터 4종**: Coil(1bit R/W), Discrete Input(1bit R), Holding Register(16bit R/W), Input Register(16bit R)<br>5. **주요 Function Code**: 0x01(Coil읽기), 0x03(Holding읽기), 0x06(단일쓰기), 0x10(다중쓰기) |

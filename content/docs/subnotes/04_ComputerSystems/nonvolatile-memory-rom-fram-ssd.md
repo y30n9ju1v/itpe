@@ -17,7 +17,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **비휘발성 메모리·저장장치 (ROM, FRAM, SSD) 기술 비교** |
-| **정의** | 전원 차단에도 데이터 유지 → 펌웨어용 **ROM 계열**, 강유전체 분극 고속·고내구 **FRAM**, NAND 기반 대용량 **SSD** |
+| **정의** | 전원이 꺼져도 데이터를 유지하는 비휘발성 저장 기술로, 펌웨어용 **ROM 계열**, 강유전체 분극을 이용한 고속·고내구 **FRAM**, NAND 플래시 기반 대용량 **SSD**로 구분한다. |
 | **키워드** | Mask ROM/PROM/EPROM/EEPROM/Flash, NOR/NAND Flash, XIP, FRAM 분극(Polarization), SLC/MLC/TLC/QLC, Write Amplification |
 | **개념도** | `전원 인가 → NOR Flash(BIOS/UEFI) 실행 → POST → 부트 디바이스 탐색 → SSD/HDD OS 로드`<br>`[ FRAM ]`: 강유전체 커패시터 분극 방향(↑=1, ↓=0) 저장 → 전원차단 유지<br>`[ SSD ]`: NAND 셀(SLC~QLC) 블록 단위 저장, Wear Leveling → 균등마모 분산 |
 | **구성요소** | 1. **ROM 계열**: Mask ROM(제조고정, 소거불가) → PROM(퓨즈1회) → EPROM(UV소거) → EEPROM(전기적 바이트소거) → Flash(전기적 블록소거)<br>2. **NOR/NAND Flash**: NOR → XIP(제자리실행) 지원, 부트로더용 / NAND → 고용량·저가, SSD·USB용<br>3. **FRAM**: 강유전체(PZT) 분극상태 저장 → DRAM급 속도 + Flash급 비휘발성<br>4. **SSD 성능유지 3종**: Wear Leveling(쓰기 균등분산), TRIM(삭제블록 사전정리), Over-Provisioning(예비공간 7~28%) |

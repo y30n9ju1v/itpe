@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **OLAP(On-Line Analytical Processing) vs OLTP(On-Line Transaction Processing) 비교 및 분리 운영** |
-| **정의** | 대량 데이터 다차원 뷰 제공하는 OLAP ↔ 거래 데이터 정확 처리하는 OLTP 비교 → 목적·특성 상이 → 운영DB/분석DB(DW) 분리 운영 근거 |
+| **정의** | 대량 데이터의 다차원 분석 뷰를 제공하는 OLAP과 실시간 거래 데이터를 정확히 처리하는 OLTP의 특성을 비교하는 체계이다. 서로 다른 워크로드와 성능 요구사항 때문에 운영 DB와 분석 DB(DW)를 분리 운영한다. |
 | **키워드** | Drill Down/Up, Slice/Dice, ACID, Star/Snowflake Schema, ETL, Schema on Write |
 | **개념도** | `[운용시스템](SCM/ERP/MES)`▶`OLTP DB`──ETL──▶`Staging`──▶`DW/DM`◀──`OLAP`◀──`[분석시스템](EIS/BI)` |
 | **구성요소** | 1. **OLAP 기능적 특징**: 중복·집계·소트·차원별 그룹 → Drill Down/Up·Pivot·Slice·Dice, MOLAP/ROLAP/DOLAP 구현<br>2. **OLTP 기능적 특징**: 트랜잭션 ACID 보장, Insert/Update/Commit/Rollback, TP-monitor/CS/EJB/ODBC 구현<br>3. **OLAP 데이터 특징**: 중복·집계 컬럼 - 스타/스노우플레이크 스키마 - Read Only - 시계열·그룹 분석용<br>4. **OLTP 데이터 특징**: 정규화로 중복 최소화 - ER모델 - Repeatable Read·락킹 - 무결성 유지<br>5. **분리 운영 필요성**: 서비스(배치→운영DB 지연 방지)·성능(병행처리 저하 방지)·관리(백업/복구 방식 차이 반영) |

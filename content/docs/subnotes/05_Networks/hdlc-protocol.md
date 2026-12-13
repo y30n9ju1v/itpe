@@ -17,7 +17,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **HDLC (High-level Data Link Control) 프로토콜** |
-| **정의** | ISO 13239 제정 비트지향 데이터링크 프로토콜, 전이중·반이중 오류/흐름/순서제어 제공 → PPP·X.25·Frame Relay 등 다수 프로토콜 기반 동기식 전송규격 |
+| **정의** | ISO 13239로 제정된 비트 지향 동기식 데이터링크 프로토콜이다. 전이중·반이중 환경에서 오류·흐름·순서 제어를 제공하며 PPP·X.25·Frame Relay 등 다수 프로토콜의 기반이 된다. |
 | **키워드** | Flag(0x7E), 비트 스터핑, I/S/U-Frame, N(S)/N(R), NRM/ARM/ABM, CRC |
 | **개념도** | **[ HDLC 프레임 구조 ]**<br>`| Flag(8bit) | Address(8bit+) | Control(8/16bit) | Data(가변) | FCS(16/32bit) | Flag(8bit) |`<br>&nbsp;&nbsp;`0x7E` &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`0x7E`<br>`Control 필드: 0으로 시작 → I-Frame / 10으로 시작 → S-Frame / 11로 시작 → U-Frame` |
 | **구성요소** | 1. **Flag**: 01111110(0x7E) → 프레임 시작·종료 경계 구분자<br>2. **Address**: 수신 스테이션 주소<br>3. **Control**: 프레임유형·순서번호(N(S),N(R))·제어정보 필드<br>4. **I-Frame**: 데이터전송+ACK 동시수행 (순서번호 포함)<br>5. **S-Frame**: RR·RNR·REJ·SREJ → 흐름·오류제어<br>6. **U-Frame**: SABM·UA·DISC 등 → 연결설정/해제·모드설정<br>7. **비트 스터핑**: 연속 1이 5개 → 0 삽입, Flag 패턴 혼동방지 |

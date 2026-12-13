@@ -17,7 +17,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **네트워크 보안 4대 장비(방화벽·IDS·IPS·VPN)와 무선랜 보안 발전(WEP → 동적 WEP → WPA3)** |
-| **정의** | 차단·탐지·방지·암호화 역할 계층수행 4대 네트워크보안장비 + IEEE 802.11 초기표준 WEP 24bit IV취약점을 802.1X+RADIUS 기반 동적키갱신으로 보완한 동적WEP 및 이후 WPA 계보 |
+| **정의** | 차단·탐지·방지·암호화를 계층적으로 수행하는 4대 네트워크 보안장비와, IEEE 802.11 WEP의 24비트 IV 취약점을 802.1X·RADIUS 동적 키 갱신으로 보완한 동적 WEP 및 WPA 보안 계보이다. |
 | **키워드** | 패킷필터링/Stateful/WAF/NGFW, 서명기반/이상기반 IDS, IPsec/SSL-VPN, RC4/IV, 802.1X, EAP, TKIP/CCMP/SAE |
 | **개념도** | **[ 다층 방어(Defense in Depth) 구성 ]**<br>`인터넷 ──➔ [ 방화벽(경계) ] ──➔ DMZ[ IDS/IPS ] ──➔ 내부망 ──➔ 호스트 기반 방화벽`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`↕ VPN 터널(재택근무자)`<br>**[ 동적 WEP 무선 인증 동작 ]**<br>`무선단말 → AP: 연결요청 ➔ AP → RADIUS: 802.1X/EAP 인증위임 ➔ RADIUS: 자격증명검증`<br>&nbsp;&nbsp;`➔ RADIUS → AP: 인증성공+동적WEP키 ➔ AP → 단말: 키배포 ➔ 세션암호화(주기적 키갱신 반복)` |
 | **구성요소** | 1. **방화벽**: 규칙기반 패킷차단/허용, 패킷필터링(3계층)→Stateful(4계층)→WAF(7계층)→NGFW(통합) 고도화<br>2. **IDS**: 서명기반(정확·신규공격미탐)/이상기반(신규탐지·오탐높음) → 알림(수동대응)<br>3. **IPS**: IDS+인라인 자동차단, 오탐 시 정상트래픽 차단위험<br>4. **VPN**: IPsec(네트워크계층, 사이트간)/SSL-TLS(브라우저기반, 원격접속)/WireGuard(경량고성능)<br>5. **WEP 취약점**: RC4스트림암호+24bit IV재사용 → Aircrack 등 수분내 크랙가능<br>6. **동적 WEP**: 802.1X+RADIUS 세션별 키자동배포·갱신 → 정적WEP 고정키노출 완화(RC4 자체한계 잔존) |

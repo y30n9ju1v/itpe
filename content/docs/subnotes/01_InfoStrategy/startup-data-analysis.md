@@ -15,7 +15,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **스타트업 데이터 분석기법 (Funnel Analysis, Cohort Analysis, A/B Test, Value Driver Tree)** |
-| **정의** | 제한된 자원 하 사용자 행동데이터 기반 → 성과 정량측정·개선의사결정 방법론 총칭: 이탈지점 진단 Funnel + 리텐션 추적 Cohort + 인과관계 검증 A/B Test + 지표 구조분해 VDT |
+| **정의** | 스타트업 데이터 분석기법은 제한된 자원에서 사용자 행동 데이터를 기반으로 성과를 정량 측정하고 신속히 개선하는 방법론이다. 이탈 진단 Funnel, 리텐션 추적 Cohort, 인과 검증 A/B Test, 지표 분해 VDT로 구성된다. |
 | **키워드** | 이탈률(Drop-off), 리텐션(Retention), 통계적 유의성, 지표 분해(Tree Decomposition) |
 | **개념도** | `[ 사용자 유입 ] ➔ [ Funnel: 단계별 이탈지점 진단 ] ➔ [ Cohort: 가입시점별 리텐션 추적 ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▼`<br>`[ A/B Test: 개선 가설의 인과관계 검증 ] ➔ [ VDT: 핵심 경영지표를 하위 동인으로 구조 분해 ]` |
 | **구성요소** | 1. **Funnel Analysis**: 사용자 여정 단계별 분리 → 이탈률(Drop-off) 진단, 초기 문제진단 활용<br>2. **Cohort Analysis**: 공통특성 집단(코호트)별 → 시간경과 리텐션 변화 종단추적, 개선효과 검증 (예: 1월1주 코호트 W1 100%→W4 22%)<br>3. **A/B Test**: 2개 이상 버전 무작위배정 → 지표 가설 인과관계 통계적 검증<br>4. **Value Driver Tree(VDT)**: 핵심지표(예: 매출) → 하위 동인지표 MECE 구조분해, 우선순위 도출 |

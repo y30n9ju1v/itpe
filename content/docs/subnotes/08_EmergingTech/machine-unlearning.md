@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **머신 언러닝 (Machine Unlearning) — 학습 완료 모델에서 특정 데이터 영향 제거 기술** |
-| **정의** | 학습완료 모델에서 특정 데이터(또는 영향)를 완전재학습(Full Retraining) 대비 저비용으로 제거 → 처음부터 미학습한 것과 동등상태로 모델 재구성하는 기술 |
+| **정의** | 학습이 완료된 모델에서 특정 데이터나 그 영향을 완전 재학습(Full Retraining)보다 낮은 비용으로 제거해, 처음부터 해당 데이터를 학습하지 않은 것과 동등한 상태로 재구성하는 기술이다. |
 | **키워드** | GDPR 잊힐 권리, 개인정보 삭제권, SISA, Influence Function, Fisher Information, Membership Inference 검증 |
 | **개념도** | **[ 머신 언러닝 처리 흐름 ]**<br>`[원본 데이터셋 D] → 학습 → [모델 M]`<br>`        │(삭제 요청 데이터 Df 발생)`<br>`        ▼`<br>`[D - Df] ──언러닝──▶ [모델 M'] ≈ [D-Df로 처음부터 학습한 모델]`<br><br>- 딥러닝은 데이터가 가중치 전반에 분산 저장되어 단순 원본 삭제만으로는 정보가 사라지지 않는 것이 근본 문제 |
 | **구성요소** | **[4대 필요성]**<br>1. 법적 요구: GDPR 잊힐권리, 개인정보보호법 삭제권 이행<br>2. 보안 요구: 데이터오염(Poisoning)·백도어 데이터 제거<br>3. 저작권 요구: 무단수집 데이터·저작물 학습영향 제거<br>4. 비용 효율: 데이터마다 전체재학습 시 막대한 컴퓨팅비용<br><br>**[5대 기법군]**<br>1. 완전 재학습(Exact): 삭제데이터 제외 후 처음부터 재학습 — 가장 정확·고비용<br>2. SISA(Sharded, Isolated, Sliced, Aggregated): 데이터 샤드분할 학습 → 삭제 시 해당샤드만 재학습<br>3. 근사적 삭제: Gradient/Influence Function 역산 또는 Fisher Information 기반 가중치 스크러빙<br>4. 지식 증류(Teacher-Student Unlearning): 삭제데이터 제외 지식만 학생모델로 증류<br>5. 검증: 언러닝 후 잔존여부 Membership Inference 공격으로 검증 |

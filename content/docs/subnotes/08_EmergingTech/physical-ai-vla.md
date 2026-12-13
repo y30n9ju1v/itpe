@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **피지컬 AI (Physical AI) 기술요소·동향 및 VLA (Vision-Language-Action) 모델** |
-| **정의** | 물리세계 인지·이해→행동 계획·수행, 현실공간 자율작동 체화(Embodied) AI **피지컬 AI**<br>+ 시각·언어입력→로봇 물리행동 직접변환 통합 파운데이션모델 **VLA 모델**(피지컬 AI의 두뇌) |
+| **정의** | 물리 세계를 인지·이해하고 행동을 계획·수행해 현실 공간에서 자율 작동하는 체화(Embodied) AI인 **피지컬 AI**와, 시각·언어 입력을 로봇의 물리 행동으로 직접 변환하는 통합 파운데이션 모델 **VLA**이다. |
 | **키워드** | 인지-판단-행동 폐루프, Sim-to-Real, World Model, VLA(RT-2/GR00T/OpenVLA), Open X-Embodiment, 액션 토큰화 |
 | **개념도** | **[ 피지컬 AI 인지-판단-행동 폐루프 ]**<br>`[물리세계] → 센서(카메라·LiDAR·IMU) → 인지(3D 공간인식) → 판단(VLA/World Model 경로계획) → 행동(액추에이터 제어) → [물리세계 피드백] → 재학습(Sim-to-Real)`<br><br>**[ VLA 모델 구조 ]**<br>`[카메라 이미지] ─┐`<br>`                 ├─▶ VLA 모델(Transformer, VLM백본+Action Head) ─▶ [행동 토큰(관절각/속도)]`<br>`[자연어 명령]   ─┘` |
 | **구성요소** | **[피지컬 AI 기술요소]**<br>1. **인지**: 멀티모달 센서 퓨전(카메라·LiDAR·레이더·IMU), SLAM 3D 공간 매핑<br>2. **판단**: VLA/파운데이션 모델, World Model(물리 인과·동역학 예측)<br>3. **학습**: Sim-to-Real(Isaac Sim 등 가상 시뮬레이터 대량학습 후 실환경 전이)<br>4. **행동**: 로보틱스 제어(모션 플래닝, 강화학습 기반 RL Control)<br>5. **인프라**: 온디바이스 AI 반도체(저전력·저지연 엣지 NPU/GPU, Jetson 등)<br><br>**[VLA 모델 5대 구성요소]**<br>1. 멀티모달 인코더(ViT+LLM 공통 임베딩)<br>2. 백본(PaLI-X/PaLM-E 등 사전학습 VLM)<br>3. 액션 토큰화(연속 제어값→이산 토큰 예측)<br>4. 로봇 시연 데이터(Teleoperation, Open X-Embodiment)<br>5. 저지연 추론(Distillation/Quantization 경량화) |

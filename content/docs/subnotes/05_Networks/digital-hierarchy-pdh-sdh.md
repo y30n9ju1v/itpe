@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **디지털 계위 (Digital Hierarchy): PDH·SDH·SONET** |
-| **정의** | 여러 채널을 계층적 다중화 → 고속전송하는 표준체계, 준동기 **PDH** → 완전동기 **SDH**(유럽/국제)·**SONET**(북미)으로 발전한 광통신망 기반기술 |
+| **정의** | 여러 통신 채널을 계층적으로 다중화해 고속 전송하는 광통신망 표준 체계이다. 준동기 방식인 **PDH**에서 완전 동기 방식인 국제 표준 **SDH**와 북미 표준 **SONET**으로 발전했다. |
 | **키워드** | 준동기(Plesiochronous), STM-1(155.52Mbps), STS-1/OC-1, OAM, BLSR/UPSR 링 보호 |
 | **개념도** | **[ PDH → SDH 계위 발전 ]**<br>`PDH (준동기, 독립 클럭)`<br>`E0(64Kbps) → E1(2.048M, 30채널) → E2(8.448M) → E3(34.368M) → E4(139.264M)`<br>&nbsp;&nbsp;&nbsp;&nbsp;`↓ 단일 클럭 동기화 전환`<br>`SDH (완전 동기)`<br>`STM-1(155.52M) → STM-4(622.08M) → STM-16(2.5G) → STM-64(10G) → STM-256(40G)`<br>`SONET(북미판) : OC-1(51.84M) ↔ OC-3/STS-3=STM-1 ↔ OC-192/STS-192=STM-64` |
 | **구성요소** | 1. **PDH(Plesiochronous Digital Hierarchy)**: 각 노드가 독립 클럭으로 준동기 동작(ITU-T G.700), 기본단위 DS0(64Kbps)<br>2. **SDH(Synchronous Digital Hierarchy)**: 모든 노드가 단일 기준 클럭에 동기화(ITU-T G.707), 기본단위 STM-1(155.52Mbps)<br>3. **SONET(Synchronous Optical NETwork)**: SDH의 북미 버전(ANSI T1.105), 기본단위 STS-1/OC-1(51.84Mbps)<br>4. **OAM(운용·관리·유지보수)**: SDH 헤더에 내장되어 원격 관리를 가능하게 하는 바이트<br>5. **BLSR/UPSR 링 구조**: SDH의 자동 복구 메커니즘으로 장애 발생 시 50ms 이내 우회 경로 전환 |

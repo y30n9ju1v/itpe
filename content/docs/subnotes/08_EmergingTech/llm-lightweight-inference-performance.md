@@ -18,7 +18,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **sLLM 경량화, TurboQuant 양자화, LLM 추론 성능 지표 (TTFT/TPOT) 및 Paged Attention (KV 캐시 메모리 관리)** |
-| **정의** | 대형 LLM을 온디바이스 실행 규모로 경량화하는 **sLLM/양자화 기술** + LLM 추론 응답성 측정 **TTFT(첫토큰 지연)·TPOT(토큰당 생성시간) 지표** + KV 캐시를 OS 가상메모리 페이징처럼 고정크기 블록으로 비연속 관리하는 **Paged Attention**(vLLM 제안, 서빙 처리량 개선) |
+| **정의** | LLM 경량화 기법인 **sLLM·양자화**, 추론 응답성 지표인 **TTFT(첫 토큰 지연)·TPOT(토큰당 생성시간)**, KV 캐시를 페이징 블록으로 비연속 관리해 서빙 처리량을 높이는 **Paged Attention(vLLM)**이다. |
 | **키워드** | 양자화(FP32→INT4/INT8), TurboQuant(이상값 보정), LoRA/QLoRA, Prefill/Decode, TTFT<200ms, Speculative Decoding, KV 캐시, 블록 테이블, Prefix 공유 |
 | **개념도** | **[ LLM 추론 단계와 성능 지표 매핑 ]**<br>`요청 전송 → 큐 진입/GPU 할당 → Prefill(입력 전체 처리, KV캐시 생성) ← TTFT 측정 → 첫 토큰 반환`<br>`→ Decode(토큰 1개씩 자기회귀 생성) ← TPOT 측정 구간 → 응답 완료`<br><br>**[ sLLM 경량화 파이프라인 ]**<br>`[대형 교사 모델] → 지식 증류 → [소형 학생 모델] + 양자화(INT4/INT8) + LoRA 파인튜닝 → [온디바이스 sLLM]` |
 | **구성요소** | 1. **양자화(Quantization)**: FP32/FP16 가중치를 INT8/INT4로 변환, 모델 크기 2~8배 감소<br>2. **TurboQuant**: 블록 단위 병렬 양자화 + 이상값(Outlier) 채널 보정으로 GPTQ 대비 수십 배 빠른 양자화, 4~8배 추론 속도 향상<br>3. **지식 증류/LoRA**: 대형 교사 모델 지식을 소형 모델로 전이, 저차원 행렬만 학습해 효율적 미세조정<br>4. **TTFT (Time To First Token)**: 요청~첫 토큰까지 지연, Prefill 단계·KV캐시 준비·큐 대기 영향<br>5. **TPOT (Time Per Output Token)**: 이후 토큰 1개당 평균 생성 시간, 모델 크기·배치·하드웨어 영향<br>6. **Paged Attention 블록/테이블**: KV캐시를 고정크기(예 16토큰) 블록 분할, 블록테이블이 논리→물리 GPU메모리 매핑 관리, 필요한만큼만 비연속 동적할당<br>7. **Prefix 블록 공유(CoW)**: 동일 프롬프트 공유 요청들이 같은 블록 참조 → 병렬샘플링(Beam Search)시 메모리 절감 |

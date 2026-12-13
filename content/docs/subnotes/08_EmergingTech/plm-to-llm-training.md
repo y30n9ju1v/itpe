@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **PLM(Pre-trained Language Model, 사전학습 언어모델)의 특성 및 LLM(Large Language Model)으로의 훈련 과정** |
-| **정의** | 레이블없는 대규모 텍스트로 자기지도학습(Self-Supervised) → 언어 통계패턴·문맥지식 사전습득 범용언어모델 **PLM**(BERT/GPT/T5)<br>→ 지시이해력+인간선호정렬 Pre-training→SFT→RLHF 3단계 추가학습 → 범용 대화·추론 **LLM** 완성 |
+| **정의** | 대규모 비라벨 텍스트의 자기지도학습으로 언어 패턴을 사전 습득한 **PLM**(BERT·GPT·T5)에, 사전학습·지도미세조정(SFT)·인간피드백 강화학습(RLHF) 3단계를 거쳐 범용 대화·추론 **LLM**을 완성하는 훈련 과정이다. |
 | **키워드** | 자기지도학습, MLM/CLM, Pre-training/SFT/RLHF, Instruction Tuning, KL 페널티 |
 | **개념도** | `[대규모 비정형 텍스트] → Self-Supervised Learning → [PLM] → Fine-tuning(Downstream Task별) → 감성분석/개체명인식/번역 등`<br><br>**[ PLM → LLM 훈련 파이프라인 ]**<br>`1단계 Pre-training → 2단계 SFT(Instruction Tuning) → 3단계 RLHF/Alignment`<br>`(TB급 비정형 텍스트)   (지시-응답 쌍, 수만~수십만건)   (인간 선호 데이터, Reward Model)`<br>`     ↓                        ↓                          ↓`<br>` Base PLM 생성        Instruction-tuned Model        RLHF 정렬 LLM` |
 | **구성요소** | 1. **PLM 특성**: 자기지도학습(레이블 없는 원시 텍스트에서 학습 신호 자체 생성), 학습 목표(MLM-BERT 양방향, CLM-GPT 단방향 자기회귀), 범용성/전이학습(특정 태스크 비종속, 사전학습 가중치 다운스트림 전이), 한계(지시 이해력·대화 능력 부족, 태스크마다 별도 Fine-tuning 필요)<br>2. **①Pre-training**: 언어 통계 구조·세계 지식 습득, 자기지도학습(MLM/CLM), 전체 학습 비용의 90% 이상 차지<br>3. **②SFT(Supervised Fine-Tuning)**: 지시 이해·형식 준수 조정, 지도학습(지시-모범답변 쌍)<br>4. **③RLHF(Reinforcement Learning from Human Feedback)**: 인간 선호(유용·안전) 정렬, Reward Model 학습 + PPO/DPO 강화학습, KL 페널티로 SFT 모델에서 과도하게 벗어나지 않도록 제약 |

@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **Lean UX (린 UX)** |
-| **정의** | 산출물(Deliverable)이 아닌 결과(Outcome) 집중 → MVP 수준 프로토타입 빠르게 제작, 실사용자 피드백으로 가설 검증·개선하는 협업적 UX 방법론 (Lean Startup Build-Measure-Learn + 애자일 반복개발을 UX에 접목) |
+| **정의** | Lean UX는 산출물보다 결과(Outcome)에 집중해 MVP 프로토타입을 빠르게 만들고 사용자 피드백으로 가설을 검증하는 협업적 UX 방법론이다. Lean Startup의 Build-Measure-Learn과 애자일을 접목했다. |
 | **키워드** | MVP, Build-Measure-Learn, 가설 기반 사고, Just Enough Documentation, 디자인 씽킹 |
 | **개념도** | `[ 가설 선언(우리는 ~라고 믿는다) ] ➔ [ Build: Wireframe/Prototype ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▼`<br>`[ Learn: 검증/기각 판단 ] ◀── [ Measure: A/B Test·실험 데이터 ]` |
 | **구성요소** | **개념·특징**: 가설기반("우리는 ~라고 믿는다"), 협업중심(화이트보드 상시협업), 결과지향(전환율 등 비즈니스결과), 빠른반복(Build-Measure-Learn 순환), 최소문서화(Just Enough Documentation)<br>**3대 원칙(디·애·린)**: ①디자인씽킹 - 사용자공감 기반 문제재정의(Empathize→정의→아이데이션→프로토타입→테스트) ②애자일 결합 - 짧은 스프린트 단위 반복개발+UX설계 병행 ③린스타트업 사고 - 가설-실험-학습 과학적 접근 → 낭비제거(MVP 최소투자, 빠른실패, 빠른학습)<br>**적용 프로세스(가·비·측·학)**: 가설(가설선언문·Persona, Lean Canvas)→Build(Wireframe/Prototype, Figma)→Measure(실험결과 데이터, GA/A·B Test)→Learn(검증/기각 판단, Retrospective) |

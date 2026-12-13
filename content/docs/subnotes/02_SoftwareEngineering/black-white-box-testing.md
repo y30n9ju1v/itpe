@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **블랙박스 테스팅 (명세 기반) 및 화이트박스 테스팅 (구조 기반)** |
-| **정의** | 요구사항명세 기반 기능정합성 검증 **블랙박스 테스팅**과, 내부 소스코드 제어구조·데이터흐름 직접검증 **화이트박스 테스팅**의 기법 및 절차 |
+| **정의** | 요구사항 명세를 기반으로 외부 기능의 정합성을 검증하는 **블랙박스 테스팅**과, 내부 소스코드의 제어 구조 및 데이터 흐름을 직접 검증하는 **화이트박스 테스팅**의 기법과 절차이다. |
 | **키워드** | 명세 기반 테스팅, 구조 기반 테스팅, 동등분할, 경계값분석 (2-Point/3-Point), 커버리지 (구·결·조·MCDC) |
 | **개념도** | `[ 블랙박스: 명세 기반 ]` ── 입력(Input) ➔ `[ ??? (구조 비공개) ]` ➔ 출력 결과 검증<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▲`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`│ (상호 보완 수행)`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▼`<br>`[ 화이트박스: 구조 기반 ]` ─ 코드 분석 ➔ `[ 문장/분기/논리 흐름 ]` ➔ 실행 경로 커버리지 측정 |
 | **구성요소** | 1. **동등분할**: 입력도메인 → 동등그룹 분할, 대표값 추출테스팅<br>2. **경계값분석**: 에러빈도 높은 경계영역(`Min`,`Min-1`,`Min+1` 등) 집중검수<br>3. **의사결정 테이블**: 조건(Condition)·결과행동(Action) 조합매트릭스 설계<br>4. **제어흐름 테스팅**: 코드구조(Statement/Decision) 흐름그래프 경로검증<br>5. **데이터흐름 테스팅**: 변수 정의(Def)·사용(Use) 경로, Def-Use 이상징후 검수 |

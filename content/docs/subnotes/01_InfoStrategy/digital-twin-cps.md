@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **디지털트윈(Digital Twin)과 사이버물리시스템(CPS, Cyber-Physical System)** |
-| **정의** | 현실 사물·공간·프로세스를 가상공간에 복제 → 실시간 데이터동기화로 시뮬레이션·분석·예측 수행하는 기술, CPS의 핵심 구현체. 정부 2018년 스마트시티 국가전략에서 도시운영 플랫폼 핵심기술로 지정 |
+| **정의** | 디지털트윈은 현실의 사물·공간·프로세스를 가상 공간에 복제하고 실시간 데이터로 동기화해 시뮬레이션·분석·예측을 수행하는 CPS 핵심 구현 기술이다. 2018년 스마트시티 국가전략에서 도시 운영 플랫폼의 핵심 기술로 지정되었다. |
 | **키워드** | CPS, IoT 실시간 동기화, BIM/GIS 3D 공간정보, What-if 시뮬레이션, 스마트시티(세종 5-1, 부산 에코델타시티) |
 | **개념도** | `[ 물리 세계(공장/도시) ] ──IoT 센서 실시간 수집──➔ [ 가상 모델(디지털트윈) ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▲ ◀── 양방향 제어 피드백 ──┘`<br>`(What-if 시뮬레이션·예측 결과가 물리 객체 제어에 반영, CPS 완성)` |
 | **구성요소** | **디지털트윈 5대 특징(실·삼·시·양·데)**: 실시간동기화(IoT센서→가상모델 반영), 3D시각화(BIM/GIS 렌더링), 시뮬레이션·예측(What-if), 양방향상호작용(가상제어→물리피드백), 데이터통합(이기종 센서·행정·민간)<br>**스마트시티 5대 기술(비·아·데·오·오)**: BIM/GIS(3D 정밀모델), IoT센서네트워크(교통·대기질·에너지), 데이터허브(이기종 통합), AI/빅데이터(교통혼잡·재난확산 예측), 5G/엣지(저지연 처리)<br>**적용영역**: 교통(신호최적화·자율주행 테스트베드), 에너지(스마트그리드 수요예측), 재난안전(침수·화재 확산 시뮬레이션), 도시계획(일조권·교통영향 사전검증), 환경(미세먼지 저감정책 검증) |

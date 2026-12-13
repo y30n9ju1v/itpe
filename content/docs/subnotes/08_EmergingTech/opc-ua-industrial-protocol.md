@@ -17,7 +17,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **OPC UA (Open Platform Communications Unified Architecture) — IEC 62541 산업 자동화 통신 표준** |
-| **정의** | Microsoft DCOM 기반 기존 OPC의 Windows의존성·보안취약점 극복<br>→ TCP/IP 기반 플랫폼·벤더 중립 차세대 산업자동화 통신 프로토콜(IEC 62541) |
+| **정의** | Microsoft DCOM 기반 기존 OPC의 Windows 의존성과 보안 취약점을 극복하기 위해, TCP/IP 기반으로 플랫폼·벤더 중립성을 확보한 차세대 산업자동화 통신 프로토콜(IEC 62541)이다. |
 | **키워드** | IEC 62541, X.509 인증서/TLS, 통합 정보모델, Pub/Sub(MQTT/AMQP), TSN(Time-Sensitive Networking), ISA-95 |
 | **개념도** | **[ OPC UA 스마트팩토리 수직·수평 통합 ]**<br>`[ERP] ↕ [MES] ↕ [SCADA] ↕ [PLC/센서] — OPC UA로 수직 통합(ISA-95)`<br>`[PLC1] ↔ OPC UA ↔ [PLC2] — 수평 통합(동일 계층 기기 간)`<br><br>**[ OPC Classic → OPC UA 전환 배경 ]**<br>`(기존) DCOM 기반 → Windows 전용, 방화벽 통과 어려움, 보안 취약`<br>`(전환) TCP/IP+HTTPS → 크로스플랫폼(Windows/Linux/임베디드), X.509+TLS 보안, 인터넷·방화벽 통과 가능` |
 | **구성요소** | 1. **정보 모델**: 노드(Node)·참조(Reference)·타입시스템으로 구성된 객체지향(OO) 데이터 구조, DA/HDA/A&E를 통합<br>2. **전송 방식**: OPC UA TCP(바이너리), HTTPS(텍스트), Pub/Sub(MQTT/AMQP, v1.04+)<br>3. **TSN(Time-Sensitive Networking)**: 이더넷 기반 실시간 제어를 위한 OPC UA over TSN<br>4. **보안**: X.509 인증서 기반 인증, TLS 암호화, 메시지 서명 |

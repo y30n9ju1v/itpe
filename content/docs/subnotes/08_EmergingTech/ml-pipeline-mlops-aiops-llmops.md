@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **머신러닝 파이프라인(ML Pipeline) 및 MLOps, AIOps, LLMOps** |
-| **정의** | 수집→배포→모니터링 전과정 표준화 자동화 **ML 파이프라인** 기반<br>→ ML모델 운영대상 자동화 **MLOps** / IT운영 자체에 AI적용 **AIOps** / LLM특화 MLOps확장 **LLMOps**로 분화 |
+| **정의** | 데이터 수집부터 배포·모니터링까지 전 과정을 표준화·자동화하는 **ML 파이프라인**을 기반으로, 모델 운영 자동화의 **MLOps**, IT 운영에 AI를 적용하는 **AIOps**, LLM 특화 확장인 **LLMOps**로 분화된 운영 기술이다. |
 | **키워드** | 데이터 Drift, Feature Store, CI/CD/CT, 근본원인분석(RCA), 프롬프트 버전관리, 환각률/토큰 비용 |
 | **개념도** | `[데이터 수집] → [데이터 전처리] → [피처 엔지니어링] → [모델 학습]`<br>`      ↓                                                    ↓`<br>`[모니터링] ← [배포/서빙] ← [모델 평가/검증] ← [하이퍼파라미터 튜닝]`<br>`      ↓`<br>`[Drift 감지 → 재학습 트리거] (파이프라인 순환)`<br><br>**[ 3대 Ops 분화 구조 ]**<br>`DevOps (SW 개발/배포 자동화)`<br>`   ├─ MLOps   : "머신러닝 모델"을 운영 대상으로 자동화`<br>`   ├─ AIOps   : "IT 운영 자체"에 AI를 적용(로그/메트릭 분석, 장애 예측)`<br>`   └─ LLMOps  : "LLM"에 특화된 MLOps 확장(프롬프트/컨텍스트/평가 관리)` |
 | **구성요소** | 1. **파이프라인 7단계**: 수집(Kafka/Airbyte)→전처리(Pandas/Spark)→피처엔지니어링(Feature Store)→학습(TensorFlow/Kubeflow)→평가(MLflow)→배포(Kubernetes/Seldon)→모니터링(Prometheus/Evidently)<br>2. **MLOps**: 모델 개발-학습-배포-모니터링-재학습 자동화, 데이터/모델 버전관리, CI/CD/CT, MLflow/Kubeflow/SageMaker<br>3. **AIOps**: IT 운영 데이터(로그·메트릭·트레이스)를 AI/ML로 분석해 이상탐지·근본원인분석(RCA)·장애 자동복구, Datadog/Splunk ITSI/Dynatrace<br>4. **LLMOps**: LLM 파인튜닝·프롬프트 관리·RAG 파이프라인·응답 품질/비용 관리, LangSmith/W&B/Guardrails AI |

@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **IOPS(Input/Output Operations Per Second)와 Throughput(처리율)** |
-| **정의** | IOPS(초당 I/O연산횟수)와 Throughput(초당 전송 데이터량, MB/s·GB/s)은 스토리지·시스템 입출력성능 평가 핵심지표로, 워크로드 특성에 따라 상호보완적으로 활용 |
+| **정의** | IOPS는 초당 입출력 연산 횟수를, Throughput은 초당 전송 데이터량(MB/s·GB/s)을 뜻하는 스토리지·시스템 성능 평가의 핵심 지표이다. 랜덤·순차 등 워크로드 특성에 따라 상호보완적으로 활용한다. |
 | **키워드** | Block Size, Queue Depth, Random/Sequential I/O, FIO, IOmeter |
 | **개념도** | **[ IOPS-Throughput 관계 ]**<br>`Throughput = IOPS × Block Size`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▲`<br>`[ 소규모 랜덤I/O(4KB) ] : IOPS↑ Throughput↓ (DB OLTP)`<br>`[ 대규모 순차I/O(1MB+) ] : IOPS↓ Throughput↑ (백업·스트리밍)` |
 | **구성요소** | 1. **IOPS**: 초당 R/W연산횟수 → DB트랜잭션·가상화호스트 적합<br>2. **Throughput**: 초당 전송데이터량(MB/s,GB/s) → 스트리밍·백업·빅데이터배치 적합<br>3. **관계식**: Throughput = IOPS × Block Size<br>4. **영향요소**: Block Size, Queue Depth, Random/Sequential 접근, 매체종류(HDD/SSD/NVMe)<br>5. **평가고려**: 큐깊이(IOPS↑ but 지연↑ 트레이드오프), 지연시간, R/W비율, FIO/IOmeter 시뮬레이션 |

@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **소프트웨어 품질성능 평가시험과 GS인증(Good Software)** |
-| **정의** | SW 기능·비기능 품질요구 충족여부 → **ISO/IEC 25010(SQuaRE)** 모델 기반 시험·인증 제도, 국내 TTA **GS인증** 대표 → 공공 SW조달 품질보증 활용 |
+| **정의** | 소프트웨어의 기능·비기능 품질 요구 충족 여부를 **ISO/IEC 25010(SQuaRE)** 국제표준 모델로 시험·인증하는 제도이다. 국내 TTA의 **GS인증**이 대표적이며 공공 SW 조달의 품질보증에 활용된다. |
 | **키워드** | ISO/IEC 25010, SQuaRE, GS인증(TTA), 소프트웨어 진흥법, 공공 조달 |
 | **개념도** | `[ 신청(SW 개발사) ]` → `[ 접수·심사 계획(TTA) ]` → `[ 기능시험 + 성능시험 + 보안시험 ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▼`<br>`[ 결함 수정 → 재시험(필요시) ]` → `[ 심의위원회 ]` → `[ GS 1등급 / 2등급 인증서 발급 ]` → `[ 공공 조달 가산점 ]` |
 | **구성요소** | 1. **ISO/IEC 25010 8대 품질특성**: 기능적합성, 성능효율성, 호환성, 사용성, 신뢰성, 보안성, 유지보수성, 이식성<br>2. **법적 근거**: 소프트웨어 진흥법 제20조<br>3. **GS인증 시험 3종**: 기능 시험, 성능 시험, 보안 시험<br>4. **GS등급**: 1등급(전항목 통과), 2등급(기능 항목만 통과, 성능·보안 일부 제외)<br>5. **공공 조달 연계**: 나라장터 조달 시 가산점, 소프트웨어 진흥법상 우선 구매 권고 |

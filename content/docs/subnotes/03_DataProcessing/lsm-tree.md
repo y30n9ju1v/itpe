@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **LSM-Tree (Log-Structured Merge-Tree)** |
-| **정의** | 쓰기를 메모리버퍼에 누적 후 정렬된 디스크파일로 일괄 병합 → 랜덤쓰기를 순차쓰기로 전환해 쓰기처리량 극대화하는 자료구조. Cassandra·RocksDB·LevelDB·HBase 등 NoSQL 핵심 |
+| **정의** | 쓰기 요청을 메모리 버퍼에 누적한 뒤 정렬된 디스크 파일로 일괄 병합해 랜덤 쓰기를 순차 쓰기로 전환하는 자료구조이다. 쓰기 처리량을 극대화해 Cassandra·RocksDB·LevelDB·HBase 등 NoSQL의 핵심 엔진으로 쓰인다. |
 | **키워드** | MemTable, WAL, SSTable, 컴팩션(Compaction), 순차쓰기, 읽기증폭(Read Amplification), 블룸필터 연동 |
 | **개념도** | `[쓰기] WAL기록(순차) → MemTable삽입(O(log n)) → 가득참 시 SSTable로 Flush`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▼`<br>`[읽기] MemTable조회 → 최신SSTable부터 순차조회 (Bloom Filter로 탐색스킵)`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▼`<br>`[컴팩션] Size-Tiered/Leveled 방식 SSTable 병합 → 중복·삭제데이터 제거` |
 | **구성요소** | 1. **MemTable**: 메모리 내 정렬구조(Skip List/RB-Tree) 임시버퍼<br>2. **WAL(Write-Ahead Log)**: MemTable반영 전 디스크 순차기록 → 장애복구 보장<br>3. **SSTable**: MemTable 만재 시 디스크에 정렬된 불변파일로 Flush<br>4. **컴팩션**: 다수 SSTable 주기병합 → 중복/삭제데이터 정리, 읽기증폭 최소화<br>5. **블룸필터 보완**: SSTable별 존재여부 사전판별 → 읽기 시 불필요탐색 스킵 |

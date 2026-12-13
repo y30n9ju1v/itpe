@@ -18,7 +18,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **DevSecOps 기반 CI/CD 파이프라인 보안과 소프트웨어 보안 품질** |
-| **정의** | **DevSecOps**는 "Shift Left" 원칙 → DevOps 파이프라인 초기부터 보안검사 자동화하는 방법론, 목표는 ISO/IEC 25010 보안성(기밀성·무결성·부인방지·책임추적성·인증성) 포함 **소프트웨어 보안품질** 확보 |
+| **정의** | **DevSecOps**는 "Shift Left" 원칙에 따라 파이프라인 초기부터 보안 검사를 자동화하는 방법론이다. 이를 통해 ISO/IEC 25010 보안성(기밀성·무결성·부인방지·책임추적성·인증성) 등 **소프트웨어 보안품질**을 확보한다. |
 | **키워드** | Shift Left, SAST/DAST/SCA/IAST, 보안 게이트(Security Gate), Threat Modeling(STRIDE), 보안설계기준(4유형)·보안약점(7유형) |
 | **개념도** | `[ 코드 작성 ]` → `[ 빌드(CI): SAST+SCA ]` → `[ 컨테이너 빌드: 이미지 스캔 ]` → `[ 스테이징(CD): DAST ]` → `[ 배포: IaC 보안검사 ]` → `[ 운영: RASP/SIEM ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▼ (단계별 보안 게이트: Critical 즉시 차단 / High 승인필요 / Medium 이하 리포트)` |
 | **구성요소** | 1. **SAST(정적분석)**: 소스코드·바이너리 취약점스캔, 빌드단계, 오탐많음 (SonarQube, Checkmarx)<br>2. **DAST(동적분석)**: 실행중 앱 취약점테스트, 스테이징·운영단계 (OWASP ZAP)<br>3. **SCA(구성분석)**: 오픈소스 의존성 취약점탐지 (Snyk, Dependency-Check)<br>4. **IAST(대화형분석)**: 런타임테스트 중 코드계측 기반분석 (Contrast Security)<br>5. **보안 게이트**: Critical 즉시차단, High 승인필요, Medium 이하 리포트 후 진행<br>6. **ISO/IEC 25010 보안성**: 기밀성·무결성·부인방지·책임추적성·인증성<br>7. **보안설계 기준(분석·설계 단계, 4유형)**: 인증·권한관리 설계, 접근통제 설계, 암호화 설계, 보안이벤트 로깅·예외처리 설계<br>8. **보안약점 제거 기준(구현 단계, 7유형)**: 입력데이터검증및표현(SQLi/XSS), 보안기능(하드코딩 비밀번호), 시간및상태(경쟁조건/TOCTOU), 에러처리(스택트레이스 노출), 코드오류(널포인터), 캡슐화(정보노출), API오용(취약난수) |

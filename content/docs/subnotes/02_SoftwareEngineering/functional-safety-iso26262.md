@@ -17,7 +17,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **기능 안전성 (Functional Safety) 및 자동차 국제 표준 ISO 26262** |
-| **정의** | E/E시스템 오작동·고장 위험 → 안전확보 **기능안전성** 원칙 + 이를 차량 E/E에 적용한 자동차 국제표준 **ISO 26262** |
+| **정의** | 전기·전자(E/E) 시스템의 오작동이나 고장으로 인한 위험을 방지해 안전을 확보하는 **기능안전성** 원칙과, 이를 차량 E/E 시스템에 적용한 자동차 국제표준 **ISO 26262**이다. |
 | **키워드** | ASIL (S·E·C), HARA(위해성평가), FMEA (상향식), FTA (하향식), IEC 61508, FMEDA (하드웨어 고장진단) |
 | **개념도** | `[ 아이템 정의 ]` ➔ `[ 위해요소 분석 및 위해평가 (HARA) ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`│`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▼ (S, E, C 매트릭스 결합)`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`[ ASIL 등급 도출 (QM, A, B, C, D) ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`│`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▼`<br>`[ 시스템 / HW / SW 안전 설계 ] ➔ [ 정성적 분석 (FMEA) & 정량적 분석 (FTA) ] ➔ [ 안전 인증 검증 ]` |
 | **구성요소** | 1. **HARA**: 차량 오작동 시나리오별 유해원인 분석·위험평가<br>2. **ASIL 결정기준**: S(심각도, 상해없음~사망), E(노출빈도, 보통~매우높음), C(통제성, 제어용이~불가)<br>3. **FMEA**: 부품고장→시스템영향 분석 (상향식·귀납적·정성적)<br>4. **FTA**: 최상위 장애원인→하위결함 조합 트리분석 (하향식·연역적·정량/정성적)<br>5. **FMEDA**: HW 무작위고장률 통제 → SPFM(단일점고장율)·LFM(잠재고장율) 산정 |

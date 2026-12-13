@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **소셜 네트워크 분석 (SNA: Social Network Analysis)과 Centrality Analysis** |
-| **정의** | 사회연결망 이론 기반 - 소셜 네트워크 형태·연결구조·연결강도 계량화 → 구성원·네트워크 영향력 등 유의미 지식 도출하는 비정형 데이터마이닝 기법 |
+| **정의** | 사회연결망 이론을 바탕으로 소셜 네트워크의 형태·연결 구조·연결 강도를 계량화해 분석하는 비정형 데이터마이닝 기법이다. 중심성 지표 등을 통해 특정 구성원과 네트워크 전체의 영향력을 도출한다. |
 | **키워드** | Density, Neighbor, Centrality, Clique, Affinity, Degree/Closeness/Betweenness Centrality |
 | **개념도** | `[노드/엣지 연결망 구축]`▶`[Density/Neighbor/Centrality/Clique/Affinity 분석]`▶`[영향력·구조 해석]`<br>`Degree(연결 정도)` / `Closeness(근접도)` / `Betweenness(매개도)` → 노드별 중요도 산출 |
 | **구성요소** | 1. **응집력(Cohesion)**: 행위자 간 강한 사회적 관계 존재 여부 - 밀도(Density)·결속(Clique)으로 표현<br>2. **구조적 동위성(Equivalence)**: 네트워크 내 구조적 지위·역할 동일 관계 - 유클리디안 거리·상관계수로 측정<br>3. **명성(Prominence)**: 권력 보유자 파악 - 연결정도·근접 중심성으로 측정<br>4. **범위(Range)**: 행위자 네트워크 규모 - 도달가능성·최단경로(Geodesic Distance)로 측정<br>5. **중계(Brokerage)**: 다른 네트워크 연결 역할<br>6. **Centrality 분석**: Degree(관계 맺은 정도, In/Out 구분)·Closeness(노드 간 근접도)·Betweenness(노드 사이 매개 정도, Broker 역할)·Centralization(전체 중앙집중도) |

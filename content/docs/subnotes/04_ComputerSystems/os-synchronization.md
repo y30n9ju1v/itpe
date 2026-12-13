@@ -17,7 +17,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **OS 프로세스 동기화 (Synchronization), 임계 영역 (Critical Section) 및 우선순위 역전** |
-| **정의** | 다중스레드 환경 데이터정합성 유지 → 공유자원 동시접근 제어 **동기화 기술** + **임계영역 제어조건(상·진·한)** + 동기화락 발생 **우선순위 역전 극복 기법** |
+| **정의** | 다중 스레드 환경에서 데이터 정합성을 지키기 위해 공유 자원 동시 접근을 제어하는 **동기화 기술**이다. **임계영역 조건(상·진·한)**과 락으로 인한 **우선순위 역전 극복 기법**을 포함한다. |
 | **키워드** | 임계 영역, 상·진·한, Mutex, Semaphore, Monitor, 바쁜 대기(Spinlock), 우선순위 상속(PIP)/올림(PCP) |
 | **개념도** | **[ 임계 영역의 흐름 및 우선순위 역전(Priority Inversion) 발생 ]**<br>`[ Low 스레드 ] ── 락 점유 ──➔ [ 임계 영역 진입 ] ─────────────────➔ 락 해제`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▲ (락 대기 블로킹)`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▲`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`│` (우선순위 강탈)&nbsp;&nbsp;&nbsp;&nbsp;`│ (임시 상승 적용)`<br>&nbsp;&nbsp;&nbsp;&nbsp;`[ Mid 스레드 ] ───────────── CPU 선점 (비선점 락 무시) ─────────┘`<br>&nbsp;&nbsp;&nbsp;&nbsp;`[ High 스레드 ] ────────────➔ [ 락 획득 대기 (대기 큐 지연) ] ──────➔ [ 우선순위 역전 해결 (상속) ]` |
 | **구성요소** | 1. **상호배제(Mutual Exclusion)**: 한순간 단 하나의 프로세스/스레드만 임계영역 진입 보장<br>2. **뮤텍스(Mutex)**: 공유자원 잠금객체 → 소유자(Owner)만 Unlock 가능한 소유권체계<br>3. **세마포어(Semaphore)**: 공용 카운터변수 → 임의스레드 신호(V연산) 가능, 리소스 개수 통제<br>4. **모니터(Monitor)**: 언어레벨(Java 등) 공유자원 접근 상호배제 캡슐화 동기화 객체 |

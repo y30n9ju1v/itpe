@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **세그멘테이션 오류(Segmentation Fault, SIGSEGV)와 OS 메모리 보호 메커니즘** |
-| **정의** | 권한 없는/잘못된 메모리 접근 시 OS가 프로세스 강제종료 → 유닉스/리눅스 SIGSEGV 시그널 처리, MMU가 가상↔물리 주소변환 시 권한검사로 감지 |
+| **정의** | 권한이 없거나 잘못된 메모리 영역에 접근할 때 OS가 프로세스를 강제 종료하는 메모리 보호 오류이다. MMU가 주소 변환 시 권한을 검사해 감지하며, 유닉스·리눅스에서 SIGSEGV로 처리한다. |
 | **키워드** | SIGSEGV, NULL 포인터, 댕글링 포인터, 버퍼 오버플로우, MMU, ASLR/Stack Canary/DEP·NX |
 | **개념도** | `[ 프로세스의 잘못된 메모리 접근 ] ➔ [ MMU 가상→물리 주소변환 및 R/W/X 권한검사 ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▼ (권한 위반 감지)`<br>`[ OS: SIGSEGV 시그널 발생 ] ➔ [ 프로세스 강제 종료 ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▲ (악용 시 제어흐름 하이재킹 위험)`<br>`[ 버퍼 오버플로우 ] ── Return Address 덮어쓰기 ──➔ [ 임의 코드 실행 공격 ]` |
 | **구성요소** | 1. **NULL 포인터 역참조**: `int *p = NULL; *p = 5;` → NULL 주소 접근<br>2. **댕글링 포인터**: free() 후 해제 메모리 재접근<br>3. **버퍼 오버플로우**: 배열 범위(`arr[10]` 등) 초과 접근<br>4. **스택 오버플로우**: 무한 재귀 등 → 스택 한계 초과<br>5. **읽기전용 영역 쓰기**: 코드·상수 영역(문자열 리터럴 등) 쓰기 시도<br>6. **MMU**: 가상→물리 주소변환 + R/W/X 권한검사 수행 하드웨어 |

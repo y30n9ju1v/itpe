@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **워드 임베딩(Word Embedding): TF-IDF(Term Frequency-Inverse Document Frequency)와 Word2Vec** |
-| **정의** | 단어 → 실수벡터 매핑, 의미·문맥유사도 수치화하는 **워드 임베딩** 기법군 — TF(등장빈도)×IDF(문서군 희소성)로 중요도 산출하는 통계기반 **TF-IDF** / 얕은신경망으로 주변문맥 예측학습, 은닉층가중치를 분산표현벡터로 쓰는 예측기반 **Word2Vec** |
+| **정의** | 단어를 실수 벡터로 매핑해 의미·문맥 유사도를 수치화하는 **워드 임베딩** 기법군이다. 등장빈도(TF)와 희소성(IDF)을 곱하는 통계 기반 **TF-IDF**와, 얕은 신경망의 은닉층 가중치로 분산 표현을 얻는 **Word2Vec**이 대표적이다. |
 | **키워드** | 희소 표현(One-Hot/BoW) vs 분산 표현(Dense), TF-IDF(t,d)=TF×IDF, CBOW/Skip-gram, Negative Sampling, 코사인 유사도 |
 | **개념도** | `[말뭉치] → 토큰화 → [단어] → [임베딩] → [벡터]`<br>`                              ↑`<br>`             희소 표현(Sparse) ↔ 분산 표현(Dense)`<br><br>**[ TF-IDF 수식 ]**<br>`TF-IDF(t,d) = TF(t,d) × IDF(t)`<br>`TF(t,d) = 문서 d 내 단어 t 등장 횟수 / d의 전체 단어 수`<br>`IDF(t)  = log( N / df(t) )   ※ N: 전체 문서 수, df(t): t가 등장한 문서 수`<br><br>**[ Word2Vec 구조 ]**<br>`CBOW: [w(t-2)..w(t+2)] → 은닉층 → w(t)   (주변→중심 예측)`<br>`Skip-gram: w(t) → 은닉층 → [w(t-2)..w(t+2)]   (중심→주변 예측)` |
 | **구성요소** | 1. **희소 표현 vs 분산 표현**: 희소 표현(One-Hot/BoW/TF-IDF, 수만~수십만 차원, 유사도 미반영) vs 분산 표현(Word2Vec/GloVe/FastText, 100~300차원, 코사인 유사도 반영)<br>2. **TF-IDF 구성**: TF(등장 빈도↑→값↑, 중요 단어 강조), IDF(여러 문서에 흔한 단어일수록 값↓, 불용어 자동 억제), 결과는 문서×어휘 크기의 희소 행렬로 문서분류·검색랭킹에 활용<br>3. **Word2Vec 학습 구조**: CBOW(빠름, 소규모 데이터 적합), Skip-gram(느림, 대규모/희소단어에 강함), 공통 최적화로 Negative Sampling(전체 Softmax 대신 오답 단어 일부만 샘플링해 학습 비용 절감), Hierarchical Softmax<br>4. **벡터 연산 의미 관계**: `vec(King)-vec(Man)+vec(Woman)≈vec(Queen)` — 분산 표현 공간에서 의미적 유추 연산 가능 |

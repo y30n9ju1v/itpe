@@ -17,7 +17,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **공개키 기반 구조 (PKI, Public Key Infrastructure) 및 전자서명 (Digital Signature)** |
-| **정의** | 공개키 신뢰성 보장 위한 인증서 발급·관리 **보안 프레임워크(PKI)** + 송신처 인증·위변조 방지·부인방지(인·무·부) 실현하는 **전자서명 기술** |
+| **정의** | 공개키의 신뢰성을 보증하기 위해 공인 인증서를 발급·관리하는 보안 프레임워크인 공개키 기반구조(PKI)와, 해시·비대칭키 암호로 송신처 인증·무결성·부인방지를 실현하는 전자서명 기술이다. |
 | **키워드** | CA / RA, X.509 인증서, CRL vs OCSP, OCSP Stapling, 비대칭키 해시 매핑, 부인방지 |
 | **개념도** | **[ 전자서명(Digital Signature) 생성 및 검증 절차 ]**<br>1. **전자서명 생성 (송신자)**<br>&nbsp;&nbsp;`[ 원본 메시지 ] ➔ [ SHA-256 해시 ] ➔ [ 메시지 다이제스트 ] ➔ [ 송신자 개인키 암호화 ] ➔ [ 전자서명 ]`<br>2. **전자서명 검증 (수신자)**<br>&nbsp;&nbsp;`[ 수신한 서명 ] ➔ [ 송신자 공개키 복호화 ] ──➔ [ 다이제스트 A ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`├── 일치 시 신뢰성/무결성 보장 (인·무·부)`<br>&nbsp;&nbsp;`[ 수신한 메시지 ] ➔ [ SHA-256 해시 ] ──────➔ [ 다이제스트 B ]` |
 | **구성요소** | 1. **인증기관(CA)**: 공개키 보증 인증서(X.509 표준) 디지털서명 발급하는 최상위기관<br>2. **등록기관(RA)**: 신원확인·발급신청 접수 대행 → CA 오버헤드 분산 보조기관<br>3. **CRL**: 정지/취소 인증서 일련번호 목록 파일(LDAP 저장소 배포)<br>4. **OCSP**: 인증서 폐기여부 실시간 확인 HTTP 쿼리-응답 규격 |

@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **WiFi 7 (IEEE 802.11be, Extremely High Throughput) 및 WiFi 8 (IEEE 802.11bn)** |
-| **정의** | 최대 46Gbps 속도와 극저지연을 실현하는 7세대 무선 규격 **WiFi 7**과, 속도 경쟁을 넘어 밀집 지역 내 초고신뢰성(Ultra High Reliability) 확보에 초점을 둔 차세대 **WiFi 8 무선랜 표준 기술** |
+| **정의** | 최대 46Gbps 속도와 극저지연을 실현하는 7세대 무선 규격 **WiFi 7**과, 속도 경쟁을 넘어 밀집 환경에서 초고신뢰성(Ultra High Reliability) 확보에 초점을 둔 차세대 **WiFi 8** 무선랜 표준 기술이다. |
 | **키워드** | 320MHz, 4096-QAM, MLO (Multi-Link Operation), Multi-RU, Multi-AP (MAP), WiFi 8 (UHR) |
 | **개념도** | **[ WiFi 7 MLO (다중 링크) 및 Multi-RU 펑처링 기술 메커니즘 ]**<br>1. **MLO (Multi-Link Operation)**<br>&nbsp;&nbsp;`[ WiFi 7 AP ] ─── (2.4 GHz) ───┐`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`─── (5.0 GHz) ───┼──➔ [ WiFi 7 클라이언트 (동시 동적 채널 병합 결합) ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`─── (6.0 GHz) ───┘`<br>2. **Multi-RU & Preamble Puncturing**<br>&nbsp;&nbsp;`[ 전송 채널 (80MHz) ] ➔ [ 20MHz ] [ 20MHz (간섭발생 펑처링) ] [ 20MHz ] [ 20MHz ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`└─── 묶어서 단일 사용자 할당 ───┘ (낭비 없는 간섭 회피)` |
 | **구성요소** | 1. **320MHz 대역폭**: WiFi 6 대비 채널크기 2배 확장 → 초고속 대용량 스트리밍<br>2. **4096-QAM**: 변조성상도 고도화 → 1심볼당 12bit 전송(WiFi 6 10bit 대비 처리량 20%↑)<br>3. **MLO**: 2.4/5/6GHz 동시결합 송수신 → 장애극복+지연율 감소<br>4. **Multi-RU/Puncturing**: 간섭 주파수만 도려내고(Puncture) 나머지 통합 → 전송효율화<br>5. **WiFi 8 Multi-AP Coordinated**: 다중AP 협력 빔포밍·OFDMA 조율 → 밀집환경 신뢰화 |

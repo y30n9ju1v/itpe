@@ -17,7 +17,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **FIDO 2.0 생체인증 표준 (WebAuthn, CTAP) 및 패스워드리스 (Passwordless) 인증** |
-| **정의** | 생체정보를 기기 보안영역(TEE)에 격리보관 + 서버와 비대칭키 전자서명 상호검증 → 패스워드 가로채기 위협 원천해결하는 **FIDO 2.0 및 패스워드리스 표준 기술** |
+| **정의** | 생체정보를 사용자 기기의 보안영역(TEE)에 격리 보관하고, 서버와는 비대칭키 기반 전자서명으로 상호 검증해 패스워드 탈취 위협을 원천적으로 해소하는 FIDO 2.0 및 패스워드리스 인증 표준 기술이다. |
 | **키워드** | WebAuthn, CTAP1/CTAP2, UAF vs U2F, TEE / Secure Element, Passkey (패스키), 비대칭 키 검증 |
 | **개념도** | **[ FIDO 2.0 WebAuthn 및 CTAP 인증 처리 메커니즘 ]**<br>`[ 사용자 ] ➔ 지문 인식 ➔ [ 모바일/PC 단말 (Client) ] ── (웹 브라우저 WebAuthn API) ──➔ [ FIDO 2.0 서버 ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▲`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`│ (블루투스 / NFC / USB 기반 CTAP2 프로토콜 연동)`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`[ 외부 하드웨어 보안 키 (Authenticator) ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;**[인증 동작]**: 단말 내 개인키로 Challenge 서명 발송 ➔ FIDO 서버가 기 가입된 공개키로 무결성 검증 통과 |
 | **구성요소** | 1. WebAuthn(W3C 표준): 웹앱(JS)이 브라우저 통해 플랫폼 인증장치 접근 → 표준 API<br>2. CTAP(Client to Authenticator): 외부 인증장치-브라우저 단말 간 자격증명 전송 규격<br>3. UAF(Universal Authentication Framework): 지문·안면·서명 등 생체정보로 비밀번호 없이 직접 인증<br>4. U2F(Universal 2nd Factor): ID/PW 로그인 후 보안USB·스마트카드로 추가 인증 보강 |

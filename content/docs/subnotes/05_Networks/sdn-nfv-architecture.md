@@ -17,7 +17,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **소프트웨어 정의 네트워크 (SDN) 및 네트워크 기능 가상화 (NFV)** |
-| **정의** | 제어부(Control)와 전송부(Data)를 분리해 소프트웨어로 유연하게 망을 통제하는 **SDN**과, 하드웨어 장비 기능들을 범용 x86 서버 가상머신(VNF)으로 구동하는 **NFV 기술** |
+| **정의** | 제어부(Control)와 전송부(Data)를 분리해 소프트웨어로 망을 유연하게 통제하는 **SDN**과, 전용 네트워크 장비 기능을 범용 x86 서버 가상머신(VNF)으로 구동하는 **NFV** 기술이다. |
 | **키워드** | Control/Data Plane 분리, OpenFlow, North/Southbound API, VNF, NFVI, MANO 오케스트레이션 |
 | **개념도** | **[ SDN 및 NFV 융합 아키텍처 ]**<br>`[ Application / Business Policy ] ➔ 네트워크 정책 자연어 정의`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`│ (Northbound API : RESTful)`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▼`<br>`[ SDN Controller (Control Plane) ] ➔ 전체 토폴로지 집중 제어 및 경로 계산`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`│ (Southbound API : OpenFlow 프로토콜)`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▼`<br>`[ Data Plane (Data Forwarding) ] ◀─── (하이퍼바이저 제어) ─── [ NFV MANO (통합 관리) ]`<br>`(가상 스위치 / 라우터 물리 장치) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(VNF 가상 기능 배포 조율)` |
 | **구성요소** | 1. **OpenFlow**: 표준 사우스바운드 규격 → 컨트롤러가 Flow Table 설정/갱신<br>2. **VNF**: 방화벽·LB·IMS 등 HW기능 → VM 소프트웨어 모듈화<br>3. **NFVI**: VNF 구동용 Hypervisor+범용HW → 물리 인프라 계층<br>4. **MANO**: 가상자원 모니터링 → VNF 동적 스케일아웃·라이프사이클 관리 |

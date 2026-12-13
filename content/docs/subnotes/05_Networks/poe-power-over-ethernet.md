@@ -17,7 +17,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **PoE (Power over Ethernet)** |
-| **정의** | IEEE 802.3 기반 Cat5e+ 이더넷케이블로 데이터+DC전력 동시전송 → IP카메라·무선AP·IP폰 등 별도전원 없이 구동, 배선비·설치복잡도 절감 |
+| **정의** | IEEE 802.3 기반 Cat5e 이상 이더넷 케이블 하나로 데이터와 DC 전력을 동시 전송하는 기술이다. IP 카메라·무선 AP·IP 폰 등을 별도 전원 없이 구동해 배선 비용과 설치 복잡도를 줄인다. |
 | **키워드** | PSE/PD, IEEE 802.3af/at/bt, 전력 클래스 협상, Cat5e/Cat6, 스마트팩토리·IoT |
 | **개념도** | **[ PoE 동작 과정 ]**<br>`[ PSE (PoE 스위치/인젝터) ]`<br>&nbsp;&nbsp;`1. 탐지 신호 전송(저전압) →`<br>&nbsp;&nbsp;`2. ◀ PD 저항값 응답(PoE 지원 여부)`<br>&nbsp;&nbsp;`3. 전력 클래스 협상(0~8 클래스) →`<br>&nbsp;&nbsp;`4. DC 전력 공급 시작(데이터+전력 동시 전송) →`<br>&nbsp;&nbsp;`5. 연결 해제 시 자동 차단`<br>&nbsp;&nbsp;&nbsp;&nbsp;`▼`<br>`[ PD (IP카메라 / 무선AP / IP전화기) ]` |
 | **구성요소** | 1. **PSE(Power Sourcing Equipment)**: PoE스위치/인젝터(미드스팬) → 전력공급 장치<br>2. **PD(Powered Device)**: IP카메라, 무선AP, IP폰 등 전력수신 장치<br>3. **IEEE 802.3af(2003)**: 최대15.4W(PD수신 12.95W), IP전화·카메라용 초기표준<br>4. **IEEE 802.3at/PoE+(2009)**: 최대30W(PD수신 25.5W), 무선AP·PTZ카메라용<br>5. **IEEE 802.3bt/PoE++(2018)**: Type3 60W, Type4 100W(PD수신 71.3W), 고성능AP·노트북·디스플레이용 |

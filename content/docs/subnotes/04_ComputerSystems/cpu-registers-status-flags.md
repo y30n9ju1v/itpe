@@ -17,7 +17,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **CPU 내부 레지스터 (Register) 및 상태 레지스터 조건 플래그 (Condition Flags)** |
-| **정의** | Fetch-Decode-Execute 과정에 쓰는 초고속 내부 저장소 **레지스터** + ALU 결과·CPU상태 표시 → 조건분기 판단근거 **상태레지스터(SR/PSW) 조건플래그** |
+| **정의** | Fetch-Decode-Execute 과정에서 쓰는 초고속 내부 저장소가 **레지스터**이며, ALU 연산 결과와 CPU 상태를 기록해 조건 분기의 근거가 되는 것이 **상태레지스터(SR·PSW) 조건플래그**이다. |
 | **키워드** | PC/IR/MAR/MBR/AC, GPR, SP/FP, N·Z·C·V, CMP 비교연산, BEQ/BLT/BGT 분기 |
 | **개념도** | `[ PC ] → MAR ← PC → MBR ← Mem[MAR] → IR ← MBR`<br>&nbsp;&nbsp;&nbsp;&nbsp;`(Fetch: 명령어 인출)`<br>`[ IR 해독 ] → [ ALU: AC ← R1 op R2 ] (Execute)`<br>&nbsp;&nbsp;&nbsp;&nbsp;`↓`<br>`[ SR/PSW 갱신 (N,Z,C,V) ] → [ 조건 분기 명령 (BEQ 등) 판단 ]` |
 | **구성요소** | 1. **프로그램 제어 레지스터**: PC(다음 명령 주소), IR(현재 명령어)<br>2. **메모리 접근 레지스터**: MAR(주소), MBR/MDR(데이터)<br>3. **연산/범용 레지스터**: AC(누산기), GPR(범용, x86 EAX~EDX)<br>4. **스택 레지스터**: SP(스택 포인터), FP/BP(프레임 포인터), LR(ARM 복귀 주소)<br>5. **상태 레지스터(SR/PSW)**: N/Z/C/V 등 조건 플래그 집합, ARM은 CPSR, x86은 EFLAGS/RFLAGS로 명명 |

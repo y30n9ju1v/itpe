@@ -17,7 +17,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **파라미터(Parameter) vs 하이퍼파라미터(Hyperparameter) 및 베이지안 최적화(Bayesian Optimization)** |
-| **정의** | 학습으로 모델 스스로 결정 **파라미터** vs 학습 전 사람/알고리즘이 사전설정 → 학습과정 제어 **하이퍼파라미터** 비교, 블랙박스 목적함수를 베이즈정리 확률모델로 근사 → 최소시도로 전역최적점 근접 **베이지안 최적화** 튜닝기법 |
+| **정의** | 학습 중 결정되는 **파라미터**와 학습 전 사전 설정하는 **하이퍼파라미터**를 구분하고, 블랙박스 목적함수를 베이즈 정리 기반 확률 모델로 근사해 최소 시도로 전역 최적점을 찾는 **베이지안 최적화** 튜닝 기법이다. |
 | **키워드** | 학습률/배치크기/은닉층 수, Grid/Random Search, 대리모델(Surrogate Model), 획득함수(Acquisition Function), Hyperband/ASHA |
 | **개념도** | `[하이퍼파라미터 설정] → [학습 프로세스 제어] → [파라미터(W,b) 최적화] → [모델 성능]`<br>`   Learning Rate              Forward/Backward         Weight, Bias`<br>`   Batch Size                 Gradient Descent`<br>`   Epoch, Optimizer 종류`<br><br>**[ 베이지안 최적화 순환 구조 ]**<br>`[초기 랜덤 샘플 관측] → [대리모델(Surrogate) 적합]`<br>`        ↓                        ↓`<br>`  [획득함수로 다음 탐색점 x* 선정] ← [사후분포(Posterior) 갱신]`<br>`        ↓`<br>`  [f(x*) 실제 평가(모델 학습)] → 반복(Iteration)` |
 | **구성요소** | 1. **파라미터 vs 하이퍼파라미터**: 파라미터(가중치·편향, 역전파로 매스텝 자동갱신, 경사하강법 최적화) vs 하이퍼파라미터(학습률·배치크기·은닉층수, 학습전 고정, Grid/Random/Bayesian 탐색)<br>2. **하이퍼파라미터 분류**: 학습제어(학습률·Batch Size·Epoch), 모델구조(은닉층수·노드수·커널크기), 정규화(Dropout·L1/L2), 최적화알고리즘(Optimizer·Momentum)<br>3. **대리모델**: GP(불확실성정량화 우수, 저차원적합), Random Forest/SMAC(고차원·범주형 강건), TPE(조건부분포기반, 대규모반복탐색 Optuna)<br>4. **획득함수**: EI(기대개선량 최대화, 최다사용), PI(개선확률 최대화, 보수적), UCB(`μ(x)+κ·σ(x)` 최대화, κ로 탐색/활용 조절) |

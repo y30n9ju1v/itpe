@@ -17,7 +17,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **디지털 트윈 (Digital Twin), CPS (Cyber Physical System) 및 엣지 컴퓨팅 (Edge Computing)** |
-| **정의** | 실시간데이터로 물리자산을 가상공간에 대칭재현 **디지털트윈(CPS)** + 데이터 발생지(Edge) 인근 분산연산 → 극저지연 보장 **엣지 컴퓨팅 기술** |
+| **정의** | 실시간 데이터로 물리 자산을 가상 공간에 대칭 재현하는 **디지털 트윈(CPS)**과, 데이터 발생지(Edge) 인근에서 분산 연산을 수행해 극저지연을 보장하는 **엣지 컴퓨팅** 기술이다. |
 | **키워드** | 물·가·연, CPS 루프(Actuator 제어), Edge Gateway, MEC (모바일 엣지 컴퓨팅), URLLC, 스마트팩토리 |
 | **개념도** | **[ 디지털 트윈 및 엣지 컴퓨팅 융합 피드백 제어 루프 ]**<br>`[ 물리적 공장 (실제 기기) ] ── 1. 센서 데이터 발생 (초당 수만 건) ──➔ [ 엣지 게이트웨이 (Edge Node) ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;`▲&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│ (실시간 정제 및 필터링)`<br>&nbsp;&nbsp;&nbsp;&nbsp;`│ 4. 정밀 제어 명령 피드백 (Actuator) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▼ 2. 가공된 핵심 로그 전송`<br>`[ 오동작 자동 제어 실행 ] ◀── 3. 가상 시뮬레이션 최적 값 도출 ── [ 디지털 트윈 (가상 가시화 / CPS) ]` |
 | **구성요소** | 1. **물리모델/디지털모델/데이터**: 물리실체 형상·센서데이터 + 가상가시화 시뮬레이션 모델링환경<br>2. **CPS**: 현실정보수집(Sensor) → 사이버분석(Control) → 물리장치 직접제어(Actuator) 순환계<br>3. **MEC**: 기지국(UPF) 인근 무선엣지망 컴퓨팅 → 백홀부하 없이 극저지연 제공<br>4. **Edge Gateway**: 이종 산업센서(Modbus/CAN 등) 프로토콜 변환 + 데이터 1차요약 |

@@ -18,7 +18,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **하드웨어 벤치마크 테스트 (BMT, Benchmark Test) 및 도입검증(PoC) 절차** |
-| **정의** | Sizing 도출 HW요구사양 → 도입 전 이종장비 성능/기능 계측 정량비교·검증하는 **BMT** 및 신기술 타당성 사전확인 **PoC** 절차 |
+| **정의** | 규모산정(Sizing)으로 도출한 HW 요구사양을 바탕으로, 도입 전 이종 장비의 성능과 기능을 계측해 정량 비교·검증하는 절차가 BMT이다. 아울러 신기술의 도입 타당성을 사전에 확인하는 절차를 PoC라 한다. |
 | **키워드** | tpmC / SPECint, BMT vs PoC, 리소스 간섭 (Noisy Neighbor), Rightsizing |
 | **개념도** | **[ 도입 검증 수렴 모델 ]**<br>`[ Sizing으로 도출된 목표 tpmC / SPECint ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▼`<br>`[ 경쟁사 장비 PoC 검증 ] ➔ [ 정량적 성능 계측 (BMT 표준 테스트) ] ➔ [ 최적 장비 확정 및 조달 발주 ]` |
 | **구성요소** | 1. **tpmC**: 분당 처리완료 TPC-C 복합트랜잭션 건수 → OLTP 성능 대외표준 척도<br>2. **SPECint/SPECfp**: CPU 정수연산(int)·실수연산(fp) 속도 측정, 단일코어 벤치마크 단위<br>3. **BMT**: 동일 테스트베드 구축 → 피시험 장비들에 모의트랜잭션 → 성능차이 측정<br>4. **PoC**: 특정 장비/솔루션 1개 대상 기능구현 타당성 사전확인, BMT 이전단계 |

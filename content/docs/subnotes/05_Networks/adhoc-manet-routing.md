@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **Ad-hoc Networking Routing Protocol (MANET 라우팅)** |
-| **정의** | 고정 인프라(기지국·AP) 없이 단말이 라우터 역할 → 멀티홉 분산형 무선망, 대표 MANET, IEEE 802.11 기반 |
+| **정의** | 기지국이나 AP 같은 고정 인프라 없이 단말들이 직접 라우터 역할을 수행하며 멀티홉으로 연결되는 분산형 무선 네트워크이다. IEEE 802.11 기반의 MANET이 대표적인 형태이다. |
 | **키워드** | MANET, Proactive(OLSR/DSDV), Reactive(AODV/DSR), Hybrid(ZRP), VANET/FANET |
 | **개념도** | `[Infrastructure]` 단말A─[AP]─인터넷─[AP]─단말B (고정 인프라 필수)<br>`[Ad-hoc/MANET]` 단말A─(1홉)─단말B─(2홉)─단말C (단말이 라우터 역할, 인프라 불필요) |
 | **구성요소** | 1. **Proactive**: 라우팅테이블 상시 최신유지 → 요청즉시응답, OLSR(MPR 플러딩감소)·DSDV(시퀀스번호+거리벡터)<br>2. **Reactive**: 경로 필요시만 탐색, AODV(RREQ/RREP/RERR)·DSR(Source Routing, 헤더에 전체경로)<br>3. **AODV Route Discovery**: RREQ 브로드캐스트 → RREP 유니캐스트 응답 → 링크단절 시 RERR → 재탐색<br>4. **Hybrid**: 존(Zone) 내부 Proactive + 존간 Reactive 결합, 대표 ZRP<br>5. **응용분야**: VANET(V2V/V2I, 지리적라우팅), WSN(센서·클러스터링), FANET(드론군집), 5G D2D(ProSe) |

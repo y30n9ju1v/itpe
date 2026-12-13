@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **IT 아웃소싱 유형 및 SLA(Service Level Agreement)·OLA(Operational Level Agreement) 계약관리** |
-| **정의** | IT아웃소싱: IT기능 전부/일부 외부전문업체 위탁 경영전략 / SLA: 발주기관↔수행업체 서비스수준·품질 합의 대외계약 / OLA: SLA 이행 위한 제공자 내부조직간(협력업체간) 대내 운영협약 |
+| **정의** | IT 아웃소싱은 IT 기능의 전부 또는 일부를 외부 전문업체에 위탁하는 경영 전략이다. 이때 발주기관과 수행업체가 서비스 품질을 합의하는 대외 계약이 SLA이며, SLA 이행을 위해 제공자 내부 조직 간에 맺는 대내 협약이 OLA이다. |
 | **키워드** | 총괄/선택적/멀티소싱, SLA vs OLA, Penalty/Incentive, SIP, Annual Reset, Lock-in |
 | **개념도** | `[ 발주기관 ] ──SLA(대외 계약)──➔ [ 수행업체(전체) ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`│`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▼ OLA(대내 협약)로 세분화`<br>`[ 네트워크팀 ] ⇄ [ 개발팀 ] ⇄ [ 운영팀 ]  ── 내부 R&R 이행 ──➔ [ SLA 목표 달성 ]`<br>`               │`<br>`               ▼ 성과 미달/초과 시`<br>`[ Penalty 차감 / Incentive 지급 / SIP 발동 / Annual Reset ]` |
 | **구성요소** | 1. **아웃소싱 5대 유형(총·선·멀·조·비)**: 총괄(단일업체 전체위탁, Lock-in 위험), 선택적(부분위탁, 유연성 높음), 멀티소싱/컨소시엄(기능별 분산위탁, 리스크분산), 공동경영형(Joint Venture, 합작법인), BPO(업무프로세스 자체위탁)<br>2. **SLA vs OLA**: SLA(고객↔제공자 대외계약, 가용성·응답시간·페널티조항), OLA(제공자 내부조직간 대내협약, 예: 네트워크팀 장애복구 목표시간)<br>3. **성과관리 체계(페·인·시·애)**: Penalty(목표미달시 계약금액 차감), Incentive(목표초과시 추가지급), SIP(저성과 지속시 개선계획 의무화), Annual Reset(연단위 SLA 목표치 재설정) |

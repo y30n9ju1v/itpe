@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **무중단 배포 전략 (Zero-Downtime Deployment)** |
-| **정의** | 운영 중 시스템 다운타임 없이 신규버전 애플리케이션을 안전하게 사용자에 릴리즈하는 **트래픽 제어 및 배포 자동화 기술** |
+| **정의** | 운영 중인 서비스의 다운타임과 장애 위험을 최소화하며 신규 버전을 안전하게 릴리즈하기 위해, 트래픽을 점진적으로 전환·검증하는 무중단 배포(Rolling·Blue/Green·Canary) 전략이다. |
 | **키워드** | 롤링 배포, 블루-그린, 카나리, 롤백(Rollback), 서비스 가상화, Expand and Contract 패턴 |
 | **개념도** | **[ 블루-그린 배포 구조 ]**<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`[ 사용자 트래픽 ] ──➔ [ 로드 밸런서 (스위칭) ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`│ (포인터 일시 스위칭)`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`┌──────┴──────┐`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▼ (기존 가동)  ▼ (신규 가동)`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`[ Blue (v1.0) ]  [ Green (v1.1) ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`(서버 자원 2배 사용, 장애 시 원클릭 롤백 가능)` |
 | **구성요소** | 1. **롤링 배포**: 가동 인스턴스 하나씩 구→신버전 순차 업데이트<br>2. **블루-그린**: 구버전(Blue) 옆에 신버전(Green) 기동 → 로드밸런서 라우팅 전환<br>3. **카나리 배포**: 신버전에 소수트래픽(예 5%) 선배포 → 에러감지 후 점진확대(A/B 가능)<br>4. **로드밸런서(L4/L7)**: 포인터기반 라우팅 스위칭·헬스체크 대행<br>5. **데이터 동기화(CDC)**: 블루-그린 시 구/신 환경 간 실시간 데이터유실 방지 |

@@ -17,7 +17,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **데이터베이스 회복 기법 (Recovery) 및 ARIES 알고리즘** |
-| **정의** | 트랜잭션 수행 중 장애 시 비휘발성 로그+WAL 원칙 활용 → 장애이전 **일관성 상태(ACID Durability)로 복구하는 기술 및 표준 알고리즘** |
+| **정의** | 트랜잭션 수행 중 장애가 발생했을 때 비휘발성 로그와 WAL(Write-Ahead Logging) 원칙을 활용해 장애 이전의 일관된 상태(ACID 지속성)로 되돌리는 복구 기술과 표준 알고리즘(ARIES)이다. |
 | **키워드** | WAL(Write-Ahead Logging), Steal/No-Force 정책, ARIES 3단계(분·리·언), CLR(보상 로그 레코드), LSN |
 | **개념도** | `[ 트랜잭션 수행 ] ── (WAL 원칙 : 데이터 쓰기 전 로그 먼저 기록) ──➔ [ 버퍼 플러시 ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`│`<br>&nbsp;&nbsp;&nbsp;&nbsp;`┌─────────────────── [ 시스템 Crash 발생 시 ARIES 3단계 구동 ] ─────────────────────┘`<br>&nbsp;&nbsp;&nbsp;&nbsp;`▼`<br>`1. 분석 (Analysis) ➔` 로그 정방향 스캔으로 액티브 트랜잭션(Undo 대상) 및 Dirty 페이지(Redo 대상) 식별<br>`2. 리도 (Redo) ────➔` 가장 오래된 RecLSN부터 정방향으로 모든 로그 재실행 (Repeating History)<br>`3. 언도 (Undo) ────➔` 완료 안 된 트랜잭션을 역방향 스캔하며 복구 취소 및 CLR(Compensating Log) 기록 |
 | **구성요소** | 1. **WAL**: 버퍼 데이터 디스크기록 전 로그레코드 디스크 선반영 원칙<br>2. **LSN**: 로그레코드별 순차 고유식별번호, 페이지별 무결성검증 기준<br>3. **Dirty Page Table**: 수정됐으나 미플러시 페이지+최초수정LSN(RecLSN) 목록<br>4. **CLR**: Undo 실행 시 작성 보상로그, 복구 중 재크래시 시 중복롤백 방지 |

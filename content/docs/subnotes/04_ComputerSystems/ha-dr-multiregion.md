@@ -17,7 +17,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **고가용성·재해복구 아키텍처: FTS·HA 및 다중지역 Active-Active** |
-| **정의** | 구성요소 장애 시에도 무중단 지속운영 **FTS(Fault Tolerant System)**, 빠른 Failover로 고가동률 유지 **HA(High Availability)**, 2개↑ 지역 동시서비스 배치 → RTO≈0·RPO≈0 목표 **다중지역 Active-Active** 아키텍처 |
+| **정의** | 장애 시에도 무중단 운영하는 **FTS**, 빠른 Failover로 가동률을 유지하는 **HA**, 2개 이상 지역에 동시 배치해 RTO·RPO 0에 근접시키는 **다중지역 Active-Active** 아키텍처이다. |
 | **키워드** | FTS/HA, Active-Active/Active-Standby, RTO/RPO, MTBF/MTTR, CAP 이론, 분산 DB(Spanner/CockroachDB) |
 | **개념도** | `[ FTS ]`: 하드웨어 완전 이중화 → 장애 발생해도 서비스 중단 없음 (항공제어·원전급)<br>`[ HA ]`: Active-Standby/로드밸런싱 → Health Check → 수초~수분 내 Failover (금융·포털급)<br>`[ Multi-Region Active-Active ]`: 글로벌 로드밸런서 → 지역A·지역B 동시 서비스 → 실시간 데이터 복제(CRDT/LWW) → 지역 장애 시 즉시 트래픽 전환 |
 | **구성요소** | 1. **FTS 구현**: 하드웨어 이중화, Active-Active 클러스터, RAID, 이중 네트워크, ECC 메모리<br>2. **HA 구현**: Active-Standby 클러스터, 로드밸런싱, Health Check, DNS Failover, 실시간 데이터복제<br>3. **가용성 공식**: 가용성 = MTBF / (MTBF + MTTR)<br>4. **멀티리전 기술요소**: 글로벌 로드밸런서(Route53/Anycast), 멀티마스터 분산DB(Spanner/CockroachDB), 충돌해결(Last-Write-Wins/CRDT), 서비스메쉬(Istio), 데이터주권(GDPR) 고려 |

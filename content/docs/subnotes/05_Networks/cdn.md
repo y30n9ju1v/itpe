@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **CDN(Content Delivery Network)** |
-| **정의** | 전 세계 분산 엣지서버(PoP)에 콘텐츠 캐싱 → 사용자 근접위치서 빠른제공하는 분산 CDN, DNS기반 최적PoP 선택+HTTP 캐시제어헤더 기반 캐싱관리 |
+| **정의** | 전 세계 분산 엣지 서버(PoP)에 콘텐츠를 캐싱해 사용자와 가까운 위치에서 빠르게 전송하는 분산 네트워크이다. DNS 기반 최적 PoP 선택과 HTTP 캐시 제어 헤더로 캐싱을 관리한다. |
 | **키워드** | PoP(Point of Presence), Anycast, Push/Pull 캐싱, Cache-Control/ETag, Origin Shield, Edge Computing |
 | **개념도** | `[CDN 없음]` 한국 사용자 ── 인터넷(RTT 200ms+) ── 미국 원본서버<br>`[CDN 있음]` 한국 사용자 ── PoP(서울, RTT 5ms, 캐시 히트) / 캐시 미스 시에만 원본서버 접근 |
 | **구성요소** | 1. **DNS기반 PoP 선택**: 요청 → DNS질의(사용자IP 기반 최적PoP 반환) → 캐시확인 → 히트(5ms 내외 응답)/미스(원본요청 후 캐시저장)<br>2. **Push/Pull 캐싱**: Push=원본이 능동적으로 엣지배포, Pull=첫요청 시 원본에서 가져와 캐시<br>3. **Anycast 부하분산**: 동일IP를 여러 PoP 공유(BGP 최근접라우팅) → DNS없이도 최적경로 자동선택<br>4. **Cache-Control 헤더**: max-age(TTL), public/private(CDN 캐시허용여부), no-cache(재검증), no-store(캐시금지), ETag(콘텐츠 해시변경감지)<br>5. **캐시 무효화전략**: API Purge(즉시무효화), URL Versioning(/app.v2.css), 단기TTL |

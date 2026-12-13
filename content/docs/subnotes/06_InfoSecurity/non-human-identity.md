@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **비인간 신원(NHI, Non-Human Identities) 보안 취약점** |
-| **정의** | 사람이 아닌 애플리케이션·서비스계정·API키·봇·AI에이전트가 시스템 접근에 사용하는 디지털 신원 — 클라우드·MSA·AI에이전트 확산으로 사람신원 대비 수량이 압도적으로 많아지며 관리사각지대·공격표면 급증 |
+| **정의** | 사람이 아닌 애플리케이션·서비스계정·API키·봇·AI 에이전트가 시스템 접근에 사용하는 디지털 신원이다. 클라우드·MSA·AI 에이전트 확산으로 수량이 급증하며 관리 사각지대와 공격 표면이 확대되고 있다. |
 | **키워드** | Shadow NHI, Over-privilege, Secret Hardcoding, Short-lived Token, Vault, Deprovisioning |
 | **개념도** | **[ NHI 생명주기와 취약점 발생 지점 ]**<br>`[ 발급 ] ──➔ [ 사용(권한부여) ] ──➔ [ 순환/갱신 ] ──➔ [ 폐기(퇴사·서비스종료) ]`<br>&nbsp;&nbsp;&nbsp;`▲가시성부족`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▲과도한권한·하드코딩`&nbsp;&nbsp;&nbsp;`▲순환미흡`&nbsp;&nbsp;&nbsp;&nbsp;`▲오케스트레이션부재(잔존신원)`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▼ 침해시 공급망전파(레터럴무브먼트)로 확산` |
 | **구성요소** | 1. **NHI 6대 유형**: 서비스계정(앱·서버간 인증), API키/시크릿(프로그램적 접근토큰), 워크로드신원(컨테이너·서버리스), AI에이전트신원(자율행동 자격증명), IoT디바이스신원(인증서기반), CI/CD파이프라인토큰(빌드·배포자동화)<br>2. **6대 취약점**: 가시성부족(개발자 임의생성 미등록키), 과도한권한(최소권한 미적용), 자격증명하드코딩(소스·설정파일 평문저장), 순환미흡(장기미변경 정적자격증명), 오케스트레이션부재(발급-폐기 생명주기관리 미비), 공급망전파(침해NHI 통한 연계시스템 확산)<br>3. **6대 대응**: NHI인벤토리(전사 자동탐지·목록화), 최소권한(RBAC), 동적자격증명(단기토큰+자동순환), 시크릿관리솔루션(Vault·Secrets Manager 중앙화), 생명주기관리(발급-모니터링-자동폐기), 이상행위탐지(비정상접근 실시간모니터링) |

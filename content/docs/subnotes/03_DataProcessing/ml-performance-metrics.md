@@ -17,7 +17,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **머신러닝 혼동 행렬 (Confusion Matrix) 및 성능 평가 지표 (Accuracy, Precision, Recall)** |
-| **정의** | 분류모델 예측성능 평가 → 실제값-예측값 매트릭스인 **혼동행렬** 정의, 이를 기반으로 **정밀도·재현율·F1-Score·ROC/PR 곡선** 산출 → 모델 튜닝 |
+| **정의** | 분류 모델의 예측 성능을 객관적으로 평가하기 위해 실제값과 예측값을 교차 집계한 혼동행렬을 정의한다. 이를 바탕으로 정밀도·재현율·F1-Score와 ROC·PR 곡선을 산출해 모델을 튜닝하는 평가 기법이다. |
 | **키워드** | Confusion Matrix (TP/FP/FN/TN), 정확도, 정밀도, 재현율, F1-Score, ROC-AUC, PR-AUC, 불균형 데이터 |
 | **개념도** | **[ 머신러닝 혼동 행렬 (Confusion Matrix) ]**<br>| 실제 \ 예측 | **Positive (참)** | **Negative (거짓)** |<br>|:---:|:---:|:---:|<br>| **Positive (참)** | **TP** (True Positive) <br> (실제 참을 참으로 예측) | **FN** (False Negative) <br> (실제 참을 거짓으로 예측) |<br>| **Negative (거짓)** | **FP** (False Positive) <br> (실제 거짓을 참으로 예측) | **TN** (True Negative) <br> (실제 거짓을 거짓으로 예측) | |
 | **구성요소** | 1. **정확도 (Accuracy)**: 전체 예측 건수 중 올바르게 예측한 건수 비율. $\frac{TP + TN}{TP + FN + FP + TN}$<br>2. **정밀도 (Precision)**: 모델이 Positive로 예측한 것 중 실제 Positive 비율. $\frac{TP}{TP + FP}$<br>3. **재현율 (Recall)**: 실제 Positive인 것 중 모델이 Positive로 찾아낸 비율. $\frac{TP}{TP + FN}$<br>4. **F1-Score**: 정밀도와 재현율의 균형을 평가하기 위한 조화 평균 지표. $2 \times \frac{Precision \times Recall}{Precision + Recall}$<br>5. **ROC-AUC**: X축 FPR(=FP/(FP+TN), 1-특이도), Y축 TPR(재현율) 곡선의 하단 면적(AUC). 0.5(무작위)~1.0(완벽)<br>6. **PR-AUC**: X축 Recall, Y축 Precision 곡선의 하단 면적(AUC-PR). 1에 가까울수록 우수 |

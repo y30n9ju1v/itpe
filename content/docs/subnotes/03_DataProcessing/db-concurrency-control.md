@@ -17,7 +17,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **데이터베이스 동시성 제어 (Concurrency Control) 및 트랜잭션 격리 수준** |
-| **정의** | 다중 트랜잭션 환경 이상현상(갱·현·모·이) 방지 **동시성 제어 기술** + 성능·정합성 트레이드오프 조율 **격리수준(미·확·반·직) 표준** |
+| **정의** | 다중 트랜잭션 환경에서 갱신 분실·현황 파악 오류·모순성·연쇄 복귀 등 이상현상을 방지하는 동시성 제어 기술이다. 성능과 정합성의 트레이드오프를 조율하는 4단계 격리 수준 표준을 함께 다룬다. |
 | **키워드** | 갱·현·모·이, 격리수준(미·확·반·직), 2PL (Two-Phase Locking), MVCC (다중버전동시성제어), Next-Key Lock |
 | **개념도** | `[ 트랜잭션 T1 ] ── Write (A) ──➔ [ DB 테이블 ] ── Write (A) ──➔ [ 트랜잭션 T2 ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`│ (동시성 제어 부재 시 갱신손실 발생)`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▼`<br>`[ Lock 기반 (2PL) ]` ────── 락 획득(Growing Phase) ➔ 락 해제(Shrinking Phase) (직렬성 보장)<br>`[ MVCC (Undo 로그 활용) ]` ── 쓰기 작업 중에도 읽기 작업은 기존 Undo 버전을 참조하여 블로킹 방지 |
 | **구성요소** | 1. **2PL (Two-Phase Locking)**: 락 획득단계/해제단계 엄격분리 → 직렬화가능성 보장<br>2. **MVCC**: 변경 시 Undo로그에 이전버전 기록 → 읽기-쓰기 대기 제거<br>3. **Shared/Exclusive Lock**: 공유락(S-Lock, 중복가능) vs 배타락(X-Lock, 중복차단)<br>4. **Next-Key Lock(InnoDB)**: Record Lock+Gap Lock 결합 → RR에서도 Phantom Read 방지<br>5. **트랜잭션 ACID**: 원자성(전부수행/취소, Undo Log)·일관성(제약유지)·격리성(독립, Lock/MVCC)·지속성(영구보존, WAL/Redo)<br>6. **트랜잭션 상태전이**: BEGIN→Active→Partially Committed→Committed/Failed→Aborted |

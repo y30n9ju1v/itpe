@@ -17,7 +17,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **파듀(Purdue) 모델과 ISA/IEC 62443 (ICS/OT 보안 참조 모델 및 국제 표준)** |
-| **정의** | ICS 네트워크 계층화 → IT·OT 보안경계 정의하는 **파듀 모델** + IACS 사이버보안을 정책·시스템·컴포넌트 계층으로 체계화한 **ISA/IEC 62443** 결합 OT/ICS 보안 아키텍처 |
+| **정의** | 산업제어시스템(ICS) 네트워크를 계층화해 IT와 OT의 보안 경계를 정의하는 파듀(Purdue) 모델과, 산업자동화제어시스템(IACS) 보안을 정책·시스템·컴포넌트 계층으로 체계화한 ISA/IEC 62443 결합 아키텍처이다. |
 | **키워드** | Purdue Model, ISA/IEC 62443, Zone/Conduit, Security Level(SL), DMZ, 데이터 다이오드, SCADA/PLC |
 | **개념도** | **[ 파듀 모델 계층 ↔ 62443 Zone/Conduit 대응 ]**<br>`Level 5 Enterprise Zone (SL1) ── IT 네트워크`<br>&nbsp;&nbsp;&nbsp;&nbsp;↕ DMZ / Conduit (SL2)<br>`Level 4 Site Business Planning (ERP, MES)`<br>`Level 3 Site Manufacturing Operations (MES, 히스토리안)`<br>&nbsp;&nbsp;&nbsp;&nbsp;↕ 방화벽·단방향 게이트웨이 / Conduit (SL3)<br>`Level 2 Area Supervisory Control (SCADA, HMI) — Control Zone`<br>`Level 1 Basic Control (PLC, RTU, DCS)`<br>`Level 0 Physical Process (센서, 액추에이터) — Safety Zone (SL3~4)` |
 | **구성요소** | 1. **파듀 모델 6계층**: L5 기업망 → L4 사업계획(ERP·MES) → L3 운영제어(MES·히스토리안) → L2 감시제어(SCADA·HMI) → L1 기본제어(PLC·RTU) → L0 물리공정(센서·액추에이터) — 계층경계에 DMZ·방화벽·단방향 게이트웨이 배치<br>2. **ISA/IEC 62443 표준 구성**: 1.x(일반, 용어·개념·보안모델) / 2.x(정책·절차, Asset Owner 보안관리) / 3.x(시스템, Zone/Conduit 설계·위험평가) / 4.x(컴포넌트, 제품 보안요구사항·SDL)<br>3. **Zone/Conduit 모델**: Zone=동일 보안요구사항 자산그룹(Enterprise/Control/Safety Zone), Conduit=Zone 간 데이터흐름 통제 채널(방화벽, 데이터다이오드)<br>4. **보안레벨(SL) 1~4**: Zone별 목표SL(Target SL) 설정 → 방어 대상 위협수준 결정 |

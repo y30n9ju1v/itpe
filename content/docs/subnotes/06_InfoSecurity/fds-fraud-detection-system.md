@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **FDS (Fraud Detection System, 이상금융거래탐지시스템)** |
-| **정의** | 단말기정보·접속정보·거래내용 종합분석 → 이상 금융거래 실시간 탐지·차단하는 시스템, 전자금융거래법 제21조의4에 따라 은행·카드·증권·보험사 등 전자금융업자 의무 적용 |
+| **정의** | 단말기 정보, 접속 정보, 거래 내용을 종합 분석해 이상 금융거래를 실시간으로 탐지·차단하는 시스템이다. 전자금융거래법 제21조의4에 따라 은행·카드·증권·보험사 등 전자금융업자에 의무 적용된다. |
 | **키워드** | 전자금융거래법 제21조의4, 위험 점수(Risk Score), 규칙기반/ML/행동분석, 실시간 차단·추가인증, 보이스피싱·스미싱 대응 |
 | **개념도** | **[ FDS 3계층 처리 구조 ]**<br>`[ 데이터 수집 계층: 단말기정보 · 접속IP/위치 · 거래패턴 · 행동분석 ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▼`<br>`[ 분석 엔진 계층: 규칙기반 · ML모델 · 이상치탐지 ] ─거래스코어링(위험점수부여)─➔`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▼`<br>`[ 대응 계층: 실시간차단 · 추가인증(OTP/ARS) · 알림 ] ── [ 모니터링화면: 보안담당자 대시보드 ]` |
 | **구성요소** | 1. **정보 수집**: 단말기 정보(OS, 브라우저), IP, 위치, 거래금액·시간, 수신계좌<br>2. **분석 엔진**: 규칙 기반 + 머신러닝 + 이상치 탐지 하이브리드<br>3. **거래 스코어링**: 각 거래에 위험 점수(Risk Score) 부여<br>4. **대응 모듈**: 임계점 초과 시 자동 차단 또는 추가 인증(OTP, ARS) 요청<br>5. **모니터링 화면**: 실시간 이상거래 현황 대시보드(보안담당자) |

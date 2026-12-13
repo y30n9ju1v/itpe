@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **블룸 필터 (Bloom Filter)** |
-| **정의** | "원소 미포함 확실" or "포함 가능성 있음"을 극소 메모리로 판별하는 확률적 자료구조 → False Positive 가능, False Negative 절대 없음 |
+| **정의** | 극소량의 메모리로 원소의 미포함은 확실히, 포함 여부는 가능성으로 판별하는 확률적 자료구조이다. 오탐(False Positive)은 발생할 수 있으나 미탐(False Negative)은 절대 발생하지 않는다. |
 | **키워드** | 비트배열(Bit Array), k개 해시함수, False Positive, Counting Bloom Filter, LSM-Tree 연동 |
 | **개념도** | `[삽입] x → h1(x)..hk(x) 계산 → 해당 비트 k개를 1로 설정`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▼`<br>`[조회] y → h1(y)..hk(y) 위치 확인`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`├─ 모두 1 → "Maybe(속할 수 있음)"`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`└─ 하나라도 0 → "Definitely Not(확실히 없음)"` |
 | **구성요소** | 1. **비트배열(m)**: 크기 m, 0으로 초기화<br>2. **k개 해시함수**: 삽입 시 k개 비트위치 1로 설정<br>3. **삽입(Insert)**: 원소x → k개 해시 → 해당 비트 전부 1<br>4. **조회(Query)**: 원소y → k개 위치 확인 → all-1이면 Maybe, 1개라도 0이면 미존재 확정<br>5. **Counting Bloom Filter**: 비트→카운터로 확장, 삭제 미지원 문제 보완 |

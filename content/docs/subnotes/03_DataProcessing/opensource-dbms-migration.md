@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **오픈소스 DBMS 전환 및 마이그레이션 (Open Source DBMS Migration)** |
-| **정의** | 상용 DBMS(Oracle, MS SQL 등)→오픈소스 DBMS(PostgreSQL, MySQL 등) 전환 - 비용절감·벤더종속성 탈피 목적, SQL 방언·데이터 타입 차이로 인한 이기종 전환 복잡성 관리가 핵심 |
+| **정의** | 비용 절감과 벤더 종속성 탈피를 위해 상용 DBMS(Oracle 등)를 오픈소스 DBMS(PostgreSQL, MySQL 등)로 전환하는 작업이다. SQL 방언과 데이터 타입 차이에 따른 이기종 전환 복잡성 관리가 핵심이다. |
 | **키워드** | 벤더 종속성(Lock-in), PL/SQL→PL/pgSQL, AWS SCT/pgloader/Ora2Pg, CDC, Blue-Green 배포, HA(Patroni, InnoDB Cluster) |
 | **개념도** | `[현황분석 AS-IS]` ➔ `[목표설계 TO-BE]` ➔ `[변환도구 적용]` ➔ `[데이터 이전(전체+CDC 증분)]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`│`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▼`<br>`[테스트]` ➔ `[전환(Cutover, Blue-Green)]` ➔ `[안정화·모니터링]` |
 | **구성요소** | 1. **전환 제약사항**: SQL 호환성(PL/SQL 변환), 데이터 타입 방언, 저장 프로시저·트리거, 옵티마이저 재튜닝, 운영 도구 교체<br>2. **변환 도구**: AWS SCT, pgloader, Ora2Pg<br>3. **데이터 이전**: 초기 전체 이전 + CDC 기반 증분 동기화<br>4. **고가용성(HA)**: PostgreSQL(Patroni+etcd, Streaming Replication), MySQL(InnoDB Cluster, ProxySQL) |

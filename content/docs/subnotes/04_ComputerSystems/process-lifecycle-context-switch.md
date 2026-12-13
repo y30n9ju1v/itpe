@@ -17,7 +17,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **프로세스 상태 다이어그램·PCB·생성/종료 및 문맥교환(Context Switch)** |
-| **정의** | 디스크 정적프로그램이 메모리 적재·실행되는 동적인스턴스 **프로세스**의 New→Ready→Running→Waiting→Terminated 전이를 **PCB**로 관리하는 체계 + CPU가 실행프로세스 상태(문맥) 저장 후 타 프로세스 상태복원 → 실행권 이전하는 **문맥교환** 메커니즘 |
+| **정의** | 실행 중인 프로그램인 **프로세스**의 New·Ready·Running·Waiting·Terminated 상태 전이를 **PCB**로 관리하며, CPU가 현재 문맥을 저장하고 다른 프로세스를 복원하는 **문맥교환** 체계이다. |
 | **키워드** | PCB, fork/exec/wait/exit, 좀비/고아 프로세스, 문맥교환 발생조건, TLB 플러시, ASID |
 | **개념도** | `New --승인--> Ready --Dispatch--> Running --타임아웃--> Ready`<br>`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Running --I/O요청--> Waiting --완료--> Ready`<br>`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Running --exit()--> Terminated`<br>`[문맥교환] ① PCB-A에 CPU상태 저장(PC,SP,레지스터,PSW) → ② 스케줄러가 B 선택 → ③ PCB-B에서 CPU상태 복원 → ④ CR3 변경(TLB 플러시)` |
 | **구성요소** | 1. **상태전이 조건**: New→Ready(Admitted), Ready→Running(Dispatch), Running→Ready(타임퀀텀만료/선점), Running→Waiting(I/O·세마포어대기), Waiting→Ready(이벤트발생), Running→Terminated(exit())<br>2. **PCB 구성**: PID, 프로세스상태, PC/레지스터(CPU상태), 우선순위·큐포인터(스케줄링), 페이지/세그먼트테이블(메모리), CPU사용시간, 열린파일디스크립터<br>3. **생성/종료 시스템콜**: fork()(부모복제, CoW), exec()(새프로그램 교체), wait()(자식종료 대기), exit()(종료상태 전달) — wait() 미호출 → **좀비프로세스**, 부모조기종료 → **고아프로세스**(init 입양)<br>4. **문맥교환 발생 6대조건**: ①타임퀀텀만료 ②I/O요청 ③인터럽트발생 ④고우선순위프로세스 등장 ⑤프로세스종료 ⑥동기화대기(세마포어/뮤텍스) |

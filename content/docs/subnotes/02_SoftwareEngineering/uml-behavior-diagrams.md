@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **UML 행위 다이어그램 (Activity·State·Use-Case Diagram)** |
-| **정의** | 시스템 동적동작 표현 UML 행위 다이어그램 중 업무흐름 **활동 다이어그램**, 객체상태전이 **상태 다이어그램**, 외부행위자 기능상호작용 **유스케이스 다이어그램** → 설계·분석 단계 상호보완 활용 |
+| **정의** | 시스템의 동적 동작을 표현하는 UML 행위 다이어그램으로, 업무 흐름의 **활동 다이어그램**, 객체 상태 전이의 **상태 다이어그램**, 외부 행위자와의 상호작용을 나타내는 **유스케이스 다이어그램**을 분석·설계에 상호보완적으로 활용한다. |
 | **키워드** | 스윔레인, 포크/조인, 히스토리 상태, 액터, include/extend, 시스템 경계 |
 | **개념도** | `[ 액터 ]` ── 연관 ──▶ `(( 유스케이스 ))` ── «include» ──▶ `(( 하위 유스케이스 ))`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▼ 세부 흐름은 활동 다이어그램으로 상세화`<br>`[초기] → 주문접수 → 결제완료 → 배송중 → 배송완료 → [종료]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`↘ 취소 ↗ (상태 다이어그램의 상태 전이)` |
 | **구성요소** | 1. **활동 다이어그램**: 초기/종료노드, 활동(Action), 결정노드(◇), 포크/조인(병렬), 스윔레인(역할구분) → 업무프로세스·알고리즘 흐름 모델링<br>2. **상태 다이어그램**: 상태, 전이(이벤트[조건]/행동), 초기/최종상태, 히스토리상태(H), 복합상태 → 객체 생명주기 상태변화 모델링<br>3. **유스케이스 다이어그램**: 액터, 유스케이스(타원), 시스템경계, 연관/include/extend/일반화 → 기능요구사항 도출<br>4. **UML 구조 다이어그램(대비군)**: 클래스, 객체, 컴포넌트, 배치 다이어그램 |

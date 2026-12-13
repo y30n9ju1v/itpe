@@ -17,7 +17,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **대규모 AI 데이터센터·슈퍼컴퓨팅 구축 기술 (저지연 인터커넥트·DCI·AIDC)** |
-| **정의** | GPU/NPU AI가속기를 대규모 집적한 고밀도·고성능 **AI 데이터센터**를 수천 GPU 클러스터용 마이크로초급 저지연 **인터커넥트**와 분산 사이트간 고대역폭 **DCI**로 구성하며, 국가전략시설로 지정·지원하는 「AIDC 특별법」이 뒷받침 |
+| **정의** | GPU·NPU AI 가속기를 대규모 집적한 **AI 데이터센터**를 마이크로초급 저지연 **인터커넥트**와 사이트 간 고대역폭 **DCI**로 구성하며, 「AIDC 특별법」이 국가전략시설 지정을 뒷받침한다. |
 | **키워드** | RDMA/InfiniBand/RoCE/NVLink, Spine-Leaf/Fat-Tree, 액침 냉각, DWDM/OTN, AIDC 특별법, GPU Pod |
 | **개념도** | `[ GPU 클러스터 노드 ] ── NVLink/NVSwitch (노드 내) ──`<br>`── RDMA/InfiniBand/RoCE (노드 간, Spine-Leaf 패브릭) ──`<br>`── DCI: DWDM/OTN/ZR+ 코히어런트 광학 (사이트 간, Metro/Long-haul) ──`<br>`→ 지연 예산: 동일 캠퍼스 <100μs, Metro <1ms, Long-haul <10ms` |
 | **구성요소** | 1. **AI 데이터센터 정의·부상배경**: GPU/NPU 대규모 집적 고밀도컴퓨팅 시설, LLM 파라미터 폭증(수천억~조단위)으로 기존 범용DC(전력·냉각·네트워크)로는 감당 불가<br>2. **저지연 인터커넥트**: RDMA(CPU 개입없는 원격 메모리 접근), InfiniBand(HPC/AI 특화 400Gb/s+), RoCE(이더넷 위 RDMA), NVLink/NVSwitch(GPU 간 최대 900GB/s), SmartNIC/DPU(네트워크 오프로드)<br>3. **스케일링·컴퓨팅 아키텍처**: Spine-Leaf(2계층 Clos, 균등 동서 트래픽), Fat-Tree(비차단 스위칭), GPU/NPU/TPU 가속기+분산스토리지(Lustre/GPFS)+오케스트레이션(K8s/Slurm/Ray)+분산학습프레임워크(FSDP/DeepSpeed/Megatron)<br>4. **쿨링 기술**: 액침 냉각(Immersion), 직접 액냉(DLC, 필수), PUE 목표 1.2 이하<br>5. **DCI 기술**: OTN/DWDM(파장 다중화), SR-IOV, MPLS-TP, ZR/ZR+ 코히어런트 광학(80km~2000km)<br>6. **AIDC 특별법(2025)**: AI데이터센터 국가전략시설 지정, 전력수급계획 연계·입지규제 완화·PUE기준 마련·지원기금 조성(전·입·P·기) — 배경: 랙당 50~100kW+ 전력수요 급증, 수도권 집중 완화 |

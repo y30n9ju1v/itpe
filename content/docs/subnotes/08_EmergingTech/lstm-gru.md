@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **LSTM(Long Short Term Memory)과 GRU(Gated Recurrent Unit)** |
-| **정의** | RNN 기울기소실(Vanishing Gradient) 문제를 셀상태(Cell State)+게이트 구조로 해결, 장기의존성 보존하는 순환신경망 **LSTM** + 게이트 2개로 단순화해 연산효율 높인 **GRU** |
+| **정의** | RNN의 기울기 소실(Vanishing Gradient) 문제를 셀 상태(Cell State)와 게이트 구조로 해결해 장기 의존성을 보존하는 **LSTM**과, 게이트를 2개로 단순화해 연산 효율을 높인 **GRU**이다. |
 | **키워드** | Forget/Input/Output Gate, Cell State, Reset/Update Gate, 기울기 소실, 장기 의존성 |
 | **개념도** | `[RNN]  h(t-1) → tanh(W·[h(t-1),x(t)]) → h(t)   (기울기 반복 곱 → 소실)`<br>`[LSTM] C(t-1) ──────⊕────── C(t)   (셀 상태, 덧셈 경로로 기울기 보존)`<br>`              ↑Forget  ↑Input`<br>`     h(t-1),x(t) → [Gate 연산] → h(t)`<br>- 셀 상태를 곱셈이 아닌 덧셈(⊕)으로 갱신해 역전파 시 기울기 보존 |
 | **구성요소** | 1. **Forget Gate**: `f_t=σ(W_f·[h_{t-1},x_t]+b_f)` — 이전 셀 상태 중 잊을 정보 비율 결정<br>2. **Input Gate**: `i_t=σ(W_i·[..]+b_i), C̃_t=tanh(W_c·[..]+b_c)` — 새 정보 후보와 반영 비율 결정<br>3. **셀 상태 갱신**: `C_t=f_t⊙C_{t-1}+i_t⊙C̃_t` — 망각·입력 결과 합산<br>4. **Output Gate**: `o_t=σ(W_o·[..]+b_o), h_t=o_t⊙tanh(C_t)` — 출력할 정보 비율 결정 (σ는 개폐 비율 0~1, tanh는 후보값 방향 -1~1)<br>5. **GRU Reset/Update Gate**: `r_t=σ(W_r·[h_{t-1},x_t])`(과거 정보 무시 정도), `z_t=σ(W_z·[h_{t-1},x_t])`(이전 상태 유지 vs 신규 반영 비율), `h_t=(1-z_t)⊙h_{t-1}+z_t⊙h̃_t`(Forget/Input을 z_t 하나로 결합) |

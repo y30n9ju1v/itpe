@@ -17,7 +17,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **요구사항 공학 (Requirements Engineering)** |
-| **정의** | SDLC 전과정 동안 이해관계자 요구사항을 체계적으로 **도출·분석·명세·검증(도·분·명·검)**하고, 변경사항을 **추적·통제(협·기·추·변)**하는 시스템 엔지니어링 활동 |
+| **정의** | 소프트웨어 생명주기(SDLC) 전 과정에서 이해관계자의 요구사항을 체계적으로 **도출·분석·명세·검증(도·분·명·검)**하고, 변경사항을 **추적·통제(협·기·추·변)**하는 시스템 엔지니어링 활동이다. |
 | **키워드** | 도·분·명·검, RTM (요구사항 추적표), 기능/비기능 요구사항, 요구사항 상세화, CCB (변경통제위원회) |
 | **개념도** | `[ 도출 (Elicitation) ]` ── 인터뷰, 워크숍, 프로토타이핑<br>&nbsp;&nbsp;&nbsp;&nbsp;`│`<br>&nbsp;&nbsp;&nbsp;&nbsp;`▼`<br>`[ 분석 (Analysis) ]` ──── 범위 설정, 구조적/객체지향 모델링, 우선순위화(MoSCoW)<br>&nbsp;&nbsp;&nbsp;&nbsp;`│`<br>&nbsp;&nbsp;&nbsp;&nbsp;`▼`<br>`[ 명세 (Specification) ]` ── SRS(요구사항 명세서) 작성, 기능 점수(FP) 도출 기준선 설정<br>&nbsp;&nbsp;&nbsp;&nbsp;`│`<br>&nbsp;&nbsp;&nbsp;&nbsp;`▼`<br>`[ 검증 (Validation) ]` ─── 동료검토, 워크스루, 인스펙션 ➔ `[ 기준선(Baseline) 설정 ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;`▲&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│`<br>&nbsp;&nbsp;&nbsp;&nbsp;`└─────────── [ 요구사항 관리: RTM 추적 및 변경통제(CCB) ] ──────────────┘` |
 | **구성요소** | 1. **도출 기법**: 인터뷰·설문조사·브레인스토밍·사용자관찰·프로토타이핑<br>2. **분석 모델링**: 구조적분석(DFD, ERD), 객체지향분석(UML Use Case, Class Diagram)<br>3. **명세서 검증 기법**: 동료검토, 워크스루(회의식 비정형), 인스펙션(체크리스트 기반 정형검토)<br>4. **RTM(Requirements Traceability Matrix)**: 요구사항→분석/설계→구현→테스트케이스 매핑표<br>- 순방향추적(요구사항→구현, 구현여부 확인)<br>- 역방향추적(구현→요구사항, 불필요기능 제거=황금도금 Gold Plating 방지)<br>- 양방향추적(완전성+불필요기능 동시점검)<br>5. **변경 통제**: 변경요청서(RFC) 접수 → 영향도분석 → CCB 심의/승인 → 기준선 업데이트·릴리즈 |

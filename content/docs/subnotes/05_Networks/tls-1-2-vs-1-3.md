@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **TLS(Transport Layer Security) 1.2 취약점과 1.3 개선 사항** |
-| **정의** | 인터넷 통신의 기밀성·무결성·인증을 보장하는 보안 프로토콜로, TLS 1.2는 약한 암호 스위트와 2-RTT 핸드셰이크로 POODLE·BEAST 등 공격에 노출되어, RFC 8446 기반 TLS 1.3(1-RTT, 강제 PFS)로의 전환이 권고됨 |
+| **정의** | 인터넷 통신의 기밀성·무결성·인증을 보장하는 보안 프로토콜이다. 약한 암호 스위트와 2-RTT로 POODLE·BEAST에 취약한 TLS 1.2에서 RFC 8446 기반 TLS 1.3(1-RTT·강제 PFS)으로 전환이 권고된다. |
 | **키워드** | Record/Handshake/Alert Protocol, ECDHE, PFS(전방향비밀성), AES-GCM, ChaCha20-Poly1305, 1-RTT/0-RTT |
 | **개념도** | **[ TLS 1.2 vs 1.3 핸드셰이크 비교 ]**<br>`TLS 1.2 (2-RTT)`<br>`Client → ClientHello`<br>`Server → ServerHello + Cert + ServerHelloDone`<br>`Client → ClientKeyExchange + ChangeCipherSpec + Finished`<br>`Server → ChangeCipherSpec + Finished`<br>&nbsp;&nbsp;&nbsp;&nbsp;`↓`<br>`TLS 1.3 (1-RTT)`<br>`Client → ClientHello(키 공유 포함)`<br>`Server → ServerHello + EncryptedExtensions + Cert + Finished`<br>`Client → Finished → 애플리케이션 데이터 전송(재연결 시 0-RTT)` |
 | **구성요소** | 1. **Record Protocol**: 데이터 분할·암호화·MAC 처리<br>2. **Handshake Protocol**: 키 협상, 인증서 교환, 암호 스위트 합의<br>3. **Alert Protocol**: 오류·경고 메시지 전송<br>4. **Change Cipher Spec Protocol**: TLS 1.2에만 존재하는 암호화 전환 신호<br>5. **전방향 비밀성(PFS)**: 세션 키 유출 시에도 과거 트래픽 복호화를 불가능하게 하는 성질, TLS 1.3은 ECDHE 강제로 보장 |

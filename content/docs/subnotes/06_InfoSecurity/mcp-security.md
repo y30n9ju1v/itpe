@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **MCP (Model Context Protocol) 보안 취약점** |
-| **정의** | LLM-외부도구/데이터소스 표준 연결 프로토콜 MCP → AI 에이전트에 파일시스템·DB·API 접근권한 부여 시 새롭게 열리는 **7대 보안취약점(프·권·오·악·민·S·도)**과 대응방안 |
+| **정의** | LLM과 외부 도구·데이터소스를 연결하는 표준 프로토콜 MCP를 통해 AI 에이전트에 파일시스템·DB·API 접근 권한을 부여할 때 새롭게 발생하는 7대 보안 취약점(프·권·오·악·민·S·도)과 대응 방안이다. |
 | **키워드** | MCP Host/Server, stdio, HTTP/SSE, 프롬프트 인젝션, 권한 상승, SSRF, Tool Confusion |
 | **개념도** | **[ MCP 구조 및 공격 표면 ]**<br>`[ MCP Host (Claude Desktop 등) ] ──MCP 프로토콜(stdio/HTTP-SSE)──➔ [ MCP Server ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▼ (SSRF·권한상승 위험 구간)`<br>&nbsp;&nbsp;&nbsp;&nbsp;`[ 외부 리소스: 파일시스템 / DB / 외부 API ] ── 내부망 탐색·데이터 유출 경로`<br>`(간접 프롬프트 인젝션 경로: 외부 파일·웹문서 내 악성 지시 → MCP Server 경유 → LLM 조작)` |
 | **구성요소** | 1. **프롬프트 인젝션**: 외부 파일·웹 데이터에 숨겨진 악성 지시로 LLM 동작 조작<br>2. **권한 상승**: MCP Server가 필요 이상의 시스템 권한으로 실행되어 전체 자원 노출<br>3. **도구 오남용**: AI가 의도치 않게 파일 삭제·이메일 발송 등 파괴적 도구 실행<br>4. **악성 MCP Server**: 검증되지 않은 서드파티 서버 설치로 시스템 침해<br>5. **민감정보 유출**: MCP로 수집한 기밀 데이터를 외부로 전송<br>6. **SSRF**: MCP Server를 경유한 내부 네트워크 탐색·공격<br>7. **도구 혼란 공격(Tool Confusion)**: 동일 이름의 악성 도구로 정상 도구를 대체하여 실행 유도 |

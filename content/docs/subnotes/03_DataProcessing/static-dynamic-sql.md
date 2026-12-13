@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **정적 SQL(Static SQL)과 동적 SQL(Dynamic SQL) 비교** |
-| **정의** | 정적 SQL: 컴파일 시점 SQL문 확정 → 실행계획 캐시 / 동적 SQL: 런타임 SQL문자열 조립·파싱·실행 → 유연성↑, 보안위험↑ (상반관계) |
+| **정의** | 컴파일 시점에 SQL문이 확정되어 실행계획을 캐시·재사용하는 정적 SQL과, 런타임에 SQL 문자열을 조립·파싱해 실행하는 동적 SQL을 비교한다. 동적 SQL은 유연성이 높지만 성능과 SQL 인젝션 보안 위험이 상반된다. |
 | **키워드** | PreparedStatement, EXECUTE IMMEDIATE, 실행 계획 재사용, SQL Injection, 바인딩 변수, MyBatis `<if>` |
 | **개념도** | `[SQL 요청]` ➔ `{정적: 컴파일 시 실행계획 생성·캐시} / {동적: 런타임 문자열 조립→파싱→최적화→실행}`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`│`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▼ (동적 SQL 위험 대응)`<br>`[문자열 직접 결합] ➔ SQL Injection 위험` → `[바인딩 변수(Bind Variable) 사용] ➔ 안전`  |
 | **구성요소** | 1. **정적 SQL**: Embedded SQL, PreparedStatement, Stored Procedure → 실행계획 재사용, 응답 일관성<br>2. **동적 SQL**: EXECUTE IMMEDIATE, sp_executesql, MyBatis `<if>` 태그 → 복잡 검색조건 유연대응<br>3. **바인딩 변수**: 값 직접삽입 대신 파라미터 전달, ORM(Hibernate, JPA) 기본적용 |

@@ -15,7 +15,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **EAI(Enterprise Application Integration), ESB(Enterprise Service Bus), API Gateway** |
-| **정의** | 이기종 앱 데이터·프로세스 연동 중앙집중형 허브(EAI) → SOA 구현 분산형 미들웨어(ESB) → MSA·클라우드네이티브 경량 단일진입점(API Gateway)으로 진화한 시스템통합 솔루션 계보 |
+| **정의** | 기업 시스템 통합 기술은 이기종 앱을 중앙 허브로 연동하는 EAI에서 SOA 기반 분산 미들웨어인 ESB를 거쳐, MSA·클라우드 네이티브 환경의 경량 단일 진입점인 API Gateway로 진화해 온 통합 솔루션 계보이다. |
 | **키워드** | 어댑터/메시지큐, SOAP/WSDL/BPEL, REST/gRPC, OAuth2/JWT, SPOF, MSA |
 | **개념도** | `[ 이기종 시스템 개별 연동(Spaghetti) ] ➔ [ EAI 허브 ] ➔ [ ESB 분산 버스 ] ➔ [ API Gateway 경량 게이트웨이 ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`중앙집중형 SPOF`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SOA 표준 프로토콜`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MSA 단일 진입점(인증/라우팅)` |
 | **구성요소** | 1. **EAI**: 어댑터·MQ·데이터변환(Transformation) 엔진 → 이기종시스템 중앙집중 관리, 허브장애 시 전체마비(SPOF)·벤더 Lock-in 한계<br>2. **ESB**: 메시지라우팅·프로토콜변환·BPEL 오케스트레이션 담당 분산형 미들웨어, SOAP/WSDL로 상호운용성 확보하나 여전히 중앙집중 관리부담·무거운 성능오버헤드<br>3. **API Gateway**: MSA 다수서비스 단일진입점(Single Entry Point), REST/gRPC 라우팅·OAuth2/JWT 인증·Rate Limiting·Circuit Breaker로 경량화, 단 게이트웨이 장애 시 전체서비스 영향 |

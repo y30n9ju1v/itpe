@@ -17,7 +17,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **디지털 포렌식 아티팩트 (Digital Forensics Artifact) — Windows 8대 유형** |
-| **정의** | OS·애플리케이션이 자동 생성 → 삭제 후에도 잔존 가능 → 타임스탬프로 행위 시간순 재구성 가능한 **증거 데이터(레·이·파·웹·프·링·페·섀)** |
+| **정의** | 운영체제와 애플리케이션이 자동으로 생성하는 디지털 흔적으로, 삭제 후에도 잔존할 수 있어 타임스탬프를 기반으로 사용자 행위를 시간순으로 재구성하는 데 활용되는 디지털 포렌식 증거 데이터이다. |
 | **키워드** | NTUSER.DAT/SAM, $MFT, Prefetch(*.pf), LNK, pagefile.sys, VSS, Write Blocker |
 | **개념도** | **[ 아티팩트 기반 사용자 행위 타임라인 재구성 ]**<br>`[ 프리패치(*.pf): 최근 실행 프로그램 ] ──┐`<br>`[ 링크파일(*.lnk): 최근 열람 파일경로 ] ──┤`<br>`[ 레지스트리(NTUSER.DAT): 사용자 설정·자동시작 ] ──┼──➔ [ 타임스탬프 정렬 ] ──➔ 사건 재구성 타임라인`<br>`[ 이벤트로그(Security.evtx): 로그인·정책변경 ] ──┤`<br>`[ $MFT: 파일 생성·수정·삭제 기록 ] ──┘`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`(전 과정 Write Blocker로 원본 무결성 보존 + 해시 검증)` |
 | **구성요소** | 1. **레지스트리**: NTUSER.DAT/SAM/SYSTEM — 사용자 설정, 최근 실행파일, 자동시작 목록<br>2. **이벤트로그**: Security.evtx/System.evtx — 로그인 기록, 프로세스 실행, 정책 변경<br>3. **파일시스템($MFT)**: NTFS 마스터파일테이블 — 파일 생성·수정·삭제 기록<br>4. **웹브라우저**: 히스토리·캐시·쿠키 — 방문 URL, 다운로드 파일, 세션 정보<br>5. **프리패치(*.pf)**: 최근 실행된 프로그램 목록<br>6. **링크파일(*.lnk)**: 최근 열람 파일 경로<br>7. **페이지파일(pagefile.sys)**: 메모리 스왑 내용(악성코드 흔적 포함 가능)<br>8. **섀도복사본(VSS)**: 이전 파일 버전 복원 가능<br>9. **포렌식SW 4단계**: 수집(디스크이미징·메모리덤프·해시생성, FTK Imager/dd)→검사(파일시스템파싱·삭제파일카빙, Autopsy/EnCase)→분석(타임라인재구성·상관분석, X-Ways/Volatility)→보고(증거능력보고서·CoC기록, EnCase Report/AXIOM) |

@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **LDW(Logical Data Warehouse)와 DW 다차원 모델링(Star Schema / Snowflake Schema)** |
-| **정의** | LDW: 기존 EDW+Hadoop 통합 → 정형·비정형 데이터 재배치/변환없이 조회하는 논리적 통합 아키텍처<br>다차원 모델링: 사실 테이블(측정값)-차원 테이블(분석관점) 관계로 OLAP 최적화 구조 설계(Star/Snowflake) |
+| **정의** | 기존 EDW와 하둡을 통합해 정형·비정형 데이터를 물리적 재배치 없이 조회하는 아키텍처가 LDW이다. 다차원 모델링은 사실 테이블과 차원 테이블 관계로 Star·Snowflake 스키마 등 OLAP 최적화 구조를 설계한다. |
 | **키워드** | LDW, Data Virtualization, Star Schema, Snowflake Schema, Fact/Dimension Table, SCD |
 | **개념도** | `[기존 EDW]`─┐<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├─▶`[LDW: 논리적 통합 계층]`─▶분석/리포팅<br>`[Hadoop]`──┘<br>`[Fact Table]`──`[Dim1][Dim2]...[DimN]` (Star, 직접 연결)<br>`[Fact Table]`──`[Dim1]`──`[Dim1-세부]` (Snowflake, 정규화 연결) |
 | **구성요소** | 1. **LDW 특징**: 비용절감(오픈소스Hadoop)·처리속도↑(병렬처리)·분석 적시성·Scale-out 용이·데이터 효용성↑<br>2. **LDW 구성요소**: 저장/처리(Repository Mgmt, Data Virtualization, Distributed Processing)·기준데이터(Metadata Mgmt, Taxonomy/Ontology Resolution, Auditing)·운영(SLA Mgmt)<br>3. **LDW 아키텍처**: 원천데이터(Sqoop/ETL/CDC 수집)→저장/처리계층(HDFS/YARN/Hive/Spark+EDW/ODS/NoSQL)→응용(Reporting/Analytics/Text Mining)<br>4. **Star Schema**: 사실테이블 1개 - 차원테이블 다수 직접연결, Join 최소 → 쿼리성능↑, 차원 데이터 중복 발생<br>5. **Snowflake Schema**: 차원테이블 정규화(3NF) → 중복제거·저장공간 절약, Join 증가로 속도↓ 가능 |

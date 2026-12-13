@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **개방형 API(Open API) 및 SOAP/REST 비교** |
-| **정의** | 서비스기능을 외부개발자에 공개한 인터페이스 **Open API**, 구현축인 XML기반 엄격프로토콜 **SOAP** vs HTTP메서드기반 경량 아키텍처스타일 **REST** |
+| **정의** | 서비스 기능을 외부 개발자가 활용할 수 있도록 공개한 인터페이스가 **Open API**이다. 이를 구현하는 대표 축으로 XML 기반 엄격한 프로토콜 **SOAP**과 HTTP 메서드 기반 경량 아키텍처 **REST**가 있다. |
 | **키워드** | WSDL, UDDI, WS-Security, JSON/XML, Stateless, OpenAPI Specification(Swagger), API Gateway, OWASP API Top 10 |
 | **개념도** | **[ Open API 보안 아키텍처 ]**<br>`[ 외부 클라이언트/파트너 ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;`▼`<br>`[ API Gateway ] ── 인증/인가(OAuth2.0+JWT) · Rate Limiting · WAF`<br>&nbsp;&nbsp;&nbsp;&nbsp;`▼`<br>`[ 백엔드 서비스 (SOAP: WSDL 계약 / REST: 자원 URI) ]` |
 | **구성요소** | 1. **SOAP**: XML메시지(Envelope-Header-Body-Fault), WSDL명세, WS-Security 내장, ACID 트랜잭션지원 → 금융·엔터프라이즈B2B 적합<br>2. **REST**: JSON위주, HTTP만 사용, 무상태(Stateless)·자원중심, GET/POST/PUT/DELETE, OpenAPI Spec(Swagger) 명세<br>3. **REST 6대 제약**: 클라이언트-서버분리, 무상태, 캐시가능, 계층화, 균일한인터페이스, 코드온디맨드(선택)<br>4. **API Gateway**: 인증/인가·Rate Limiting·WAF 수행 → 중앙 보안통제지점 (Kong, AWS API Gateway 등)<br>5. **OWASP API Top 10**: BOLA(객체권한없음), 취약인증, 과다데이터노출, Rate Limiting 미적용, Mass Assignment, Injection |

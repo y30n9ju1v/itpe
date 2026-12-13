@@ -17,7 +17,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **스택(Stack) 및 큐(Queue) - 순환 큐(Circular Queue) 포함** |
-| **정의** | 스택: 한쪽 끝(Top) 삽입·삭제 → LIFO 선형구조 / 큐: Rear삽입·Front삭제 → FIFO 선형구조 / 순환 큐: 배열 인덱스 모듈러 순환 → 선형 큐 공간낭비(가공 오버플로우) 해결 |
+| **정의** | 한쪽 끝(Top)에서 삽입·삭제하는 후입선출(LIFO) 스택과, Rear 삽입·Front 삭제의 선입선출(FIFO) 큐를 다루는 선형 자료구조이다. 순환 큐는 모듈러 연산으로 선형 큐의 가공 오버플로우를 해결한다. |
 | **키워드** | LIFO, FIFO, Push/Pop, Enqueue/Dequeue, Overflow/Underflow, 순환 큐, 가공 오버플로우 |
 | **개념도** | `[선형 자료구조]`<br>&nbsp;&nbsp;├─ `스택(Stack)`: 한쪽 끝(Top) 삽입/삭제 → LIFO<br>&nbsp;&nbsp;└─ `큐(Queue)`: Rear 삽입, Front 삭제 → FIFO<br><br>`순환 큐`: `Rear = (Rear+1) % Capacity` 로 배열 끝 다음을 첫 인덱스로 연결<br>공백(Front==Rear) ↔ 포화((Rear+1)%Capacity==Front, 1칸 손실 방식) |
 | **구성요소** | 1. **스택 Push/Pop**: Push→`Top←Top+1`, `Top>K`면 Overflow / Pop→`Top=0`이면 Underflow, 아니면 값추출·`Top-1` (검사순서: Push 증가후검사, Pop 검사후추출)<br>2. **큐 Enqueue/Dequeue**: Enqueue→Rear삽입 / Dequeue→Front삭제<br>3. **순환 큐**: `CQ_Enqueue`→`(Rear+1)%Cap==Front`면 Full, 아니면 순환이동 후 저장 / `CQ_Dequeue`→`Front==Rear`면 Empty, 아니면 순환이동 후 반환<br>4. **배열 선형 큐 3대 단점**: 가공 오버플로우(앞공간 미재사용)·고정크기(정적할당)·중간삽입삭제 O(n) |

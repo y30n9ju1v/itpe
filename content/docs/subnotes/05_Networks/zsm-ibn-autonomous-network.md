@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **ETSI ZSM (Zero-touch Network and Service Management) 및 IBN (Intent-Based Networking)** |
-| **정의** | 인간 개입 없이 AI/ML로 네트워크를 자율 운영·최적화·치유하는 ETSI 표준 프레임워크 **ZSM**과, 관리자가 선언한 비즈니스 의도(Intent)를 시스템이 자동으로 정책 변환·배포·검증하는 자율 네트워크 패러다임 **IBN**으로, 5G/6G 완전 자율 운영을 목표로 상호 연계됨 |
+| **정의** | 인간 개입 없이 AI·ML로 망을 자율 운영·치유하는 ETSI 표준 **ZSM**과, 관리자의 비즈니스 의도(Intent)를 정책으로 자동 변환·배포·검증하는 **IBN**으로, 5G·6G 완전 자율 운영을 위해 연계된다. |
 | **키워드** | Zero-touch, Self-Configuration/Optimization/Healing/Protection, Intent Layer, Closed-loop, SDN 대비 의도 추상화 |
 | **개념도** | **[ ZSM-IBN 자율 네트워크 연계 구조 ]**<br>`비즈니스 의도 (Intent Layer, IBN)`<br>&nbsp;&nbsp;&nbsp;&nbsp;`↓ 정책 엔진/번역기(Translation)`<br>`[ ZSM Cross-domain Management ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;`├── Domain 1(RAN) ── Self-Configuration/Optimization`<br>&nbsp;&nbsp;&nbsp;&nbsp;`├── Domain 2(Core) ── Self-Healing/Protection`<br>&nbsp;&nbsp;&nbsp;&nbsp;`└── Domain 3(Transport)`<br>&nbsp;&nbsp;&nbsp;&nbsp;`↑ Telemetry/상태 피드백 (Awareness → Assurance, 폐쇄루프)` |
 | **구성요소** | 1. **ZSM Management Domain**: 특정 도메인(RAN·코어망 등) 자율관리 단위<br>2. **Cross-domain Integration Fabric**: 도메인간 데이터공유·서비스조율<br>3. **ZSM 4자가 기능**: 자가설정·자가최적화·자가치유·자가보호(→Cognitive Network 통합)<br>4. **IBN 4대 기능**: 의도변환(Translation), 자동구성(Activation), 인식(Awareness), 보증(Assurance)<br>5. **폐쇄루프(Closed-loop) 운영**: 의도-실제 편차 발생시 자동수정, IBN·ZSM 공통메커니즘 |

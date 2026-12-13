@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **NAT(Network Address Translation)** |
-| **정의** | 사설IP↔공인IP 상호변환 → IPv4 주소부족 해소, RFC1918 사설대역(10.x/172.16.x/192.168.x) 공인IP 매핑 |
+| **정의** | 사설 IP와 공인 IP를 상호 변환해 IPv4 주소 부족 문제를 해소하는 네트워크 기술이다. RFC 1918 사설 대역(10.x·172.16.x·192.168.x)을 공인 IP에 매핑해 외부 인터넷 접속을 제공한다. |
 | **키워드** | Static/Dynamic NAT, PAT(NAPT), SNAT/DNAT, Connection Tracking, NAT Traversal(STUN/TURN/ICE), NAT-T |
 | **개념도** | 내부 사설망(PC1~3: 192.168.1.x) → NAT 라우터(공인IP 1.2.3.4) → 공인 인터넷<br>변환 테이블(PAT): 192.168.1.10:1025 → 1.2.3.4:5001 (포트로 다수 호스트 구분) |
 | **구성요소** | 1. **Static NAT**: 사설IP↔공인IP 1:1 고정매핑 (서버 공개용)<br>2. **Dynamic NAT**: 공인IP 풀(Pool) → 동적 할당<br>3. **PAT/NAPT**: 공인IP 1개+포트번호 → 다수호스트 구분, 최대 65,535포트<br>4. **SNAT(아웃바운드)**: 내부→외부, 소스IP→공인IP 교체<br>5. **DNAT(인바운드)**: 외부→내부, 목적지IP→사설IP 역변환, Connection Tracking으로 세션상태 유지 |

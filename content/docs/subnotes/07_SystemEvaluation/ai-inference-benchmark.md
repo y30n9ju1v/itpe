@@ -17,7 +17,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **AI 추론 인프라 벤치마크 평가지표 (AI Inference Benchmark)** |
-| **정의** | AI 가속기·서버가 실제 추론 워크로드에서 달성하는 처리량·지연시간·전력효율을 표준화된 방법으로 측정하는 지표 체계, 벤더 간 객관적 성능 비교와 인프라 투자 판단의 근거 |
+| **정의** | AI 추론 인프라 벤치마크는 AI 가속기와 서버가 실제 추론 워크로드에서 달성하는 처리량·지연시간·전력효율을 표준화된 방식으로 측정하는 지표 체계이다. 벤더 간 객관적 성능 비교와 인프라 투자 판단의 근거로 활용된다. |
 | **키워드** | MLPerf Inference, TPCx-AI, TTFT/TPOT, 성능/W, PUE, TCO |
 | **개념도** | **[ AI 추론 벤치마크 측정 흐름 ]**<br>`[ GPU/NPU/ASIC 가속기 ] ──➔ [ 표준 워크로드 실행 (LLM추론·이미지생성 등) ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▼`<br>`[ 처리량(QPS)·지연(TTFT/TPOT)·정확도·전력효율(성능/W, PUE) 동시측정 ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▼`<br>`[ 벤더 간 비교 → TCO 대비 성능 산정 → 인프라 도입 의사결정 ]` |
 | **구성요소** | 1. **처리량(Throughput)**: 초당 처리 추론요청수(QPS) 측정<br>2. **지연시간(Latency)**: TTFT(첫토큰까지시간)·TPOT(토큰당생성시간)<br>3. **정확도(Accuracy)**: 양자화·최적화 후 원본모델 대비 정확도손실 여부<br>4. **전력효율**: 성능/W, PUE(총전력÷IT장비전력), 에너지당추론수(IPJ), 탄소효율성<br>5. **대표도구**: MLPerf Inference(Server/Offline 시나리오), TPCx-AI(E2E파이프라인) |

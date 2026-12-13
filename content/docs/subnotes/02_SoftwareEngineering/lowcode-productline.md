@@ -17,7 +17,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **로우코드/노코드 플랫폼(Low Code/No Code)과 소프트웨어 제품계열 방법론(SPL)** |
-| **정의** | 시민개발자 시각적개발로 앱 신속생산 **로우코드/노코드** + 공통핵심자산(Core Assets)기반 제품군 체계생산 **SPL(제품계열)** → 둘다 "재사용 공통기반 위 변형제품 신속생산" 공통목표의 생산성 향상기법 |
+| **정의** | 시각적 개발로 앱을 신속히 만드는 **로우코드·노코드**와 공통 핵심자산(Core Assets)으로 제품군을 체계 생산하는 **SPL(제품계열)**은, 재사용 기반 위에서 변형 제품을 빠르게 생산하는 소프트웨어 생산성 향상 기법이다. |
 | **키워드** | 시민개발자, WYSIWYG, 벤더 종속(Vendor Lock-in), Core Assets, Feature Model, 도메인 공학/응용 공학, 변동성 관리 |
 | **개념도** | `[ 로우코드/노코드 플랫폼 ]` ── 시각적 컴포넌트 조립 ──▶ `[ 개별 앱 ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`(공통 UI/로직 블록 재사용)`<br><br>`[ 제품계열 핵심 자산(Core Assets) ]` ── Feature 선택 ──▶ `[ 제품 A / B / C (변형) ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`(도메인 공학이 자산 구축, 응용 공학이 개별 제품 생산)` |
 | **구성요소** | 1. **로우코드/노코드**: 시각적개발(WYSIWYG), 컴포넌트기반 조립, API/DB 자동연동, 자동코드생성<br>2. **SPL 핵심자산(Core Assets)**: 아키텍처, 컴포넌트, 테스트케이스, 도메인모델<br>3. **Feature Model**: 제품군 공통점(Common)·선택점(Optional)·대안점(Alternative) 트리표현<br>4. **도메인공학**: 공통자산·가변점 선행구축 프로세스<br>5. **응용공학**: Feature선택으로 개별제품 조립·생산 프로세스 |

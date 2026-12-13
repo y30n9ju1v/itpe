@@ -17,7 +17,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **캐시 메모리 (Cache Memory) 및 멀티코어 캐시 일관성 (Cache Coherence)** |
-| **정의** | CPU-메모리 속도차 보완 고속 임시저장소 **캐시** + 멀티코어 개별코어 로컬캐시 사본 동일성 보장 **일관성 제어기술(MESI)** |
+| **정의** | CPU와 메모리 간 속도 차이를 줄이는 고속 임시 저장소가 **캐시**이며, 멀티코어 환경에서 각 코어의 로컬 캐시 사본을 동일하게 유지하는 기술이 **캐시 일관성 제어(MESI)**이다. |
 | **키워드** | 국한성(시·공), 매핑(직·완·세), Write-Back/Through, MESI 프로토콜, 스누핑 vs 디렉토리, CXL.cache |
 | **개념도** | `[ 코어 1 (L1 캐시) ]` ── Write (A) ➔ 수정 상태 (M) 통보<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`│`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`├────── (공유 버스 스누핑 Snooping 통신) ──────┐`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▼&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▼`<br>`[ 코어 2 (L1 캐시) ]` (A 상태 Shared ➔ Invalid 무효화) &nbsp;&nbsp;`[ 공유 L3 캐시 / 메인 메모리 ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`└───────────────── [ 버스 상의 쓰기 감시로 데이터 정합성 보장 ] ────────────────┘` |
 | **구성요소** | 1. **시간/공간 국한성**: 최근접근 데이터(시간)·인접주소 데이터(공간) 우선캐싱 → 적중률(Hit Ratio) 극대화<br>2. **MESI 4상태**: **M**(수정됨, 독점) / **E**(메모리동일, 독점) / **S**(메모리동일, 공유) / **I**(무효)<br>3. **MESI 상태전이(스누핑기반)**: 로컬Write→Invalidate 신호 브로드캐스트 후 Modified전이 / 타코어 Write감지→Invalid전이(+Modified였다면 메모리 Write-Back) / 타코어 Read감지→Shared전이<br>4. **스누핑(Snooping)**: 주소버스 상시 브로드캐스트 모니터링 → 타코어 쓰기감지 시 상태갱신 (소규모)<br>5. **디렉토리(Directory)**: 중앙디렉토리에 캐시블록 위치·상태 저장 → 유니캐스트 통제 (대규모) |

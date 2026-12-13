@@ -17,7 +17,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **제로 트러스트 (Zero Trust) 보안 모델 및 소프트웨어 정의 경계 (SDP, Software Defined Perimeter)** |
-| **정의** | "Never Trust, Always Verify" 기조 → 모든 사용자·단말 상시인증 제로트러스트모델 + 자원 외부노출없이 논리적 은닉하는 SDP(ZTNA) 네트워크보안기술 |
+| **정의** | "결코 신뢰하지 말고 항상 검증하라(Never Trust, Always Verify)"는 원칙 아래 모든 사용자와 단말을 상시 인증하는 제로 트러스트 모델과, 내부 자원을 외부에 노출하지 않고 논리적으로 은닉하는 SDP(ZTNA) 기술이다. |
 | **키워드** | NIST SP 800-207 (PE/PA/PEP), SDP, SPA (Single Packet Authorization), 마이크로 세그멘테이션, 다중요소인증 (MFA) |
 | **개념도** | **[ NIST SP 800-207 제로 트러스트 논리 아키텍처 ]**<br>`[ 사용자 / 단말 ] ──────────────────➔ [ PEP (Policy Enforcement Point) ] ──➔ [ 기업 핵심 리소스 ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▲ (동적 데이터 플레인 통제)`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`│ (제어 평면 Control Plane)`<br>&nbsp;&nbsp;&nbsp;&nbsp;`[ 정책 엔진 (PE) ] ➔ [ 정책 관리자 (PA) ] ───┘`<br>&nbsp;&nbsp;&nbsp;&nbsp;` (상태 평가)            (세션 형성/종료 명령)` |
 | **구성요소** | 1. **PE(정책엔진)**: 신원·기기준수여부·이상징후 다차원분석 → 접근권한결정 (브레인)<br>2. **PA(정책관리자)**: PE결정 수신 → 단말-게이트웨이 세션 암호화터널 생성/차단 지시<br>3. **PEP(정책실행지점)**: 리소스전면 배치 → 실트래픽 통과/차단 게이트웨이장치<br>4. **SPA(Single Packet Authorization)**: SDP단말 최초연결 시 암호화노크(Knock)패킷 1개 → 신원검증 후 포트오픈, 무단스캔방지 (Black Cloud 구현) |

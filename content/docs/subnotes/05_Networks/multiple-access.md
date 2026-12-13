@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **다중 접근 프로토콜(Multiple Access Protocol)** |
-| **정의** | 공유매체를 다수 장치가 효율·공정하게 사용하도록 채널접근을 조율하는 데이터링크 프로토콜군, 충돌 허용·금지·회피 전략따라 임의접근·제어접근·채널화 3방식 분류 |
+| **정의** | 공유 통신 매체를 다수 장치가 효율적이고 공정하게 쓰도록 채널 접근을 조율하는 데이터링크 프로토콜군이다. 충돌 허용·금지·회피 전략에 따라 임의 접근·제어 접근·채널화 3방식으로 나뉜다. |
 | **키워드** | ALOHA, CSMA/CD, CSMA/CA, Token Ring, Polling, TDMA/FDMA/CDMA/OFDMA |
 | **개념도** | 공유 채널<br>├─ 임의 접근(Random): 충돌 허용→감지/회피 후 재전송, 대표 ALOHA·CSMA/CD·CSMA/CA<br>├─ 제어 접근(Controlled): 충돌 없음→순서·권한 부여, 대표 Polling·Token Ring<br>└─ 채널화(Channelization): 충돌 없음→주파수·시간·코드 분할, 대표 FDMA·TDMA·CDMA·OFDMA |
 | **구성요소** | 1. **CSMA/CD(유선 이더넷)**: 충돌감지 시 Jam Signal → Binary Exponential Backoff → 재전송, IEEE 802.3<br>2. **CSMA/CA(무선 Wi-Fi)**: 채널유휴 확인 → DIFS 대기 → 랜덤백오프 → 전송 → ACK 대기, 은닉노드(Hidden Node)문제는 RTS/CTS 핸드셰이크로 완화, IEEE 802.11<br>3. **Token Ring/Polling**: 토큰보유 장치만 전송(순환) 또는 컨트롤러 순차질의, 충돌없이 결정론적 지연<br>4. **FDMA/TDMA**: 주파수대역 분할(1G) / 시간슬롯(프레임) 분할·순차전송, 가드타임으로 슬롯겹침 방지+정밀 동기화 필수(GSM/2G)<br>5. **CDMA/OFDMA**: 직교코드(Walsh)로 동시전송(3G WCDMA), 근거리-원거리문제→전력제어(Power Control)로 해결, 소프트핸드오프(단절없는 셀전환) / 직교 부반송파를 사용자별 할당(LTE, Wi-Fi 6, 5G NR) |

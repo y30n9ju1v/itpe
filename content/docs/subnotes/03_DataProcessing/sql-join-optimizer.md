@@ -17,7 +17,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **관계대수(Relational Algebra), SQL JOIN, 옵티마이저(Optimizer)** |
-| **정의** | 릴레이션 입력→수학적 연산으로 새 릴레이션 생성하는 절차적 질의언어 관계대수 + 이를 구현한 SQL 논리적 JOIN·물리 조인 알고리즘(NL/SM/Hash) + 선언형 SQL을 최소비용 실행계획으로 변환하는 옵티마이저(RBO/CBO) 통합 체계 |
+| **정의** | 릴레이션 연산을 정의하는 절차적 질의 언어 관계대수와, 이를 구현한 SQL 논리 JOIN 및 NL·SM·Hash 물리 조인 알고리즘 체계이다. 선언형 SQL을 최소 비용 실행계획으로 변환하는 RBO·CBO 옵티마이저를 포함한다. |
 | **키워드** | 순수관계연산(σ/π/⋈/÷), 일반집합연산(∪/∩/-/×), 논리적 JOIN(Inner/Outer/Cross/Self), 물리 조인 알고리즘, RBO/CBO, 카디널리티 추정, 힌트(Hint) |
 | **개념도** | `[관계대수: σ·π·⋈·÷ + ∪·∩·-·×]` ➔ `[SQL 논리적 JOIN: Inner/Left/Right/Full/Cross/Self]` ➔ `[SQL 파싱]`<br>&nbsp;&nbsp;&nbsp;&nbsp;`▼`<br>`[옵티마이저: 쿼리변환→비용추정(통계정보)→플랜선택]` ➔ `{인덱스+소량: NL Join} / {등가+대용량: Hash Join} / {비등가·정렬됨: Sort Merge Join}`<br>&nbsp;&nbsp;&nbsp;&nbsp;`▼`<br>`[실행 계획(Execution Plan)] → 실행 엔진` |
 | **구성요소** | 1. **순수관계연산(셀·프·조·디)**: 셀렉션 σ(행 추출, WHERE), 프로젝션 π(열 추출, SELECT), 조인 ⋈(교차곱+셀렉션, JOIN), 디비전 ÷(모든 조건 만족, ALL/EXISTS)<br>2. **일반집합연산**: 합집합 ∪(UNION), 교집합 ∩(INTERSECT), 차집합 -(EXCEPT/MINUS), 교차곱 ×<br>3. **논리적 JOIN 5+유형**: Inner(교집합만), Left/Right Outer(한쪽 전체+매칭 NULL), Full Outer(합집합), Cross(M×N), Self(자기조인), Equi/Non-Equi<br>4. **물리 조인 알고리즘(NL·SM·해)**: NL Join(Driving 소량+후행 인덱스, Random I/O, First-Row 응답) - Sort Merge Join(양쪽 정렬 후 병합, 비등가·인덱스 부재에 유리) - Hash Join(소량 Build 해시맵+대량 Probe, 등가조인·대용량 OLAP)<br>5. **옵티마이저(변·비·플)**: 쿼리 변환(뷰 머징, 서브쿼리→조인)→비용 추정(통계정보 기반 I/O/CPU 계산, 카디널리티 추정)→플랜 선택(최소비용 접근법·조인순서·조인방법 결정) |

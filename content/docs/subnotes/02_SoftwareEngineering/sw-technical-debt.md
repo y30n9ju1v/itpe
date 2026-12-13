@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **소프트웨어 기술 부채(SW Technical Debt)** |
-| **정의** | Ward Cunningham 제시 개념 → 단기편의 위해 차선 설계·구현 선택 시 미래 추가작업(이자) 발생을 금융부채에 비유, 의도적/비의도적 원인·6대 유형 분류, 측정·리팩토링으로 관리 |
+| **정의** | Ward Cunningham이 제시한 개념으로, 단기 편의를 위해 차선의 설계·구현을 선택할 때 미래에 발생하는 추가 작업(이자)을 금융 부채에 비유한다. 의도적·비의도적 원인과 6대 유형으로 분류해 측정·리팩토링으로 관리한다. |
 | **키워드** | Ward Cunningham, Boy Scout Rule, SonarQube, Fowler 사분면, 리팩토링 백로그 |
 | **개념도** | `[ 단기 편의적 설계/구현 선택 ]` → `[ 기술 부채 발생(원금) ]` → `[ 시간 경과 시 이자(유지보수 비용) 누적 ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▼`<br>`[ 측정(SonarQube) ] → [ 우선순위화 ] → [ 리팩토링(Boy Scout Rule) ] → [ 예방(코드리뷰) ] → [ 레지스트리 추적 ]` |
 | **구성요소** | 1. **6대 유형**: 코드 부채, 설계 부채, 테스트 부채, 문서 부채, 인프라 부채, 보안 부채<br>2. **발생 원인**: 의도적(일정 압박, 의식적 타협), 비의도적(역량 부족, 레거시 축적, 기술 진화)<br>3. **관리 방법**: 측정(정적분석) → 우선순위(비즈니스 영향도) → 리팩토링(Boy Scout Rule) → 예방(코드리뷰/페어프로그래밍) → 추적(레지스트리)<br>4. **Fowler 기술부채 사분면**: 의도적×신중한(출시 후 정리 계획), 의도적×무모한(설계 시간 없음), 비의도적×신중한(더 나은 설계 발견), 비의도적×무모한(레이어 개념 부재) |

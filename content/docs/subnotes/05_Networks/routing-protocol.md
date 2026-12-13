@@ -17,7 +17,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **인프라 라우팅 프로토콜 (Routing Protocols) 분류 및 최적 경로 탐색 알고리즘** |
-| **정의** | 송신지→목적지 패킷을 안전·최적경로로 유도하는 경로정보관리 **라우팅 프로토콜** 아키텍처·유형별 분류 |
+| **정의** | 네트워크 계층(L3)에서 라우터 간 경로 정보를 동적 교환해 송신지부터 목적지까지 최적 경로를 계산·유지하는 프로토콜 체계이다. 도메인 내부 IGP(RIP·OSPF)와 도메인 간 EGP(BGP)로 나뉜다. |
 | **키워드** | IGP vs EGP, RIP, OSPF, BGP, 벨만포드 vs 다익스트라, 루프 방지(스·포·홀), AS_PATH |
 | **개념도** | **[ IGP와 EGP의 물리적 계층 영역 및 알고리즘 동작 모델 ]**<br>`[ AS 100 (Autonomous System) : 내부망 ] ◀──── BGP (EGP, 경로벡터) ───➔ [ AS 200 : 외부망 ]`<br>&nbsp;&nbsp;`├── 라우터 A (OSPF: 링크상태) ─ (다익스트라)`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`├── 라우터 C (OSPF)`<br>&nbsp;&nbsp;`└── 라우터 B (RIP: 거리벡터) ── (벨만포드)`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`└── 라우터 D (RIP)` |
 | **구성요소** | 1. **IGP**: 단일AS 내 라우터간 최적경로 설정 프로토콜 (RIP, OSPF 등)<br>2. **EGP**: 서로 다른 독립AS 도메인간 인터네트워크 라우팅정보 교환 (BGP)<br>3. **거리벡터(Distance Vector)**: 목적지 홉수+방향(인접라우터)만 주기적 전체복사 → 테이블갱신 (벨만포드)<br>4. **링크상태(Link State)**: 전망 토폴로지지도(LSA) 구성 → 라우터 직접 최단경로계산 후 수렴 (다익스트라)<br>5. **경로벡터(Path Vector)**: BGP 방식, 목적지까지 AS번호목록(AS_PATH) 활용 → 루프 원천방지<br>6. **멀티캐스트 라우팅**: 단일스트림 → 그룹구성원에만 선택전달(1:다). PIM-DM(전체플러딩 후 미수신구간 Prune, RP불필요, 소규모·고밀도) / PIM-SM(명시적Join, RP필요, 대규모·저밀도, 인터넷 사실상표준)<br>7. **IGMP**: 호스트-라우터간 그룹관리, Membership Report(참여)·Query(주기확인)·Leave Group(v2+) 교환. IGMPv3는 SSM으로 소스필터링 지원 |

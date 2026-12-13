@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **최단경로 알고리즘(Shortest Path) 및 최소신장트리(MST, Minimum Spanning Tree)** |
-| **정의** | 두 정점 간 간선가중치 합 최소경로 구하는 **최단경로 알고리즘**(Dijkstra/Bellman-Ford/Floyd-Warshall/A*) + 전 정점 사이클없이 최소비용 연결하는 **MST**(Kruskal/Prim) 총칭 |
+| **정의** | 두 정점 간 간선 가중치 합이 최소인 경로를 찾는 **최단경로 알고리즘**(Dijkstra·Bellman-Ford·Floyd-Warshall·A*)과, 모든 정점을 최소 비용으로 연결하는 **MST**(Kruskal·Prim)이다. |
 | **키워드** | 단일출발/전체쌍, Greedy/DP, 우선순위 큐, Union-Find(Disjoint Set), 음의 가중치 |
 | **개념도** | `[최단경로 문제]`<br>`  ├─ 단일출발: Dijkstra(Greedy+PQ, 음수 불가) / Bellman-Ford(DP, 음수·사이클 탐지 가능)`<br>`  ├─ 전체쌍: Floyd-Warshall(3중 DP, 음수 가능·무사이클 전제)`<br>`  └─ 휴리스틱: A*(f(n)=g(n)+h(n), 목적지 지정)`<br>`&nbsp;`<br>`[MST 문제] N개 정점 → Greedy 확장 → 사이클 없는 N-1개 간선의 트리(총 가중치 최소)`<br>`  ├─ Kruskal: 간선 정렬 → 최소 간선부터 선택 → Union-Find 사이클 검사`<br>`  └─ Prim   : 시작 정점 → 인접 최소간선(PQ) 탐색 → 트리 집합 점진 확장` |
 | **구성요소** | 1. **Dijkstra**: 미방문 최소거리 노드 그리디선택, 우선순위큐 기반, 음수가중치 불가<br>2. **Bellman-Ford**: 전체간선 \|V\|-1회 반복 이완(Relaxation), 음수가중치·음수사이클 탐지 가능<br>3. **Floyd-Warshall**: 경유노드 k 기준 D[i][j]=min(D[i][j],D[i][k]+D[k][j]) 3중 DP, 전체쌍 일괄계산<br>4. **A***: f(n)=g(n)+h(n)(실제비용+휴리스틱), h 과소추정(Admissible) 시 최적해 보장<br>5. **Kruskal**: 간선 가중치 오름차순 정렬 → Union-Find 사이클검사, N-1개 채택<br>6. **Prim**: 트리집합 인접 최소가중치 간선 우선순위큐로 선택, 정점 순차 편입 |

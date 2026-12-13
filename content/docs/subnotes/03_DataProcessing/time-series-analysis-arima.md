@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **시계열 분석 (Time Series Analysis: AR, MA, ARIMA)** |
-| **정의** | 연도·분기·월별 등 시간순 관측자료를 정상성(Stationary) 가정 하 분석 → 미래예측 기법, AR·MA·ARIMA 모형으로 추세·계절·순환·불규칙 요인 분해 |
+| **정의** | 연도·분기·월별 등 시간 순서로 관측된 자료를 정상성(Stationary) 가정 하에 분석해 미래를 예측하는 통계 기법이다. AR·MA·ARIMA 모형을 활용해 추세·계절·순환·불규칙 요인을 분해하고 모델링한다. |
 | **키워드** | 정상성(Stationary), AR(자기회귀), MA(이동평균), ARIMA(p,d,q), 차분, 시계열 분해 |
 | **개념도** | `AR(p) 모형` ┐<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├▶`ARMA(p,q) 모형` ─차분─▶`ARIMA(p,d,q) 모형`<br>`MA(q) 모형` ┘ |
 | **구성요소** | 1. **정상성(Stationary)**: 평균일정·분산 시점무관·공분산 시차의존 조건, 시계열분석 전제<br>2. **AR 모형(Auto-Regressive)**: Zt=φ₁Zt-1+...+φpZt-p+at, 현시점자료를 p시점전 과거자료로 설명<br>3. **MA 모형(Moving Average)**: Zt=at-θ₁at-1-...-θqat-q, 유한개 백색잡음 선형결합 → 항상 정상성 만족<br>4. **ARIMA 모형**: ARMA(p,q) d번 차분 → 정상화, p=AR차수·d=차분횟수·q=MA차수<br>5. **시계열 분해 4요인**: 추세(Trend, 선형/지수형)·계절(Seasonal, 고정주기)·순환(Cyclical, 불규칙주기)·불규칙(Irregular, 잔차) |

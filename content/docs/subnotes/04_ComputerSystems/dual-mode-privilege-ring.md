@@ -17,7 +17,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **운영체제 이중 모드(Dual Mode) 구조 및 x86 보호 링(Protection Ring)** |
-| **정의** | CPU가 사용자모드/커널모드 2실행환경을 하드웨어수준 구별 → 사용자프로세스 특권명령어 직접실행 차단 보호메커니즘, PSW 1비트 Mode Bit로 구분, 사용자모드 특권명령 실행 시 트랩(Trap) 발생 |
+| **정의** | CPU가 PSW 1비트 Mode Bit로 사용자 모드와 커널 모드를 구분해 특권 명령어 직접 실행을 차단하는 보호 메커니즘이다. 사용자 모드에서 특권 명령을 실행하면 트랩(Trap)이 발생한다. |
 | **키워드** | Mode Bit, 특권 명령어(Privileged Instruction), 시스템 콜, x86 보호 링, Ring -1(하이퍼바이저) |
 | **개념도** | `User Mode(Mode Bit=1) --시스템콜(SYSCALL)--> Kernel Mode(Mode Bit=0)`<br>`&nbsp;&nbsp;&nbsp;&nbsp;일반 명령어만 실행 가능&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;특권 명령어 포함 모든 명령어 실행`<br>`Ring 3(사용자앱) → Ring 0(OS커널) → Ring -1(하이퍼바이저, VMX Root Mode)` |
 | **구성요소** | 1. **특권 명령어**: I/O제어(IN/OUT), 인터럽트관리(STI/CLI), 메모리보호(페이지테이블베이스 변경), 타이머설정, 모드전환(SYSENTER/SYSEXIT)<br>2. **시스템콜 모드전환 흐름**: 사용자실행(Mode Bit=1) → SYSCALL → HW가 Mode Bit=0 전환 → 커널핸들러 처리 → SYSRET로 Mode Bit=1 복귀<br>3. **x86 보호링**: Ring 0(최대권한, OS커널) ~ Ring 3(최소권한, 사용자앱), 대부분 OS는 Ring 0·3만 사용<br>4. **가상화 확장 Ring -1**: 하이퍼바이저(VMware/KVM) VMX Root Mode, 게스트OS는 VMX Non-root Mode |

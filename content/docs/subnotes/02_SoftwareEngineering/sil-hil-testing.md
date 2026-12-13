@@ -15,7 +15,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **SIL(Software-in-the-Loop)과 HIL(Hardware-in-the-Loop) 테스팅** |
-| **정의** | 임베디드·실시간 제어시스템(자동차, 항공)에서 실제환경 대신 시뮬레이션/실물 하드웨어를 검증루프에 포함하는 기법<br>**SIL**: SW+가상환경모델 PC에서 함께 실행 / **HIL**: 실제 ECU를 실시간 시뮬레이터 연결 → V-모델 통합·시스템테스트 단계 수행 |
+| **정의** | 임베디드·실시간 제어시스템에서 V-모델 통합·시스템 테스트를 수행하는 시뮬레이션 검증 기법이다. **SIL**은 SW와 가상환경 모델을 PC에서 함께 실행하고, **HIL**은 실제 ECU를 실시간 시뮬레이터에 연결해 검증한다. |
 | **키워드** | V-모델, ECU, 실시간(Hard Real-Time), MIL/PIL, dSPACE, CAN 통신 |
 | **개념도** | `요구사항 ─────────────────────── 인수 테스트`<br>`&nbsp;&nbsp;시스템 설계 ─────────── 시스템 테스트 (HIL)`<br>`&nbsp;&nbsp;&nbsp;&nbsp;SW 설계 ─────── 통합 테스트 (SIL)`<br>`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;구현 ─── 단위 테스트`<br><br>`[ MIL(모델) ] → [ SIL(SW+가상환경, PC) ] → [ PIL(타겟 프로세서+시뮬레이션) ] → [ HIL(실제 ECU+실시간 플랜트) ]` |
 | **구성요소** | 1. **SIL**: 하드웨어 불필요, 비실시간, 저비용, 알고리즘/SW로직 검증, 프로토타입 초기적용<br>2. **HIL**: 실제 ECU 필요, Hard Real-Time, 중~고비용, HW-SW 통합·실시간응답 검증, 양산직전 적용<br>3. **MIL**: 제어알고리즘 모델 자체 시뮬레이션 (SIL 이전단계)<br>4. **PIL**: 타겟 프로세서에서 코드실행, 환경은 시뮬레이션 (SIL·HIL 사이단계)<br>5. **도구**: SIL=MATLAB/Simulink·dSPACE SimulationDesk / HIL=dSPACE SCALEXIO·NI PXI |

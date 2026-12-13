@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **DHCP(Dynamic Host Configuration Protocol)** |
-| **정의** | IP·서브넷·게이트웨이·DNS 등 네트워크 구성정보를 클라이언트에 동적할당하는 응용계층 프로토콜, UDP 포트 67(서버)·68(클라이언트) 사용 RFC 2131 표준 |
+| **정의** | IP 주소·서브넷·게이트웨이·DNS 등 네트워크 구성 정보를 클라이언트에 자동으로 동적 할당하는 응용 계층 프로토콜이다. UDP 포트 67(서버)과 68(클라이언트)을 사용하는 RFC 2131 표준이다. |
 | **키워드** | DORA, Lease(임대), Relay Agent, DHCP Snooping, Static Binding, DHCPv6/SLAAC |
 | **개념도** | 클라이언트 → **Discover**(Broadcast) → DHCP서버 → **Offer**(IP·임대시간 제안) → 클라이언트 → **Request**(Broadcast, IP 수락) → DHCP서버 → **ACK**(IP·서브넷·GW·DNS·임대시간 확정) → [IP 설정 완료, 임대 시작] |
 | **구성요소** | 1. **Discover**: 클라이언트 브로드캐스트로 서버탐색<br>2. **Offer**: 서버가 할당가능 IP·임대시간 제안<br>3. **Request**: 클라이언트가 선택IP 수락요청(다수서버에 알림)<br>4. **ACK**: 서버 최종확인 + IP·서브넷·GW·DNS·임대시간 전달<br>5. **Relay Agent**: DHCP 브로드캐스트가 라우터 미통과 → 서브넷마다 Relay Agent(ip helper-address)로 단일서버가 다수서브넷 관리 |

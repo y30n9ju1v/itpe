@@ -17,7 +17,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **신경망 학습 3요소: 비용함수(Cost Function), 경사하강법(Gradient Descent)/옵티마이저(Optimizer), 활성화함수(Activation Function)** |
-| **정의** | 예측-실제 오차 정량화 **비용함수** → 기울기 반대방향 파라미터 반복갱신 손실최소화 **경사하강법(옵티마이저)** → 가중합 출력에 비선형변환 적용 복잡패턴 학습 **활성화함수**, 신경망 학습 3대 핵심 메커니즘 |
+| **정의** | 예측과 실제의 오차를 정량화하는 **비용함수**, 기울기 반대 방향으로 파라미터를 갱신해 손실을 줄이는 **경사하강법(옵티마이저)**, 가중합에 비선형 변환을 적용하는 **활성화함수**로 구성된 신경망 학습의 3대 핵심 메커니즘이다. |
 | **키워드** | MSE/Cross-Entropy, Adam(Momentum+RMSProp), 오버슈팅/지역최소점, ReLU/GELU, 기울기 소실 |
 | **개념도** | `[예측값 ŷ] vs [실제값 y] → 비용함수 L(ŷ,y) 계산 → 역전파(∂L/∂W) → 옵티마이저가 W←W-η·∂L/∂W 갱신`<br><br>**[ 옵티마이저 발전 계보 ]**<br>`GD(Batch) → SGD → Momentum ─┐`<br>`                              ├─ Adam (Momentum + RMSProp 결합)`<br>`              AdaGrad → RMSProp ┘`<br><br>**[ 활성화함수 발전 계보 ]**<br>`Sigmoid/Tanh(기울기 소실 취약) → ReLU(계산 단순, but Dying ReLU) → Leaky ReLU/PReLU/ELU → GELU/Swish(Transformer 표준)` |
 | **구성요소** | 1. **비용함수 종류**: MSE `(1/n)Σ(y-ŷ)²`(회귀), MAE(회귀, 이상치 강건), Binary/Categorical Cross-Entropy(분류), Huber Loss(회귀, MSE·MAE 절충)<br>2. **경사하강법 갱신식**: `W_new=W_old-η·∇J(W_old)`, η(학습률) 크기에 따라 과소수렴/안정수렴/오버슈팅(발산) 결정, Batch/SGD/Mini-batch GD로 구분<br>3. **옵티마이저**: SGD(미니배치 갱신, 진동), Momentum(기울기 방향 관성 누적), AdaGrad(파라미터별 학습률 반비례 조정), RMSProp(지수이동평균으로 학습률 급감 완화), Adam(Momentum 1차모멘트+RMSProp 2차모멘트 결합)<br>4. **오버슈팅 방지**: LR Decay(단계적 감소), 적응적 학습률(AdaGrad/RMSProp/Adam), Warm-up, Gradient Clipping, Batch Normalization<br>5. **지역최소점 회피**: Momentum(관성 통과), SGD 노이즈(무작위성 탈출), Warm Restart(SGDR), 다중 초기화, Adam 등 2차 모멘텀(평탄구간 가속) — 고차원 신경망은 지역최소점보다 안장점(Saddle Point) 정체가 더 빈번<br>6. **활성화함수**: Sigmoid `σ(x)=1/(1+e^-x)`(0,1), Tanh(-1,1), ReLU `max(0,x)`[0,∞), Leaky ReLU(음수구간 αx), GELU `x·Φ(x)`(Transformer 표준) |

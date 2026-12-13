@@ -17,7 +17,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **TA(Technical Architect)와 AA(Application Architect)** |
-| **정의** | **TA**: 인프라·플랫폼·네트워크·보안 등 시스템 전반 기술아키텍처 설계 / **AA**: 비즈니스 요구사항 → SW구조(MSA·API·데이터흐름) 변환, 클라우드네이티브 전환 시 경계 모호 → 협업이 핵심성공요인 |
+| **정의** | **TA**는 인프라·플랫폼·네트워크·보안 등 기술 아키텍처를 설계하고, **AA**는 비즈니스 요구사항을 MSA·API 등 소프트웨어 구조로 변환한다. 클라우드 네이티브 전환으로 경계가 모호해져 두 역할의 협업이 핵심이다. |
 | **키워드** | 인프라 아키텍처, 애플리케이션 아키텍처, K8s/IaC, MSA/DDD, ARB, ADR |
 | **개념도** | `[ TA ]` ── 인프라·네트워크·보안 설계(K8s, Istio, Terraform) ──▶ `[ 클라우드 네이티브 플랫폼 ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▲`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`│ (ARB/ADR 공동 설계 검토)`<br>`[ AA ]` ── 애플리케이션 구조·API·데이터 설계(MSA, DDD) ──▶ `[ 비즈니스 기능 구현 ]` |
 | **구성요소** | 1. **TA 산출물**: 인프라 아키텍처, 네트워크 설계서, 보안 아키텍처<br>2. **AA 산출물**: 시스템 아키텍처, 컴포넌트 설계서, API 명세<br>3. **협업 문제 유형**: 스케일링 정책과 상태 관리 충돌, 동기/비동기 통신 불일치, 보안 정책·API 설계 미정합<br>4. **협업 방안**: 공동 ARB(아키텍처 리뷰 보드), ADR(결정 기록), 통합 설계 워크숍, 공통 표준(API/로깅/보안) |

@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **서비스 품질 합의 (SLA), 목표 (SLO) 및 오류 예산 (Error Budget)** |
-| **정의** | 안정성·혁신 균형 위해 정량적 품질지표 **SLI** 기반 내부목표치 **SLO**·비즈니스계약 **SLA** 수립<br>허용가능 에러총량인 **오류예산**을 제어수단으로 활용하는 품질관리 기법 |
+| **정의** | 서비스 안정성과 혁신의 균형을 위해 정량 지표 **SLI**를 바탕으로 내부 목표 **SLO**와 고객 계약 **SLA**를 수립하고, 허용 가능한 오류 총량인 **오류예산**을 제어 수단으로 활용하는 품질관리 기법이다. |
 | **키워드** | SLI (지표), SLO (목표), SLA (합의), Error Budget (오류 예산), 배포 잠금(Freeze Policy), SRE |
 | **개념도** | `[ SLI : 정량적 품질 지표 ] ── 가용성, 지연율 측정`<br>&nbsp;&nbsp;&nbsp;&nbsp;`│`<br>&nbsp;&nbsp;&nbsp;&nbsp;`├─────────➔ [ SLO : 내부 엔지니어링 목표 (예: 99.9% 가용) ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;`│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── [ 가용 영역 : 99.9% ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;`│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── [ 오류 예산 : 0.1% ] ──➔ [ 개발팀 배포/장애 수용 ] (소진 시 배포 동결)`<br>&nbsp;&nbsp;&nbsp;&nbsp;`▼`<br>`[ SLA : 대고객 계약 및 보상 기준 (예: 99.0% 미달 시 위약금) ]` |
 | **구성요소** | 1. **SLI(Service Level Indicator)**: 서비스수준 정량측정 구체지표 (예: 에러율, Latency)<br>2. **SLO(Service Level Objective)**: 시스템안정성 위한 내부타겟값 (SLA보다 엄격하게 설정)<br>3. **SLA(Service Level Agreement)**: 대고객 서비스제공수준 계약 (목표미달 시 보상·환불 등 법적/재무적 페널티)<br>4. **오류 예산(Error Budget)**: 허용가능 장애범위 = 100%-SLO, 개발팀 신규배포·시스템실패 수용력 제공 |

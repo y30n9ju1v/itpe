@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **HTTP 프로토콜 진화 및 QUIC(HTTP/3)** |
-| **정의** | 클라이언트-서버 간 하이퍼텍스트 전송용 무상태(Stateless) 요청-응답 프로토콜, TCP기반 HTTP/1.1·2의 HOL Blocking 한계 → UDP기반 QUIC 채택한 HTTP/3(RFC 9114)로 진화 |
+| **정의** | 클라이언트와 서버 간 하이퍼텍스트를 전송하는 무상태(Stateless) 요청-응답 프로토콜이다. TCP 기반 HTTP/1.1·2의 HOL Blocking을 극복하기 위해 UDP 기반 QUIC을 채택한 HTTP/3(RFC 9114)로 진화했다. |
 | **키워드** | HOL Blocking, 멀티플렉싱, HPACK/QPACK, Connection Migration, 0-RTT, TLS 1.3 내장 |
 | **개념도** | `HTTP/1.1`: [연결1][연결2][연결3] 각각 req/res (다수 TCP 연결, HOL 있음)<br>`HTTP/2`: [TCP 연결1개] 내 [스트림1][스트림2][스트림3] 멀티플렉싱 (TCP 레벨 HOL 잔존)<br>`HTTP/3`: [QUIC 연결] 내 완전 독립 스트림 (HOL Blocking 완전 제거) |
 | **구성요소** | 1. **HTTP 버전별 혁신**: 1.0(1996, 요청마다 새연결) → 1.1(1997, Keep-Alive) → 2(2015, 멀티플렉싱·HPACK·서버푸시) → 3(2022, QUIC 기반)<br>2. **QUIC 4대 혁신**: 연결설정(1RTT/0-RTT, 기존TCP+TLS 2~3RTT) / HOL차단 해소(스트림별 독립 손실복구) / 연결이동(Connection ID로 IP변경 후 세션유지) / 암호화(TLS 1.3 프로토콜레벨 내장)<br>3. **QUIC 스택**: [HTTP/3]-[QUIC(TLS1.3 내장)]-[UDP]-[IP] vs [HTTP/2]-[TLS1.3]-[TCP]-[IP]<br>4. **헤더압축**: HTTP/2는 HPACK, HTTP/3는 QPACK |

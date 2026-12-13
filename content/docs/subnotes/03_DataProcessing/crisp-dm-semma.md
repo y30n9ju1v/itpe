@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **데이터마이닝 방법론: SEMMA(Sample, Explore, Modify, Model, Assess)와 CRISP-DM(Cross-industry Standard Process for Data Mining)** |
-| **정의** | 데이터마이닝 과정 표준화 절차모델 → SAS의 5단계 기술중심 SEMMA, 유럽컨소시엄(SPSS,NCR)의 4레벨·6단계 비즈니스중심 CRISP-DM 대표 |
+| **정의** | 데이터마이닝 수행 과정을 표준화한 절차 모델로, SAS가 개발한 5단계 기술 중심의 SEMMA와 유럽 컨소시엄(SPSS, NCR)의 4레벨·6단계 비즈니스 중심 CRISP-DM이 대표적이다. |
 | **키워드** | SEMMA, CRISP-DM, 계층적 프로세스 모델, 비즈니스 이해, SAS Enterprise Miner, SPSS Modeler |
 | **개념도** | `[SEMMA]` Sample(추출)→Explore(탐색)→Modify(변환)→Model(모델링)→Assess(평가)<br>`[CRISP-DM]` 비즈니스이해→데이터이해→데이터준비→모형화→평가→적용 ⟲(순환·반복) |
 | **구성요소** | 1. **SEMMA - Sample**: 통계적/조건 추출로 분석 데이터 생성, 비용 절감<br>2. **SEMMA - Explore**: 기초 통계·클러스터링으로 데이터 탐색·오류 검색<br>3. **SEMMA - Modify**: 수량화·표준화·그룹화로 데이터 변환<br>4. **SEMMA - Model**: 뉴럴네트워크·결정트리 등으로 모델 구축<br>5. **SEMMA - Assess**: 피드백 기반 모델 평가·비교<br>6. **CRISP-DM 6단계**: 비즈니스 이해(요구사항 파악)→데이터 이해(수집·품질 정의)→데이터 준비(전처리)→모형화(기법 선택)→평가(최적 모델 선정)→적용(고객 제시·배포) |

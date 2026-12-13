@@ -16,7 +16,7 @@ draft: false
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **A/B 테스팅과 Benchmark/PoC/Pilot Test** |
-| **정의** | **A/B 테스팅**: 두 버전 무작위 노출 → 통계적 우열 검증<br>**Benchmark→PoC→Pilot**: 기술·성능·적합성 단계적 검증<br>→ 도입 전 데이터기반 리스크 절감 실험기법 (공통) |
+| **정의** | 두 버전을 무작위 노출해 통계적 우열을 검증하는 **A/B 테스팅**과 기술·성능·적합성을 단계적으로 검증하는 **Benchmark·PoC·Pilot**은, 도입 전 데이터 기반으로 리스크를 줄이는 실험적 검증 기법이다. |
 | **키워드** | p-value, 검정력(Power), 피킹(Peeking) 문제, MVT, TPC-C 벤치마크, Go/No-Go |
 | **개념도** | `[ Benchmark Test ]` ── 성능 수치 비교(TPC-C 등) ──▶ `[ 상위 후보 선정 ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▼`<br>`[ PoC ]` ── 핵심 기능 프로토타입(Go/No-Go) ──▶ `[ 기술 실현 가능성 확인 ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▼`<br>`[ Pilot Test ]` ── 실제 환경 소규모 배포 + `[ A/B 테스트 ]`(무작위 배분·통계검정) ──▶ `[ 전사 확대 결정 ]` |
 | **구성요소** | 1. **A/B 7단계**: 가설수립→지표선정→샘플크기계산→무작위배분→실험실행→통계분석(p-value)→의사결정<br>2. **A/B 주의사항**: 피킹문제(조기종료 위양성), 신기효과, 샘플오염(SUTVA위반), 다중검정문제<br>3. **Benchmark**: 표준환경 성능수치·순위 비교 (예: TPC-C, SPECrate)<br>4. **PoC**: 격리개발환경 핵심기능 프로토타입 → Go/No-Go 결정<br>5. **Pilot**: 실프로덕션 일부적용 → 확장가능성 판단 |
