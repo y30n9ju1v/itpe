@@ -3,6 +3,11 @@ title: "로우코드/노코드와 제품계열 방법론"
 date: 2026-07-11T11:37:46+09:00
 tags: ["소프트웨어공학", "개발방법론", "로우코드", "노코드", "제품계열", "SPL", "시민개발자", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 138회 (low-code-no-code)", "PEIM 136회 (product-line-methodology)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 로우코드/노코드와 제품계열 방법론 서브노트

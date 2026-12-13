@@ -3,6 +3,11 @@ title: "BCP·BIA와 재해복구시스템(DRS) 체계"
 date: 2026-07-12T15:23:43+09:00
 tags: ["정보전략", "IT경영", "BCP", "DRS", "RTO", "RPO", "BIA", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 140회 (rto-rpo)"]
+core_topic_refs: ["mgmt/topic10-1", "mgmt/topic10-4", "mgmt/topic10-2", "mgmt/topic10-3"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # BCP·BIA와 재해복구시스템(DRS) 체계 서브노트

@@ -3,6 +3,11 @@ title: "CNN과 RNN 비교"
 date: 2026-07-12T18:15:41+09:00
 tags: ["자료처리", "딥러닝", "CNN", "RNN", "LSTM", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 139회 (time-series-deep-learning)"]
+core_topic_refs: ["algo/topic13-1", "algo/topic14-1"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # CNN과 RNN 비교 서브노트

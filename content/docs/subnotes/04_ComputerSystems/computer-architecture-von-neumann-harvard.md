@@ -3,6 +3,11 @@ title: "컴퓨터 기본구조와 폰노이만·하버드 아키텍처"
 date: 2026-07-12T13:24:19+09:00
 tags: ["컴퓨터시스템", "컴퓨터구조", "폰노이만", "하버드아키텍처", "Stored-program", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["caos/topic15-1"]
+source_status: "핵토 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 컴퓨터 기본구조와 폰노이만·하버드 아키텍처 서브노트

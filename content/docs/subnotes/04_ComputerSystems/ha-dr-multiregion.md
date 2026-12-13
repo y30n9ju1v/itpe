@@ -3,6 +3,11 @@ title: "고가용성·재해복구 아키텍처 (FTS/HA/멀티리전)"
 date: 2026-07-11T11:37:56+09:00
 tags: ["컴퓨터시스템", "인프라아키텍처", "FTS", "HA", "재해복구", "MultiRegion", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 138회·PECS 135회 (fts-ha)", "PECS 140회 (five-nines-availability)", "PEIM 137회·PEIM 139회 (multi-region-active-active)", "PEIM 140회 (dr-strategy-active-passive-pilot-light)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 고가용성·재해복구 아키텍처 (FTS/HA/멀티리전) 서브노트

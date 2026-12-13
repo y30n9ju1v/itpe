@@ -3,6 +3,11 @@ title: "소프트웨어 테일러링"
 date: 2026-07-11T11:14:19+09:00
 tags: ["소프트웨어공학", "개발방법론", "테일러링", "커스터마이징", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 138회 (tailoring)"]
+core_topic_refs: ["se/topic1-3"]
+source_status: "기출+핵토 통합"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 소프트웨어 테일러링 서브노트

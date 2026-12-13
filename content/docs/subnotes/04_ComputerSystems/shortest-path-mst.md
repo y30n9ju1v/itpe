@@ -3,6 +3,11 @@ title: "최단경로 알고리즘과 최소신장트리(MST)"
 date: 2026-07-12T18:14:48+09:00
 tags: ["컴퓨터시스템", "알고리즘", "최단경로", "MST", "그래프", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["algo/topic1-2"]
+source_status: "핵토 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 최단경로 알고리즘과 최소신장트리(MST) 서브노트

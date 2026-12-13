@@ -3,6 +3,11 @@ title: "영지식 증명 (ZKP, Zero-Knowledge Proof)"
 date: 2026-12-13T22:25:00+09:00
 tags: ["정보보안", "암호학", "영지식증명", "ZKP", "zk-SNARK", "블록체인", "DID", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: []
+source_status: "기출·표준 보강"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 영지식 증명 (ZKP, Zero-Knowledge Proof) 서브노트

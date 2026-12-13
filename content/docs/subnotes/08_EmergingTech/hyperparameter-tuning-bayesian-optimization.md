@@ -3,6 +3,11 @@ title: "파라미터 vs 하이퍼파라미터 및 베이지안 최적화"
 date: 2026-07-12T18:15:39+09:00
 tags: ["최신기술", "AI", "딥러닝", "하이퍼파라미터", "베이지안최적화", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["algo/topic15-2", "algo/topic15-1", "algo/topic20-1"]
+source_status: "핵토 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 파라미터 vs 하이퍼파라미터 및 베이지안 최적화 서브노트

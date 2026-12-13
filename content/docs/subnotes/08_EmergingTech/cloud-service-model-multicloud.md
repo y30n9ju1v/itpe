@@ -3,6 +3,11 @@ title: "클라우드 서비스 유형(IaaS/PaaS/SaaS/FaaS) 및 멀티클라우�
 date: 2026-07-11T11:38:09+09:00
 tags: ["최신기술", "클라우드", "IaaS", "PaaS", "SaaS", "FaaS", "멀티클라우드", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 135회·PECS 135회 (multicloud)", "PECS 137회 (cloud-service-types)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 클라우드 서비스 유형(IaaS/PaaS/SaaS/FaaS) 및 멀티클라우드 전략 서브노트

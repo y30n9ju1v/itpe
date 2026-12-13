@@ -3,6 +3,11 @@ title: "기능안전성 및 ISO 26262"
 date: 2026-07-11T11:14:19+09:00
 tags: ["소프트웨어공학", "기능안전", "ISO26262", "ASIL", "FMEA", "FTA", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 134회 (iso-26262-asil)"]
+core_topic_refs: ["se/topic14-4", "se/topic14-2"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 기능안전성 및 ISO 26262 서브노트

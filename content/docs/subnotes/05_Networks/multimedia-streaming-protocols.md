@@ -3,6 +3,11 @@ title: "멀티미디어 스트리밍 프로토콜"
 date: 2026-07-11T11:38:00+09:00
 tags: ["네트워크", "스트리밍", "HLS", "DASH", "RTMP", "WebRTC", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 137회 (multimedia-streaming-protocols)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 멀티미디어 스트리밍 프로토콜 서브노트

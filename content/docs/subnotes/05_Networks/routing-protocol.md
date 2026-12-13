@@ -3,6 +3,11 @@ title: "라우팅 프로토콜 분류 및 알고리즘"
 date: 2026-07-11T11:19:35+09:00
 tags: ["네트워크", "라우팅", "OSPF", "RIP", "BGP", "다익스트라", "벨만포드", "멀티캐스트", "IGMP", "PIM", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 134회·PEIM 137회 (igp-egp-routing)"]
+core_topic_refs: ["algo/topic10-1", "nw/topic13-1", "nw/topic7-2", "security/topic5-1"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 라우팅 프로토콜 분류 및 알고리즘 서브노트

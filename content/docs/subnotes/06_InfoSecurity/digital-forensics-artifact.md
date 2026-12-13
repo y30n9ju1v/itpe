@@ -3,6 +3,11 @@ title: "디지털 포렌식 아티팩트 (Windows 아티팩트 유형)"
 date: 2026-09-07T23:12:11+09:00
 tags: ["보안", "디지털포렌식", "아티팩트", "증거수집", "레지스트리", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 137회·PECS 140회 (digital-forensics-artifact)", "PEIM 140회 (digital-forensics)"]
+core_topic_refs: ["security/topic22-1"]
+source_status: "기출+핵토 통합"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 디지털 포렌식 아티팩트 (Windows 아티팩트 유형) 서브노트

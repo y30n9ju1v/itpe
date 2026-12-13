@@ -3,6 +3,11 @@ title: "오픈소스 DBMS 전환 및 마이그레이션"
 date: 2026-07-11T11:37:51+09:00
 tags: ["자료처리", "DBMS", "오픈소스", "마이그레이션", "고가용성", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 138회 (opensource-dbms-migration)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 오픈소스 DBMS 전환 및 마이그레이션 서브노트

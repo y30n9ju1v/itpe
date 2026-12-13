@@ -3,6 +3,11 @@ title: "블록체인 네트워크 유형 (퍼블릭/프라이빗/컨소시엄)"
 date: 2026-07-11T11:37:56+09:00
 tags: ["컴퓨터시스템", "최신기술", "블록체인", "퍼블릭블록체인", "컨소시엄블록체인", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 135회 (blockchain-network-types)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 블록체인 네트워크 유형 (퍼블릭/프라이빗/컨소시엄) 서브노트

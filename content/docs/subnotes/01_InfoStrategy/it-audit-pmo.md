@@ -3,6 +3,11 @@ title: "IT 감리 및 PMO"
 date: 2026-07-11T11:16:54+09:00
 tags: ["정보전략", "IT감리", "PMO", "상주감리", "전자정부법", "예대비", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 136회 (pmo-vs-audit)", "PEIM 137회 (it-audit-operation-maintenance)", "PECS 134회 (bigdata-audit-checklist)", "PECS 138회 (cloud-audit-nia-guideline)"]
+core_topic_refs: ["mgmt/topic29-6"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # IT 감리 및 PMO 서브노트

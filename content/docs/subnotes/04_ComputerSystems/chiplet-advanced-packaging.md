@@ -3,6 +3,11 @@ title: "칩렛(Chiplet) 아키텍처와 어드밴스드 패키징"
 date: 2026-12-13T22:25:00+09:00
 tags: ["컴퓨터시스템", "칩렛", "Chiplet", "UCIe", "어드밴스드패키징", "반도체", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: []
+source_status: "기출·표준 보강"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 칩렛(Chiplet) 아키텍처와 어드밴스드 패키징 서브노트

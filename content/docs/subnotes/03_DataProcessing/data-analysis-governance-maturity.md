@@ -3,6 +3,11 @@ title: "데이터 분석 거버넌스: CoA·준비도·성숙도"
 date: 2026-07-12T15:35:09+09:00
 tags: ["데이터처리", "데이터거버넌스", "분석거버넌스", "CoA", "분석준비도", "분석성숙도", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 135회 (smart-city-data-governance)"]
+core_topic_refs: ["stat/topic11-4"]
+source_status: "기출+핵토 통합"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 데이터 분석 거버넌스: CoA·준비도·성숙도 서브노트

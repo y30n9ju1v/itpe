@@ -3,6 +3,11 @@ title: "데이터옵스(DataOps)와 데브옵스(DevOps) 비교"
 date: 2026-12-13T22:25:00+09:00
 tags: ["자료처리", "DataOps", "DevOps", "데이터파이프라인", "데이터거버넌스", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["se/topic5-1"]
+source_status: "핵토 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 데이터옵스(DataOps)와 데브옵스(DevOps) 비교 서브노트

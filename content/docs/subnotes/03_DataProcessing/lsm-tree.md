@@ -3,6 +3,11 @@ title: "LSM-Tree (Log-Structured Merge-Tree)"
 date: 2026-09-07T23:11:35+09:00
 tags: ["자료처리", "DBMS및분산", "LSM-Tree", "NoSQL", "쓰기최적화", "컴팩션", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 140회 (lsm-tree)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # LSM-Tree 서브노트

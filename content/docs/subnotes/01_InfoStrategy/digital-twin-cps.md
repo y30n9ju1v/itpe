@@ -3,6 +3,11 @@ title: "디지털트윈과 CPS, 스마트시티 적용"
 date: 2026-07-12T15:23:43+09:00
 tags: ["정보전략", "IT경영", "디지털트윈", "CPS", "스마트시티", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["mgmt/topic16-1"]
+source_status: "핵토 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 디지털트윈과 CPS, 스마트시티 적용 서브노트

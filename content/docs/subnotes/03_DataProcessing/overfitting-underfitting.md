@@ -3,6 +3,11 @@ title: "과적합과 과소적합"
 date: 2026-07-11T11:37:51+09:00
 tags: ["자료처리", "데이터마이닝", "과적합", "과소적합", "편향분산트레이드오프", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 139회 (overfitting-underfitting)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 과적합과 과소적합 서브노트

@@ -3,6 +3,11 @@ title: "NoSQL 유형, 모델링 패턴, 인메모리/그래프 DB"
 date: 2026-07-12T15:22:16+09:00
 tags: ["데이터처리", "NoSQL", "NewSQL", "그래프DB", "인메모리DB", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["db/topic20-4", "db/topic20-1", "db/topic20-3", "db/topic20-5"]
+source_status: "핵토 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # NoSQL 유형, 모델링 패턴, 인메모리/그래프 DB 서브노트

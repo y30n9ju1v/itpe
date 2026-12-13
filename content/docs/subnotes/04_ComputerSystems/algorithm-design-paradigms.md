@@ -3,6 +3,11 @@ title: "알고리즘 설계기법(분할정복/DP/탐욕법/백트래킹)과 그
 date: 2026-07-12T18:14:48+09:00
 tags: ["컴퓨터시스템", "알고리즘", "분할정복", "동적계획법", "탐욕법", "백트래킹", "그래프순회", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["algo/topic2-1"]
+source_status: "핵토 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 알고리즘 설계기법과 그래프 순회 서브노트

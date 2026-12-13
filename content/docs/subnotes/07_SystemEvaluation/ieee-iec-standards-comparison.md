@@ -3,6 +3,11 @@ title: "IEEE 표준과 IEC 국제표준 비교"
 date: 2026-07-11T14:55:14+09:00
 tags: ["시스템평가", "IEEE", "IEC", "국제표준", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 137회 (ieee-iec-standards-comparison)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # IEEE 표준과 IEC 국제표준 비교 서브노트

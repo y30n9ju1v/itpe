@@ -3,6 +3,11 @@ title: "데이터 모델링: ERD, 슈퍼/서브타입, 식별자 관계"
 date: 2026-07-12T15:22:16+09:00
 tags: ["데이터처리", "데이터모델링", "ERD", "슈퍼타입", "서브타입", "식별자관계", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["db/topic6-1", "db/topic7-1", "db/topic1-1", "db/topic20-3"]
+source_status: "핵토 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 데이터 모델링: ERD, 슈퍼/서브타입, 식별자 관계 서브노트

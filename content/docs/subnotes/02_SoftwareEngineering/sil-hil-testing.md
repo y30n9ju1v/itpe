@@ -3,6 +3,11 @@ title: "SIL과 HIL 테스팅"
 date: 2026-07-11T11:37:46+09:00
 tags: ["소프트웨어공학", "IT품질테스트", "SIL", "HIL", "임베디드", "V모델", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 137회 (sil-hil-testing)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # SIL과 HIL 테스팅 서브노트

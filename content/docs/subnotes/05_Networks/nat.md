@@ -3,6 +3,11 @@ title: "NAT(Network Address Translation) 핵심 기능"
 date: 2026-07-12T18:13:12+09:00
 tags: ["네트워크", "NAT", "PAT", "SNAT", "DNAT", "NAT-T", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 137회 (cloud-native-security)", "PEIM 135회·PEIM 138회 (ai-native-network-6g)"]
+core_topic_refs: ["nw/topic2-1", "algo/topic24-6", "security/topic4-2"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # NAT(Network Address Translation) 핵심 기능 서브노트

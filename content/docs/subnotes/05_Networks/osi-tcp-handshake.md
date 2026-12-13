@@ -3,6 +3,11 @@ title: "OSI 7계층 및 TCP Handshake"
 date: 2026-07-11T11:19:35+09:00
 tags: ["네트워크", "OSI7계층", "TCPIP", "3WayHandshake", "4WayHandshake", "TimeWait", "Syncookies", "서비스프리미티브", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 134회 (osi-7-layer)"]
+core_topic_refs: ["nw/topic8-6"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # OSI 7계층 및 TCP Handshake 서브노트
@@ -11,7 +16,6 @@ draft: false
 > - **물·데·네·전·세·표·응** (OSI 7계층 하위부터: **물**리 Physical, **데**이터링크 DataLink, **네**트워크 Network, **전**송 Transport, **세**션 Session, **표**현 Presentation, **응**용 Application)
 > - **싱·싱아·아** (TCP 3-Way 연결 수립 흐름: **SYN** ➔ **SYN+ACK** ➔ **ACK**)
 > - **핀·아·핀·아** (TCP 4-Way 연결 해제 흐름: **FIN** ➔ **ACK** ➔ **FIN** ➔ **ACK**)
-> - **리·인·리·컨** (서비스 프리미티브 4종: **R**equest(요청) ➔ **I**ndication(통보) ➔ **R**esponse(응답) ➔ **C**onfirm(확인))
 
 ---
 

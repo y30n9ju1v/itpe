@@ -3,6 +3,11 @@ title: "지능형 엣지 컴퓨팅 및 클라우드 AI vs 온디바이스 AI"
 date: 2026-07-11T11:38:09+09:00
 tags: ["최신기술", "AI", "엣지컴퓨팅", "온디바이스AI", "MEC", "NPU", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 139회·PECS 135회·PECS 137회 (intelligent-edge-computing)", "PECS 134회·PECS 137회 (cloud-ai-vs-ondevice-ai)", "PECS 134회·PECS 140회 (npu-neural-processing-unit)", "PECS 137회 (cloud-service-types)"]
+core_topic_refs: ["caos/topic22-3"]
+source_status: "기출+핵토 통합"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 지능형 엣지 컴퓨팅 및 클라우드 AI vs 온디바이스 AI 서브노트

@@ -3,6 +3,11 @@ title: "빅데이터 플랫폼 아키텍처: 람다·카파·하둡·카프카"
 date: 2026-07-12T15:35:09+09:00
 tags: ["데이터처리", "빅데이터", "람다아키텍처", "카파아키텍처", "하둡", "카프카", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["stat/topic8-1", "stat/topic8-2", "stat/topic12-1"]
+source_status: "핵토 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 빅데이터 플랫폼 아키텍처: 람다·카파·하둡·카프카 서브노트

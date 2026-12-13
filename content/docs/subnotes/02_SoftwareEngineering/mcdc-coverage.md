@@ -3,6 +3,11 @@ title: "MCDC & 커버리지"
 date: 2026-07-11T11:14:19+09:00
 tags: ["소프트웨어공학", "SW테스트", "화이트박스", "MCDC", "커버리지", "ISO26262", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["se/topic9-8"]
+source_status: "핵토 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # MCDC & 커버리지 서브노트

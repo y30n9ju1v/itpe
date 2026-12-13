@@ -3,6 +3,11 @@ title: "DB 무결성 제약조건 및 참조 무결성"
 date: 2026-07-11T11:37:51+09:00
 tags: ["자료처리", "데이터모델링", "무결성", "참조무결성", "외래키", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 134회 (db-integrity-constraints)", "PEIM 135회·PEIM 138회 (referential-integrity)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # DB 무결성 제약조건 및 참조 무결성 서브노트

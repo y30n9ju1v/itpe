@@ -3,6 +3,11 @@ title: "텍스트 마이닝과 오피니언 마이닝: 비정형 데이터 분�
 date: 2026-07-12T15:35:09+09:00
 tags: ["데이터처리", "데이터마이닝", "텍스트마이닝", "오피니언마이닝", "비정형데이터", "NLP", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["stat/topic9-7", "stat/topic9-9", "stat/topic9-8"]
+source_status: "핵토 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 텍스트 마이닝과 오피니언 마이닝: 비정형 데이터 분석 서브노트

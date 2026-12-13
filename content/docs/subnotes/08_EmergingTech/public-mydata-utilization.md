@@ -3,6 +3,11 @@ title: "공공 마이데이터 활용 방안"
 date: 2026-07-11T11:38:09+09:00
 tags: ["최신기술", "법규정책", "마이데이터", "개인정보보호", "데이터이동권", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 137회 (public-mydata)", "PEIM 135회·PEIM 136회 (personal-data-safety-zone)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 공공 마이데이터 활용 방안 서브노트

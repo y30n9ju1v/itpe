@@ -3,6 +3,11 @@ title: "DRM(디지털저작권관리)과 DLP(데이터유출방지)"
 date: 2026-07-12T13:24:45+09:00
 tags: ["정보보안", "DRM", "DLP", "IRM", "콘텐츠보호", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["security/topic14-1"]
+source_status: "핵토 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # DRM(디지털저작권관리)과 DLP(데이터유출방지) 서브노트

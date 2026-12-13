@@ -3,6 +3,11 @@ title: "TLS 1.2 취약점과 TLS 1.3 개선사항"
 date: 2026-07-11T11:38:00+09:00
 tags: ["네트워크", "TLS", "핸드셰이크", "보안통신", "PFS", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 136회 (tls-1-2-vs-1-3)"]
+core_topic_refs: ["security/topic8-1"]
+source_status: "기출+핵토 통합"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # TLS 1.2 취약점과 TLS 1.3 개선사항 서브노트

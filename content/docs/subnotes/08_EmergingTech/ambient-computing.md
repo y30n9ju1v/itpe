@@ -3,6 +3,11 @@ title: "앰비언트 컴퓨팅 (Ambient Computing)"
 date: 2026-12-13T22:25:00+09:00
 tags: ["최신기술", "앰비언트컴퓨팅", "유비쿼터스", "IoT", "상황인지", "초연결", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 134회 (intermittent-computing)", "PECS 134회 (parallel-computing)", "PECS 138회 (neuromorphic-computing)", "PEIM 136회·PEIM 140회·PECS 140회 (serverless-computing)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 앰비언트 컴퓨팅 (Ambient Computing) 서브노트

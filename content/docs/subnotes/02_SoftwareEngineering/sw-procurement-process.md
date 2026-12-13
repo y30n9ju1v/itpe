@@ -3,6 +3,11 @@ title: "SW사업 단계별 발주제도와 상용 SW 직접구매"
 date: 2026-07-12T15:22:39+09:00
 tags: ["소프트웨어공학", "발주프로세스", "단계별발주", "상용SW", "직접구매", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 134회 (cloud-transition-audit)", "PEIM 136회 (large-sw-proposal-evaluation)", "PEIM 137회 (sw-cost-estimation)"]
+core_topic_refs: ["se/topic18-2", "se/topic18-1", "mgmt/topic27-1"]
+source_status: "기출+핵토 통합"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # SW사업 단계별 발주제도와 상용 SW 직접구매 서브노트

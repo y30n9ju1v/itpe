@@ -3,6 +3,11 @@ title: "데이터마이닝 방법론: CRISP-DM과 SEMMA"
 date: 2026-07-12T15:35:09+09:00
 tags: ["데이터처리", "데이터마이닝", "CRISP-DM", "SEMMA", "방법론", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["stat/topic9-1"]
+source_status: "핵토 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 데이터마이닝 방법론: CRISP-DM과 SEMMA 서브노트

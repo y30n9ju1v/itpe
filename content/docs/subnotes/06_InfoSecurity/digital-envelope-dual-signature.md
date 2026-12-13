@@ -3,6 +3,11 @@ title: "전자봉투(Digital Envelope) 및 이중서명(Dual Signature)"
 date: 2026-07-12T15:25:24+09:00
 tags: ["정보보안", "전자봉투", "이중서명", "SET", "하이브리드암호", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["security/topic4-2"]
+source_status: "핵토 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 전자봉투(Digital Envelope) 및 이중서명(Dual Signature) 서브노트

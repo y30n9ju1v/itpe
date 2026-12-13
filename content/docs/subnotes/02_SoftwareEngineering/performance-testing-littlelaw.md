@@ -3,6 +3,11 @@ title: "성능 테스트와 리틀의 법칙(Little's Law)"
 date: 2026-07-12T15:22:39+09:00
 tags: ["소프트웨어공학", "SW테스트", "성능테스트", "LittleLaw", "부하테스트", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["se/topic9-5"]
+source_status: "핵토 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 성능 테스트와 리틀의 법칙(Little's Law) 서브노트

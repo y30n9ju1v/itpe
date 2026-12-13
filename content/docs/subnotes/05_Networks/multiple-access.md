@@ -3,6 +3,11 @@ title: "다중 접근 프로토콜"
 date: 2026-07-12T18:13:12+09:00
 tags: ["네트워크", "CSMA/CD", "CSMA/CA", "TDMA", "FDMA", "CDMA", "OFDMA", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["nw/topic10-1"]
+source_status: "핵토 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 다중 접근 프로토콜 서브노트

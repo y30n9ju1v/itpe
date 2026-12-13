@@ -3,6 +3,11 @@ title: "인공지능 및 거대언어모델, RAG"
 date: 2026-07-11T11:24:18+09:00
 tags: ["최신기술", "인공지능", "LLM", "RAG", "벡터DB", "할루시네이션", "GraphRAG", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 134회·PEIM 139회·PECS 135회·PECS 137회 (rag-retrieval-augmented-generation)", "PEIM 135회 (llm-architecture-public-sector)", "PEIM 135회·PEIM 140회 (prompt-engineering)", "PEIM 137회 (vector-database-hnsw-ivf)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 인공지능 및 거대언어모델, RAG 서브노트
@@ -11,7 +16,6 @@ draft: false
 > - **인·검·증·생** (RAG 구축 4단계 라이프사이클: 문서 가공 및 **인**덱싱 Indexing ➔ 쿼리 벡터 유사도 **검**색 Retrieval ➔ 프롬프트 컨텍스트 **증**강 Augmentation ➔ LLM 답변 **생**성 Generation)
 > - **청·임·벡·리** (RAG 핵심 기술 요소: 텍스트 분할 **청**킹 Chunking, 고차원변환 **임**베딩 Embedding, 유사도검색 **벡**터DB, 검색문서 최적화 **리**랭킹 Re-ranking)
 > - **할·프·개** (생성형 AI 도입 시 3대 위험 챌린지: 가짜 정보를 진짜처럼 답하는 환각 **할**루시네이션, 우회 명령 삽입 **프**롬프트 인젝션, 개인정보 및 내부 기밀 **개**인정보 유출)
-> - **어·벡·RRF** (하이브리드 검색 결합구조: **어**휘검색(BM25/TF-IDF, 고유명사 강점) + **벡**터검색(임베딩 유사도, 문맥 강점) → **RRF**(순위역수합산)로 융합)
 
 ---
 

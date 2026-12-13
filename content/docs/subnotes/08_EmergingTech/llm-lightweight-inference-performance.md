@@ -3,6 +3,11 @@ title: "LLM 경량화(sLLM·양자화), 추론 성능 지표(TTFT·TPOT) 및 Pag
 date: 2026-07-11T11:38:09+09:00
 tags: ["최신기술", "AI", "sLLM", "양자화", "TurboQuant", "TTFT", "TPOT", "PagedAttention", "vLLM", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 138회 (ttft-tpot-llm-performance)", "PECS 140회 (paged-attention)", "PECS 137회 (sllm-smaller-llm)", "PEIM 139회 (turboquant)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # LLM 경량화(sLLM·양자화), 추론 성능 지표(TTFT·TPOT) 및 Paged Attention 서브노트
@@ -11,7 +16,6 @@ draft: false
 > - **양·프·증·로** (sLLM 4대 경량화 기법: **양**자화 Quantization, **프**루닝 Pruning, 지식 **증**류 Distillation, **로**라 LoRA/QLoRA)
 > - **프·디** (LLM 추론 2단계와 지표 매핑: **프**리필 Prefill 단계 ➔ TTFT 측정, **디**코드 Decode 단계 ➔ TPOT 측정)
 > - **연·양·텐·플** (TPOT(토큰당 생성 시간) 단축 4대 기법: **연**속 배칭, **양**자화, **텐**서 병렬화, **플**래시어텐션)
-> - **블·테·비·공** (Paged Attention 4대 구성요소: KV캐시 고정크기 **블**록분할, OS 페이지테이블식 **테**이블 매핑, **비**연속 동적할당, Prefix **공**유(CoW))
 
 ---
 

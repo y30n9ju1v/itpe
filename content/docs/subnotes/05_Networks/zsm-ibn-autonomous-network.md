@@ -3,6 +3,11 @@ title: "ZSM 및 IBN 기반 자율 네트워크"
 date: 2026-07-11T11:38:00+09:00
 tags: ["네트워크", "ZSM", "IBN", "자율네트워크", "SDN", "Zero-touch", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 135회 (ibn-intent-based-networking)", "PECS 135회 (etsi-zsm)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # ZSM 및 IBN 기반 자율 네트워크 서브노트

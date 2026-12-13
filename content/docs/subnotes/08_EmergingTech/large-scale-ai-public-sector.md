@@ -3,6 +3,11 @@ title: "초거대 AI 및 공공부문 LLM 도입 아키텍처·가이드라인"
 date: 2026-07-11T11:38:09+09:00
 tags: ["최신기술", "AI", "초거대AI", "파운데이션모델", "공공AI", "LLM아키텍처", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 137회 (large-scale-ai)", "PECS 134회 (hyperscale-ai-public-guideline)", "PECS 134회 (enterprise-architecture-guideline)", "PEIM 134회 (public-sector-saas-guideline)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 초거대 AI 및 공공부문 LLM 도입 아키텍처·가이드라인 서브노트

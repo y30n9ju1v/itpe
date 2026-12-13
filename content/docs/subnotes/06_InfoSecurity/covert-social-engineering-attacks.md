@@ -3,6 +3,11 @@ title: "은닉·표적형 공격(워터링홀·스피어피싱·부채널·다�
 date: 2026-07-12T13:24:45+09:00
 tags: ["보안", "워터링홀", "스피어피싱", "부채널공격", "다크웹", "Tor", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["security/topic12-2", "security/topic12-1", "security/topic12-4"]
+source_status: "핵토 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 은닉·표적형 공격(워터링홀·스피어피싱·부채널·다크웹) 서브노트

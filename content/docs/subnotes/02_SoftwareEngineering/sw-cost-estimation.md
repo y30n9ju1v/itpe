@@ -3,6 +3,11 @@ title: "기능점수(FP) 및 소프트웨어 비용 산정방법"
 date: 2026-07-12T15:22:39+09:00
 tags: ["소프트웨어공학", "기능점수", "FunctionPoint", "COCOMO", "비용산정", "AI서비스비용", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 137회 (sw-cost-estimation)"]
+core_topic_refs: ["se/topic17-2", "se/topic17-1"]
+source_status: "기출+핵토 통합"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 기능점수(FP) 및 소프트웨어 비용 산정방법 서브노트

@@ -3,6 +3,11 @@ title: "재해복구 전략과 고가용성 목표지표 (DR Strategy, RTO/RPO, 
 date: 2026-09-07T23:11:52+09:00
 tags: ["컴퓨터시스템", "인프라아키텍처", "재해복구", "RTO", "RPO", "FiveNines", "가용성", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 140회 (five-nines-availability)", "PEIM 140회 (rto-rpo)", "PEIM 137회·PEIM 139회 (multi-region-active-active)", "PEIM 138회·PECS 135회 (fts-ha)"]
+core_topic_refs: ["mgmt/topic10-1"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 재해복구 전략과 고가용성 목표지표 (DR Strategy, RTO/RPO, Five Nines) 서브노트

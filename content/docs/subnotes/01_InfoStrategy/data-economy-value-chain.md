@@ -3,6 +3,11 @@ title: "데이터 경제와 데이터 가치사슬"
 date: 2026-07-12T15:23:43+09:00
 tags: ["정보전략", "IT경영", "데이터경제", "가치사슬", "데이터3법", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["mgmt/topic17-1"]
+source_status: "핵토 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 데이터 경제와 데이터 가치사슬 서브노트

@@ -3,6 +3,11 @@ title: "소프트웨어 프로세스(SP) 품질인증"
 date: 2026-07-11T11:12:16+09:00
 tags: ["소프트웨어공학", "SW품질", "SP인증", "CMMI", "SPICE", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 134회·PECS 137회 (sp-software-process-quality)"]
+core_topic_refs: ["se/topic15-1", "se/topic15-2"]
+source_status: "기출+핵토 통합"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 소프트웨어 프로세스(SP) 품질인증 서브노트

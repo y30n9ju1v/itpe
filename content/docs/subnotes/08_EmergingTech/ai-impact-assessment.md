@@ -3,6 +3,11 @@ title: "인공지능 영향평가(AI Impact Assessment) 총론과 수행 단계"
 date: 2026-07-12T18:13:12+09:00
 tags: ["신기술", "AI", "AI영향평가", "AI기본법", "PIA", "고위험AI", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["algo/topic24-7", "security/topic21-1"]
+source_status: "핵토 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 인공지능 영향평가(AI Impact Assessment) 총론과 수행 단계 서브노트

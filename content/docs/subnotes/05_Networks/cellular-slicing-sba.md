@@ -3,6 +3,11 @@ title: "5G/6G 이동통신 아키텍처"
 date: 2026-07-11T11:26:36+09:00
 tags: ["네트워크", "이동통신", "5G", "6G", "SBA", "네트워크슬라이싱", "UPF", "MEC", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 140회 (5g-network-slicing)", "PEIM 135회·PEIM 138회 (ai-native-network-6g)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 5G/6G 이동통신 아키텍처 서브노트

@@ -3,6 +3,11 @@ title: "슬라이딩 윈도우 및 혼잡 제어"
 date: 2026-07-11T11:19:35+09:00
 tags: ["네트워크", "TCP", "흐름제어", "혼잡제어", "슬라이딩윈도우", "BBR", "QoS", "폴리싱", "쉐이핑", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 137회 (congestion-control-sliding-window)", "PECS 135회·PECS 140회 (traffic-policing-shaping)", "PEIM 140회 (fifo-vs-wfq-queueing)"]
+core_topic_refs: ["nw/topic8-3"]
+source_status: "기출+핵토 통합"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 슬라이딩 윈도우 및 혼잡 제어 서브노트

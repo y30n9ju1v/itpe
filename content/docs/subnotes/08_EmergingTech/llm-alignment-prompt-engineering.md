@@ -3,6 +3,11 @@ title: "LLM 정렬 학습(RLHF·RAFT), 프롬프트 엔지니어링 및 하네�
 date: 2026-07-11T11:38:09+09:00
 tags: ["최신기술", "AI", "RLHF", "RAFT", "프롬프트엔지니어링", "하네스엔지니어링", "CoT", "LLM정렬", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 135회·PEIM 140회 (prompt-engineering)", "PEIM 139회 (rlhf-raft)", "PEIM 140회 (harness-engineering)", "PEIM 138회 (prompt-injection)"]
+core_topic_refs: ["security/topic12-5"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # LLM 정렬 학습(RLHF·RAFT), 프롬프트 엔지니어링 및 하네스 엔지니어링 서브노트
@@ -11,7 +16,6 @@ draft: false
 > - **S·R·P** (RLHF 3단계 파이프라인: **S**FT 지도 학습 초기 파인튜닝 ➔ **R**M 보상 모델 학습 ➔ **P**PO 강화학습 정책 최적화)
 > - **제·명·역·예·반** (프롬프트 설계 5대 원칙: 출력형식/길이 **제**약조건, **명**확성, **역**할부여 Persona, **예**시제공 Few-shot, **반**복개선 Iteration)
 > - **제·프·씨·티·롤·랙·구** (프롬프트 기법 총정리: **제**로샷, **프**롬프트(few-shot), **씨**오티 CoT, **티**오티 ToT, **롤**플레잉(Role), **랙**(RAG) 연계, **구**조화 출력)
-> - **도·컨·루·오·가·평** (하네스 6대 구성요소: **도**구인터페이스, **컨**텍스트관리, **루**프제어(Plan-Act-Observe-Reflect), **오**류복구, **가**드레일, **평**가·피드백)
 
 ---
 

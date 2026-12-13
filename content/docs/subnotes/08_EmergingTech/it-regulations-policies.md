@@ -3,6 +3,11 @@ title: "IT 관련 법규 및 공공 정책"
 date: 2026-07-11T11:24:18+09:00
 tags: ["최신기술", "IT법규", "개인정보보호법", "가명정보", "소프트웨어진흥법", "대기업참여제한", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: []
+source_status: "기출·표준 보강"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # IT 관련 법규 및 공공 정책 서브노트

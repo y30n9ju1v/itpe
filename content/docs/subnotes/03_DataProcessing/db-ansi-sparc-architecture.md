@@ -3,6 +3,11 @@ title: "데이터베이스 ANSI/SPARC 3단계 아키텍처"
 date: 2026-07-12T15:22:16+09:00
 tags: ["데이터처리", "ANSI/SPARC", "데이터독립성", "스키마", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["db/topic12-1"]
+source_status: "핵토 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 데이터베이스 ANSI/SPARC 3단계 아키텍처 서브노트

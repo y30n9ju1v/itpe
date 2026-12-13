@@ -3,6 +3,11 @@ title: "시스템 응답 성능 분석 모델"
 date: 2026-07-11T11:24:18+09:00
 tags: ["시스템평가", "성능분석", "리틀의법칙", "암달의법칙", "구스타프슨의법칙", "스레드풀", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: []
+source_status: "기출·표준 보강"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 시스템 응답 성능 분석 모델 서브노트

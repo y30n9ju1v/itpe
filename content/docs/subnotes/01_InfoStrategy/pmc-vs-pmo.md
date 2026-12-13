@@ -3,6 +3,11 @@ title: "PMC(Project Management Consultancy)와 PMO 비교"
 date: 2026-09-07T23:11:14+09:00
 tags: ["정보전략", "프로젝트관리", "PMC", "PMO", "사업관리", "건설IT사업", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 140회 (pmc-vs-pmo)", "PEIM 135회·PEIM 139회 (it-project-management)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # PMC(Project Management Consultancy)와 PMO 비교 서브노트

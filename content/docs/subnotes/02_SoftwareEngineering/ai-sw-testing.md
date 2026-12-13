@@ -3,6 +3,11 @@ title: "AI 소프트웨어 품질 보증 테스트 기법"
 date: 2026-07-11T11:37:46+09:00
 tags: ["소프트웨어공학", "SW품질", "AI테스트", "메타모픽테스트", "뉴런커버리지", "형식검증", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 134회·PEIM 139회 (sw-testing)", "PEIM 135회·PEIM 140회 (ai-sw-testing)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # AI 소프트웨어 품질 보증 테스트 기법 서브노트

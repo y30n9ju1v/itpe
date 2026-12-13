@@ -3,6 +3,11 @@ title: "자기회귀모형(AR)과 이동평균모형(MA)"
 date: 2026-07-11T11:37:42+09:00
 tags: ["정보전략", "통계학", "시계열분석", "AR", "MA", "ARIMA", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 138회 (ar-ma-model)"]
+core_topic_refs: ["stat/topic9-6"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 자기회귀모형(AR)과 이동평균모형(MA) 서브노트

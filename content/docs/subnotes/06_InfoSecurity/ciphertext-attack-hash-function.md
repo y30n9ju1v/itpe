@@ -3,6 +3,11 @@ title: "암호문 공격 4유형 및 해시함수·Rainbow Table 방어"
 date: 2026-07-11T11:38:05+09:00
 tags: ["보안", "암호분석", "암호문공격", "해시함수", "레인보우테이블", "솔트", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 137회 (ciphertext-attack)", "PEIM 138회 (hash-function-rainbow-table)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 암호문 공격 4유형 및 해시함수·Rainbow Table 방어 서브노트

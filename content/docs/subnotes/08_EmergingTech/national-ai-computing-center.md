@@ -3,6 +3,11 @@ title: "국가AI컴퓨팅센터: 개념·추진배경, 기술적 구성요소, �
 date: 2026-07-12T18:13:12+09:00
 tags: ["신기술", "AI", "국가AI컴퓨팅센터", "SovereignAI", "GPU클러스터", "민관합작", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 134회 (ai-legal-ethics-technical)", "PEIM 140회 (ai-supercomputing-platform)"]
+core_topic_refs: ["algo/topic24-6"]
+source_status: "기출+핵토 통합"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 국가AI컴퓨팅센터: 개념·추진배경, 기술적 구성요소, 관리적 고려사항 서브노트

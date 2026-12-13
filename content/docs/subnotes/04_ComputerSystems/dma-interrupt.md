@@ -3,6 +3,11 @@ title: "DMA 및 인터럽트"
 date: 2026-07-11T11:19:35+09:00
 tags: ["컴퓨터시스템", "컴퓨터구조", "DMA", "인터럽트", "사이클스틸링", "IOP", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: []
+source_status: "기출·표준 보강"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # DMA 및 인터럽트 서브노트

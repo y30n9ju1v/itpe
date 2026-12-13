@@ -3,6 +3,11 @@ title: "프로세스 생명주기와 문맥교환(Context Switch)"
 date: 2026-07-12T13:24:19+09:00
 tags: ["컴퓨터시스템", "운영체제", "프로세스", "PCB", "ContextSwitch", "문맥교환", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["caos/topic12-1", "caos/topic10-1"]
+source_status: "핵토 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 프로세스 생명주기와 문맥교환(Context Switch) 서브노트

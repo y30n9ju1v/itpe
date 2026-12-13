@@ -3,6 +3,11 @@ title: "DDoS 공격 유형 및 방어 솔루션"
 date: 2026-07-11T11:19:35+09:00
 tags: ["보안", "네트워크보안", "DDoS", "DRDoS", "Slowloris", "RUDY", "SYNFlooding", "Anycast", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["security/topic10-2", "security/topic10-1"]
+source_status: "핵토 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # DDoS 공격 유형 및 방어 솔루션 서브노트

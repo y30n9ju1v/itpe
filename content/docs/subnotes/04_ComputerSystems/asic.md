@@ -3,6 +3,11 @@ title: "ASIC (주문형 반도체)"
 date: 2026-09-07T23:11:52+09:00
 tags: ["컴퓨터시스템", "하드웨어시스템", "ASIC", "FPGA", "AI가속기", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 140회 (asic)", "PEIM 138회 (ai-basic-law)", "PECS 134회·PECS 140회 (npu-neural-processing-unit)"]
+core_topic_refs: ["algo/topic10-1"]
+source_status: "기출+핵토 통합"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # ASIC (주문형 반도체) 서브노트

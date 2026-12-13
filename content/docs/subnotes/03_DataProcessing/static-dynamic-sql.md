@@ -3,6 +3,11 @@ title: "정적 SQL과 동적 SQL"
 date: 2026-07-11T11:37:51+09:00
 tags: ["자료처리", "DBMS", "SQL", "정적SQL", "동적SQL", "SQLInjection", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 134회 (static-dynamic-sql)", "PEIM 137회 (text2sql)"]
+core_topic_refs: ["db/topic9-1"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 정적 SQL과 동적 SQL 서브노트

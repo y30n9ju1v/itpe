@@ -3,6 +3,11 @@ title: "정보보호 컴플라이언스"
 date: 2026-09-07T23:12:11+09:00
 tags: ["보안", "관리적보안", "정보보호컴플라이언스", "ISMS", "개인정보보호법", "규제대응", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 140회 (info-security-compliance)", "PEIM 138회·PECS 134회·PECS 138회 (isms-isms-p)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 정보보호 컴플라이언스 서브노트

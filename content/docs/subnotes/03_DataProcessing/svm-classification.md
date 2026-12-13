@@ -3,6 +3,11 @@ title: "SVM: 마진 분류와 커널 트릭"
 date: 2026-07-12T18:15:41+09:00
 tags: ["자료처리", "머신러닝", "SVM", "마진", "커널트릭", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["algo/topic10-3"]
+source_status: "핵토 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # SVM: 마진 분류와 커널 트릭 서브노트

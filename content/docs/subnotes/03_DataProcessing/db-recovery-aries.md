@@ -3,6 +3,11 @@ title: "DB 회복 기법 및 ARIES"
 date: 2026-07-11T11:16:54+09:00
 tags: ["자료처리", "데이터베이스", "회복기법", "ARIES", "REDO", "UNDO", "WAL", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 135회 (db-transaction-recovery)"]
+core_topic_refs: ["db/topic13-1", "db/topic13-2"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # DB 회복 기법 및 ARIES 서브노트

@@ -3,6 +3,11 @@ title: "블룸 필터 (Bloom Filter)"
 date: 2026-09-07T23:11:35+09:00
 tags: ["자료처리", "자료구조", "블룸필터", "확률적자료구조", "해시함수", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 140회 (bloom-filter)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 블룸 필터 서브노트

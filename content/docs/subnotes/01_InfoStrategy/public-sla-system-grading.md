@@ -3,6 +3,11 @@ title: "공공 SLA와 정보시스템 등급제"
 date: 2026-07-11T11:37:42+09:00
 tags: ["정보전략", "공공SLA", "정보시스템등급제", "전자정부법", "서비스수준협약", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 139회 (public-sla)", "PEIM 137회 (it-audit-operation-maintenance)", "PEIM 137회 (sla-service-level-agreement)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 공공 SLA와 정보시스템 등급제 서브노트

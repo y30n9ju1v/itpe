@@ -3,6 +3,11 @@ title: "데이터베이스 튜닝"
 date: 2026-07-12T15:22:16+09:00
 tags: ["데이터처리", "DB튜닝", "성능", "슬로우쿼리", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["db/topic19-1"]
+source_status: "핵토 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 데이터베이스 튜닝 서브노트

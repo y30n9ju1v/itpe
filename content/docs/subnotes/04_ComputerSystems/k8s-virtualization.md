@@ -3,6 +3,11 @@ title: "컨테이너 가상화 및 쿠버네티스"
 date: 2026-07-11T11:19:35+09:00
 tags: ["컴퓨터시스템", "가상화", "쿠버네티스", "Kubernetes", "Docker", "하이퍼바이저", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 137회 (kubernetes)"]
+core_topic_refs: ["caos/topic22-1"]
+source_status: "기출+핵토 통합"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 컨테이너 가상화 및 쿠버네티스 서브노트

@@ -3,6 +3,11 @@ title: "엣지 컴퓨팅과 클라우드 컴퓨팅 비교"
 date: 2026-07-12T13:24:19+09:00
 tags: ["컴퓨터시스템", "클라우드컴퓨팅", "엣지컴퓨팅", "EdgeComputing", "MEC", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 139회·PECS 135회·PECS 137회 (intelligent-edge-computing)", "PECS 137회 (cloud-service-types)"]
+core_topic_refs: ["caos/topic22-3"]
+source_status: "기출+핵토 통합"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 엣지 컴퓨팅과 클라우드 컴퓨팅 비교 서브노트

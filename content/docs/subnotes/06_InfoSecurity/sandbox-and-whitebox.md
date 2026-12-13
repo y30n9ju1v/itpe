@@ -3,6 +3,11 @@ title: "샌드박스(Sandbox)와 화이트박스(Whitebox)"
 date: 2026-12-13T22:07:00+09:00
 tags: ["정보보안", "샌드박스", "화이트박스", "격리환경", "SAST", "WBC", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 137회 (sandbox-and-whitebox)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 샌드박스(Sandbox)와 화이트박스(Whitebox) 서브노트

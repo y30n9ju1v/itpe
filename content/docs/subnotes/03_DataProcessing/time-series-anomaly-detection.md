@@ -3,6 +3,11 @@ title: "시계열 데이터 이상치 탐지"
 date: 2026-09-07T23:11:35+09:00
 tags: ["자료처리", "데이터마이닝", "시계열", "이상치탐지", "딥러닝", "실시간탐지", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 140회 (time-series-anomaly-detection)", "PEIM 136회·PEIM 139회 (outlier-detection)", "PEIM 139회 (time-series-deep-learning)"]
+core_topic_refs: ["stat/topic9-6"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 시계열 데이터 이상치 탐지 서브노트

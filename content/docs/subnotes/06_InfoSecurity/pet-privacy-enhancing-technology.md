@@ -3,6 +3,11 @@ title: "PET (개인정보 보호 강화기술)"
 date: 2026-07-11T14:57:27+09:00
 tags: ["보안", "개인정보보호", "PET", "동형암호", "차분프라이버시", "연합학습", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 134회·PEIM 138회·PECS 134회·PECS 138회 (pet-privacy-enhancing-technology)", "PECS 138회 (ai-privacy-issues)", "PEIM 135회·PEIM 136회 (personal-data-safety-zone)", "PEIM 138회 (facial-recognition-payment)"]
+core_topic_refs: ["security/topic18-6", "security/topic18-3", "security/topic18-4", "security/topic18-5"]
+source_status: "기출+핵토 통합"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # PET (개인정보 보호 강화기술) 서브노트

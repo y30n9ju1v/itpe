@@ -3,6 +3,11 @@ title: "AI 학습 하드웨어 (GPU·TPU) 및 멀티 GPU 분산학습"
 date: 2026-07-11T11:38:09+09:00
 tags: ["최신기술", "AI", "GPU", "TPU", "멀티GPU", "분산학습", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 138회·PECS 137회 (gpu-tpu)", "PEIM 134회·PECS 140회 (multi-gpu-training)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # AI 학습 하드웨어 (GPU·TPU) 및 멀티 GPU 분산학습 서브노트
@@ -11,7 +16,6 @@ draft: false
 > - **CUDA·시스톨릭** (GPU vs TPU 연산 단위 대비: GPU=**CUDA** Core(범용), TPU=**시스톨릭** Array(텐서 전용 파이프라인))
 > - **데·모·파·텐** (멀티 GPU 4대 병렬화 유형: **데**이터 병렬화, **모**델 병렬화, **파**이프라인 병렬화, **텐**서 병렬화)
 > - **인·메·배·통** (멀티 GPU 환경 구축 4대 고려사항: **인**터커넥트(NVLink/InfiniBand), **메**모리 용량, **배**치 크기, **통**신 최적화)
-> - **RS·AG** (Ring All-reduce 2단계 연산: **R**educe-**S**catter(부분합 분산) ➔ **A**ll-**G**ather(전체 결과 배포), 인접 GPU만 통신)
 
 ---
 

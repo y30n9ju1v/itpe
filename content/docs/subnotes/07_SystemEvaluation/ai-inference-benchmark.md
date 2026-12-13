@@ -3,6 +3,11 @@ title: "AI 추론 인프라 벤치마크 평가지표"
 date: 2026-09-07T23:12:17+09:00
 tags: ["시스템평가", "성능평가", "AI추론", "벤치마크", "전력효율성", "MLPerf", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 140회 (ai-inference-benchmark)", "PECS 140회 (iops-throughput)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # AI 추론 인프라 벤치마크 평가지표 서브노트

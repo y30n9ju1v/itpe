@@ -3,6 +3,11 @@ title: "CI/CD (지속적 통합/지속적 배포)"
 date: 2026-09-07T23:11:28+09:00
 tags: ["소프트웨어공학", "개발방법론", "CI/CD", "DevOps", "파이프라인", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 140회 (ci-cd)", "PECS 138회 (mlops-vs-devops)", "PEIM 135회 (devsecops)", "PEIM 136회 (devops-pros-cons)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # CI/CD 서브노트

@@ -3,6 +3,11 @@ title: "정보시스템 하드웨어 규모산정 방법"
 date: 2026-07-11T11:37:56+09:00
 tags: ["컴퓨터시스템", "인프라아키텍처", "규모산정", "TTA표준", "성능산정", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 135회 (hw-sizing-guideline)"]
+core_topic_refs: ["mgmt/topic4-1"]
+source_status: "기출+핵토 통합"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 정보시스템 하드웨어 규모산정 방법 서브노트

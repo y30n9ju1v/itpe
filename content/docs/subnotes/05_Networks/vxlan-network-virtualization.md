@@ -3,6 +3,11 @@ title: "VXLAN (Virtual eXtensible LAN)"
 date: 2026-12-13T22:25:00+09:00
 tags: ["네트워크", "VXLAN", "오버레이네트워크", "VTEP", "VNI", "클라우드네트워크", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: []
+source_status: "기출·표준 보강"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # VXLAN (Virtual eXtensible LAN) 서브노트

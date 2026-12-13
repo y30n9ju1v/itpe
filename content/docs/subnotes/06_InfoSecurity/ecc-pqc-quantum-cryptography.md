@@ -3,6 +3,11 @@ title: "타원곡선 암호(ECC)와 양자내성암호(QKD/PQC)"
 date: 2026-07-11T11:38:05+09:00
 tags: ["보안", "ECC", "타원곡선암호", "양자암호", "QKD", "PQC", "공개키암호", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 136회 (ecc-elliptic-curve-cryptography)", "PEIM 135회 (quantum-cryptography-qkd-pqc)"]
+core_topic_refs: ["security/topic7-2", "security/topic7-3"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 타원곡선 암호(ECC)와 양자내성암호(QKD/PQC) 서브노트

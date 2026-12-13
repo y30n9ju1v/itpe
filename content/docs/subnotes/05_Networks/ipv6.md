@@ -3,6 +3,11 @@ title: "IPv6 헤더구조와 IPv4 전환 방안"
 date: 2026-07-12T18:13:12+09:00
 tags: ["네트워크", "IPv6", "PMTUD", "이중스택", "터널링", "NAT64", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["nw/topic6-1"]
+source_status: "핵토 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # IPv6 헤더구조와 IPv4 전환 방안 서브노트

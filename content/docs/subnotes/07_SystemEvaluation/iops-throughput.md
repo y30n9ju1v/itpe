@@ -3,6 +3,11 @@ title: "IOPS와 Throughput (시스템 성능평가 지표)"
 date: 2026-09-07T23:12:17+09:00
 tags: ["시스템평가", "성능평가", "IOPS", "Throughput", "스토리지성능", "벤치마크", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 140회 (iops-throughput)", "PECS 140회 (ai-inference-benchmark)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # IOPS와 Throughput 서브노트

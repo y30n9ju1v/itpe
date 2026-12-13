@@ -3,6 +3,11 @@ title: "CPU 주소지정방식(Addressing Mode)"
 date: 2026-07-12T13:24:19+09:00
 tags: ["컴퓨터시스템", "컴퓨터구조", "주소지정방식", "AddressingMode", "RISC", "CISC", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["caos/topic2-1"]
+source_status: "핵토 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # CPU 주소지정방식(Addressing Mode) 서브노트

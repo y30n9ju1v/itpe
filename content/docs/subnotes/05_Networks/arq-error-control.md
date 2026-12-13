@@ -3,6 +3,11 @@ title: "오류 제어 및 ARQ"
 date: 2026-07-11T11:19:35+09:00
 tags: ["네트워크", "에러제어", "ARQ", "FEC", "BEC", "GoBackN", "SelectiveRepeat", "HARQ", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 137회·PEIM 138회 (arq-error-control)", "PEIM 137회 (congestion-control-sliding-window)"]
+core_topic_refs: ["nw/topic4-1"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 오류 제어 및 ARQ 서브노트

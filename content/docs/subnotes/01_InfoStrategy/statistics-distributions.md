@@ -3,6 +3,11 @@ title: "통계 분석용 확률 분포 모델"
 date: 2026-07-11T11:26:36+09:00
 tags: ["정보전략", "통계학", "확률분포", "정규분포", "이항분포", "포아송분포", "지수분포", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 135회 (binomial-poisson-distribution)"]
+core_topic_refs: ["stat/topic3-5", "stat/topic3-6"]
+source_status: "기출+핵토 통합"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 통계 분석용 확률 분포 모델 서브노트

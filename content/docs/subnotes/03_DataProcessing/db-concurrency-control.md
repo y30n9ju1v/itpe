@@ -3,6 +3,11 @@ title: "DB 동시성 제어 및 격리수준"
 date: 2026-07-11T11:16:54+09:00
 tags: ["자료처리", "데이터베이스", "동시성제어", "격리수준", "2PL", "MVCC", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 134회·PEIM 137회 (transaction-isolation-level)"]
+core_topic_refs: ["db/topic14-1", "db/topic14-2"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # DB 동시성 제어 및 격리수준 서브노트

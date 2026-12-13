@@ -3,6 +3,11 @@ title: "무자각 지속인증"
 date: 2026-07-21T08:29:25+09:00
 tags: ["보안", "지속인증", "행동생체인식", "UEBA", "Zero Trust", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["security/topic24-6"]
+source_status: "핵토 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 무자각 지속인증 서브노트

@@ -3,6 +3,11 @@ title: "프로세스 혁신 BPR과 PI의 비교"
 date: 2026-07-12T15:23:43+09:00
 tags: ["정보전략", "IT경영", "BPR", "PI", "프로세스혁신", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["mgmt/topic5-1"]
+source_status: "핵토 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 프로세스 혁신 BPR과 PI의 비교 서브노트

@@ -3,6 +3,11 @@ title: "소프트웨어 개발방법론의 발전과정"
 date: 2026-07-12T15:22:39+09:00
 tags: ["소프트웨어공학", "개발방법론", "구조적방법론", "정보공학", "CBD", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["se/topic1-2"]
+source_status: "핵토 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 소프트웨어 개발방법론의 발전과정 서브노트

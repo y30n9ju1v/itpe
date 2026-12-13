@@ -3,6 +3,11 @@ title: "RISC-V 오픈소스 명령어 집합 구조"
 date: 2026-07-11T11:37:56+09:00
 tags: ["컴퓨터시스템", "컴퓨터구조", "RISC-V", "ISA", "오픈소스하드웨어", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 137회 (risc-v)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # RISC-V 오픈소스 명령어 집합 구조 서브노트

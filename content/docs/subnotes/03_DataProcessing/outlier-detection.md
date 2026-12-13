@@ -3,6 +3,11 @@ title: "아웃라이어(이상치) 탐지"
 date: 2026-07-11T11:37:51+09:00
 tags: ["자료처리", "데이터마이닝", "아웃라이어", "이상치탐지", "LOF", "편향", "Bias", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 136회·PEIM 139회 (outlier-detection)", "PEIM 140회 (time-series-anomaly-detection)"]
+core_topic_refs: ["stat/topic10-2", "stat/topic10-1"]
+source_status: "기출+핵토 통합"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 아웃라이어(이상치) 탐지 서브노트

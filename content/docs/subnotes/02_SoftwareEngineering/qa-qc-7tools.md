@@ -3,6 +3,11 @@ title: "품질보증(QA)/품질통제(QC)와 QC 7도구"
 date: 2026-07-12T15:22:39+09:00
 tags: ["소프트웨어공학", "QA", "QC", "QC7도구", "품질관리", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["se/topic12-1", "se/topic12-2"]
+source_status: "핵토 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 품질보증(QA)/품질통제(QC)와 QC 7도구 서브노트

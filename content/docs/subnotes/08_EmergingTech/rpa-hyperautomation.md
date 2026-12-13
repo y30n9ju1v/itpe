@@ -3,6 +3,11 @@ title: "RPA (로봇 프로세스 자동화)와 하이퍼오토메이션"
 date: 2026-12-13T22:25:00+09:00
 tags: ["최신기술", "RPA", "하이퍼오토메이션", "업무자동화", "AI-OCR", "프로세스마이닝", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: []
+source_status: "기출·표준 보강"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # RPA (로봇 프로세스 자동화)와 하이퍼오토메이션 서브노트

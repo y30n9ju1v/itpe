@@ -3,6 +3,11 @@ title: "크리덴셜 스터핑(Credential Stuffing)과 큐싱(Qshing)"
 date: 2026-12-13T22:25:00+09:00
 tags: ["정보보안", "크리덴셜스터핑", "큐싱", "계정탈취", "MFA", "피싱", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: []
+source_status: "기출·표준 보강"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 크리덴셜 스터핑(Credential Stuffing)과 큐싱(Qshing) 서브노트

@@ -3,6 +3,11 @@ title: "의사결정나무: 형성절차와 지니·엔트로피 지수"
 date: 2026-07-12T15:35:09+09:00
 tags: ["데이터처리", "데이터마이닝", "의사결정나무", "지니지수", "엔트로피", "CART", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["stat/topic9-4", "stat/topic9-3"]
+source_status: "핵토 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 의사결정나무: 형성절차와 지니·엔트로피 지수 서브노트

@@ -3,6 +3,11 @@ title: "UML 행위 다이어그램 (Activity·State·Use-Case)"
 date: 2026-07-11T11:37:46+09:00
 tags: ["소프트웨어공학", "SW분석설계", "UML", "활동다이어그램", "상태다이어그램", "유스케이스", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 137회 (uml-behavior-diagrams)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # UML 행위 다이어그램 서브노트

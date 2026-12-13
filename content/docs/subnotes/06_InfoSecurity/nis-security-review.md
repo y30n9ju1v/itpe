@@ -3,6 +3,11 @@ title: "국가정보원 보안성 검토 제도"
 date: 2026-12-13T22:25:00+09:00
 tags: ["정보보안", "보안성검토", "국가정보원", "국가정보보안기본지침", "공공정보화", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: []
+source_status: "기출·표준 보강"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 국가정보원 보안성 검토 제도 서브노트

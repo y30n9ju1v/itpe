@@ -3,6 +3,11 @@ title: "WBS 및 일정 압축 기법"
 date: 2026-07-11T11:16:54+09:00
 tags: ["정보전략", "프로젝트관리", "WBS", "일정단축", "Brooks의법칙", "CPM", "CCPM", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 139회 (wbs)"]
+core_topic_refs: ["mgmt/topic22-2"]
+source_status: "기출+핵토 통합"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # WBS 및 일정 압축 기법 서브노트

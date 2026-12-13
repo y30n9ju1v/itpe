@@ -3,6 +3,11 @@ title: "ELK 스택 (Elasticsearch, Logstash, Kibana)"
 date: 2026-12-13T22:25:00+09:00
 tags: ["자료처리", "ELK", "Elasticsearch", "Logstash", "Kibana", "로그분석", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: []
+source_status: "기출·표준 보강"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # ELK 스택 (Elasticsearch, Logstash, Kibana) 서브노트

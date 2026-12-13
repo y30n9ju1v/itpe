@@ -3,6 +3,11 @@ title: "k-fold 교차검증과 머신러닝 모델 평가 절차"
 date: 2026-07-12T18:15:41+09:00
 tags: ["자료처리", "머신러닝", "교차검증", "k-fold", "모델평가", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["algo/topic17-1"]
+source_status: "핵토 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # k-fold 교차검증과 머신러닝 모델 평가 절차 서브노트

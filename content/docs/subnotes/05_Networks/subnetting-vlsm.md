@@ -3,6 +3,11 @@ title: "서브네팅 및 VLSM/CIDR"
 date: 2026-07-11T11:19:35+09:00
 tags: ["네트워크", "IP주소", "서브네팅", "VLSM", "CIDR", "클래스리스", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 139회 (subnetting-vlsm)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 서브네팅 및 VLSM/CIDR 서브노트

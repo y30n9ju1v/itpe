@@ -3,6 +3,11 @@ title: "상속보다 조합 (Composition over Inheritance)"
 date: 2026-09-07T23:11:28+09:00
 tags: ["소프트웨어공학", "객체지향설계", "상속", "조합", "위임", "설계원칙", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 140회 (composition-over-inheritance)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 상속보다 조합 서브노트

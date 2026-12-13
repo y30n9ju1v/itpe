@@ -3,6 +3,11 @@ title: "AI 데이터센터·슈퍼컴퓨팅 인프라 구축 기술"
 date: 2026-09-07T23:11:52+09:00
 tags: ["컴퓨터시스템", "인프라아키텍처", "데이터센터", "DCI", "저지연", "AI인프라", "AI슈퍼컴퓨팅", "AIDC", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 134회·PEIM 140회·PECS 140회 (ai-datacenter-tech)", "PEIM 140회 (ai-supercomputing-platform)", "PECS 138회 (public-network-backup-recovery)", "PECS 140회 (ai-datacenter-special-act)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # AI 데이터센터·슈퍼컴퓨팅 인프라 구축 기술 서브노트

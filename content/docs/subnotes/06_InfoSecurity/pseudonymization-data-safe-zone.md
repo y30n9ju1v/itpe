@@ -3,6 +3,11 @@ title: "가명처리 기법과 개인정보 안심구역·데이터안심구역"
 date: 2026-09-07T23:12:11+09:00
 tags: ["보안", "가명처리", "비식별화", "개인정보안심구역", "데이터안심구역", "개인정보보호법", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 139회·PECS 140회 (pseudonymization)", "PEIM 135회·PEIM 136회 (personal-data-safety-zone)"]
+core_topic_refs: ["security/topic18-5"]
+source_status: "기출+핵토 통합"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 가명처리 기법과 개인정보 안심구역·데이터안심구역 서브노트

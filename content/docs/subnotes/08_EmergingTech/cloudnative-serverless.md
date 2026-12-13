@@ -3,6 +3,11 @@ title: "클라우드 네이티브 및 서버리스"
 date: 2026-07-11T11:24:18+09:00
 tags: ["최신기술", "클라우드", "클라우드네이티브", "서버리스", "FaaS", "IaaS", "PaaS", "CaaS", "콜드스타트", "MSA", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 137회 (cloud-service-types)", "PECS 137회 (cloud-native-security)", "PEIM 136회·PEIM 140회·PECS 140회 (serverless-computing)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 클라우드 네이티브 및 서버리스 서브노트

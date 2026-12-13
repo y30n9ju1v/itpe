@@ -3,6 +3,11 @@ title: "저장장치 다중화 및 신뢰성 RAID"
 date: 2026-07-11T11:26:36+09:00
 tags: ["컴퓨터시스템", "컴퓨터구조", "RAID", "스트라이핑", "미러링", "패리티", "WritePenalty", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: []
+source_status: "기출·표준 보강"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 저장장치 다중화 및 신뢰성 RAID 서브노트

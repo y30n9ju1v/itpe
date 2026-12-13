@@ -3,6 +3,11 @@ title: "MSA 아키텍처"
 date: 2026-07-11T11:14:19+09:00
 tags: ["소프트웨어공학", "아키텍처", "MSA", "Saga패턴", "CQRS", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 135회 (monolithic-vs-msa)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # MSA 아키텍처 서브노트

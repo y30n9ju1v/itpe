@@ -3,6 +3,11 @@ title: "시계열 분석: 정상성과 AR·MA·ARIMA"
 date: 2026-07-12T15:35:09+09:00
 tags: ["데이터처리", "데이터마이닝", "시계열분석", "ARIMA", "정상성", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 138회 (ar-ma-model)", "PEIM 139회 (time-series-deep-learning)", "PEIM 140회 (time-series-anomaly-detection)"]
+core_topic_refs: ["stat/topic9-6"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 시계열 분석: 정상성과 AR·MA·ARIMA 서브노트

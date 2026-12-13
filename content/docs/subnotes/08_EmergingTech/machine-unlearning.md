@@ -3,6 +3,11 @@ title: "머신 언러닝(Machine Unlearning): 필요성, 기법, 발전 방안"
 date: 2026-07-12T18:13:12+09:00
 tags: ["신기술", "AI", "머신언러닝", "잊힐권리", "프라이버시", "SISA", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["algo/topic12-4"]
+source_status: "핵토 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 머신 언러닝(Machine Unlearning): 필요성, 기법, 발전 방안 서브노트

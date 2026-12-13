@@ -3,6 +3,11 @@ title: "QoS 스케줄링, 모델, 측정요소"
 date: 2026-07-12T18:13:12+09:00
 tags: ["네트워크", "QoS", "IntServ", "DiffServ", "스케줄링", "WRED", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["nw/topic14-1", "nw/topic14-2"]
+source_status: "핵토 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # QoS 스케줄링, 모델, 측정요소 서브노트

@@ -3,6 +3,11 @@ title: "랜섬웨어(RaaS), BPFdoor 백도어, 제로데이 취약점"
 date: 2026-07-11T11:38:05+09:00
 tags: ["보안", "랜섬웨어", "RaaS", "BPFdoor", "제로데이", "백도어", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 137회 (bpfdoor)", "PECS 134회 (zero-day-vulnerability)", "PEIM 138회·PECS 138회 (ransomware-raas)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 랜섬웨어(RaaS), BPFdoor 백도어, 제로데이 취약점 서브노트

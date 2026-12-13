@@ -3,6 +3,11 @@ title: "비인간 신원(NHI, Non-Human Identities) 보안 취약점"
 date: 2026-09-07T23:12:11+09:00
 tags: ["보안", "NHI", "비인간신원", "서비스계정", "API키", "IAM", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 140회 (non-human-identity)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 비인간 신원(NHI, Non-Human Identities) 보안 취약점 서브노트

@@ -3,6 +3,11 @@ title: "운영체제 스케줄링 (CPU·디스크)"
 date: 2026-09-07T23:11:52+09:00
 tags: ["컴퓨터시스템", "운영체제", "CPU스케줄링", "디스크스케줄링", "SJF", "HRN", "SSTF", "RM", "EDF", "실시간스케줄링", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 137회·PECS 135회·PECS 138회 (os-scheduling)", "PECS 140회 (hrn-scheduling)", "PECS 137회 (starvation-deadlock)"]
+core_topic_refs: ["caos/topic6-2", "caos/topic6-1", "caos/topic13-1", "caos/topic2-1"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 운영체제 스케줄링 (CPU·디스크·실시간) 서브노트
@@ -11,7 +16,6 @@ draft: false
 > - **에프·에스·라·엠** (주요 CPU 스케줄링 4종: **F**CFS, **S**JF/**S**RT, **R**ound **R**obin, **M**LQ/MLFQ)
 > - **HRN = (대기+서비스)/서비스** (SJF 기아현상 보완: 대기시간 길수록 응답률↑ → 결국 선택)
 > - **S·S·T·F·vs·S·L·T·F** (디스크 스케줄링 2대 기준: **S**hortest **S**eek **T**ime **F**irst(탐색시간) vs **S**hortest **L**atency **T**ime **F**irst(회전지연))
-> - **알·이** (실시간 스케줄링 2종: **R**ate Monotonic(정적 우선순위), **E**arliest **D**eadline **F**irst(동적 우선순위))
 
 ---
 

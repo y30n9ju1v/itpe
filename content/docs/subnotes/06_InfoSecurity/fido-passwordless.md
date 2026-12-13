@@ -3,6 +3,11 @@ title: "생체인증 표준 FIDO 2.0 및 패스워드리스"
 date: 2026-07-11T11:26:36+09:00
 tags: ["보안", "FIDO", "FIDO2.0", "WebAuthn", "CTAP", "Passkey", "패스워드리스", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["security/topic17-1"]
+source_status: "핵토 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 생체인증 표준 FIDO 2.0 및 패스워드리스 서브노트

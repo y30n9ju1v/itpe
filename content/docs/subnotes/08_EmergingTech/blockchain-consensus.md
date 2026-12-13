@@ -3,6 +3,11 @@ title: "블록체인 분산 합의 알고리즘"
 date: 2026-07-11T11:26:36+09:00
 tags: ["최신기술", "블록체인", "합의알고리즘", "PoW", "PoS", "PBFT", "트릴레마", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: []
+source_status: "기출·표준 보강"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 블록체인 분산 합의 알고리즘 서브노트

@@ -3,6 +3,11 @@ title: "ISMS·ISMS-P 관리체계와 간편인증 제도"
 date: 2026-07-11T11:38:05+09:00
 tags: ["보안", "ISMS", "ISMS-P", "간편인증", "관리적보안", "인증", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 138회·PECS 134회·PECS 138회 (isms-isms-p)", "PECS 134회 (isms-p-simplified-certification)", "PEIM 140회 (info-security-compliance)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # ISMS·ISMS-P 관리체계와 간편인증 제도 서브노트

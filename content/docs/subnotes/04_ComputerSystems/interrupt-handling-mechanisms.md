@@ -3,6 +3,11 @@ title: "인터럽트 처리 방식 (Polling·Daisy-Chain·Vector)"
 date: 2026-12-13T22:25:00+09:00
 tags: ["컴퓨터시스템", "인터럽트", "Polling", "DaisyChain", "VectorInterrupt", "입출력제어", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["caos/topic11-1"]
+source_status: "핵토 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 인터럽트 처리 방식 (Polling·Daisy-Chain·Vector) 서브노트

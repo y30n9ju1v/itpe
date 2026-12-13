@@ -3,6 +3,11 @@ title: "API 보안과 AIoT 보안"
 date: 2026-07-12T15:25:55+09:00
 tags: ["정보보안", "API보안", "OWASPAPITop10", "AIoT보안", "IoT보안", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 134회 (open-api)"]
+core_topic_refs: ["security/topic25-1", "security/topic25-3", "security/topic25-2"]
+source_status: "기출+핵토 통합"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # API 보안과 AIoT 보안 서브노트
@@ -11,7 +16,6 @@ draft: false
 > - **BOLA·BFLA·과·SSRF** (API 4대 핵심 위협: 객체수준인가 취약 **BOLA**, 기능수준인가 취약 **BFLA**, **과**도한 데이터 노출/무제한 리소스 소비, 서버측요청위조 **SSRF**)
 > - **인·입·전·속·로** (API 보안 대응 5대 영역: **인**증·인가, **입**력 검증, **전**송 보안, **속**도 제한, **로**깅·모니터링)
 > - **분·이·자·물** (AIoT 환경 특성 4가지: **분**산성, **이**기종성, **자**원 제약, **물**리적 접근 취약)
-> - **TPM·Secure Boot·HSM·PUF** (AIoT 하드웨어 보안 기술: 보안키저장 **TPM**, 부팅무결성 **Secure Boot**, 물리보호 **HSM**, 칩고유인증 **PUF**)
 
 ---
 

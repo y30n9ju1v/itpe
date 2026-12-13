@@ -3,6 +3,11 @@ title: "데브옵스, SRE, 플랫폼 엔지니어링"
 date: 2026-07-11T11:14:19+09:00
 tags: ["소프트웨어공학", "DevOps", "SRE", "플랫폼엔지니어링", "ErrorBudget", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 134회 (platform-engineering)", "PECS 140회 (chaos-engineering)"]
+core_topic_refs: ["se/topic5-1", "se/topic5-2"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 데브옵스, SRE, 플랫폼 엔지니어링 서브노트

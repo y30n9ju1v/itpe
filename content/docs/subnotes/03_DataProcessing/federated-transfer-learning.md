@@ -3,6 +3,11 @@ title: "연합학습과 전이학습"
 date: 2026-07-12T18:15:41+09:00
 tags: ["자료처리", "머신러닝", "연합학습", "전이학습", "FedAvg", "파인튜닝", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 139회·PECS 137회 (quantum-machine-learning)"]
+core_topic_refs: ["algo/topic16-1", "algo/topic19-1", "algo/topic19-2"]
+source_status: "기출+핵토 통합"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 연합학습과 전이학습 서브노트

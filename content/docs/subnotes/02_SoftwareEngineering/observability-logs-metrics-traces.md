@@ -3,6 +3,11 @@ title: "관찰 가능성(Observability)과 Logs·Metrics·Traces"
 date: 2026-09-07T23:11:28+09:00
 tags: ["소프트웨어공학", "운영관리", "Observability", "로그", "메트릭", "분산추적", "MSA", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 140회 (observability-logs-metrics-traces)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 관찰 가능성과 Logs·Metrics·Traces 서브노트

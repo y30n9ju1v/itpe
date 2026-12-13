@@ -3,6 +3,11 @@ title: "ESG 경영과 정보기술"
 date: 2026-07-11T11:37:42+09:00
 tags: ["정보전략", "경영정보", "ESG", "그린IT", "지속가능경영", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 134회 (esg-management)"]
+core_topic_refs: ["mgmt/topic19-1"]
+source_status: "기출+핵토 통합"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # ESG 경영과 정보기술 서브노트

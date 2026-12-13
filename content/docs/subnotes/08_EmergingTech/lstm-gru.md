@@ -3,6 +3,11 @@ title: "LSTM과 GRU"
 date: 2026-07-12T18:15:39+09:00
 tags: ["최신기술", "AI", "딥러닝", "LSTM", "GRU", "RNN", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 139회 (time-series-deep-learning)"]
+core_topic_refs: ["algo/topic14-1"]
+source_status: "기출+핵토 통합"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # LSTM과 GRU 서브노트

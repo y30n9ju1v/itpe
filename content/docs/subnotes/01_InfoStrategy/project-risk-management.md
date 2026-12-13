@@ -3,6 +3,11 @@ title: "프로젝트 위험관리 (PMBOK 위험관리 프로세스)"
 date: 2026-07-11T14:57:27+09:00
 tags: ["정보전략", "프로젝트관리", "위험관리", "리스크", "위험대응전략", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 134회·PEIM 138회·PEIM 139회 (project-risk-management)", "PEIM 135회·PEIM 139회 (it-project-management)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 프로젝트 위험관리 (PMBOK 위험관리 프로세스) 서브노트

@@ -3,6 +3,11 @@ title: "제안요청서(RFP)의 목차 구성과 필수 요구사항"
 date: 2026-07-12T15:23:43+09:00
 tags: ["정보전략", "IT경영", "RFP", "제안서", "SIRS", "PMO", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["mgmt/topic26-1"]
+source_status: "핵토 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 제안요청서(RFP)의 목차 구성과 필수 요구사항 서브노트

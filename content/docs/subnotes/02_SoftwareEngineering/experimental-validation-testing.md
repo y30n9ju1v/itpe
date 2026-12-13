@@ -3,6 +3,11 @@ title: "실험적 검증 기법 (A/B 테스트, Benchmark·PoC·Pilot)"
 date: 2026-07-11T11:37:46+09:00
 tags: ["소프트웨어공학", "SW구현시험", "AB테스팅", "벤치마크", "PoC", "파일럿테스트", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 138회 (benchmark-poc-pilot)", "PEIM 137회 (ab-testing)", "PEIM 134회·PEIM 139회 (sw-testing)", "PEIM 134회·PEIM 139회·PECS 135회 (deployment-strategy)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 실험적 검증 기법 서브노트

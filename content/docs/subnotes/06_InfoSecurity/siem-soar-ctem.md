@@ -3,6 +3,11 @@ title: "SIEM/SOAR 보안운영과 CTEM 지속적 위협노출관리"
 date: 2026-07-11T11:38:05+09:00
 tags: ["보안", "SIEM", "SOAR", "CTEM", "보안운영", "SOC", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 135회 (siem-soar)", "PEIM 139회 (ctem)"]
+core_topic_refs: ["security/topic24-3"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # SIEM/SOAR 보안운영과 CTEM 지속적 위협노출관리 서브노트

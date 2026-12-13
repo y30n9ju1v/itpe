@@ -3,6 +3,11 @@ title: "ITA 기반 H/W 용량산정"
 date: 2026-07-12T15:22:39+09:00
 tags: ["소프트웨어공학", "용량산정", "ITA", "HW규모산정", "tpmC", "IOPS", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["se/topic16-1"]
+source_status: "핵토 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # ITA 기반 H/W 용량산정 서브노트

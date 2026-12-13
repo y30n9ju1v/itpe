@@ -3,6 +3,11 @@ title: "비지도 군집분석: SOM과 실루엣 계수"
 date: 2026-07-11T11:37:51+09:00
 tags: ["자료처리", "데이터마이닝", "SOM", "실루엣계수", "군집분석", "비지도학습", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 134회 (self-organizing-map)", "PEIM 135회 (silhouette-coefficient)"]
+core_topic_refs: ["stat/topic11-3"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 비지도 군집분석: SOM과 실루엣 계수 서브노트

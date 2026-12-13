@@ -3,6 +3,11 @@ title: "객체지향 5대 설계 원칙과 다형성, 의존성 주입"
 date: 2026-07-11T11:26:36+09:00
 tags: ["소프트웨어공학", "객체지향", "SOLID", "SRP", "OCP", "LSP", "ISP", "DIP", "다형성", "의존성주입", "디자인패턴", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["se/topic3-2", "se/topic3-1", "se/topic3-3"]
+source_status: "핵토 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 객체지향 5대 설계 원칙과 다형성, 의존성 주입 서브노트

@@ -3,6 +3,11 @@ title: "데이터 분석 Flow: EDA-전처리-모델링-평가"
 date: 2026-07-12T15:35:09+09:00
 tags: ["데이터처리", "데이터분석", "EDA", "데이터분석Flow", "지도학습", "비지도학습", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["stat/topic11-3", "stat/topic1-2", "stat/topic12-2"]
+source_status: "핵토 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 데이터 분석 Flow: EDA-전처리-모델링-평가 서브노트

@@ -3,6 +3,11 @@ title: "AI 시스템 취약점 분류와 모델 전도·멤버십 추론 공격"
 date: 2026-07-11T11:38:05+09:00
 tags: ["보안", "AI보안", "모델전도공격", "멤버십추론", "데이터중독", "백도어공격", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 138회 (model-inversion-attack)", "PECS 137회 (ai-system-vulnerabilities)", "PECS 138회 (model-dos-llm-attack)", "PECS 140회 (ai-inference-benchmark)"]
+core_topic_refs: ["security/topic25-3"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # AI 시스템 취약점 분류와 모델 전도·멤버십 추론 공격 서브노트

@@ -3,6 +3,11 @@ title: "스푸핑(Spoofing) 공격: ARP/IP/DNS"
 date: 2026-07-11T11:38:05+09:00
 tags: ["보안", "스푸핑", "ARP스푸핑", "IP스푸핑", "DNS스푸핑", "네트워크공격", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 134회 (spoofing-attack)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 스푸핑(Spoofing) 공격: ARP/IP/DNS 서브노트

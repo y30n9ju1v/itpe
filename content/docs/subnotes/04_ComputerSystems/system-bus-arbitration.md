@@ -3,6 +3,11 @@ title: "시스템 버스와 버스 중재"
 date: 2026-07-11T11:37:56+09:00
 tags: ["컴퓨터시스템", "컴퓨터구조", "시스템버스", "버스중재", "데이지체인", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 137회 (system-bus-arbitration)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 시스템 버스와 버스 중재 서브노트

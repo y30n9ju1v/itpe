@@ -3,6 +3,11 @@ title: "SLA, SLO, Error Budget"
 date: 2026-07-11T11:14:19+09:00
 tags: ["소프트웨어공학", "SRE", "SLA", "SLO", "오류예산", "기술부채", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 138회 (slo-error-budget)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # SLA, SLO, Error Budget 서브노트

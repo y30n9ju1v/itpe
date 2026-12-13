@@ -3,6 +3,11 @@ title: "MCP(Model Context Protocol) 보안 취약점"
 date: 2026-07-11T11:38:05+09:00
 tags: ["보안", "MCP", "AI보안", "에이전트보안", "LLM", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 137회 (mcp-security)", "PECS 137회 (ai-system-vulnerabilities)", "PECS 138회 (llm-security-threats-owasp)", "PECS 138회 (model-dos-llm-attack)"]
+core_topic_refs: ["security/topic12-5", "security/topic25-3"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # MCP(Model Context Protocol) 보안 취약점 서브노트

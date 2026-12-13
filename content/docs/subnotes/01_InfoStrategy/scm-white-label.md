@@ -3,6 +3,11 @@ title: "SCM 공급망관리와 화이트 레이블 마케팅"
 date: 2026-07-11T11:37:42+09:00
 tags: ["정보전략", "경영정보", "SCM", "공급망", "화이트레이블", "OEM", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 136회 (white-label-marketing)", "PEIM 136회 (scm-supply-chain-management)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # SCM 공급망관리와 화이트 레이블 마케팅 서브노트

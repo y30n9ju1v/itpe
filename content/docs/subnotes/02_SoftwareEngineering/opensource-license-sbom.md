@@ -3,6 +3,11 @@ title: "오픈소스 라이선스 정책 변경과 SBOM 공급망 관리"
 date: 2026-07-11T11:37:46+09:00
 tags: ["소프트웨어공학", "SW품질", "오픈소스", "라이선스", "SSPL", "BSL", "SBOM", "공급망보안", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 134회·PECS 134회 (sbom)", "PEIM 134회 (opensource-license-change)", "PEIM 136회 (supply-chain-security)", "PEIM 140회 (ai-generated-code-license-risk)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 오픈소스 라이선스 정책 변경과 SBOM 공급망 관리 서브노트

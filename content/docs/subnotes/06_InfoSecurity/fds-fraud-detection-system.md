@@ -3,6 +3,11 @@ title: "FDS(이상금융거래탐지시스템)"
 date: 2026-07-12T13:24:45+09:00
 tags: ["정보보안", "FDS", "이상거래탐지", "금융보안", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["security/topic23-1"]
+source_status: "핵토 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # FDS(이상금융거래탐지시스템) 서브노트

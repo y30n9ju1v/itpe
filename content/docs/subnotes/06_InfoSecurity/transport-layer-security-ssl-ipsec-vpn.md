@@ -3,6 +3,11 @@ title: "전송계층 보안 프로토콜: SSL/TLS·IPSec·VPN"
 date: 2026-07-12T13:24:45+09:00
 tags: ["정보보안", "SSL", "TLS", "IPSec", "VPN", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["security/topic8-3", "security/topic8-1", "security/topic8-2"]
+source_status: "핵토 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 전송계층 보안 프로토콜: SSL/TLS·IPSec·VPN 서브노트

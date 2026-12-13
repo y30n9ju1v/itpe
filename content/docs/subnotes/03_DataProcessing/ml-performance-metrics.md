@@ -3,6 +3,11 @@ title: "기계학습 성능평가 지표"
 date: 2026-07-11T11:16:54+09:00
 tags: ["자료처리", "데이터마이닝", "혼동행렬", "정밀도", "재현율", "ROC커브", "F1Score", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 134회 (ml-performance-metrics)", "PEIM 136회 (confusion-matrix-metrics)", "PEIM 135회 (pr-roc-curve)", "PECS 140회 (iops-throughput)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 기계학습 성능평가 지표 서브노트

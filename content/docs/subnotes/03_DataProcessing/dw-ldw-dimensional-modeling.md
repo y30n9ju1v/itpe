@@ -3,6 +3,11 @@ title: "LDW와 DW 다차원 모델링: Star/Snowflake Schema"
 date: 2026-07-12T15:35:09+09:00
 tags: ["데이터처리", "데이터웨어하우스", "LDW", "StarSchema", "SnowflakeSchema", "다차원모델링", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["stat/topic12-2", "stat/topic12-1", "stat/topic14-1"]
+source_status: "핵토 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # LDW와 DW 다차원 모델링: Star/Snowflake Schema 서브노트

@@ -3,6 +3,11 @@ title: "카오스 엔지니어링 (Chaos Engineering)"
 date: 2026-09-07T23:11:28+09:00
 tags: ["소프트웨어공학", "운영관리", "카오스엔지니어링", "SRE", "장애복원력", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 140회 (chaos-engineering)", "PECS 134회 (platform-engineering)", "PEIM 135회·PEIM 140회 (prompt-engineering)", "PEIM 140회 (harness-engineering)"]
+core_topic_refs: ["se/topic5-2"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 카오스 엔지니어링 서브노트

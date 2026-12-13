@@ -3,6 +3,11 @@ title: "회선교환과 패킷교환"
 date: 2026-07-12T18:13:12+09:00
 tags: ["네트워크", "회선교환", "패킷교환", "가상회선", "데이터그램", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["nw/topic1-1"]
+source_status: "핵토 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 회선교환과 패킷교환 서브노트

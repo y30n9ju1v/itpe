@@ -3,6 +3,11 @@ title: "관계대수, SQL JOIN, 옵티마이저"
 date: 2026-07-12T15:22:16+09:00
 tags: ["데이터처리", "관계대수", "JOIN", "옵티마이저", "쿼리최적화", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["db/topic10-1", "db/topic10-2", "db/topic10-3", "db/topic17-1"]
+source_status: "핵토 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 관계대수, SQL JOIN, 옵티마이저 서브노트

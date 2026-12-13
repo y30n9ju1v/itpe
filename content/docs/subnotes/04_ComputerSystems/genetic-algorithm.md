@@ -3,6 +3,11 @@ title: "유전 알고리즘"
 date: 2026-07-11T11:37:56+09:00
 tags: ["컴퓨터시스템", "알고리즘", "유전알고리즘", "메타휴리스틱", "최적화", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 137회 (genetic-algorithm)"]
+core_topic_refs: ["algo/topic4-1", "algo/topic20-1"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 유전 알고리즘 서브노트

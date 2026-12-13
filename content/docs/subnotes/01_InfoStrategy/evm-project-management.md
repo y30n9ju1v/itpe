@@ -3,6 +3,11 @@ title: "EVM 프로젝트 관리"
 date: 2026-07-11T11:16:54+09:00
 tags: ["정보전략", "프로젝트관리", "EVM", "PV", "EV", "AC", "EAC", "AgileEVM", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 134회·PEIM 138회·PEIM 139회 (project-risk-management)", "PEIM 135회·PEIM 139회 (it-project-management)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # EVM 프로젝트 관리 서브노트

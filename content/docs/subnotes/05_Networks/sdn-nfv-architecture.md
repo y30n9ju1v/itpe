@@ -3,6 +3,11 @@ title: "소프트웨어 정의 네트워크 SDN/NFV"
 date: 2026-07-11T11:26:36+09:00
 tags: ["네트워크", "SDN", "NFV", "OpenFlow", "MANO", "VNF", "네트워크슬라이싱", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 140회 (5g-network-slicing)"]
+core_topic_refs: ["nw/topic17-1"]
+source_status: "기출+핵토 통합"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 소프트웨어 정의 네트워크 SDN/NFV 서브노트

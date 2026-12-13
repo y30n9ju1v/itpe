@@ -3,6 +3,11 @@ title: "벡터 데이터베이스와 HNSW/IVF 검색 알고리즘"
 date: 2026-07-11T11:12:16+09:00
 tags: ["자료처리", "데이터베이스", "NoSQL", "VectorDB", "HNSW", "IVF", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 137회 (vector-database-hnsw-ivf)"]
+core_topic_refs: ["db/topic20-6"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 벡터 데이터베이스와 HNSW/IVF 검색 알고리즘 서브노트

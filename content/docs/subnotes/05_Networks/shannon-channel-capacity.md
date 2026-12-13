@@ -3,6 +3,11 @@ title: "채널용량과 샤논 정리"
 date: 2026-07-11T11:38:00+09:00
 tags: ["네트워크", "샤논", "채널용량", "정보이론", "SNR", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 135회 (shannon-channel-capacity)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 채널용량과 샤논 정리 서브노트

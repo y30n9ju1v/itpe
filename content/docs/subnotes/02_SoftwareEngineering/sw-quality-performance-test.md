@@ -3,6 +3,11 @@ title: "소프트웨어 품질성능 평가시험 (GS인증)"
 date: 2026-07-11T11:37:46+09:00
 tags: ["소프트웨어공학", "SW품질", "GS인증", "ISO25010", "TTA", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 134회 (sw-quality-performance-test)", "PECS 134회·PECS 137회 (sp-software-process-quality)", "PEIM 140회 (iso-25010)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 소프트웨어 품질성능 평가시험 서브노트

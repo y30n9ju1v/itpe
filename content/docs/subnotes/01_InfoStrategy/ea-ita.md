@@ -3,6 +3,11 @@ title: "전사 아키텍처 및 EA/ITA 체계"
 date: 2026-07-11T11:26:36+09:00
 tags: ["정보전략", "EA", "ITA", "Zachman", "TOGAF", "비데애테", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 134회 (enterprise-architecture-guideline)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 전사 아키텍처 및 EA/ITA 체계 서브노트

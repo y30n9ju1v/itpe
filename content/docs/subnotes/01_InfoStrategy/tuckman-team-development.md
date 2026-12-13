@@ -3,6 +3,11 @@ title: "터크만 팀 발달 모델과 갈등관리"
 date: 2026-07-11T11:37:42+09:00
 tags: ["정보전략", "프로젝트관리", "터크만", "팀빌딩", "갈등관리", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 134회·PEIM 136회 (tuckman-team-development)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 터크만 팀 발달 모델과 갈등관리 서브노트

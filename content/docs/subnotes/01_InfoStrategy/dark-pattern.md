@@ -3,6 +3,11 @@ title: "다크패턴"
 date: 2026-07-11T11:37:42+09:00
 tags: ["정보전략", "경영정보", "다크패턴", "UX", "소비자보호", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 134회 (dark-pattern)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 다크패턴 서브노트

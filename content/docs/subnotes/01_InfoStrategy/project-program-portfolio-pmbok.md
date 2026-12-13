@@ -3,6 +3,11 @@ title: "IT 프로젝트/프로그램/포트폴리오 관리와 PMBOK 프로세�
 date: 2026-07-11T14:57:27+09:00
 tags: ["정보전략", "프로젝트관리", "PMBOK", "포트폴리오관리", "프로그램관리", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 135회·PEIM 139회 (it-project-management)", "PEIM 134회·PEIM 138회·PEIM 139회 (project-risk-management)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # IT 프로젝트/프로그램/포트폴리오 관리와 PMBOK 프로세스 서브노트

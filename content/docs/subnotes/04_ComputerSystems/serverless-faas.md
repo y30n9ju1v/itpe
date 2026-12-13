@@ -3,6 +3,11 @@ title: "서버리스 컴퓨팅 (Serverless / FaaS)"
 date: 2026-07-11T14:57:27+09:00
 tags: ["컴퓨터시스템", "가상화", "서버리스", "FaaS", "클라우드", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 136회·PEIM 140회·PECS 140회 (serverless-computing)", "PECS 137회 (cloud-service-types)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 서버리스 컴퓨팅 (Serverless / FaaS) 서브노트

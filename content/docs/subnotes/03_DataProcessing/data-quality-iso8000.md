@@ -3,6 +3,11 @@ title: "데이터 품질관리 및 ISO 8000"
 date: 2026-07-11T11:16:54+09:00
 tags: ["자료처리", "데이터베이스", "데이터품질", "ISO8000", "DQC", "옵저버빌리티", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 139회·PEIM 140회 (ai-training-data-quality)"]
+core_topic_refs: ["db/topic23-3"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 데이터 품질관리 및 ISO 8000 서브노트

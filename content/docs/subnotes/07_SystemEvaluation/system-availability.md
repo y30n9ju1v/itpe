@@ -3,6 +3,11 @@ title: "소프트웨어 신뢰성 및 가동율 평가"
 date: 2026-07-11T11:24:18+09:00
 tags: ["시스템평가", "고가용성", "신뢰성", "MTBF", "MTTR", "SRE", "에러버짓", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 138회 (slo-error-budget)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 소프트웨어 신뢰성 및 가동율 평가 서브노트

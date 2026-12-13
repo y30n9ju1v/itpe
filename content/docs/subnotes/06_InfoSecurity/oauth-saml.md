@@ -3,6 +3,11 @@ title: "OAuth 2.0 및 SAML 싱글사인온"
 date: 2026-07-11T11:19:35+09:00
 tags: ["보안", "OAuth", "OIDC", "SAML", "SSO", "JWT", "PKCE", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: []
+source_status: "기출·표준 보강"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # OAuth 2.0 및 SAML 싱글사인온 서브노트

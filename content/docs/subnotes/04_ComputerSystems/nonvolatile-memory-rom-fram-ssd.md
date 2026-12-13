@@ -3,6 +3,11 @@ title: "비휘발성 메모리·저장장치 기술 (ROM/FRAM/SSD)"
 date: 2026-07-11T11:37:56+09:00
 tags: ["컴퓨터시스템", "컴퓨터구조", "ROM", "FRAM", "SSD", "비휘발성메모리", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 138회 (fram-ferroelectric-ram)", "PECS 138회 (rom-types)", "PECS 138회 (ssd-solid-state-drive)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 비휘발성 메모리·저장장치 기술 (ROM/FRAM/SSD) 서브노트

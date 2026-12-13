@@ -3,6 +3,11 @@ title: "애자일 규모/일정 산정 기법"
 date: 2026-07-11T11:26:36+09:00
 tags: ["소프트웨어공학", "프로젝트관리", "애자일", "스토리포인트", "플래닝포커", "번다운차트", "Velocity", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: []
+source_status: "기출·표준 보강"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 애자일 규모/일정 산정 기법 서브노트

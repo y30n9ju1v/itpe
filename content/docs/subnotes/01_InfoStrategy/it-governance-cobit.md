@@ -3,6 +3,11 @@ title: "IT 거버넌스 및 COBIT"
 date: 2026-07-11T11:16:54+09:00
 tags: ["정보전략", "IT경영", "IT거버넌스", "COBIT", "ISO38500", "EDM", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 134회 (it-governance)"]
+core_topic_refs: ["mgmt/topic1-1"]
+source_status: "기출+핵토 통합"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # IT 거버넌스 및 COBIT 서브노트

@@ -3,6 +3,11 @@ title: "ISMP와 ISP, EA/ITA 비교"
 date: 2026-07-12T15:22:39+09:00
 tags: ["소프트웨어공학", "ISMP", "ISP", "EA", "ITA", "기능점수", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 138회 (isp-ismp)"]
+core_topic_refs: ["se/topic2-1", "se/topic2-2"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # ISMP와 ISP, EA/ITA 비교 서브노트

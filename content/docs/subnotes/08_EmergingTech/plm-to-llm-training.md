@@ -3,6 +3,11 @@ title: "PLM 특성 및 LLM 훈련 과정"
 date: 2026-07-12T18:15:39+09:00
 tags: ["최신기술", "AI", "PLM", "LLM", "사전학습", "MLM", "CLM", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["algo/topic23-5"]
+source_status: "핵토 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # PLM 특성 및 LLM 훈련 과정 서브노트

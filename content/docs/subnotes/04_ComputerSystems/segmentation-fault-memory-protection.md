@@ -3,6 +3,11 @@ title: "세그멘테이션 오류와 메모리 보호 메커니즘"
 date: 2026-07-11T14:57:27+09:00
 tags: ["컴퓨터시스템", "운영체제", "세그멘테이션폴트", "SIGSEGV", "버퍼오버플로우", "메모리보호", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 136회 (segmentation-fault)", "PEIM 138회 (memory-areas)", "PEIM 139회·PECS 138회 (virtual-memory)"]
+core_topic_refs: ["caos/topic14-1"]
+source_status: "기출+핵토 통합"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 세그멘테이션 오류와 메모리 보호 메커니즘 서브노트

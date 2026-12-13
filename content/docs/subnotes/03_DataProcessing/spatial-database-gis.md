@@ -3,6 +3,11 @@ title: "공간 데이터베이스: 공간 연산자와 R-Tree 인덱스"
 date: 2026-07-12T15:22:16+09:00
 tags: ["데이터처리", "공간DB", "GIS", "공간연산자", "R트리", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 136회 (db-index-clustered-nonclustered)"]
+core_topic_refs: ["db/topic25-1", "db/topic25-3", "db/topic25-2", "db/topic16-1"]
+source_status: "기출+핵토 통합"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 공간 데이터베이스: 공간 연산자와 R-Tree 인덱스 서브노트

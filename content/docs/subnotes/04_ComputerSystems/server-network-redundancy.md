@@ -3,6 +3,11 @@ title: "서버·네트워크 이중화 실무 (L4/SW/공공망 사례)"
 date: 2026-07-11T11:37:56+09:00
 tags: ["컴퓨터시스템", "인프라아키텍처", "서버이중화", "L4스위치", "백업복구", "BCP", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 138회 (public-network-backup-recovery)", "PECS 135회 (server-redundancy)", "PECS 140회 (five-nines-availability)", "PEIM 140회 (rto-rpo)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 서버·네트워크 이중화 실무 (L4/SW/공공망 사례) 서브노트

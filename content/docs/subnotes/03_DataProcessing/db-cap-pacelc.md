@@ -3,6 +3,11 @@ title: "분산 데이터베이스의 CAP 및 PACELC 이론"
 date: 2026-07-11T11:26:36+09:00
 tags: ["자료처리", "데이터베이스", "분산DB", "CAP정리", "PACELC", "일관성", "가용성", "Quorum", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 139회 (distributed-db-transparency)"]
+core_topic_refs: ["db/topic20-2", "db/topic21-1"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 분산 데이터베이스의 CAP 및 PACELC 이론 서브노트

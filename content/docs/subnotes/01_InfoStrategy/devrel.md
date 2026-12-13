@@ -3,6 +3,11 @@ title: "DevRel (개발자 관계, Developer Relations)"
 date: 2026-09-07T23:11:14+09:00
 tags: ["정보전략", "경영정보", "DevRel", "개발자관계", "개발자경험", "생태계전략", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 140회 (devrel)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # DevRel (개발자 관계, Developer Relations) 서브노트

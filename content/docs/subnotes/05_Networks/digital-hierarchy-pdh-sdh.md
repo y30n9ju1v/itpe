@@ -3,6 +3,11 @@ title: "디지털 계위 (PDH·SDH·SONET)"
 date: 2026-07-11T11:38:00+09:00
 tags: ["네트워크", "PDH", "SDH", "SONET", "디지털계위", "전송시스템", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 134회 (digital-hierarchy-pdh-sdh)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 디지털 계위 (PDH·SDH·SONET) 서브노트

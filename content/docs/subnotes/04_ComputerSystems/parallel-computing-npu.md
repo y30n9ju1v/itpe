@@ -3,6 +3,11 @@ title: "병렬 컴퓨팅 및 NPU AI 가속기"
 date: 2026-07-11T11:37:56+09:00
 tags: ["컴퓨터시스템", "컴퓨터구조", "병렬컴퓨팅", "Flynn분류", "NPU", "AI가속기", "GPU", "GPGPU", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 134회 (parallel-computing)", "PECS 134회·PECS 137회 (cloud-ai-vs-ondevice-ai)", "PECS 134회·PECS 140회 (npu-neural-processing-unit)", "PEIM 134회·PECS 137회·PECS 140회 (high-bandwidth-memory)"]
+core_topic_refs: ["caos/topic16-1"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 병렬 컴퓨팅 및 GPU·NPU AI 가속기 서브노트
@@ -11,7 +16,6 @@ draft: false
 > - **SISD·SIMD·MISD·MIMD** (Flynn 분류 4종: 명령어/데이터 스트림 단일·다중 조합 - **S**ingle/**M**ultiple **I**nstruction, **S**ingle/**M**ultiple **D**ata)
 > - **비·명·작·데** (병렬 처리 구현 4수준: **비**트 수준, **명**령어 수준(ILP), **작**업 수준(TLP), **데**이터 병렬)
 > - **맥·온·디·활·양** (NPU 5대 구성요소: **맥** MAC 어레이, **온**칩 SRAM, **디**MA 컨트롤러, **활**성화 함수 유닛, **양**자화 지원)
-> - **큐·에스·와·텐** (GPU 4대 구성요소: **큐**다코어(CUDA Core), **에스**엠(SM, Streaming Multiprocessor), **와**프(Warp), **텐**서코어(Tensor Core))
 
 ---
 

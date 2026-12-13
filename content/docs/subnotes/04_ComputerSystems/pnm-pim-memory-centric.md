@@ -3,6 +3,11 @@ title: "PNM(Processing Near Memory)과 PIM(Processing In Memory)"
 date: 2026-12-13T22:25:00+09:00
 tags: ["컴퓨터시스템", "PNM", "PIM", "폰노이만병목", "메모리중심컴퓨팅", "CXL", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 140회 (memory-wall)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # PNM(Processing Near Memory)과 PIM(Processing In Memory) 서브노트

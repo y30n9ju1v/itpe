@@ -3,6 +3,11 @@ title: "공공데이터 품질인증"
 date: 2026-07-11T11:37:51+09:00
 tags: ["자료처리", "데이터품질", "공공데이터", "품질인증", "데이터거버넌스", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 135회 (public-data-quality-certification)", "PECS 135회 (smart-city-data-governance)"]
+core_topic_refs: ["db/topic24-1"]
+source_status: "기출+핵토 통합"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 공공데이터 품질인증 서브노트

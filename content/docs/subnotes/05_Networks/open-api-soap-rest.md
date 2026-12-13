@@ -3,6 +3,11 @@ title: "개방형 API 및 SOAP/REST"
 date: 2026-07-11T11:38:00+09:00
 tags: ["네트워크", "OpenAPI", "REST", "SOAP", "API보안", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 134회 (open-api)", "PECS 135회 (soap-vs-rest)"]
+core_topic_refs: ["security/topic25-2", "security/topic25-1"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 개방형 API 및 SOAP/REST 서브노트

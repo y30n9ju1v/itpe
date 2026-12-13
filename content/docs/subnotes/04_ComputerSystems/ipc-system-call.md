@@ -3,6 +3,11 @@ title: "IPC(프로세스 간 통신) 및 시스템 콜"
 date: 2026-07-11T11:37:56+09:00
 tags: ["컴퓨터시스템", "운영체제", "IPC", "시스템콜", "커널모드", "공유메모리", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 138회 (system-call)", "PEIM 136회 (ipc-inter-process-communication)"]
+core_topic_refs: ["caos/topic8-1"]
+source_status: "기출+핵토 통합"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # IPC(프로세스 간 통신) 및 시스템 콜 서브노트

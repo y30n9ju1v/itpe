@@ -3,6 +3,11 @@ title: "이해관계자 관리 절차와 현저성 모델(Salience Model)"
 date: 2026-07-12T15:23:43+09:00
 tags: ["정보전략", "프로젝트관리", "이해관계자관리", "SalienceModel", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["mgmt/topic24-1"]
+source_status: "핵토 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 이해관계자 관리 절차와 현저성 모델(Salience Model) 서브노트

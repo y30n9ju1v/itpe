@@ -3,6 +3,11 @@ title: "McCabe 순환 복잡도"
 date: 2026-07-11T11:14:19+09:00
 tags: ["소프트웨어공학", "정적분석", "McCabe", "순환복잡도", "CFG", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 139회 (mccabe-cyclomatic-complexity)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # McCabe 순환 복잡도 서브노트

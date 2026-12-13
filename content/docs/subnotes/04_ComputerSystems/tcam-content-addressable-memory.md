@@ -3,6 +3,11 @@ title: "TCAM (Ternary Content Addressable Memory)"
 date: 2026-12-13T22:25:00+09:00
 tags: ["컴퓨터시스템", "TCAM", "CAM", "연상메모리", "라우팅테이블", "ACL", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: []
+source_status: "기출·표준 보강"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # TCAM (Ternary Content Addressable Memory) 서브노트

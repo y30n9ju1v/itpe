@@ -3,6 +3,11 @@ title: "기본 자료구조: 연결 리스트와 이진 탐색 트리"
 date: 2026-07-11T11:37:51+09:00
 tags: ["자료처리", "자료구조", "연결리스트", "이진탐색트리", "BST", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 140회 (asic)", "PEIM 137회·PEIM 139회 (binary-search-tree)", "PECS 135회 (linked-list)"]
+core_topic_refs: ["algo/topic8-3"]
+source_status: "기출+핵토 통합"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 기본 자료구조: 연결 리스트와 이진 탐색 트리 서브노트

@@ -3,6 +3,11 @@ title: "TAM-SAM-SOM 시장 규모 추정"
 date: 2026-07-11T11:37:42+09:00
 tags: ["정보전략", "경영정보", "TAM", "SAM", "SOM", "시장분석", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 134회 (tam-sam-som)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # TAM-SAM-SOM 시장 규모 추정 서브노트

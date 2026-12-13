@@ -3,6 +3,11 @@ title: "다크 팩토리 (Dark Factory)"
 date: 2026-09-07T23:12:32+09:00
 tags: ["최신기술", "스마트팩토리", "다크팩토리", "완전자동화", "AI제조", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 140회 (dark-factory)"]
+core_topic_refs: ["stat/topic1-5"]
+source_status: "기출+핵토 통합"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 다크 팩토리 (Dark Factory) 서브노트

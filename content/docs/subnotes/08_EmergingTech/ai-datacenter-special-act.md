@@ -3,6 +3,11 @@ title: "인공지능 데이터센터 산업 진흥에 관한 특별법"
 date: 2026-09-07T23:12:32+09:00
 tags: ["최신기술", "법규및정책", "AIDC", "데이터센터", "특별법", "전력수급", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 140회 (ai-datacenter-special-act)", "PEIM 134회·PEIM 140회·PECS 140회 (ai-datacenter-tech)", "PEIM 138회 (ai-basic-law)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 인공지능 데이터센터 산업 진흥에 관한 특별법 서브노트

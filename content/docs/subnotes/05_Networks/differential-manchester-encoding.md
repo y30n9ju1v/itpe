@@ -3,6 +3,11 @@ title: "차등적 맨체스터 부호화"
 date: 2026-09-07T23:11:58+09:00
 tags: ["네트워크", "물리계층", "맨체스터부호화", "디지털부호화", "토큰링", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 140회 (differential-manchester-encoding)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 차등적 맨체스터 부호화 서브노트

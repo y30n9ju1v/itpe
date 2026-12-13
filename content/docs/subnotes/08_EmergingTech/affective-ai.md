@@ -3,6 +3,11 @@ title: "정서 인공지능 (Affective AI)"
 date: 2026-09-07T23:12:32+09:00
 tags: ["최신기술", "AI", "정서AI", "감정인식", "멀티모달", "AI윤리", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 140회 (affective-ai)", "PECS 135회·PECS 140회 (multimodal-data-quality)", "PEIM 134회 (ai-legal-ethics-technical)", "PEIM 136회 (ai-ethics-generative-ai)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 정서 인공지능 (Affective AI) 서브노트

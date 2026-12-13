@@ -3,6 +3,11 @@ title: "IT 감리 — 시스템 운영 및 유지보수 감리"
 date: 2026-07-11T11:37:42+09:00
 tags: ["정보전략", "IT감리", "시스템운영감리", "유지보수감리", "전자정부법", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 137회 (it-audit-operation-maintenance)", "PECS 134회 (bigdata-audit-checklist)", "PECS 138회 (cloud-audit-nia-guideline)", "PEIM 134회 (cloud-transition-audit)"]
+core_topic_refs: ["mgmt/topic29-4", "se/topic10-2"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # IT 감리 — 시스템 운영 및 유지보수 감리 서브노트

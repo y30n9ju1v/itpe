@@ -3,6 +3,11 @@ title: "접근통제 정책(MAC/DAC/RBAC/ABAC)과 보안운영체제(Secure OS)"
 date: 2026-07-11T11:38:05+09:00
 tags: ["보안", "접근통제", "MAC", "DAC", "RBAC", "ABAC", "SecureOS", "SELinux", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 137회 (secure-os)", "PECS 135회 (access-control-policy)"]
+core_topic_refs: ["security/topic9-1"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 접근통제 정책(MAC/DAC/RBAC/ABAC)과 보안운영체제(Secure OS) 서브노트
@@ -11,7 +16,6 @@ draft: false
 > - **식·인·인** (접근통제 3단계 절차: **식**별 Identification → **인**증 Authentication → **인**가 Authorization)
 > - **M·D·R·A** (4대 접근통제 정책: **M**AC(시스템강제) - **D**AC(소유자결정) - **R**BAC(역할기반) - **A**BAC(속성기반동적))
 > - **T·보·참·정** (Secure OS 4대 구성요소: **T**CB, **보**안커널, **참**조모니터, **정**책DB)
-> - **No R·No W** (Bell-LaPadula 2대 규칙: **No** **R**ead Up-하향읽기금지아님·상향읽기금지, **No** **W**rite Down-하향쓰기금지)
 
 ---
 

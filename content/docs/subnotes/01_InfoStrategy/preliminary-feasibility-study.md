@@ -3,6 +3,11 @@ title: "공공기관 정보화사업 예비타당성 조사"
 date: 2026-07-12T15:23:43+09:00
 tags: ["정보전략", "IT경영", "예비타당성조사", "예타", "국가재정법", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["mgmt/topic28-1"]
+source_status: "핵토 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 공공기관 정보화사업 예비타당성 조사 서브노트

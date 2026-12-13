@@ -3,6 +3,11 @@ title: "TTPs(MITRE ATT&CK)와 공격표면·측면이동"
 date: 2026-07-11T11:38:05+09:00
 tags: ["보안", "TTPs", "MITREATTCK", "공격표면", "측면이동", "위협인텔리전스", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 138회 (attack-surface-lateral-movement)", "PEIM 138회 (ttps)"]
+core_topic_refs: ["security/topic24-7"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # TTPs(MITRE ATT&CK)와 공격표면·측면이동 서브노트
@@ -11,8 +16,6 @@ draft: false
 > - **전·기·절** (TTPs 3계층, 위→구체 순: **전**술 Tactics-왜, **기**법 Techniques-어떻게, **절**차 Procedures-무엇을)
 > - **네·소·물·인·클** (공격 표면 5대 유형: **네**트워크, **소**프트웨어, **물**리적, **인**적, **클**라우드/SaaS)
 > - **초·탐·자·권·이·지·목** (측면이동 7단계: **초**기접근→내부**탐**색→**자**격증명수집→**권**한상승→측면**이**동실행→**지**속성확보→**목**표달성)
-> - **정·무·전·익·설·C2·목** (Cyber Kill Chain 7단계: **정**찰→**무**기화→**전**달→**익**스플로잇→**설**치→**C2** 통신→**목**표달성)
-> - **A·P·T** (APT 3대 특성: **A**dvanced 제로데이·커스텀 악성코드, **P**ersistent 수개월~수년 지속·발각회피, **T**hreat 정보유출·파괴·금전피해 목표)
 
 ---
 

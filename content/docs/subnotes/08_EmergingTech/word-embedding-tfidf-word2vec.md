@@ -3,6 +3,11 @@ title: "워드 임베딩 (TF-IDF, Word2Vec)"
 date: 2026-07-12T18:15:39+09:00
 tags: ["최신기술", "AI", "자연어처리", "워드임베딩", "TF-IDF", "Word2Vec", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["algo/topic23-1"]
+source_status: "핵토 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 워드 임베딩 (TF-IDF, Word2Vec) 서브노트

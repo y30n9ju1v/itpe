@@ -3,6 +3,11 @@ title: "MLOps와 DevOps 비교"
 date: 2026-07-11T11:37:46+09:00
 tags: ["소프트웨어공학", "개발방법론", "MLOps", "DevOps", "CT", "드리프트", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 138회 (mlops-vs-devops)", "PECS 134회 (platform-engineering)", "PECS 140회 (ci-cd)", "PEIM 136회 (devops-pros-cons)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # MLOps와 DevOps 비교 서브노트

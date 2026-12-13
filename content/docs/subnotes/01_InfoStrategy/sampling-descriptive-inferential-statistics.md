@@ -3,6 +3,11 @@ title: "표본추출과 기술통계·추론통계"
 date: 2026-07-12T13:26:19+09:00
 tags: ["정보전략", "통계학", "표본추출", "기술통계", "추론통계", "점추정", "구간추정", "왜도", "첨도", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["stat/topic3-1", "stat/topic3-4", "stat/topic3-2"]
+source_status: "핵토 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 표본추출과 기술통계·추론통계 서브노트

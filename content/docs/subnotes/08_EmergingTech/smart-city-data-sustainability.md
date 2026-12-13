@@ -3,6 +3,11 @@ title: "스마트시티 데이터 거버넌스 및 지속가능성"
 date: 2026-07-11T11:38:09+09:00
 tags: ["최신기술", "스마트시티", "데이터거버넌스", "ESG", "IoT", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 135회 (smart-city-sustainability)", "PECS 135회 (smart-city-data-governance)"]
+core_topic_refs: ["stat/topic11-4"]
+source_status: "기출+핵토 통합"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 스마트시티 데이터 거버넌스 및 지속가능성 서브노트

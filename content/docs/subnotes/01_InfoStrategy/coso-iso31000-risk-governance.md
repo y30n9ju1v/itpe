@@ -3,6 +3,11 @@ title: "내부통제 COSO 프레임워크와 위험관리 ISO 31000"
 date: 2026-07-12T15:23:43+09:00
 tags: ["정보전략", "컴플라이언스", "COSO", "ISO31000", "내부통제", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["mgmt/topic2-1"]
+source_status: "핵토 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 내부통제 COSO 프레임워크와 위험관리 ISO 31000 서브노트

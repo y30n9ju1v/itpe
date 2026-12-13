@@ -3,6 +3,11 @@ title: "웹 취약점 표준 가이드라인 OWASP Top 10"
 date: 2026-07-11T11:26:36+09:00
 tags: ["보안", "애플리케이션보안", "OWASP", "SQL인젝션", "XSS", "SSRF", "시큐어코딩", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 138회 (llm-security-threats-owasp)", "PEIM 136회 (owasp-llm-top10)"]
+core_topic_refs: ["security/topic25-1", "security/topic13-1"]
+source_status: "기출+핵토 통합"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 웹 취약점 표준 가이드라인 OWASP Top 10 서브노트

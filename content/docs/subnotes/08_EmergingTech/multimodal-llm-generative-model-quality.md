@@ -3,6 +3,11 @@ title: "멀티모달 LLM, VAE 생성모델 및 학습데이터 품질검증"
 date: 2026-07-11T11:38:09+09:00
 tags: ["최신기술", "AI", "멀티모달", "VAE", "생성모델", "데이터품질", "TTA표준", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 135회·PECS 134회·PECS 137회 (multimodal-llm)", "PECS 135회·PECS 140회 (multimodal-data-quality)", "PEIM 135회 (vae-variational-autoencoder)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 멀티모달 LLM, VAE 생성모델 및 학습데이터 품질검증 서브노트
@@ -11,7 +16,6 @@ draft: false
 > - **인·크·프·디** (멀티모달 LLM 4대 구성요소: **인**코더(모달리티별 임베딩), **크**로스어텐션, **프**로젝션 레이어(공통 공간 정렬), **디**코더(텍스트 생성))
 > - **정·완·일·다·적·윤** (TTAK.KO-10.1558 멀티모달 데이터 6대 품질특성: **정**확성, **완**전성, **일**관성, **다**양성, **적**합성, **윤**리성)
 > - **μ·σ·재·KL** (VAE 핵심 메커니즘: 인코더가 평균 **μ**·표준편차 **σ** 산출 ➔ **재**매개변수화 트릭 z=μ+εσ ➔ 손실함수에 **KL** 발산 포함)
-> - **FID·IS·CLIP·BLN·LP·PS** (이미지 생성모델 유효성 지표: **F**ID(분포거리)·**IS**(선명도+다양성)·**CLIP** Score(텍스트-이미지 정합)·**B**RISQUE/NIQE(무참조 화질)·**L**PIPS(지각 유사도)·**PS**NR/SSIM(원본대비 화질))
 
 ---
 

@@ -3,6 +3,11 @@ title: "몬테카를로 트리탐색(MCTS) 및 AI의 근본적 한계(차원의 
 date: 2026-07-11T11:38:09+09:00
 tags: ["최신기술", "AI", "MCTS", "차원의저주", "모라벡의역설", "AGI", "ANI", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 135회 (curse-of-dimensionality)", "PECS 135회 (monte-carlo-tree-search)", "PECS 138회 (moravec-paradox)", "PEIM 135회 (ani-agi)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 몬테카를로 트리탐색(MCTS) 및 AI의 근본적 한계 서브노트

@@ -3,6 +3,11 @@ title: "AI 신뢰성 검인증 제도 (CAT)"
 date: 2026-07-11T11:37:42+09:00
 tags: ["정보전략", "AI윤리", "CAT", "AI신뢰성", "검인증", "TTA", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 137회 (ai-cat-certification)", "PEIM 134회 (ai-legal-ethics-technical)", "PECS 140회 (affective-ai)", "PEIM 136회 (ai-ethics-generative-ai)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # AI 신뢰성 검인증 제도 (CAT) 서브노트

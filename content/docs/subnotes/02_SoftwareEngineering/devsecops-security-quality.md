@@ -3,6 +3,11 @@ title: "DevSecOps와 소프트웨어 보안 품질"
 date: 2026-07-11T11:37:46+09:00
 tags: ["소프트웨어공학", "SW품질", "DevSecOps", "SAST", "DAST", "SCA", "보안자동화", "보안설계기준", "보안약점", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 135회 (devsecops)", "PEIM 136회·PECS 140회 (sw-security-quality)", "PECS 134회·PECS 137회 (sp-software-process-quality)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # DevSecOps와 소프트웨어 보안 품질 서브노트
@@ -11,7 +16,6 @@ draft: false
 > - **SAST·DAST·SCA·IAST** (보안 자동화 4대 도구 계열: **SAST**(정적분석), **DAST**(동적분석), **SCA**(오픈소스 구성분석), **IAST**(대화형 런타임분석) — 영문 약어 그대로 암기)
 > - **기·무·부·책·인** (ISO/IEC 25010 보안성 하위 특성: **기**밀성, **무**결성, **부**인방지, **책**임추적성, **인**증성)
 > - **인·접·암·로** (행안부 보안설계 기준 4유형: **인**증·권한관리 설계, **접**근통제 설계, **암**호화 설계, **로**깅·예외처리 설계)
-> - **입·보·시·에·코·캡·API** (행안부/KISA 보안약점 제거 기준 7유형: **입**력데이터 검증및표현, **보**안기능, **시**간및상태, **에**러처리, **코**드오류, **캡**슐화, **API** 오용)
 
 ---
 

@@ -3,6 +3,11 @@ title: "이미지 데이터 어노테이션"
 date: 2026-07-11T11:37:51+09:00
 tags: ["자료처리", "데이터마이닝", "어노테이션", "라벨링", "AI학습데이터", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 134회 (data-annotation)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 이미지 데이터 어노테이션 서브노트

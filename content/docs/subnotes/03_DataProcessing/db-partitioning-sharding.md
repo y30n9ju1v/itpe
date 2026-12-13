@@ -3,6 +3,11 @@ title: "DB 파티셔닝 및 샤딩"
 date: 2026-07-11T11:16:54+09:00
 tags: ["자료처리", "데이터베이스", "파티셔닝", "샤딩", "샤드키", "복제", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 138회 (db-partitioning)"]
+core_topic_refs: ["db/topic18-1", "db/topic18-2"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # DB 파티셔닝 및 샤딩 서브노트

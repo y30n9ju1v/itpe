@@ -3,6 +3,11 @@ title: "제로 트러스트 보안 모델 및 ZTNA"
 date: 2026-07-11T11:19:35+09:00
 tags: ["보안", "제로트러스트", "SDP", "ZTNA", "NIST800-207", "SPA", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 135회·PECS 134회·PECS 135회·PECS 140회 (zero-trust-maturity-model)"]
+core_topic_refs: ["security/topic24-1", "security/topic24-2"]
+source_status: "기출+핵토 통합"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 제로 트러스트 보안 모델 및 ZTNA 서브노트

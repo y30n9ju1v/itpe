@@ -3,6 +3,11 @@ title: "TCP/UDP/SCTP 전송계층 프로토콜 비교"
 date: 2026-07-12T18:13:12+09:00
 tags: ["네트워크", "TCP", "UDP", "SCTP", "멀티스트리밍", "멀티호밍", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["nw/topic8-1", "nw/topic8-6"]
+source_status: "핵토 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # TCP/UDP/SCTP 전송계층 프로토콜 비교 서브노트

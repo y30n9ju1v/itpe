@@ -3,6 +3,11 @@ title: "신경망 학습 3요소 (비용함수·경사하강법·활성화함수
 date: 2026-07-12T18:15:39+09:00
 tags: ["최신기술", "AI", "딥러닝", "비용함수", "경사하강법", "활성화함수", "옵티마이저", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 134회·PECS 140회 (npu-neural-processing-unit)", "PEIM 137회·PEIM 139회 (gnn-graph-neural-network)", "PEIM 138회·PECS 137회 (gpu-tpu)"]
+core_topic_refs: ["algo/topic20-1", "algo/topic21-1", "algo/topic22-1"]
+source_status: "기출+핵토 통합"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 신경망 학습 3요소 (비용함수·경사하강법·활성화함수) 서브노트

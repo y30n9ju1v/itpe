@@ -3,6 +3,11 @@ title: "메모리 인터리빙(Memory Interleaving)"
 date: 2026-07-12T13:24:19+09:00
 tags: ["컴퓨터시스템", "컴퓨터구조", "메모리인터리빙", "MemoryInterleaving", "뱅크", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 137회 (dma-direct-memory-access)", "PECS 140회 (memory-hierarchy)", "PECS 140회 (memory-wall)", "PEIM 134회·PECS 137회·PECS 140회 (high-bandwidth-memory)"]
+core_topic_refs: ["caos/topic14-1"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 메모리 인터리빙(Memory Interleaving) 서브노트

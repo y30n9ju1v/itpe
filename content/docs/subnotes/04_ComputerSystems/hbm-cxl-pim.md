@@ -3,6 +3,11 @@ title: "차세대 초고속 메모리 기술 HBM/CXL/PIM"
 date: 2026-07-11T11:26:36+09:00
 tags: ["컴퓨터시스템", "컴퓨터구조", "HBM", "CXL", "PIM", "MemoryWall", "TSV", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 134회·PECS 137회·PECS 140회 (high-bandwidth-memory)", "PECS 140회 (memory-hierarchy)", "PECS 140회 (memory-wall)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 차세대 초고속 메모리 기술 HBM/CXL/PIM 서브노트

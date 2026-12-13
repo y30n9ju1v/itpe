@@ -3,6 +3,11 @@ title: "VPP향 AI 최적화 기술 (강화학습·GNN·시계열 딥러닝)"
 date: 2026-07-11T11:38:09+09:00
 tags: ["최신기술", "AI", "강화학습", "MDP", "벨만방정식", "GNN", "시계열딥러닝", "VPP", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 139회 (time-series-deep-learning)", "PEIM 137회·PEIM 139회 (gnn-graph-neural-network)", "PEIM 138회·PECS 137회 (gpu-tpu)", "PEIM 140회 (time-series-anomaly-detection)"]
+core_topic_refs: ["algo/topic11-1", "algo/topic11-2", "algo/topic15-2", "algo/topic20-1"]
+source_status: "기출+핵토 통합"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # VPP향 AI 최적화 기술 (강화학습·GNN·시계열 딥러닝) 서브노트
@@ -11,7 +16,6 @@ draft: false
 > - **에·환·상·행·보·정** (강화학습 6대 구성요소: **에**이전트, **환**경, **상**태, **행**동, **보**상, **정**책)
 > - **S·A·P·R·γ** (MDP 5대 구성요소 튜플: **S**tate집합, **A**ction집합, **P**전이확률, **R**eward함수, **γ**할인율)
 > - **집·결·갱** (GNN 메시지 패싱 3단계: 이웃 임베딩 **집**계(Aggregation) → 자신+이웃 **결**합(Combination) → 신경망 **갱**신(Update))
-> - **L·G·T** (시계열 딥러닝 모델 계보: **L**STM(장기의존성) → **G**RU(경량화) → **T**ransformer계열(TFT/Informer, 전역패턴·장기예측))
 
 ---
 

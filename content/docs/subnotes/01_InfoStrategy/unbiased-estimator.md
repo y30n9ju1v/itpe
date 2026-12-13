@@ -3,6 +3,11 @@ title: "불편추정량"
 date: 2026-07-11T11:37:42+09:00
 tags: ["정보전략", "통계학", "불편추정량", "표본분산", "자유도", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 135회 (unbiased-estimator)"]
+core_topic_refs: ["stat/topic3-3"]
+source_status: "기출+핵토 통합"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 불편추정량 서브노트

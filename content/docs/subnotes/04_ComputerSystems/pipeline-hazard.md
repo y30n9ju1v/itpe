@@ -3,6 +3,11 @@ title: "파이프라인 및 해저드"
 date: 2026-07-11T11:19:35+09:00
 tags: ["컴퓨터시스템", "컴퓨터구조", "파이프라인", "해저드", "RISC", "CISC", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 135회 (pipeline-hazard)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 파이프라인 및 해저드 서브노트

@@ -3,6 +3,11 @@ title: "좀비 프로세스와 고아 프로세스"
 date: 2026-09-07T23:11:52+09:00
 tags: ["컴퓨터시스템", "운영체제", "좀비프로세스", "고아프로세스", "리눅스", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 140회 (zombie-process)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 좀비 프로세스와 고아 프로세스 서브노트

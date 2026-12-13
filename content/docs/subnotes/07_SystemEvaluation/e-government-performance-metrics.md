@@ -3,6 +3,11 @@ title: "전자정부 정보시스템 성과 측정지표"
 date: 2026-07-11T14:55:14+09:00
 tags: ["시스템평가", "성과평가", "전자정부", "KPI", "BSC", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 134회 (e-government-performance-metrics)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 전자정부 정보시스템 성과 측정지표 서브노트

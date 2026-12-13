@@ -3,6 +3,11 @@ title: "TPM (Trusted Platform Module)"
 date: 2026-12-13T22:25:00+09:00
 tags: ["정보보안", "TPM", "신뢰근간", "SecureBoot", "PCR", "하드웨어보안", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: []
+source_status: "기출·표준 보강"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # TPM (Trusted Platform Module) 서브노트

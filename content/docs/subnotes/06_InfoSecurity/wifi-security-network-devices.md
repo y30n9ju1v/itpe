@@ -3,6 +3,11 @@ title: "네트워크 보안 장비(방화벽/IDS/IPS/VPN)와 무선랜 보안(WE
 date: 2026-07-11T11:38:05+09:00
 tags: ["보안", "방화벽", "IDS", "IPS", "VPN", "무선보안", "WEP", "WPA", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 134회·PECS 137회 (firewall-ids-ips-vpn)", "PECS 134회 (dynamic-wep-key)"]
+core_topic_refs: ["security/topic16-1", "security/topic16-2"]
+source_status: "기출+핵토 통합"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 네트워크 보안 장비(방화벽/IDS/IPS/VPN)와 무선랜 보안(WEP/WPA) 서브노트

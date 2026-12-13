@@ -3,6 +3,11 @@ title: "트래픽 폴리싱과 트래픽 쉐이핑"
 date: 2026-07-11T11:38:00+09:00
 tags: ["네트워크", "QoS", "트래픽제어", "폴리싱", "쉐이핑", "토큰버킷", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 135회·PECS 140회 (traffic-policing-shaping)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 트래픽 폴리싱과 트래픽 쉐이핑 서브노트

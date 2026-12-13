@@ -3,6 +3,11 @@ title: "교착상태 및 은행가 알고리즘"
 date: 2026-07-11T11:19:35+09:00
 tags: ["컴퓨터시스템", "운영체제", "교착상태", "데드락", "은행가알고리즘", "기아상태", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 134회·PECS 138회 (deadlock)", "PEIM 138회 (banker-algorithm)", "PECS 137회 (starvation-deadlock)", "PECS 140회 (hrn-scheduling)"]
+core_topic_refs: ["caos/topic3-2", "caos/topic6-1", "caos/topic7-1"]
+source_status: "기출+핵토 통합"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 교착상태 및 은행가 알고리즘 서브노트

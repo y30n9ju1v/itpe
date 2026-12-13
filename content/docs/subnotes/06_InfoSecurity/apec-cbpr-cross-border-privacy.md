@@ -3,6 +3,11 @@ title: "APEC CBPR (국경 간 프라이버시 규칙)"
 date: 2026-12-13T22:25:00+09:00
 tags: ["정보보안", "개인정보보호", "CBPR", "APEC", "국외이전", "프라이버시9원칙", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 138회 (ai-privacy-issues)"]
+core_topic_refs: ["security/topic18-1", "security/topic18-4", "security/topic18-6"]
+source_status: "기출+핵토 통합"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # APEC CBPR (국경 간 프라이버시 규칙) 서브노트

@@ -3,6 +3,11 @@ title: "AI 적대적 공격 및 프라이버시 보호"
 date: 2026-07-11T11:19:35+09:00
 tags: ["보안", "인공지능보안", "적대적공격", "차분프라이버시", "동형암호", "연합학습", "AIRedTeam", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 134회·PEIM 138회·PECS 134회·PECS 138회 (pet-privacy-enhancing-technology)", "PECS 138회 (ai-privacy-issues)", "PEIM 138회 (generative-ai-user-protection)", "PEIM 138회 (model-inversion-attack)"]
+core_topic_refs: ["algo/topic24-1", "security/topic18-4", "security/topic18-6"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # AI 적대적 공격 및 프라이버시 보호 서브노트

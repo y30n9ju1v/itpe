@@ -3,6 +3,11 @@ title: "PCA와 LDA 차원축소"
 date: 2026-07-12T13:26:19+09:00
 tags: ["정보전략", "통계학", "차원축소", "PCA", "LDA", "고유벡터", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["stat/topic5-1"]
+source_status: "핵토 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # PCA와 LDA 차원축소 서브노트

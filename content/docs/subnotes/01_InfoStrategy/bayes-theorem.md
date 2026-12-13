@@ -3,6 +3,11 @@ title: "베이즈 정리"
 date: 2026-07-11T11:16:54+09:00
 tags: ["정보전략", "통계학", "베이즈정리", "사전확률", "사후확률", "우도", "나이브베이즈", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 138회 (bayes-theorem)"]
+core_topic_refs: ["stat/topic7-1"]
+source_status: "기출+핵토 통합"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 베이즈 정리 서브노트

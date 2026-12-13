@@ -3,6 +3,11 @@ title: "공공 클라우드 조달제도 (안전성 검토 및 디지털서비�
 date: 2026-07-11T11:38:09+09:00
 tags: ["최신기술", "법규정책", "클라우드", "CSAP", "디지털서비스전문계약", "공공조달", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 134회 (cloud-service-safety-review)", "PECS 137회 (digital-service-contract)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 공공 클라우드 조달제도 (안전성 검토 및 디지털서비스 전문계약제도) 서브노트

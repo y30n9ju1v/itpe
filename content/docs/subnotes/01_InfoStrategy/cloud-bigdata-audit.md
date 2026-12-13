@@ -3,6 +3,11 @@ title: "클라우드·빅데이터 지능정보기술 감리"
 date: 2026-07-11T11:37:42+09:00
 tags: ["정보전략", "IT감리", "클라우드감리", "빅데이터감리", "CSAP", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 134회 (bigdata-audit-checklist)", "PECS 138회 (cloud-audit-nia-guideline)", "PEIM 134회 (cloud-transition-audit)", "PEIM 136회 (pmo-vs-audit)"]
+core_topic_refs: ["mgmt/topic29-5"]
+source_status: "기출+핵토 통합"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 클라우드·빅데이터 지능정보기술 감리 서브노트
@@ -11,7 +16,6 @@ draft: false
 > - **계·이·운** (클라우드 전환 3단계 감리: **계**획설계 → **이**전구현 → **운**영안정화)
 > - **수·저·처·분·시** (빅데이터 분석단계 5단계 점검: **수**집 → **저**장 → **처**리 → **분**석 → **시**각화)
 > - **신·이·활·하** (클라우드 정보화사업 4유형: **신**규개발, **이**관, **활**용(서비스구독), **하**이브리드)
-> - **6R** (전환 전략: Rehost·Replatform·Repurchase·Refactor·Retire·Retain)
 
 ---
 

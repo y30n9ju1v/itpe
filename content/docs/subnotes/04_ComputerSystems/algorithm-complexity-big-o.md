@@ -3,6 +3,11 @@ title: "알고리즘 복잡도와 O-Notation"
 date: 2026-07-11T11:37:56+09:00
 tags: ["컴퓨터시스템", "알고리즘", "복잡도", "O표기법", "정렬알고리즘", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 134회 (big-o-notation)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 알고리즘 복잡도와 O-Notation 서브노트

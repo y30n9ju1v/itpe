@@ -3,6 +3,11 @@ title: "스택과 큐: 입출력 원리와 순환큐 구현"
 date: 2026-07-12T18:15:41+09:00
 tags: ["자료처리", "자료구조", "스택", "큐", "순환큐", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["algo/topic5-1"]
+source_status: "핵토 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 스택과 큐: 입출력 원리와 순환큐 구현 서브노트

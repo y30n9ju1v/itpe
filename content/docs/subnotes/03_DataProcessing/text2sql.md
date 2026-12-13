@@ -3,6 +3,11 @@ title: "TEXT2SQL: 자연어의 SQL 변환"
 date: 2026-07-11T11:37:51+09:00
 tags: ["자료처리", "DBMS", "TEXT2SQL", "LLM", "데이터민주화", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 137회 (text2sql)", "PEIM 134회 (static-dynamic-sql)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # TEXT2SQL: 자연어의 SQL 변환 서브노트

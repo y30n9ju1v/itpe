@@ -3,6 +3,11 @@ title: "OLAP vs OLTP: 비교와 분리운영"
 date: 2026-07-12T15:35:09+09:00
 tags: ["데이터처리", "데이터웨어하우스", "OLAP", "OLTP", "분석DB", "운영DB", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["stat/topic13-1"]
+source_status: "핵토 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # OLAP vs OLTP: 비교와 분리운영 서브노트

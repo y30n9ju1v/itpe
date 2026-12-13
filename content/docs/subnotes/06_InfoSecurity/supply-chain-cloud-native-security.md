@@ -3,6 +3,11 @@ title: "공급망 보안(SBOM)과 클라우드 네이티브 보안(CNAPP)"
 date: 2026-07-11T11:38:05+09:00
 tags: ["보안", "공급망보안", "SBOM", "클라우드네이티브", "CNAPP", "DevSecOps", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 137회 (cloud-native-security)", "PEIM 136회 (supply-chain-security)", "PEIM 134회·PECS 134회 (sbom)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 공급망 보안(SBOM)과 클라우드 네이티브 보안(CNAPP) 서브노트
@@ -11,7 +16,6 @@ draft: false
 > - **SW·HW·서·오** (공급망 보안 4대 위협 유형: **SW**공급망공격, **HW**공급망공격, **서**비스공급망공격, **오**픈소스취약점)
 > - **명·최·침** (제로트러스트의 공급망 적용 3원칙: **명**시적검증, **최**소권한, **침**해가정)
 > - **C·C·C·C** (4C 보안모델 계층: **C**ode-**C**ontainer-**C**luster-**C**loud)
-> - **CS·CW** (CNAPP 구성: **CS**PM 설정오류탐지 + **CW**PP 런타임워크로드보호)
 
 ---
 

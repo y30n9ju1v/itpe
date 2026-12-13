@@ -3,6 +3,11 @@ title: "잭나이프 기법 (Jackknife Resampling)"
 date: 2026-09-07T23:11:14+09:00
 tags: ["정보전략", "통계학", "잭나이프", "리샘플링", "편향추정", "분산추정", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 140회 (jackknife-resampling)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 잭나이프 기법 (Jackknife Resampling) 서브노트

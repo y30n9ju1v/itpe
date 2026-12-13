@@ -3,6 +3,11 @@ title: "영상압축기법 (무손실·손실·혼합)"
 date: 2026-07-11T11:37:56+09:00
 tags: ["컴퓨터시스템", "하드웨어시스템", "영상압축", "손실압축", "H.264", "HEVC", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 137회 (video-compression)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 영상압축기법 (무손실·손실·혼합) 서브노트

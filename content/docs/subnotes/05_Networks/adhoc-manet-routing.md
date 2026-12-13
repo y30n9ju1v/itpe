@@ -3,6 +3,11 @@ title: "Ad-hoc 네트워킹 라우팅 프로토콜"
 date: 2026-07-12T18:13:12+09:00
 tags: ["네트워크", "Ad-hoc", "MANET", "AODV", "DSR", "OLSR", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 134회·PEIM 137회 (igp-egp-routing)"]
+core_topic_refs: ["nw/topic13-1"]
+source_status: "기출+핵토 통합"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # Ad-hoc 네트워킹 라우팅 프로토콜 서브노트

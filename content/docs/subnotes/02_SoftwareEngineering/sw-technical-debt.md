@@ -3,6 +3,11 @@ title: "소프트웨어 기술 부채(SW Technical Debt)"
 date: 2026-07-11T11:37:46+09:00
 tags: ["소프트웨어공학", "SW품질", "기술부채", "리팩토링", "Fowler사분면", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 135회·PEIM 139회 (sw-technical-debt)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 소프트웨어 기술 부채 서브노트

@@ -3,6 +3,11 @@ title: "CRUD 매트릭스 (데이터 모델링 상관 분석)"
 date: 2026-12-13T22:25:00+09:00
 tags: ["자료처리", "데이터모델링", "CRUD매트릭스", "상관분석", "정합성검증", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["db/topic1-1", "db/topic20-3", "stat/topic6-1"]
+source_status: "핵토 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # CRUD 매트릭스 (데이터 모델링 상관 분석) 서브노트

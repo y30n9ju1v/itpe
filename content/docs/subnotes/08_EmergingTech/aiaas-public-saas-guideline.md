@@ -3,6 +3,11 @@ title: "AIaaS 및 공공부문 SaaS 이용 가이드라인"
 date: 2026-07-11T11:38:09+09:00
 tags: ["최신기술", "클라우드", "AIaaS", "SaaS", "공공클라우드", "CSAP", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 134회 (public-sector-saas-guideline)", "PECS 134회 (hyperscale-ai-public-guideline)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # AIaaS 및 공공부문 SaaS 이용 가이드라인 서브노트

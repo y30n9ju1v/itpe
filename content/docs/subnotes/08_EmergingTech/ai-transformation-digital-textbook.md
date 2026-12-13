@@ -3,6 +3,11 @@ title: "AI 기반 디지털 전환(AX) 및 AI 디지털교과서"
 date: 2026-07-11T11:38:09+09:00
 tags: ["최신기술", "AI", "AX", "디지털전환", "AI디지털교과서", "에듀테크", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 136회 (ai-transformation-ax)", "PEIM 135회 (ai-digital-textbook)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # AI 기반 디지털 전환(AX) 및 AI 디지털교과서 서브노트

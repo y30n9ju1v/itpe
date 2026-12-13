@@ -3,6 +3,11 @@ title: "Transformer, Self-Attention, MoE"
 date: 2026-07-11T11:38:09+09:00
 tags: ["최신기술", "AI", "Transformer", "Self-Attention", "MoE", "차등트랜스포머", "LLM", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 138회 (self-attention-mechanism)", "PEIM 137회 (transformer-moe)"]
+core_topic_refs: ["algo/topic23-3"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # Transformer, Self-Attention, MoE 서브노트
@@ -11,7 +16,6 @@ draft: false
 > - **Q·K·V** (Self-Attention 3대 학습 가중치 행렬: Query 찾고자 하는 정보, Key 정보의 인덱스, Value 실제 전달 내용)
 > - **임·인·디·출** (Transformer 원논문 처리 파이프라인 순서: **임**베딩+위치인코딩 ➔ **인**코더 Self-Attention+FFN ➔ **디**코더 Masked/Cross-Attention+FFN ➔ **출**력 시퀀스)
 > - **게·전·가** (MoE 3단계 추론 흐름: **게**이팅 네트워크(Router)가 상위 K개 선택 ➔ 선택된 **전**문가(Expert) 병렬 처리 ➔ **가**중 합산 출력)
-> - **A1·λ·A2** (차등 트랜스포머 노이즈 캔슬링 연산: 독립 어텐션맵 **A1**, 학습가능 차감비율 **λ**, 공통 노이즈 상쇄용 두번째 맵 **A2** → DiffAttn=(A1-λA2)·V)
 
 ---
 

@@ -3,6 +3,11 @@ title: "ITSM/ISO20000과 ITIL 서비스관리, 인시던트·문제·포트폴�
 date: 2026-07-12T15:23:43+09:00
 tags: ["정보전략", "IT경영", "ITSM", "ITIL", "ISO20000", "서비스포트폴리오", "인시던트관리", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["mgmt/topic12-2", "mgmt/topic12-1"]
+source_status: "핵토 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # ITSM/ISO20000과 ITIL 서비스관리, 인시던트·문제·포트폴리오 관리 서브노트

@@ -3,6 +3,11 @@ title: "CC(Common Criteria) 공통평가기준"
 date: 2026-07-11T11:38:05+09:00
 tags: ["보안", "CC", "공통평가기준", "EAL", "보안인증", "ISO15408", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 136회 (common-criteria-cc)"]
+core_topic_refs: ["security/topic20-1"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # CC(Common Criteria) 공통평가기준 서브노트

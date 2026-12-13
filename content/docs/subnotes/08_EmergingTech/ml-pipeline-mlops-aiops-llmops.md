@@ -3,6 +3,11 @@ title: "머신러닝 파이프라인 및 MLOps·AIOps·LLMOps"
 date: 2026-07-12T18:15:39+09:00
 tags: ["최신기술", "AI", "MLOps", "AIOps", "LLMOps", "머신러닝파이프라인", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 138회 (mlops-vs-devops)"]
+core_topic_refs: ["algo/topic16-2", "algo/topic16-1"]
+source_status: "기출+핵토 통합"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 머신러닝 파이프라인 및 MLOps·AIOps·LLMOps 서브노트

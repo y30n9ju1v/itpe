@@ -3,6 +3,11 @@ title: "스토리지 가상화"
 date: 2026-07-11T11:37:56+09:00
 tags: ["컴퓨터시스템", "가상화", "스토리지가상화", "SAN", "NAS", "오브젝트스토리지", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 134회 (storage-virtualization)", "PEIM 140회 (storage-types-block-file-object)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 스토리지 가상화 서브노트

@@ -3,6 +3,11 @@ title: "랜덤 샘플링과 필터링 기법"
 date: 2026-07-12T15:35:09+09:00
 tags: ["데이터처리", "빅데이터", "샘플링", "필터링", "랜덤샘플링", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["stat/topic11-2"]
+source_status: "핵토 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 랜덤 샘플링과 필터링 기법 서브노트

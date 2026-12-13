@@ -3,6 +3,11 @@ title: "MMU 및 가상메모리"
 date: 2026-07-11T11:19:35+09:00
 tags: ["컴퓨터시스템", "운영체제", "가상메모리", "MMU", "TLB", "페이징", "세그멘테이션", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 139회·PECS 138회 (virtual-memory)", "PECS 135회·PECS 137회 (mmu-memory-management-unit)"]
+core_topic_refs: ["caos/topic3-1", "caos/topic3-3"]
+source_status: "기출+핵토 통합"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # MMU 및 가상메모리 서브노트

@@ -3,6 +3,11 @@ title: "빅데이터 시각화"
 date: 2026-07-11T11:37:51+09:00
 tags: ["자료처리", "빅데이터분석", "데이터시각화", "대시보드", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 135회 (bigdata-visualization)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 빅데이터 시각화 서브노트

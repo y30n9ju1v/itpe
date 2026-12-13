@@ -3,6 +3,11 @@ title: "확장성 해싱과 다차원 색인구조"
 date: 2026-07-11T11:37:51+09:00
 tags: ["자료처리", "자료구조론", "확장성해싱", "다차원색인", "R-Tree", "KD-Tree", "HNSW", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 134회 (multidimensional-index)", "PEIM 135회 (extendible-hashing)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 확장성 해싱과 다차원 색인구조 서브노트

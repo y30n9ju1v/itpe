@@ -3,6 +3,11 @@ title: "만리장성 모델 (Chinese Wall / Brewer-Nash Model)"
 date: 2026-12-13T22:25:00+09:00
 tags: ["정보보안", "접근통제", "만리장성모델", "BrewerNash", "이해상충", "보안모델", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["security/topic9-1"]
+source_status: "핵토 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 만리장성 모델 (Chinese Wall / Brewer-Nash Model) 서브노트

@@ -3,6 +3,11 @@ title: "5G 특화망 (이음 5G)"
 date: 2026-09-07T23:11:58+09:00
 tags: ["네트워크", "5G", "특화망", "이음5G", "산업용네트워크", "네트워크슬라이싱", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 140회 (5g-private-network)", "PECS 140회 (5g-network-slicing)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 5G 특화망 (이음 5G) 서브노트

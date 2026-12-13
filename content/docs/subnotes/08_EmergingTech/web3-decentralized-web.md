@@ -3,6 +3,11 @@ title: "웹 3.0 (Web 3.0) 개념과 핵심 기술"
 date: 2026-12-13T22:25:00+09:00
 tags: ["최신기술", "웹3.0", "Web3", "블록체인", "탈중앙화", "DAO", "DID", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["algo/topic24-5"]
+source_status: "핵토 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 웹 3.0 (Web 3.0) 개념과 핵심 기술 서브노트

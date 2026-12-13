@@ -3,6 +3,11 @@ title: "인터미턴트 컴퓨팅"
 date: 2026-07-11T11:37:56+09:00
 tags: ["컴퓨터시스템", "운영체제", "임베디드", "인터미턴트컴퓨팅", "에너지하베스팅", "IoT", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 134회 (intermittent-computing)", "PECS 138회 (neuromorphic-computing)", "PEIM 139회·PECS 135회·PECS 137회 (intelligent-edge-computing)"]
+core_topic_refs: ["caos/topic22-3"]
+source_status: "기출+핵토 통합"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 인터미턴트 컴퓨팅 서브노트

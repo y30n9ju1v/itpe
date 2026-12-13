@@ -3,6 +3,11 @@ title: "데이터 가치평가"
 date: 2026-09-07T23:11:35+09:00
 tags: ["자료처리", "데이터품질", "데이터가치평가", "데이터거래", "데이터산업법", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 135회·PEIM 139회·PEIM 140회 (data-valuation)"]
+core_topic_refs: ["db/topic26-1"]
+source_status: "기출+핵토 통합"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 데이터 가치평가 서브노트

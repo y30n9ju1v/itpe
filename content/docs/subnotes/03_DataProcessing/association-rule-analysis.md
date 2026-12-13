@@ -3,6 +3,11 @@ title: "연관 규칙 분석: 지지도·신뢰도·향상도"
 date: 2026-07-11T11:37:51+09:00
 tags: ["자료처리", "데이터마이닝", "연관규칙", "Apriori", "장바구니분석", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 137회 (association-rule-analysis)"]
+core_topic_refs: ["stat/topic9-2"]
+source_status: "기출+핵토 통합"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 연관 규칙 분석: 지지도·신뢰도·향상도 서브노트

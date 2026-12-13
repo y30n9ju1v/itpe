@@ -3,6 +3,11 @@ title: "조달청 제안서평가 세부기준 개정 및 대형SW사업 전문�
 date: 2026-12-13T22:07:00+09:00
 tags: ["최신기술", "법규정책", "조달청", "제안서평가", "대형SW사업", "전문평가제도", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 136회 (large-sw-proposal-evaluation)", "PEIM 137회 (sw-cost-estimation)"]
+core_topic_refs: ["mgmt/topic27-1"]
+source_status: "기출+핵토 통합"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 조달청 제안서평가 세부기준 개정 및 대형SW사업 전문평가제도 서브노트

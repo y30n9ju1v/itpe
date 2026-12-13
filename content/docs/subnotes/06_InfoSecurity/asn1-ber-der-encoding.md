@@ -3,6 +3,11 @@ title: "ASN.1 Tag 인코딩과 BER/DER/CER 비교"
 date: 2026-07-11T11:38:05+09:00
 tags: ["보안", "ASN.1", "인코딩", "BER", "DER", "X.509", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 138회 (asn1-tag-encoding)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # ASN.1 Tag 인코딩과 BER/DER/CER 비교 서브노트

@@ -3,6 +3,11 @@ title: "개인정보 보호 거버넌스 — PbD·ISO 29100/27701·PIA"
 date: 2026-07-12T13:24:45+09:00
 tags: ["정보보안", "PbD", "ISO29100", "ISO27701", "PIA", "사전적정성검토", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 134회·PEIM 138회·PECS 134회·PECS 138회 (pet-privacy-enhancing-technology)"]
+core_topic_refs: ["security/topic18-6", "security/topic18-8", "security/topic21-1"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 개인정보 보호 거버넌스 — PbD·ISO 29100/27701·PIA 서브노트

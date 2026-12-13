@@ -3,6 +3,11 @@ title: "OPC UA 산업용 통신 표준"
 date: 2026-07-11T11:38:09+09:00
 tags: ["최신기술", "IoT", "스마트팩토리", "OPC-UA", "IIoT", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 137회 (opc-ua)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # OPC UA 산업용 통신 표준 서브노트

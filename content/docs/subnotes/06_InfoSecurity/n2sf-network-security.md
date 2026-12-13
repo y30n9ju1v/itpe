@@ -3,6 +3,11 @@ title: "국가 망 보안체계 N²SF"
 date: 2026-07-11T11:38:05+09:00
 tags: ["보안", "N2SF", "망보안", "국가정보원", "공공보안", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 137회·PECS 140회 (n2sf-network-security)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 국가 망 보안체계 N²SF 서브노트

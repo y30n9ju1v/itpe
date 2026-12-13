@@ -3,6 +3,11 @@ title: "정보보안 3대 목적과 위협 공격 (CIA 트라이어드)"
 date: 2026-07-12T15:26:34+09:00
 tags: ["정보보안", "CIA", "기밀성", "무결성", "가용성", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["security/topic1-1"]
+source_status: "핵토 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 정보보안 3대 목적과 위협 공격 (CIA 트라이어드) 서브노트

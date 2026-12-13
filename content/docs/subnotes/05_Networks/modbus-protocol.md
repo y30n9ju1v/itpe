@@ -3,6 +3,11 @@ title: "MODBUS 산업용 통신 프로토콜"
 date: 2026-07-11T11:38:00+09:00
 tags: ["네트워크", "MODBUS", "산업통신", "OT보안", "ICS", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 137회 (modbus-protocol)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # MODBUS 산업용 통신 프로토콜 서브노트

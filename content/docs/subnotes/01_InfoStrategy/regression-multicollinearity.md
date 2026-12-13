@@ -3,6 +3,11 @@ title: "회귀 분석 및 다중공선성"
 date: 2026-07-11T11:16:54+09:00
 tags: ["정보전략", "통계학", "선형회귀", "다중공선성", "VIF", "Ridge", "Lasso", "로지스틱회귀", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 135회 (regression-homoscedasticity-multicollinearity)"]
+core_topic_refs: ["stat/topic4-1", "stat/topic4-2"]
+source_status: "기출+핵토 통합"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 회귀 분석 및 다중공선성 서브노트

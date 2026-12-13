@@ -3,6 +3,11 @@ title: "프로그램 메모리 영역 및 동적 메모리 관리"
 date: 2026-07-11T11:37:56+09:00
 tags: ["컴퓨터시스템", "운영체제", "메모리구조", "힙", "스택", "메모리누수", "GC", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 138회 (memory-areas)", "PEIM 136회 (dynamic-memory-allocation)", "PEIM 139회·PECS 138회 (virtual-memory)"]
+core_topic_refs: ["caos/topic14-1"]
+source_status: "기출+핵토 통합"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 프로그램 메모리 영역 및 동적 메모리 관리 서브노트

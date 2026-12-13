@@ -3,6 +3,11 @@ title: "메모리 계층구조와 메모리 벽 (Memory Hierarchy & Memory Wall)
 date: 2026-09-07T23:11:52+09:00
 tags: ["컴퓨터시스템", "하드웨어시스템", "메모리계층", "메모리벽", "MemoryWall", "CXL", "HBM", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 140회 (memory-hierarchy)", "PECS 140회 (memory-wall)", "PECS 137회 (dma-direct-memory-access)", "PEIM 134회·PECS 137회·PECS 140회 (high-bandwidth-memory)"]
+core_topic_refs: ["caos/topic14-1"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 메모리 계층구조와 메모리 벽 (Memory Hierarchy & Memory Wall) 서브노트
@@ -11,7 +16,6 @@ draft: false
 > - **레·캐·주·보** (메모리 계층 4단계: **레**지스터, **캐**시, **주**기억장치, **보**조기억장치)
 > - **시·공** (지역성(Locality) 2종: **시**간적 Locality, **공**간적 Locality)
 > - **속·폰·핀·AI** (메모리 벽 발생 4원인: **속**도격차 심화, **폰**노이만 병목, **핀**수·버스폭 물리한계, **AI** 워크로드 메모리집약성)
-> - **풀·팹·디** (CXL 3.0 메모리벽 해소 3요소: **풀**링→공유, **팹**릭(Fabric) 토폴로지, **D**CD 동적용량할당)
 
 ---
 

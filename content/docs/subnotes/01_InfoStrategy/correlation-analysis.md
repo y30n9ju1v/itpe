@@ -3,6 +3,11 @@ title: "상관 분석과 인과관계"
 date: 2026-07-12T13:26:19+09:00
 tags: ["정보전략", "통계학", "상관분석", "피어슨", "스피어만", "켄달", "인과관계", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["stat/topic6-1"]
+source_status: "핵토 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 상관 분석과 인과관계 서브노트

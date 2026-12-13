@@ -3,6 +3,11 @@ title: "코드 리팩토링 및 코드 악취"
 date: 2026-07-11T11:26:36+09:00
 tags: ["소프트웨어공학", "유지보수", "리팩토링", "코드스멜", "발산적변경", "산탄총수술", "클린코드", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: []
+source_status: "기출·표준 보강"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 코드 리팩토링 및 코드 악취 서브노트

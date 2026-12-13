@@ -3,6 +3,11 @@ title: "HDLC 데이터링크 프로토콜"
 date: 2026-07-11T11:38:00+09:00
 tags: ["네트워크", "HDLC", "데이터링크", "프레임구조", "동작모드", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 134회 (hdlc-protocol)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # HDLC 데이터링크 프로토콜 서브노트

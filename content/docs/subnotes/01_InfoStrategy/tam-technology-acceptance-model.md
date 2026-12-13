@@ -3,6 +3,11 @@ title: "기술수용모델 (TAM, Technology Acceptance Model)"
 date: 2026-12-13T22:25:00+09:00
 tags: ["정보전략", "TAM", "기술수용모델", "지각된유용성", "지각된용이성", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: []
+source_status: "기출·표준 보강"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 기술수용모델 (TAM, Technology Acceptance Model) 서브노트

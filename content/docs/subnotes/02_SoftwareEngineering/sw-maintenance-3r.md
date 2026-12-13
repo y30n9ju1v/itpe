@@ -3,6 +3,11 @@ title: "SW 유지보수 및 3R"
 date: 2026-07-11T11:14:19+09:00
 tags: ["소프트웨어공학", "유지보수", "3R", "Lehman법칙", "리팩토링", "교사형무화과나무", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 135회·PEIM 139회 (sw-technical-debt)"]
+core_topic_refs: ["se/topic11-2"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # SW 유지보수 및 3R 서브노트

@@ -3,6 +3,11 @@ title: "배포 전략 및 무중단 배포"
 date: 2026-07-11T11:14:19+09:00
 tags: ["소프트웨어공학", "배포전략", "무중단배포", "롤링배포", "블루그린", "카나리", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 134회·PEIM 139회·PECS 135회 (deployment-strategy)"]
+core_topic_refs: ["se/topic5-3"]
+source_status: "기출+핵토 통합"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 무중단 배포 전략 서브노트

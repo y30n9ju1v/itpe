@@ -3,6 +3,11 @@ title: "DNS 및 DNSSEC 보안"
 date: 2026-07-11T11:19:35+09:00
 tags: ["네트워크", "DNS", "DNSSEC", "캐시포이즈닝", "RRSIG", "DNSKEY", "DoH", "DoT", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 137회 (dns-security)"]
+core_topic_refs: ["nw/topic12-1"]
+source_status: "기출+핵토 통합"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # DNS 및 DNSSEC 보안 서브노트

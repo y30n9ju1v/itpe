@@ -3,6 +3,11 @@ title: "AI 프라이버시 위협: 생명주기별 이슈, 안면인식 결제, 
 date: 2026-07-11T11:38:05+09:00
 tags: ["보안", "AI프라이버시", "안면인식", "딥페이크", "생체인증", "MachineUnlearning", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 138회 (ai-privacy-issues)", "PEIM 138회 (facial-recognition-payment)", "PEIM 139회 (ai-risk)", "PEIM 140회 (ai-frontier-model-security-threat)"]
+core_topic_refs: ["algo/topic12-3"]
+source_status: "기출+핵토 통합"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # AI 프라이버시 위협: 생명주기별 이슈, 안면인식 결제, 딥페이크 서브노트

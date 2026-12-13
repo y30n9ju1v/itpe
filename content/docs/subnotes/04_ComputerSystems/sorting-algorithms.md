@@ -3,6 +3,11 @@ title: "정렬 알고리즘 (선택정렬/삽입정렬/퀵정렬)"
 date: 2026-07-12T18:14:48+09:00
 tags: ["컴퓨터시스템", "알고리즘", "정렬", "퀵정렬", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["algo/topic9-1"]
+source_status: "핵토 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 정렬 알고리즘 서브노트

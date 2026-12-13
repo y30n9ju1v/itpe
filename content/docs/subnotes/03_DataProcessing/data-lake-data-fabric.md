@@ -3,6 +3,11 @@ title: "데이터 레이크와 데이터 패브릭"
 date: 2026-07-12T15:35:09+09:00
 tags: ["데이터처리", "빅데이터", "데이터레이크", "데이터패브릭", "데이터웨어하우스", "메타데이터", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 137회·PEIM 139회 (data-swamp)"]
+core_topic_refs: ["stat/topic14-1", "stat/topic14-2", "stat/topic12-1"]
+source_status: "기출+핵토 통합"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 데이터 레이크와 데이터 패브릭 서브노트

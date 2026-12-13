@@ -3,6 +3,11 @@ title: "가설 검정 및 중심극한정리"
 date: 2026-07-11T11:16:54+09:00
 tags: ["정보전략", "통계학", "중심극한정리", "대수의법칙", "가설검정", "Pvalue", "Ztest", "Ttest", "ANOVA", "CDA", "EDA", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 139회 (law-of-large-numbers-clt)"]
+core_topic_refs: ["stat/topic1-1", "stat/topic1-4", "stat/topic1-5", "stat/topic2-1"]
+source_status: "기출+핵토 통합"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 가설 검정 및 중심극한정리 서브노트

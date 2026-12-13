@@ -3,6 +3,11 @@ title: "TA와 AA (기술 아키텍트 vs 애플리케이션 아키텍트)"
 date: 2026-07-11T11:37:46+09:00
 tags: ["소프트웨어공학", "SW아키텍처", "TA", "AA", "클라우드네이티브", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 138회 (ta-aa-architect)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # TA와 AA 서브노트

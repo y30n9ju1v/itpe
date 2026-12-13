@@ -3,6 +3,11 @@ title: "OT/ICS 보안 — 파듀(Purdue) 모델과 ISA/IEC 62443"
 date: 2026-07-12T15:25:55+09:00
 tags: ["정보보안", "파듀모델", "ISA-IEC62443", "OT보안", "ICS보안", "SCADA", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["security/topic24-4", "security/topic24-5"]
+source_status: "핵토 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # OT/ICS 보안 — 파듀(Purdue) 모델과 ISA/IEC 62443 서브노트

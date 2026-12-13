@@ -3,6 +3,11 @@ title: "피지컬 AI(Physical AI) 기술요소·동향과 VLA(Vision-Language-Ac
 date: 2026-07-12T18:13:12+09:00
 tags: ["신기술", "AI", "피지컬AI", "VLA", "로보틱스", "Sim-to-Real", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 140회·PECS 140회 (physical-ai)"]
+core_topic_refs: ["algo/topic12-2", "algo/topic12-1"]
+source_status: "기출+핵토 통합"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 피지컬 AI(Physical AI) 기술요소·동향과 VLA(Vision-Language-Action) 모델 서브노트

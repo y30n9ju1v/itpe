@@ -3,6 +3,11 @@ title: "데이터 옵저버빌리티와 데이터 늪"
 date: 2026-07-11T11:37:51+09:00
 tags: ["자료처리", "데이터품질", "데이터관측가능성", "데이터늪", "데이터레이크", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 138회 (data-observability)", "PEIM 137회·PEIM 139회 (data-swamp)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 데이터 옵저버빌리티와 데이터 늪 서브노트

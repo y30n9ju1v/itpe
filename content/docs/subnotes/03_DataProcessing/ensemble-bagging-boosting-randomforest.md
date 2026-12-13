@@ -3,6 +3,11 @@ title: "앙상블 기법: 배깅·부스팅·랜덤포레스트"
 date: 2026-07-12T15:35:09+09:00
 tags: ["데이터처리", "머신러닝", "앙상블", "배깅", "부스팅", "랜덤포레스트", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["stat/topic11-1"]
+source_status: "핵토 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 앙상블 기법: 배깅·부스팅·랜덤포레스트 서브노트

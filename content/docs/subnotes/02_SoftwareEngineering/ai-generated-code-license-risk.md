@@ -3,6 +3,11 @@ title: "AI 생성 코드·오픈웨이트 모델의 오픈소스 라이선스 �
 date: 2026-09-07T23:11:28+09:00
 tags: ["소프트웨어공학", "개발방법론", "오픈소스라이선스", "AI생성코드", "라이선스오염", "SBOM", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 140회 (ai-generated-code-license-risk)", "PEIM 134회 (opensource-license-change)", "PEIM 134회·PECS 134회 (sbom)", "PEIM 139회 (ai-risk)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # AI 생성 코드·오픈웨이트 모델의 오픈소스 라이선스 리스크 서브노트

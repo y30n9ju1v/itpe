@@ -3,6 +3,11 @@ title: "IT 투자관리, BSC 전략맵, IT 생산성 패러독스와 운영성�
 date: 2026-07-12T15:23:43+09:00
 tags: ["정보전략", "IT경영", "IT투자관리", "BSC", "IT-BSC", "생산성패러독스", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["mgmt/topic3-3", "mgmt/topic3-2"]
+source_status: "핵토 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # IT 투자관리, BSC 전략맵, IT 생산성 패러독스와 운영성과관리 서브노트

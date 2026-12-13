@@ -3,6 +3,11 @@ title: "경영전략 분석 프레임워크: SWOT/STP/3C/PEST/MECE/LISS"
 date: 2026-07-12T15:23:43+09:00
 tags: ["정보전략", "IT경영", "SWOT", "PEST", "3C", "MECE", "LISS", "STP", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["mgmt/topic7-3", "mgmt/topic7-1", "mgmt/topic7-2"]
+source_status: "핵토 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 경영전략 분석 프레임워크: SWOT/STP/3C/PEST/MECE/LISS 서브노트
@@ -11,7 +16,6 @@ draft: false
 > - **강·약·기·위** (SWOT 4요소: **강**점 Strengths, **약**점 Weaknesses, **기**회 Opportunities, **위**협 Threats)
 > - **세·타·포** (마케팅 STP 3단계: **세**분화 Segmentation, **타**게팅 Targeting, **포**지셔닝 Positioning)
 > - **자·고·경** (3C 3주체: **자**사 Company, **고**객 Customer, **경**쟁사 Competitor)
-> - **정·경·사·기** (PEST 4대 거시환경: **정**치 Political, **경**제 Economic, **사**회 Social, **기**술 Technological)
 
 ---
 

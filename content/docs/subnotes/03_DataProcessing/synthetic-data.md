@@ -3,6 +3,11 @@ title: "합성데이터 (Synthetic Data)"
 date: 2026-09-07T23:11:35+09:00
 tags: ["자료처리", "데이터마이닝", "합성데이터", "GAN", "데이터증강", "프라이버시보호", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 140회 (synthetic-data)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 합성데이터 서브노트

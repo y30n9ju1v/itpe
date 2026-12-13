@@ -3,6 +3,11 @@ title: "OWASP LLM Top 10 2023 아카이브, 프롬프트 인젝션 및 Model DoS
 date: 2026-07-11T11:38:05+09:00
 tags: ["보안", "LLM보안", "OWASP", "프롬프트인젝션", "ModelDoS", "AI보안", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 136회 (owasp-llm-top10)", "PEIM 138회 (prompt-injection)", "PECS 138회 (llm-security-threats-owasp)", "PECS 138회 (model-dos-llm-attack)"]
+core_topic_refs: ["security/topic12-5", "security/topic25-1"]
+source_status: "기출+핵토 통합"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # OWASP LLM Top 10 2023 아카이브, 프롬프트 인젝션 및 Model DoS 서브노트

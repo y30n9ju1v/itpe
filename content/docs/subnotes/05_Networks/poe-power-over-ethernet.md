@@ -3,6 +3,11 @@ title: "PoE (Power over Ethernet)"
 date: 2026-07-11T11:38:00+09:00
 tags: ["네트워크", "PoE", "IEEE802.3", "유선네트워크", "전력공급", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 134회 (poe-power-over-ethernet)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # PoE (Power over Ethernet) 서브노트

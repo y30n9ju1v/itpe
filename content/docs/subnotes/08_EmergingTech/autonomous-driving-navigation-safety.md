@@ -3,6 +3,11 @@ title: "자율주행(ADAS/ADS), AI 안전표준(ISO/PAS 8800) 및 자율운항�
 date: 2026-07-11T11:38:09+09:00
 tags: ["최신기술", "자율주행", "ADAS", "ADS", "ISO8800", "스마트선박", "MASS", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 138회 (iso-pas-8800-ai-safety)", "PECS 138회 (adas-ads-autonomous-driving)", "PECS 138회·PECS 140회 (smart-ship-autonomous-navigation)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 자율주행(ADAS/ADS), AI 안전표준(ISO/PAS 8800) 및 자율운항선박 서브노트
@@ -11,8 +16,6 @@ draft: false
 > - **인·판·제** (ADS 3단계 핵심 처리 구성: **인**지 Perception(카메라/LiDAR/RADAR) ➔ **판**단 Planning(경로계획) ➔ **제**어 Control(조향/가감속))
 > - **26262·SOTIF·8800** (자율주행 안전표준 3단계 확장 관계: ISO **26262**(결함 대응) ➔ ISO 21448 **SOTIF**(성능한계 대응) ➔ ISO/PAS **8800**(AI 불확실성·편향 추가 대응))
 > - **차·선·자** (SAE Level 0~2(ADAS) vs 3~5(ADS) 구분: Level3=조건부(**차**량 요청시 개입), Level4=특정지역(**선**택적 무인), Level5=**자**율(전조건))
-> - **초·관·정·정·최** (자율운항선박 보안성숙도 5단계: **초**기(Ad-hoc), **관**리(Managed), 전사 표준화 **정**의(Defined), **정**량관리(Quantitative), **최**적화(Optimizing))
-> - **망·인·암·침·패·물·사** (자율운항선박 7대 사이버보안 보호기술: **망**분리/세분화, **인**증(MFA/RBAC), **암**호화통신(TLS/VPN), **침**입탐지(IDS/IPS), **패**치관리(서명검증), **물**리보안, **사**고대응·복구(Fail-safe))
 
 ---
 

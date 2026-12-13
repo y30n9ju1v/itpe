@@ -3,6 +3,11 @@ title: "OS 동기화 기법"
 date: 2026-07-11T11:19:35+09:00
 tags: ["컴퓨터시스템", "운영체제", "임계영역", "뮤텍스", "세마포어", "우선순위역전", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 139회·PECS 138회 (os-synchronization)", "PECS 135회·PECS 137회 (priority-inversion)", "PECS 137회 (secure-os)", "PEIM 136회 (ipc-inter-process-communication)"]
+core_topic_refs: ["caos/topic9-1"]
+source_status: "기출+핵토 통합"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # OS 동기화 기법 서브노트

@@ -3,6 +3,11 @@ title: "메타버스 및 IoT 디지털 트윈"
 date: 2026-07-11T11:24:18+09:00
 tags: ["최신기술", "IoT", "디지털트윈", "엣지컴퓨팅", "MEC", "CPS", "스마트팩토리", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 139회·PECS 135회·PECS 137회 (intelligent-edge-computing)", "PECS 137회 (opc-ua)"]
+core_topic_refs: ["mgmt/topic16-1"]
+source_status: "기출+핵토 통합"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 메타버스 및 IoT 디지털 트윈 서브노트

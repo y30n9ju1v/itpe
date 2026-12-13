@@ -3,6 +3,11 @@ title: "Lean UX의 개념과 원칙, 적용 프로세스"
 date: 2026-07-12T15:23:43+09:00
 tags: ["정보전략", "IT경영", "LeanUX", "애자일", "UX", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["mgmt/topic9-1"]
+source_status: "핵토 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # Lean UX의 개념과 원칙, 적용 프로세스 서브노트

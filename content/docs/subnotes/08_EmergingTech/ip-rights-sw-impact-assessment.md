@@ -3,6 +3,11 @@ title: "지식재산권 종류 및 소프트웨어 영향평가"
 date: 2026-07-11T11:38:09+09:00
 tags: ["최신기술", "법규정책", "지식재산권", "저작권", "SW영향평가", "SW진흥법", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 137회 (sw-impact-assessment)", "PECS 135회 (intellectual-property-rights)"]
+core_topic_refs: ["algo/topic24-7"]
+source_status: "기출+핵토 통합"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 지식재산권 종류 및 소프트웨어 영향평가 서브노트

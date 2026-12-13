@@ -3,6 +3,11 @@ title: "하드웨어 벤치마크 테스트(BMT) 및 도입검증 절차"
 date: 2026-07-11T11:24:18+09:00
 tags: ["시스템평가", "하드웨어사이징", "BMT", "PoC", "TPC", "SPECint", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 138회 (benchmark-poc-pilot)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 하드웨어 벤치마크 테스트(BMT) 및 도입검증 절차 서브노트

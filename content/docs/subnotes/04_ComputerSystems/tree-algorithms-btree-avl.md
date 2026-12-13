@@ -3,6 +3,11 @@ title: "트리 자료구조 알고리즘 (B트리/이진트리 순회/AVL트리)
 date: 2026-07-12T18:14:48+09:00
 tags: ["컴퓨터시스템", "알고리즘", "트리", "B트리", "AVL트리", "이진트리순회", "서브노트"]
 draft: false
+past_exam_refs: []
+core_topic_refs: ["algo/topic8-3", "algo/topic8-1", "algo/topic8-2"]
+source_status: "핵토 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # 트리 자료구조 알고리즘 서브노트

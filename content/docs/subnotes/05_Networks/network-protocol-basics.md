@@ -3,6 +3,11 @@ title: "네트워크 프로토콜 기본 개념"
 date: 2026-07-11T11:38:00+09:00
 tags: ["네트워크", "네트워크프로토콜", "신택스", "시맨틱스", "타이밍", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 134회 (network-protocol)", "PECS 140회 (asic)", "PECS 134회 (hdlc-protocol)", "PECS 134회 (osi-7-layer)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 네트워크 프로토콜 기본 개념 서브노트

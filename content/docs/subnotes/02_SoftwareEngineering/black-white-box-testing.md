@@ -3,6 +3,11 @@ title: "블랙박스 & 경계값 테스트"
 date: 2026-07-11T11:14:19+09:00
 tags: ["소프트웨어공학", "SW테스트", "블랙박스", "화이트박스", "경계값분석", "동등분할", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 134회·PEIM 139회 (sw-testing)", "PEIM 137회 (dynamic-testing)"]
+core_topic_refs: ["se/topic9-6", "se/topic8-1", "se/topic9-7"]
+source_status: "기출+핵토 통합"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 블랙박스 & 화이트박스 테스트 서브노트

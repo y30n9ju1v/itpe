@@ -3,6 +3,11 @@ title: "안티드론 시스템 프레임워크 (TTAK.KO-10.1460)"
 date: 2026-07-11T11:38:05+09:00
 tags: ["보안", "안티드론", "드론보안", "TTA표준", "물리보안", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 135회 (anti-drone-system)", "PECS 135회 (hw-sizing-guideline)", "PECS 135회·PECS 140회 (multimodal-data-quality)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 안티드론 시스템 프레임워크 (TTAK.KO-10.1460) 서브노트

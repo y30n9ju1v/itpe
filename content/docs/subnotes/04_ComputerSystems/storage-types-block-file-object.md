@@ -3,6 +3,11 @@ title: "블록·파일·오브젝트 스토리지 비교"
 date: 2026-09-07T23:11:52+09:00
 tags: ["컴퓨터시스템", "하드웨어시스템", "블록스토리지", "파일스토리지", "오브젝트스토리지", "AI인프라", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 140회 (storage-types-block-file-object)"]
+core_topic_refs: ["caos/topic18-2"]
+source_status: "기출+핵토 통합"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 블록·파일·오브젝트 스토리지 비교 서브노트

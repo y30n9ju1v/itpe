@@ -3,6 +3,11 @@ title: "Open RAN (개방형 무선 접속망)"
 date: 2026-12-13T22:25:00+09:00
 tags: ["네트워크", "OpenRAN", "O-RAN", "RIC", "RU-DU-CU", "5G", "서브노트"]
 draft: false
+past_exam_refs: ["PEIM 134회 (open-api)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "A"
+verified_at: "2026-12-13"
 ---
 
 # Open RAN (개방형 무선 접속망) 서브노트

@@ -3,6 +3,11 @@ title: "양자 머신러닝(QML) 및 뉴로모픽 컴퓨팅"
 date: 2026-07-11T11:38:09+09:00
 tags: ["최신기술", "AI", "양자컴퓨팅", "QML", "뉴로모픽", "SNN", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 138회 (neuromorphic-computing)", "PEIM 139회·PECS 137회 (quantum-machine-learning)"]
+core_topic_refs: ["algo/topic12-5"]
+source_status: "기출+핵토 통합"
+priority: "C"
+verified_at: "2026-12-13"
 ---
 
 # 양자 머신러닝(QML) 및 뉴로모픽 컴퓨팅 서브노트

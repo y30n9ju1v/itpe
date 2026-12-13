@@ -3,6 +3,11 @@ title: "CPU 내부 레지스터 및 상태 플래그"
 date: 2026-07-11T11:37:56+09:00
 tags: ["컴퓨터시스템", "컴퓨터구조", "CPU", "레지스터", "상태레지스터", "조건플래그", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 138회 (cpu-registers)", "PECS 138회 (cpu-status-register-flags)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # CPU 내부 레지스터 및 상태 플래그 서브노트

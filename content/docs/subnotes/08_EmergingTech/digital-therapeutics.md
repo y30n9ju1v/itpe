@@ -3,6 +3,11 @@ title: "디지털 치료기기 (DTx, Digital Therapeutics)"
 date: 2026-09-07T23:12:32+09:00
 tags: ["최신기술", "AI", "DTx", "디지털헬스케어", "의료기기", "SaMD", "서브노트"]
 draft: false
+past_exam_refs: ["PECS 140회 (digital-therapeutics)", "PECS 135회 (cbdc)", "PEIM 137회·PECS 140회 (digital-forensics-artifact)", "PEIM 140회 (digital-forensics)"]
+core_topic_refs: []
+source_status: "기출 기반"
+priority: "B"
+verified_at: "2026-12-13"
 ---
 
 # 디지털 치료기기 (DTx, Digital Therapeutics) 서브노트
