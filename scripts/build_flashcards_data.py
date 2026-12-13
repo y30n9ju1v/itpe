@@ -53,15 +53,15 @@ def parse_markdown_table(content):
     in_table = False
     for line in lines:
         line_str = line.strip()
-        if '|' in line_str:
-            parts = [p.strip() for p in line_str.split('|')[1:-1]]
-            if len(parts) >= 2:
-                col1 = parts[0].replace('*', '').strip()
-                col2 = parts[1].strip()
+        if line_str.startswith('|') and line_str.endswith('|'):
+            m = re.match(r'^\|\s*([^|]+?)\s*\|\s*(.*)\s*\|$', line_str)
+            if m:
+                col1 = m.group(1).replace('*', '').strip()
+                col2 = m.group(2).strip().replace(r'\|', '|')
                 if col1 in ["토픽명", "정의", "키워드", "구성요소", "비교", "차별화", "개념도"]:
                     table_data[col1] = col2
                     in_table = True
-                elif in_table and col1:
+                elif in_table and col1 and not set(col1) <= set(':- '):
                     table_data[col1] = col2
     return table_data
 

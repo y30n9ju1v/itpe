@@ -60,7 +60,7 @@ title: "데이터처리"
 | 53 | [TEXT2SQL: 자연어의 SQL 변환]({{< relref "/docs/subnotes/03_DataProcessing/text2sql" >}}) | 사용자의 자연어 질의를 SQL 문장으로 자동 변환해 주는 기술이다. LLM 기반의 스키마 이해와 의도 파악을 통해 비전문가도 데이터베이스를 직접 조회하게 만드는 데이터 민주화(Data Democratization)의 핵심 기술이다. |
 | 54 | [시계열 분석: 정상성과 AR·MA·ARIMA]({{< relref "/docs/subnotes/03_DataProcessing/time-series-analysis-arima" >}}) | 연도·분기·월별 등 시간 순서로 관측된 자료를 정상성(Stationary) 가정 하에 분석해 미래를 예측하는 통계 기법이다. AR·MA·ARIMA 모형을 활용해 추세·계절·순환·불규칙 요인을 분해하고 모델링한다. |
 | 55 | [시계열 데이터 이상치 탐지]({{< relref "/docs/subnotes/03_DataProcessing/time-series-anomaly-detection" >}}) | 시간 순서대로 수집되는 데이터에서 정상 패턴을 벗어난 비정상 관측값을 실시간으로 식별하는 분석 기법이다. 설비 예지보전·금융 사기·네트워크 침입 탐지 등 신속한 이상 감지가 필요한 영역에 활용한다. |
-| 56 | [벡터 데이터베이스와 HNSW/IVF 검색 알고리즘]({{< relref "/docs/subnotes/03_DataProcessing/vector-database-hnsw-ivf" >}}) | 고차원 실수 벡터(임베딩)를 저장하고 의미적 유사도로 ANN(근사 최근접 이웃) 검색을 수행하는 RAG 특화 DB 기술 |
+| 56 | [벡터 데이터베이스와 HNSW/IVF 검색 알고리즘]({{< relref "/docs/subnotes/03_DataProcessing/vector-database-hnsw-ivf" >}}) | 고차원 실수 벡터(임베딩)를 저장하고 의미적 유사도 기준으로 **ANN(근사 최근접 이웃) 검색**을 수행하는 LLM 및 RAG 기반 AI 특화 데이터베이스 기술 |
 | 57 | [데이터옵스(DataOps)와 데브옵스(DevOps) 비교]({{< relref "/docs/subnotes/03_DataProcessing/dataops-vs-devops" >}}) | 데이터 수집부터 정제·분석·제공까지의 전체 데이터 파이프라인에 애자일·데브옵스·통계적 공정관리(SPC)를 적용해 데이터 전달 속도와 품질·거버넌스를 동시에 높이는 자동화 운영 방법론 |
 | 58 | [ELK 스택 (Elasticsearch, Logstash, Kibana)]({{< relref "/docs/subnotes/03_DataProcessing/elk-stack-observability" >}}) | 분산 검색엔진 Elasticsearch, 로그 수집·변환 파이프라인 Logstash, 시각화 대시보드 Kibana를 결합해 대규모 시스템 로그와 비정형 데이터를 실시간 수집·검색·분석하는 오픈소스 플랫폼 |
 | 59 | [CRUD 매트릭스 (데이터 모델링 상관 분석)]({{< relref "/docs/subnotes/03_DataProcessing/crud-matrix-data-modeling" >}}) | 데이터 모델링의 엔티티(행)와 업무 프로세스(열) 간 데이터 생성(C)·조회(R)·수정(U)·삭제(D) 관계를 표로 교차 검증해 모델 누락·불일치를 식별하고 시스템 범위를 확정하는 상관 분석 기법 |

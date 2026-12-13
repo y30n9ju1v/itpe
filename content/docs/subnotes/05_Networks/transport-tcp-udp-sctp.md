@@ -21,7 +21,7 @@ verified_at: "2026-12-13"
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **TCP/UDP/SCTP 전송계층 프로토콜 (SCTP, Stream Control Transmission Protocol)** |
-| **정의** | 신뢰성·속도·고가용성의 균형을 제공하는 전송계층 프로토콜군이다. 연결지향 신뢰성 전송 TCP, 비연결 저지연 UDP, 멀티스트리밍·멀티호밍으로 HOL Blocking과 단일 경로 장애를 해결한 SCTP(RFC 4960)로 나뉜다. |
+| **정의** | 신뢰성·속도·고가용성의 균형을 제공하는 전송계층 프로토콜군이다. 연결지향 신뢰성 전송 TCP, 비연결 저지연 UDP, 멀티스트리밍·멀티호밍으로 HOL Blocking과 단일 경로 장애를 해결한 SCTP(RFC 9260, 구 RFC 4960 대체)로 나뉜다. |
 | **키워드** | 3-way(TCP) vs 4-way+Cookie(SCTP), 멀티스트리밍, 멀티호밍(HEARTBEAT), Chunk, 5G N2/N4 인터페이스 |
 | **개념도** | SCTP Association: Stream 0(시그널링)｜Stream 1(음성)｜Stream 2(제어) — 스트림 독립(HOL Blocking 없음)<br>멀티호밍: Host A(IP1 주,IP2 보조) → Host B(IP3 주,IP4 보조), IP1 장애 시 HEARTBEAT로 IP2 자동 전환<br>4-way Handshake: Client --INIT--> Server --INIT-ACK(Cookie)--> Client --COOKIE-ECHO--> Server --COOKIE-ACK--> [Association 수립] |
 | **구성요소** | 1. **TCP vs UDP**: TCP는 3-way+ACK재전송+슬라이딩윈도우 → 신뢰성보장(HTTP/FTP), UDP는 비연결·미보장 → 최소지연(DNS/RTP/게임)<br>2. **SCTP 멀티스트리밍**: 1 Association 내 복수 독립스트림 → HOL Blocking 해소(스트림별 독립TSN)<br>3. **SCTP 멀티호밍**: 복수IP 바인딩+HEARTBEAT 경로감시 → 장애시 자동 Failover<br>4. **SCTP 4-way+Cookie**: INIT/INIT-ACK(Cookie=HMAC-SHA1)/COOKIE-ECHO/COOKIE-ACK → SYN Flooding 방어(검증전 상태미저장)<br>5. **청크구조**: 공통헤더(12B, Verification Tag·Checksum)+Chunk(Type/Flags/Length/Value) 복수 → DATA·SACK·HEARTBEAT·SHUTDOWN·ABORT 유형 |

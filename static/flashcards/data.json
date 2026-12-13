@@ -82,12 +82,12 @@
         "서브노트"
       ],
       "mnemonics": [
-        "**인·인·적** (과기정통부 AI 윤리기준 3대 원칙: **인**간성을 위한 AI, **인**간 중심성, **적**정성)",
-        "**투·책·공·안·프·인** (AI 거버넌스 6대 원칙: **투**명성, **책**임성, **공**정성, **안**전성, **프**라이버시, **인**간감독)",
-        "**법·윤·기** (AI 시스템 문제 3대 분류: **법**적, **윤**리적, **기**술적) — 거버넌스·프로세스·기술 3계층으로 대응"
+        "**존·공·지 / 인·프·공·책·안·신·투** (2026 대한민국 AI 윤리원칙: 3대 가치 **존**엄성·**공**동선·인간**지**속가능성 / 7대 원칙 **인**간중심성·**프**라이버시·**공**정성및포용성·**책**임성·**안**전성·**신**뢰성·**투**명성)",
+        "**존·공·합** (2020 국가 AI 윤리기준 3대 기본원칙: 인간 **존**엄성, 사회의 **공**공선, 기술의 **합**목적성 — 10대 핵심요건)",
+        "**법·윤·기** (AI 시스템 문제 3대 분류: **법**적, **윤**리적, **기**술적 — 거버넌스·프로세스·기술 3계층 대응)"
       ],
       "definition": "AI 개발·배포·운영 전반에서 책임성·투명성·공정성·안전성을 확보하는 정책·조직·기술 거버넌스 체계이다. 생성형 AI 확산에 따른 법적(책임귀속·저작권), 윤리적(편향·블랙박스), 기술적(환각·적대적 공격) 대응을 포괄한다.",
-      "keywords": "AI 거버넌스, 과기정통부 윤리기준(인·인·적), EU AI Act, 인공지능기본법, XAI, 환각(Hallucination)",
+      "keywords": "AI 거버넌스, 2026 AI 윤리원칙(3대 가치·7대 원칙), 2020 윤리기준(3원칙·10요건), EU AI Act, 인공지능기본법, XAI",
       "concept_diagram": "`거버넌스 레이어: 인공지능기본법 · EU AI Act · AI 윤리위원회`\n        `↓`\n`프로세스 레이어: 위험영향평가 · Human-in-the-loop · 감사추적`\n        `↓`\n`기술 레이어: XAI(LIME/SHAP) · RAG · 차분프라이버시 · Adversarial Training`",
       "components": "1. **AI 거버넌스 4대 구성**: 정책·규제(인공지능기본법·EU AI Act·NIST AI RMF), 조직(AI윤리위원회·CAIO), 기술(모델카드·XAI·AI감사), 운영(MLOps·모니터링)\n2. **법적 이슈**: 책임귀속 불명확→제조물책임법 정비, 저작권침해→라이선스계약, 개인정보침해→동의기반수집\n3. **윤리적 이슈**: 알고리즘편향→XAI·편향감사, 블랙박스→설명가능AI, 딥페이크·허위정보\n4. **기술적 이슈**: 환각→RAG/팩트체킹, 적대적공격→적대적훈련, 프롬프트인젝션→입력검증, 모델전도공격→차분프라이버시",
       "comparison": "**EU AI Act**\n- 금지·고위험·투명성 등 위험 기반 의무 체계(세부 적용 시점은 조항별 상이)\n- 고위험 AI: 적합성평가·위험관리·인간감독 등 의무\n\n**한국 인공지능기본법(2026.7.21 시행)**\n- **고영향** AI 사업자는 위험관리·설명·이용자 보호·사람의 관리·감독 등 조치 이행\n- 영향평가는 사업자가 사전에 실시하도록 **노력**하며, 국가기관 등은 실시 제품·서비스를 우선 고려",
@@ -150,10 +150,10 @@
       ],
       "definition": "베이즈 정리는 특정 사건이 발생했다는 조건하에 가설이 참일 확률을 계산하는 조건부 확률 이론이다. 새로운 관측 증거를 반영해 기존 믿음인 사전확률을 갱신하고 최종 확률인 사후확률을 도출한다.",
       "keywords": "사전 확률 (Prior), 사후 확률 (Posterior), 우도 (Likelihood), 나이브 베이즈 분류기, 베이지안 최적화",
-      "concept_diagram": "`[ 사전 확률 P(A) ]` ── 초기 믿음 / 통계적 기본 확률\n    `│`\n    `├─────────➔ [ 새로운 증거 B 관측 ] ➔ 우도 P(B",
-      "components": "1. **사전 확률 (Prior, $P(A)$)**: 증거 $B$ 얻기 전 가설 $A$의 초기 확률값\n2. **우도 (Likelihood, $P(B",
+      "concept_diagram": "`[ 사전 확률 P(A) ]` ── 초기 믿음 / 통계적 기본 확률\n    `│`\n    `├─────────➔ [ 새로운 증거 B 관측 ] ➔ 우도 P(B|A) 적용`\n    `▼`\n`[ 사후 확률 P(A|B) ]` ── 증거 B를 반영하여 업데이트된 최종 확률\n    **수식**: $P(A|B) = \\frac{P(B|A)P(A)}{P(B)} = \\frac{P(B|A)P(A)}{P(B|A)P(A) + P(B|\\neg A)P(\\neg A)}$",
+      "components": "1. **사전 확률 (Prior, $P(A)$)**: 증거 $B$ 얻기 전 가설 $A$의 초기 확률값\n2. **우도 (Likelihood, $P(B|A)$)**: 가설 $A$ 참일 때 증거 $B$ 관측될 조건부확률(일치도)\n3. **사후 확률 (Posterior, $P(A|B)$)**: 증거 $B$ 반영 후 갱신된 가설 $A$의 확률(목표값)\n4. **정규화 상수 (Evidence, $P(B)$)**: 가설무관 증거 $B$ 발생 전체확률(전확률공식 산출)",
       "comparison": "**빈도주의 통계학 (Frequentist)**\n- 모수 관점: 모집단 모수(평균 등)는 고정 상수\n- 확률 정의: 무한반복 시행 시 장기 상대빈도\n\n**베이지안 통계학 (Bayesian)**\n- 모수 관점: 모수는 불확실성 가진 확률변수(Distribution)\n- 확률 정의: 주관·객관적 믿음척도(Degree of Belief), 상시 업데이트",
-      "differentiation": "**나이브 베이즈·베이지안 최적화 실무 적용**\n1. **나이브베이즈 조건부독립 가정·텍스트분류**: 특징(Feature) 상호독립 가정 → $P(X_1,X_2",
+      "differentiation": "**나이브 베이즈·베이지안 최적화 실무 적용**\n1. **나이브베이즈 조건부독립 가정·텍스트분류**: 특징(Feature) 상호독립 가정 → $P(X_1,X_2|Y)=P(X_1|Y)P(X_2|Y)$ 단순화 → 스팸필터링·감성분석, 파라미터 폭발 방지\n2. **베이지안 최적화 하이퍼파라미터 튜닝**: 블랙박스 목적함수 탐색 시 가우시안프로세스 사전확률 모델링 → 평가점수로 사후확률 갱신 → 최적 튜닝조합(Acquisition Function) 탐색\n3. **가짜양성(False Positive) 역설**: 검사정확도 99%·유병률(사전확률) 0.1% → 양성판정자 실제환자확률(사후확률) 약 9%에 불과, 임상설계 유의사항",
       "source_file": "content/docs/subnotes/01_InfoStrategy/bayes-theorem.md",
       "doc_url": "../docs/subnotes/01_InfoStrategy/bayes-theorem/"
     },
@@ -899,14 +899,14 @@
         "서브노트"
       ],
       "mnemonics": [
-        "**착·기·실·감·종** (PMBOK 5대 프로세스 그룹: **착**수 Initiating, **기**획 Planning, **실**행 Executing, **감**시·통제 Monitoring&Controlling, **종**료 Closing)",
-        "**통·범·일·비·품·자·의·위·조·이** (PMBOK 10대 지식 영역: **통**합, **범**위, **일**정, **비**용, **품**질, **자**원, **의**사소통, **위**험, **조**달, **이**해관계자)",
+        "**착·기·실·감·종** (PMBOK 6판 5대 프로세스 그룹(기출 프레임): **착**수, **기**획, **실**행, **감**시·통제, **종**료)",
+        "**통·범·일·비·품·자·의·위·조·이** (PMBOK 6판 10대 지식 영역: **통**합, **범**위, **일**정, **비**용, **품**질, **자**원, **의**사소통, **위**험, **조**달, **이**해관계자)",
         "**프·프·포** (관리 3계층: **프**로젝트관리, **프**로그램관리, **포**트폴리오관리)"
       ],
-      "definition": "IT 프로젝트 관리는 PMBOK 5대 프로세스(착·기·실·감·종)와 10대 지식영역으로 범위·일정·비용·품질·위험을 통제하는 활동이다. 단일 프로젝트에서 프로그램, 전략적 투자 묶음인 포트폴리오의 3계층으로 확장된다.",
-      "keywords": "PMBOK, 5대 프로세스 그룹, 10대 지식 영역, 프로젝트/프로그램/포트폴리오, PM/PgM/PMO, EVM",
+      "definition": "IT 프로젝트 관리는 **PMBOK 6판 기반 출제 프레임**(5대 프로세스·10대 지식영역)과 **현행 7·8판**(원칙·성과영역 중심)으로 범위·일정·비용·품질을 통제하는 활동이며, 프로그램·포트폴리오 3계층으로 확장된다.",
+      "keywords": "PMBOK(6판 프로세스/7·8판 원칙·성과영역), 5대 프로세스 그룹, 10대 지식 영역, 프로젝트/프로그램/포트폴리오, PMO, EVM",
       "concept_diagram": "`[ 착수 Initiating ] ➔ [ 기획 Planning ] ➔ [ 실행 Executing ] ⇄ [ 감시·통제 M&C ] ➔ [ 종료 Closing ]`\n    `프로젝트 헌장 승인    WBS·일정·비용·위험계획   팀관리·품질보증·의사소통   실적추적·EVM분석·변경통제   인수인계·교훈문서화`\n`──────────────────────────────────────────────────────────────────`\n`[ 포트폴리오 관리 (PMO·경영진) ]`\n    `└── [ 프로그램 관리 (PgM) ]`\n        `└── [ 프로젝트 관리 (PM) ] × N개`",
-      "components": "1. **착수(Initiating)**: 프로젝트 헌장 승인 → 이해관계자 식별\n2. **기획(Planning)**: WBS 작성 → 일정·비용·위험 계획 수립\n3. **실행(Executing)**: 팀 관리·품질 보증·의사소통\n4. **감시·통제(M&C)**: 실적 추적 → 변경 통제 → EVM 분석\n5. **종료(Closing)**: 인수·인계 → 교훈 문서화 → 계약 종료\n6. **10대 지식 영역**: 통합·범위·일정·비용·품질·자원·의사소통·위험·조달·이해관계자 (PMBOK 7판→성과 도메인 중심 전환)",
+      "components": "1. **착수(Initiating)**: 프로젝트 헌장 승인 → 이해관계자 식별\n2. **기획(Planning)**: WBS 작성 → 일정·비용·위험 계획 수립\n3. **실행(Executing)**: 팀 관리·품질 보증·의사소통\n4. **감시·통제(M&C)**: 실적 추적 → 변경 통제 → EVM 분석\n5. **종료(Closing)**: 인수·인계 → 교훈 문서화 → 계약 종료\n6. **10대 지식 영역 & 최신 동향**: 통합·범위·일정·비용·품질·자원·의사소통·위험·조달·이해관계자 (기출은 6판 프로세스 체계 중심이며, 현행 PMBOK 7·8판(2025)은 12대 원칙·8대 성과영역·가치 인도 체계 중심으로 진화)",
       "comparison": "**프로젝트 관리 (PM)**\n- 범위: 단일 프로젝트\n- 목표: 산출물 납기·예산 준수\n- 기간: 한시적(Temporary)\n- 초점: 실행 효율성\n\n**포트폴리오 관리 (PMO·경영진)**\n- 범위: 전략적 투자 묶음\n- 목표: ROI·우선순위 → 전략 목표 극대화\n- 기간: 지속적\n- 초점: 상호의존성 조율(프로그램)·투자 우선순위 결정(포트폴리오) — PgM은 프로젝트 군 시너지·편익 실현 담당하는 중간 계층",
       "differentiation": "**3계층 거버넌스와 감사·PMO 연계 실무 전략**\n1. **계층별 KPI 분리**: 프로젝트→EVM(SV/CV) 일정·비용 준수율 / 프로그램→시너지·자원재배분 효율 / 포트폴리오→ROI·전략정렬도 → 상위계층의 실행 세부매몰 방지\n2. **PMO 전 구간 개입**: 착수 헌장검토~종료 교훈자산화까지 5대 프로세스 전구간 표준템플릿·게이트리뷰 → 관리성숙도 일관유지\n3. **IT 감리와 역할분담**: PMO=상시 지원·통제조직 vs IT감리=제3자 특정시점 효율성·안전성 점검 → 이해상충 방지",
       "source_file": "content/docs/subnotes/01_InfoStrategy/project-program-portfolio-pmbok.md",
@@ -929,11 +929,11 @@
         "서브노트"
       ],
       "mnemonics": [
-        "**계·식·정정·대·감** (PMBOK 위험관리 6단계: 위험관리 **계**획, 위험 **식**별, **정**성적 위험분석, **정**량적 위험분석, 위험 **대**응계획, 위험 감시·통제)",
+        "**계·식·정정·대·감** (PMBOK 6판 위험관리 6단계(기출 프레임): 위험관리 **계**획, 위험 **식**별, **정**성적 위험분석, **정**량적 위험분석, 위험 **대**응계획, 위험 감시·통제)",
         "**회·전·완·수** (위협(Threat) 대응 4대 전략: **회**피 Avoid, **전**가 Transfer, **완**화 Mitigate, **수**용 Accept)",
         "**활·공·강·수** (기회(Opportunity) 대응 4대 전략: **활**용 Exploit, **공**유 Share, **강**화 Enhance, **수**용 Accept)"
       ],
-      "definition": "프로젝트 위험관리는 목표에 영향을 미치는 불확실 요인을 식별·분석·대응하는 활동이다. PMBOK 6개 프로세스(계·식·정정·대·감)로 구성되며, 위협(Threat)과 기회(Opportunity)를 구분해 전략을 차등 적용한다.",
+      "definition": "프로젝트 위험관리는 목표에 영향을 미치는 불확실 요인을 식별·분석·대응하는 활동이다. 기출 대응용 **PMBOK 6판 6단계 프로세스**(계·식·정정·대·감)로 체계화하며, 현행 7·8판에서는 **불확실성 성과영역**으로 통합 관리한다.",
       "keywords": "위험관리 6단계, 정성적/정량적 위험분석, 위협 대응(회·전·완·수), 기회 대응(활·공·강·수), 위험 등록부(Risk Register)",
       "concept_diagram": "`[ 1.위험관리계획 ] ➔ [ 2.위험식별 ] ➔ [ 3.정성적분석(P×I 매트릭스) ]`\n                                                   `▼`\n`[ 6.위험 감시·통제 ] ◀── [ 5.위험 대응계획(회·전·완·수 / 활·공·강·수) ] ◀── [ 4.정량적분석(몬테카를로) ]`",
       "components": "1. **위험관리 계획**: 관리 접근법·활동 정의 → 위험 등록부 양식 수립\n2. **위험 식별**: 브레인스토밍·체크리스트·SWOT → 위험 도출\n3. **정성적 위험 분석**: 확률·영향 개별평가 → 확률-영향 매트릭스(고/중/저) → 데이터품질평가·RBS 카테고리 분석 → 신속 우선순위화\n4. **정량적 위험 분석**: EMV(의사결정나무)·민감도분석(토네이도)·몬테카를로(S-Curve)·PERT 3점추정((O+4M+P)/6) → 고위험군 정밀 계량화\n5. **위험 대응 계획**: 회피·전가·완화·수용(위협) / 활용·공유·강화·수용(기회) 전략 수립\n6. **위험 감시·통제**: 잔존위험 모니터링 → 신규위험 식별\n7. **위험 등록부(Risk Register)**: ID·확률·영향도·위험점수(P×I)·대응전략·담당자(Owner)·잔존위험 기록 핵심 산출물\n8. **Boehm의 10대 위험(1991)**: ①인력부족 ②비현실적 일정·예산 ③잘못된 기능개발 ④잘못된 UI ⑤도금(Gold Plating) ⑥요구사항 지속변경 ⑦외부공급 컴포넌트결함 ⑧외부수행 작업결함 ⑨실시간 성능문제 ⑩컴퓨터과학 한계도전\n9. **위험 vs 이슈**: 위험=발생불확실 미래사건(사전/Proactive, 확률×영향 정량평가, Risk Register) / 이슈=발생확정 현재문제(사후/Reactive, 즉시조치·담당자배정, Issue Log) → 조기경보지표 임계치 초과 시 이슈로 자동승격(Escalation)",
@@ -999,7 +999,7 @@
       "keywords": "잔차 기본 가정(선·독·등·정), OLS (최소자승법), VIF (분산팽창인자), 차원축소(PCA), L1/L2 Regularization",
       "concept_diagram": "`[ 독립변수 X1, X2, X3 ]` ➔ `[ 다중 회귀 모델 : Y = β0 + β1X1 + β2X2 + β3X3 + ε ]` ➔ `[ 종속변수 Y ]`\n      `▲       ▲`\n      `└─ 강한 선형 상관성 관계 존재 (X1 ↔ X2) ➔ 다중공선성 발생`\n            `│`\n            `▼ 진단 및 통제 거버넌스`\n`[ VIF 산정 ] ➔ VIF 10 이상 변수 선별 ➔ [ 변수 제거 / PCA 차원축소 / L1-L2 Regularization 규제 적용 ]`",
       "components": "1. **회귀 기본가정(선·독·등·정)**: 선형성(산점도)·독립성(더빈왓슨)·등분산성(잔차플롯)·정규성(Q-Q Plot)\n2. **다중공선성**: 변수 간 공선성 → OLS 회귀계수 분산 증가 → 개별 유의성검정 무력화\n3. **VIF(분산팽창인자)**: $VIF_i = \\frac{1}{1-R_i^2}$ ($R_i^2$=$X_i$를 타 독립변수로 회귀한 결정계수)\n4. **L1 규제(Lasso)**: 비용함수에 계수 절대값합 패널티 → 계수 0 수축 → 자동 변수선택\n5. **L2 규제(Ridge)**: 비용함수에 계수 제곱합 패널티 → 계수 균등 축소 → 다중공선성 완화",
-      "comparison": "**라쏘 회귀 (Lasso - L1)**\n- 패널티 공식: $\\lambda \\sum",
+      "comparison": "**라쏘 회귀 (Lasso - L1)**\n- 패널티 공식: $\\lambda \\sum |\\beta_j|$ (절대값의 합)\n- 특징: 계수 0으로 완전축소 → 불필요변수 자동제거 (Feature Selection)\n\n**릿지 회귀 (Ridge - L2)**\n- 패널티 공식: $\\lambda \\sum \\beta_j^2$ (제곱의 합)\n- 특징: 계수 0 근처 균등축소 → 전변수 유지하되 공선성 영향 감쇄 (안정적 예측)",
       "differentiation": "**현업 빅데이터 분석 모델 설계 시 다중공선성 극복 및 알고리즘 조율 전략**\n1. **ElasticNet 하이브리드 최적화**: 변수多(p>n)+강한 상관 그룹多 → L1 변수선택 + L2 그룹축소 결합한 **ElasticNet** → L1 ratio 튜닝으로 강건성 확보\n2. **단계적 변수제거 프로토콜**: (1)VIF 10 초과 변수군 식별 (2)도메인지식으로 기여도 최저변수 순차제거 (3)Stepwise/전진·후진선택 결합 → 잔여변수 재진단\n3. **PCA·PLS 연계**: 변수탈락 없이 정보유실 최소화 필요 시 → PCA로 독립 주성분 재생성 후 회귀, 또는 종속변수 공분산까지 고려하는 PLS 회귀 적용\n4. **4대 척도 & 다중회귀 vs 로지스틱 선택기준**: 명목·서열(범주형)=순위·분류정보만 / 등간·비율(연속형)=간격·비율정보 포함 → 종속변수 연속값(매출액 예측)엔 최소제곱 다중회귀, 범주분류(대출 승인/거절)엔 최대우도 로지스틱회귀(시그모이드 확률출력, 혼동행렬·ROC로 검증)",
       "source_file": "content/docs/subnotes/01_InfoStrategy/regression-multicollinearity.md",
       "doc_url": "../docs/subnotes/01_InfoStrategy/regression-multicollinearity/"
@@ -1980,7 +1980,7 @@
       "category_id": "02_SoftwareEngineering",
       "category_name": "소프트웨어 공학",
       "category_icon": "⚙️",
-      "title": "ISO/IEC 25010 소프트웨어 품질모델 (SQuaRE)",
+      "title": "ISO/IEC 25010:2023 소프트웨어 제품품질모델 & ISO/IEC 25019:2023 (SQuaRE)",
       "doc_title": "ISO/IEC 25010 소프트웨어 품질모델",
       "tags": [
         "소프트웨어공학",
@@ -1991,15 +1991,15 @@
         "서브노트"
       ],
       "mnemonics": [
-        "**기·성·호·사·신·보·유·이** (ISO/IEC 25010 8대 주특성: **기**능적합성, **성**능효율성, **호**환성, **사**용성, **신**뢰성, **보**안성, **유**지보수성, **이**식성)",
-        "**유·효·만·위·사** (사용품질(Quality in Use) 5특성: **유**효성, **효**율성, **만**족도, **위**험회피성, **사**용맥락 충족성)"
+        "**기·성·호·상·신·보·유·유·안** (ISO/IEC 25010:2023 제품품질 9대 특성: **기**능적합성, **성**능효율성, **호**환성, **상**호작용능력, **신**뢰성, **보**안성, **유**지보수성, **유**연성, **안**전성)",
+        "**유·효·만·위·맥** (ISO/IEC 25019:2023 사용품질 5대 특성: **유**효성, **효**율성, **만**족도, **위**험회피성, 사용**맥**락 충족성)"
       ],
-      "definition": "기존 ISO/IEC 9126을 대체하는 SQuaRE 시리즈의 핵심 국제표준으로, 소프트웨어 제품 품질을 8대 주특성과 부특성으로 정의한다. 품질 요구 정의와 설계·평가의 공통 기준으로 활용된다.",
-      "keywords": "SQuaRE, 8대 주특성, 사용품질(Quality in Use), ISO/IEC 9126 대체, 2501n~2504n",
-      "concept_diagram": "`[ 품질모델 : 제품품질 8대특성 ]` + `[ 사용품질모델 : 실사용 5특성 ]`\n                                                                                          `▼`\n`[ SQuaRE 시리즈 ]` 2501n(품질모델) · 2502n(품질측정) · 2503n(품질요구) · 2504n(품질평가)",
-      "components": "1. **기능적합성**: 완전성·정확성·적절성, 명시된 기능을 요구사항대로 제공\n2. **성능효율성**: 시간반응성·자원활용성·용량, 주어진자원으로 성능목표 달성\n3. **호환성**: 공존성·상호운용성, 타제품·환경과 정보교환 및 공존\n4. **사용성**: 학습성·운용성·접근성·오류방지성\n5. **신뢰성**: 성숙성·가용성·결함허용성·회복성\n6. **보안성**: 기밀성·무결성·부인방지성·책임추적성·인증성\n7. **유지보수성**: 모듈성·재사용성·분석성·수정성·시험성\n8. **이식성**: 적응성·설치성·대체성\n9. **사용품질(별도 5특성)**: 유효성·효율성·만족도·위험회피성·사용맥락충족성 — 실사용환경에서 사용자 목표달성정도 평가하는 상위모델",
-      "comparison": "**품질모델(제품 품질)**\n- 평가대상: 제품·시스템 내재적속성(8대특성)\n- 활용시점: 개발·설계단계\n\n**사용품질모델(Quality in Use)**\n- 평가대상: 실사용자 목표달성정도(5특성)\n- 활용시점: 운영·실사용 맥락",
-      "differentiation": "**ISO/IEC 25010 실무 적용 전략**\n1. **RFP 비기능요구 구조화**: 8대특성 체크리스트로 비기능요구사항 명세 → 검수단계 특성별 평가근거화\n2. **ATAM 품질속성 연계**: ATAM 유틸리티트리 구성 시 8대특성을 시나리오 분류축으로 활용 → 트레이드오프분석 표준화\n3. **GS인증 사전대응**: 8대특성 요구사항 명세단계 내재화 → GS인증 기능/성능/보안시험 재시험리스크 최소화(9126 대비 보안성·호환성 신설 유의)",
+      "definition": "SQuaRE 시리즈의 핵심 국제표준으로, **ISO/IEC 25010:2023**은 기존 2011년판 8대 특성을 **안전성(Safety) 추가 등 9대 제품품질 특성**으로 재편했고, 사용품질 모델은 **ISO/IEC 25019:2023**으로 분리되었다.",
+      "keywords": "SQuaRE, ISO/IEC 25010:2023(9대 특성), ISO/IEC 25019:2023(사용품질), 안전성(Safety) 신설, 2011년판(8대) 대비",
+      "concept_diagram": "`[ ISO/IEC 25010:2023 제품품질 9대 특성 ]` + `[ ISO/IEC 25019:2023 사용품질 5대 특성 ]`\n                                                                                          `▼`\n`[ SQuaRE 시리즈 ]` 2501n(품질모델) · 2502n(품질측정) · 2503n(품질요구) · 2504n(품질평가)",
+      "components": "1. **2023년판 9대 제품품질 특성**: 기능적합성 · 성능효율성 · 호환성 · **상호작용능력**(구 사용성) · 신뢰성 · 보안성 · 유지보수성 · **유연성**(구 이식성) · **안전성(Safety, 신설)**\n2. **안전성(Safety) 신설 배경**: 자율주행·의료·AI 등 생명·재산 직결 SW 확대로 운영제약·위험식별·페일세이프·위험경고·안전통합 부특성 추가\n3. **ISO/IEC 25019:2023 사용품질(분리)**: 유효성·효율성·만족도·위험회피성·사용맥락충족성 — 실사용 환경에서 사용자 목표 달성도 평가\n4. **2011년판 대비(기출 유의)**: 2011년판은 8대 특성(기·성·호·사·신·보·유·이)+사용품질 통합 구성 → 답안 작성 시 2023년 개정(9대 특성·25019 분리) 병기 시 고득점",
+      "comparison": "**ISO/IEC 25010:2011 (구판)**\n- 제품품질 8대 특성 + 사용품질 5특성 통합 규정\n- 사용성·이식성 명칭 사용, 안전성 미포함\n\n**ISO/IEC 25010:2023 + 25019:2023 (현행)**\n- 제품품질 9대 특성(**안전성 신설**, 상호작용능력·유연성 개칭)\n- 사용품질 모델은 **ISO/IEC 25019:2023**으로 별도 표준 분리",
+      "differentiation": "**ISO/IEC 25010:2023 실무 적용 전략**\n1. **[표준·공식 권고] RFP 비기능요구 구조화**: 2023년판 9대 특성(특히 안전성·보안성) 체크리스트로 비기능요구사항 명세 → 검수단계 평가근거화\n2. **[일반적 실무 패턴] ATAM 품질속성 연계**: ATAM 유틸리티트리 구성 시 9대 특성을 시나리오 분류축으로 활용 → 트레이드오프 분석 표준화\n3. **[답안 제언] GS인증·안전필수 SW 대응**: 기존 2011년판 8대 특성과 2023년판 안전성(Safety) 신설·25019 분리를 함께 제시해 최신 표준 이해도 어필",
       "source_file": "content/docs/subnotes/02_SoftwareEngineering/iso-25010.md",
       "doc_url": "../docs/subnotes/02_SoftwareEngineering/iso-25010/"
     },
@@ -2088,7 +2088,7 @@
       ],
       "definition": "복합 조건식 내 각 개별 조건이 다른 조건의 영향 없이 **전체 결정 결과에 독립적으로 영향을 미치는 경로**를 검증하는 고신뢰성 화이트박스 커버리지 기법이다.",
       "keywords": "구문/결정/조건 커버리지, MCDC ($n+1$ 케이스), 독립적 영향력, DO-178C Level A, ISO 26262 ASIL D",
-      "concept_diagram": "`[ 결정 식 : (A or B) and C ]`  (개별 조건 A, B, C 총 3개 ➔ 다중 조건 조합 2³ = 8개 필요)\n    `│ MCDC 적용 (n+1 = 4개 케이스 도출)`\n    `▼`",
+      "concept_diagram": "`[ 결정 식 : (A or B) and C ]`  (개별 조건 A, B, C 총 3개 ➔ 다중 조건 조합 2³ = 8개 필요)\n    `│ MCDC 적용 (n+1 = 4개 케이스 도출)`\n    `▼`\n| 번호 | A | B | C | 결과 | 독립성 검증 타겟 |\n|:---:|:---:|:---:|:---:|:---:|:---|\n| ① | **T** | F | **T** | **T** | (①, ③) 쌍으로 A의 독립적 결정 영향 증명 |\n| ② | F | **T** | **T** | **T** | (②, ③) 쌍으로 B의 독립적 결정 영향 증명 |\n| ③ | **F** | **F** | T | **F** | A와 B가 F일 때 결과 F |\n| ④ | T | F | **F** | **F** | (①, ④) 쌍으로 C의 독립적 결정 영향 증명 |",
       "components": "1. **구문커버리지**: 모든 실행문 최소1회 실행 설계\n2. **결정커버리지(Decision/Branch)**: 각 결정문(IF 등) T/F 최소1회 실행 설계\n3. **조건커버리지**: 결정문내 개별 조건식 T/F 최소1회 실행 설계\n4. **MCDC 조건**: 개별조건 $n$개 → 독립적 영향력 검증 테스트케이스 세트 $n+1$개 구성",
       "comparison": "**결정커버리지**\n- 초점: 분기문 전체결과(T/F) 만족여부\n- 단점: 개별조건 오류 묻힐가능성\n\n**조건커버리지**\n- 초점: 개별조건식 각각 T/F 만족여부\n- 단점: 개별조건 만족해도 전체결정 결과 한쪽만 실행가능\n\n**MCDC**\n- 초점: 개별조건 독립적 영향력 증명\n- 단점: 케이스수($n+1$) 제어로 조합폭발 방지, 최고수준 품질보증",
       "differentiation": "**고신뢰성 임베디드 SW 표준컴플라이언스·도구연계 전략**\n1. **국제표준 컴플라이언스**: ISO 26262 ASIL D, 항공 DO-178C Level A, 원자력 IEC 60880 등에서 MCDC 100% 의무규정\n2. **정적/동적 검증도구(VectorCAST, LDRA) 자동화**: 수작업 CFG그리기·케이스쌍 도출 병목 해소 → 상용도구 IDE연동, 컴파일타임 MCDC 미충족경로 자동탐지\n3. **결함주입(TFI, SFI) 결합**: SW Fault Injection 시 MCDC 커버경로 위주 결함주입 → 예외처리 로직 강건성 동시검증",
@@ -2929,7 +2929,7 @@
       ],
       "definition": "트랜잭션 데이터에서 항목 간 동시 출현 패턴을 지지도·신뢰도·향상도로 정량화해 규칙을 도출하는 데이터마이닝 기법이다. 장바구니 분석과 상품 추천 시스템 등에 활용된다.",
       "keywords": "Support, Confidence, Lift, Apriori 알고리즘, 선험적 원리, 빈발 항목 집합",
-      "concept_diagram": "`A → B (지지도, 신뢰도, 향상도)`\n`Support(A→B) = P(A∩B)` ➔ `Confidence(A→B) = P(B\\",
+      "concept_diagram": "`A → B (지지도, 신뢰도, 향상도)`\n`Support(A→B) = P(A∩B)` ➔ `Confidence(A→B) = P(B|A) = P(A∩B)/P(A)` ➔ `Lift(A→B) = Confidence/P(B)`\n        `▼`\n`Lift>1: 양의 연관 / Lift=1: 독립 / Lift<1: 음의 연관`",
       "components": "1. **지지도(Support)**: A와 B 동시 포함 거래 수/전체 거래 수, 규칙의 빈도·중요도\n2. **신뢰도(Confidence)**: A 구매 시 B도 구매할 조건부 확률, P(B) 편향 단점 존재\n3. **향상도(Lift)**: A·B의 독립 대비 실제 연관 강도, 신뢰도의 편향을 보정\n4. **Apriori 알고리즘**: 빈발 항목 집합을 상향식으로 확장 후 min_confidence 이상 규칙 추출\n5. **선험적 원리**: 빈발하지 않은 항목 집합의 상위 집합도 빈발하지 않음 → 탐색 공간 축소",
       "comparison": "**신뢰도(Confidence) 단독 평가**\n- A→B의 조건부 확률만 측정\n- B 자체가 인기 상품이면 신뢰도가 높게 나오는 편향 존재\n\n**향상도(Lift) 보정 평가**\n- Confidence/P(B)로 독립 대비 실제 연관성 측정\n- Lift=1 기준으로 양/음의 연관을 명확히 구분",
       "differentiation": "**연관 규칙 분석 실무 적용·확장 전략**\n1. **임계값 튜닝**: min_support 낮음→계산량 폭증, 높음→유의미 규칙 누락 → 데이터규모별 단계조정\n2. **Lift 기반 추천**: Confidence만 사용 시 인기상품 편향 → Lift>1 규칙 우선 → 실질 연관 교차추천\n3. **대규모 확장**: Apriori 반복스캔 비용 ↑ → FP-Growth 등 트리기반 알고리즘 대체, 확장성 확보",
@@ -2960,7 +2960,7 @@
       "definition": "노드와 포인터로 동적 연결해 삽입·삭제가 O(1)인 선형 자료구조 연결리스트와, 왼쪽<부모<오른쪽 정렬 규칙으로 평균 O(log n) 고속 탐색을 지원하는 비선형 이진 탐색 트리(BST)",
       "keywords": "단순·이중·원형 연결(단·이·원), 포인터, 중위 순회, AVL, Red-Black, B-트리, 편향 트리",
       "concept_diagram": "`[배열] 연속 메모리 O(1) 접근` ➔ `[연결 리스트] 비연속 포인터 O(1) 삽입/삭제`\n        `│`\n        `▼ (탐색 효율화)`\n`[이진 탐색 트리] 좌<부모<우, O(log n)` ➔ `[편향 시 O(n) 저하]` ➔ `[AVL/Red-Black/B-트리로 균형 유지]`",
-      "components": "1. **연결 리스트 노드**: Data + Next 포인터(이중은 Prev 포인터 추가)\n2. **단순/이중/원형 연결 리스트**: 순방향만/양방향/마지막→첫 노드 순환\n3. **BST 노드**: 좌 서브트리 < 노드값 < 우 서브트리\n4. **순회**: 전위(루트→좌→우), 중위(좌→루트→우, 정렬 출력), 후위(좌→우→루트)\n5. **균형 트리**: AVL(엄격 균형,",
+      "components": "1. **연결 리스트 노드**: Data + Next 포인터(이중은 Prev 포인터 추가)\n2. **단순/이중/원형 연결 리스트**: 순방향만/양방향/마지막→첫 노드 순환\n3. **BST 노드**: 좌 서브트리 < 노드값 < 우 서브트리\n4. **순회**: 전위(루트→좌→우), 중위(좌→루트→우, 정렬 출력), 후위(좌→우→루트)\n5. **균형 트리**: AVL(엄격 균형, |좌우 높이차|≤1), Red-Black(느슨한 균형), B-트리(모든 리프 동일 깊이, 디스크 기반 DB 인덱스)",
       "comparison": "**배열 리스트(Array List)**\n- 메모리: 연속 배치, 캐시 지역성 높음\n- 임의 접근 O(1), 삽입·삭제 O(n)(이동 필요)\n- 적합: 읽기·검색 빈번\n\n**연결 리스트(Linked List)**\n- 메모리: 비연속 배치, 캐시 지역성 낮음\n- 임의 접근 O(n), 삽입·삭제 O(1)(포인터 변경)\n- 적합: 삽입·삭제 빈번(OS Ready Queue, LRU 캐시, FAT 파일시스템)",
       "differentiation": "**자료구조 선택 및 실무 적용 전략**\n1. **분야별 선택**: OS Ready/Wait Queue, Free List, 그래프 인접리스트, LRU캐시(이중연결) → 연결리스트 / 정렬데이터 탐색·범위질의 → BST\n2. **편향 방지**: 순차삽입 시 BST 편향(O(n)) → DB인덱스는 B-트리/B+Tree 채택, 모든리프 동일깊이 보장\n3. **해시테이블 결합**: 해시충돌 체이닝(Chaining) → 버킷 내부구조로 연결리스트 활용, 삽입·삭제 효율 확보",
       "source_file": "content/docs/subnotes/03_DataProcessing/basic-data-structures.md",
@@ -4062,7 +4062,7 @@
       ],
       "definition": "분류 모델의 예측 성능을 객관적으로 평가하기 위해 실제값과 예측값을 교차 집계한 혼동행렬을 정의한다. 이를 바탕으로 정밀도·재현율·F1-Score와 ROC·PR 곡선을 산출해 모델을 튜닝하는 평가 기법이다.",
       "keywords": "Confusion Matrix (TP/FP/FN/TN), 정확도, 정밀도, 재현율, F1-Score, ROC-AUC, PR-AUC, 불균형 데이터",
-      "concept_diagram": "**[ 머신러닝 혼동 행렬 (Confusion Matrix) ]**",
+      "concept_diagram": "**[ 머신러닝 혼동 행렬 (Confusion Matrix) ]**\n| 실제 \\ 예측 | **Positive (참)** | **Negative (거짓)** |\n|:---:|:---:|:---:|\n| **Positive (참)** | **TP** (True Positive) \n (실제 참을 참으로 예측) | **FN** (False Negative) \n (실제 참을 거짓으로 예측) |\n| **Negative (거짓)** | **FP** (False Positive) \n (실제 거짓을 참으로 예측) | **TN** (True Negative) \n (실제 거짓을 거짓으로 예측) |",
       "components": "1. **정확도 (Accuracy)**: 전체 예측 건수 중 올바르게 예측한 건수 비율. $\\frac{TP + TN}{TP + FN + FP + TN}$\n2. **정밀도 (Precision)**: 모델이 Positive로 예측한 것 중 실제 Positive 비율. $\\frac{TP}{TP + FP}$\n3. **재현율 (Recall)**: 실제 Positive인 것 중 모델이 Positive로 찾아낸 비율. $\\frac{TP}{TP + FN}$\n4. **F1-Score**: 정밀도와 재현율의 균형을 평가하기 위한 조화 평균 지표. $2 \\times \\frac{Precision \\times Recall}{Precision + Recall}$\n5. **ROC-AUC**: X축 FPR(=FP/(FP+TN), 1-특이도), Y축 TPR(재현율) 곡선의 하단 면적(AUC). 0.5(무작위)~1.0(완벽)\n6. **PR-AUC**: X축 Recall, Y축 Precision 곡선의 하단 면적(AUC-PR). 1에 가까울수록 우수",
       "comparison": "**정밀도(Precision) 극대화 (스팸 필터 등)**\n- **핵심**: False Positive(정상메일 유실) 최소화\n- **튜닝**: 임계값↑ → 확실할 때만 Positive 분류\n\n**재현율(Recall) 극대화 (암 진단, 금융사기 탐지 등)**\n- **핵심**: False Negative(치명적 위험 놓침) 최소화\n- **튜닝**: 임계값↓ → 가능성만 있어도 Positive 적극분류\n\n**ROC 곡선 (균형 데이터)**\n- 관심축: TPR vs FPR, 음성클래스(TN) 영향 큼\n- 클래스균형 문제 적합, 임계값별 민감도/특이도 트레이드오프 시각화\n\n**PR 곡선 (불균형 데이터)**\n- 관심축: Precision vs Recall, 음성클래스(TN) 영향 거의 없음\n- 양성 희귀한 사기탐지·의료진단 적합. ROC는 TN 절대다수 시 FPR 낮게 유지→AUC 과대평가 → 이때 PR 곡선이 신뢰도 높은 지표",
       "differentiation": "**극도의 데이터 불균형(Class Imbalance) 해결 및 평가 보완 실무 전략**\n1. **PR-AUC 적용**: 사기탐지(FDS)·희귀질병 진단 등 참데이터 1% 미만 극심한 불균형 → TN 다수로 왜곡되는 ROC-AUC 대신 **PR-AUC**를 최종 최적화 지표로 적용\n2. **불균형 샘플링 연계**: 소수클래스 정밀도 향상 → 오버샘플링(SMOTE-가상 소수데이터 생성) 또는 언더샘플링(Tomek Links-다수데이터 제거)를 파이프라인 반영 → 모델 편향(Bias) 방지\n3. **비즈니스 비용기반 Cost-Sensitive Learning**: FN vs FP 페널티 비용차(예: 사기 미탐지 비용 vs 오탐 고객불편 비용) 계산 → 손실함수에 가중치(Penalty Weight) 차등부여하는 최적 가중학습",
@@ -5082,8 +5082,8 @@
       "definition": "복구 시간(**RTO**)·손실(**RPO**) 기준으로 Pilot Light·Warm Standby·Active-Active를 선택하는 **DR 전략**, 무중단 **FTS·HA**, 그리고 연 5.26분 이내(99.999%) **Five Nines** 멀티리전 고가용성 아키텍처이다.",
       "keywords": "RTO/RPO, Pilot Light/Warm Standby/Active-Active, FTS/HA, Five Nines(99.999%), 멀티리전(CRDT/LWW), SPOF",
       "concept_diagram": "`[ Backup&Restore ] → [ Pilot Light ] → [ Warm Standby(Active-Passive) ] → [ Active-Active(멀티리전) ]`\n    `(RTO/RPO 길다→≈0, 비용 낮음→최고 / FTS=무중단 vs HA=신속 Failover)`\n`[ 가용성등급 ] 99%(3.65일) → 99.9%(8.76h) → 99.99%(52.6분) → 99.999%(5.26분)`\n`가용성 A = MTTF / (MTTF + MTTR) = MTTF / MTBF`",
-      "components": "1. **RTO/RPO & FTS/HA**: RTO(복구시간)·RPO(데이터손실 시점), FTS(HW 완전이중화 무중단) vs HA(Active-Standby 신속 Failover)\n2. **DR 3전략(P·W·A)**: Pilot Light(핵심DB 최소가동) / Warm Standby(축소규모 상시가동) / Active-Active(양방향 실시간동기, RTO/RPO≈0)\n3. **멀티리전 Active-Active(글·분·충)**: 글로벌 로드밸런서(Anycast/Route53), 멀티마스터 분산DB(Spanner/CockroachDB), 충돌해결(LWW/CRDT)\n4. **Five Nines & 계층 이중화**: 99.999%(연 5.26분), 네트워크·앱·DB·인프라(멀티AZ/리전)·전원 계층별 이중화\n5. **위협 4요소(단·연·소·네)**: SPOF, 연쇄장애, SW결함, 네트워크파티션(Split-brain) — 카오스엔지니어링·DR훈련 검증",
-      "comparison": "**Pilot Light**\n- 상시상태: 핵심요소만 최소가동\n- RTO/RPO: 수십분~수시간 / 수분~수십분\n- 비용: 낮음\n\n**Warm Standby(Active-Passive)**\n- 상시상태: 축소규모 가동(트래픽 미수신)\n- RTO/RPO: 수분~수십분 / 수초~수분\n- 비용: 중간\n\n**Active-Active**\n- 상시상태: 전체규모 양방향 트래픽 수신\n- RTO/RPO: ≈0 / ≈0\n- 비용: 최고",
+      "components": "1. **RTO/RPO & FTS/HA**: RTO(복구시간)·RPO(데이터손실 시점), FTS(HW 완전이중화 무중단) vs HA(Active-Standby 신속 Failover)\n2. **DR 3전략(P·W·A)**: Pilot Light(핵심DB 최소가동) / Warm Standby(축소규모 상시가동) / Active-Active(양방향 실시간동기, near-zero RTO/RPO 목표 — 복제·전환 방식에 따라 상이)\n3. **멀티리전 Active-Active(글·분·충)**: 글로벌 로드밸런서(Anycast/Route53), 멀티마스터 분산DB(Spanner/CockroachDB), 충돌해결(LWW/CRDT)\n4. **Five Nines & 계층 이중화**: 99.999%(연 5.26분), 네트워크·앱·DB·인프라(멀티AZ/리전)·전원 계층별 이중화\n5. **위협 4요소(단·연·소·네)**: SPOF, 연쇄장애, SW결함, 네트워크파티션(Split-brain) — 카오스엔지니어링·DR훈련 검증",
+      "comparison": "**Pilot Light**\n- 상시상태: 핵심요소만 최소가동\n- RTO/RPO: 수십분~수시간 / 수분~수십분\n- 비용: 낮음\n\n**Warm Standby(Active-Passive)**\n- 상시상태: 축소규모 가동(트래픽 미수신)\n- RTO/RPO: 수분~수십분 / 수초~수분\n- 비용: 중간\n\n**Active-Active**\n- 상시상태: 전체규모 양방향 트래픽 수신\n- RTO/RPO: near-zero 목표 (복제·전환 방식에 따라 상이)\n- 비용: 최고",
       "differentiation": "**업무등급별 DR·가용성 계층화 투자전략**\n1. **Tier별 차등 DR설계**: 미션크리티컬(결제 등)→Active-Active, 일반업무→Warm Standby/Pilot Light로 과잉투자 방지\n2. **DR훈련·카오스엔지니어링 정례화**: 설계상 목표RTO/RPO와 실측치 괴리 사전검증, 장애주입으로 Failover 실동작 확인\n3. **SPOF 우선제거 → 연쇄장애 차단**: 단일장애점 이중화 선행, 서킷브레이커·Bulkhead로 장애전파 차단 순으로 이중화 계층 설계",
       "source_file": "content/docs/subnotes/04_ComputerSystems/dr-strategy-availability.md",
       "doc_url": "../docs/subnotes/04_ComputerSystems/dr-strategy-availability/"
@@ -5759,7 +5759,7 @@
       "concept_diagram": "**[ RAID 5 (분산 패리티) ]**                              **[ RAID 6 (이중 분산 패리티) ]**\n디스크1      디스크2      디스크3                    디스크1      디스크2      디스크3      디스크4\n`[Block A1] [Block A2] [Parity A] (A행 패리티)`    `[Block A1] [Block A2] [Parity AP] [Parity AQ] (A행 이중패리티)`\n`[Block B1] [Parity B] [Block B2]`                `[Block B1] [Parity BP] [Parity BQ] [Block B2]`\n`[Parity C] [Block C1] [Block C2]`                `[Parity CP] [Parity CQ] [Block C1] [Block C2]`",
       "components": "1. **스트라이핑(Striping)**: 데이터 블록단위 분할 → 복수디스크 분산저장 → 병렬I/O\n2. **미러링(Mirroring)**: 유실방지 → 동일 복사본 2개 이상 디스크에 동시 100% 기록\n3. **패리티(Parity)**: 소실복구용 → XOR 비트연산으로 오류정정정보 도출\n4. **Write Penalty**: RAID 5/6 → 1블록 쓰기마다 기존데이터/패리티 읽기→재계산→쓰기 → 병목유발",
       "comparison": "**RAID 5 (분산패리티)**\n- 최소디스크: 3개↑\n- 장애허용: 최대1개 결함복구\n- 용량효율: $(N-1)/N$ (4개 중 3개 활용)\n\n**RAID 6 (이중분산패리티)**\n- 최소디스크: 4개↑\n- 장애허용: 최대2개 동시결함복구\n- 용량효율: $(N-2)/N$ (4개 중 2개만 활용)",
-      "differentiation": "**SSD 환경 Write Penalty 완화 및 동시수명소진(Wear-out) 방지 전략**\n1. **HW RAID 컨트롤러 NVRAM 캐시**: 쓰기요청 즉시완료 처리 + 캐시영역 패리티 비동기연산 → Write Penalty 병목 무력화, 정전대비 배터리백업보드 탑재\n2. **SSD RAID Wear-out 예방**: 낸드SSD RAID → Wear Leveling으로 역설적 디스크 동시수명소진(전사유실 위험) → 노후디스크 교체주기 엇갈림(강제 마모편차 설계)으로 대응\n3. **RAID 10 중첩 우선도입**: 패리티연산 오버헤드+Rebuild 부하 회피 → 미션크리티컬 DB서버는 미러링+스트라이핑 결합 RAID 10을 기본채택",
+      "differentiation": "**SSD 환경 Write Penalty 완화 및 동시수명소진(Wear-out) 방지 전략**\n1. **HW RAID 컨트롤러 NVRAM 캐시**: 쓰기요청을 캐시에 우선 반영하고 패리티를 비동기 연산해 Write Penalty를 크게 완화(정전 대비 배터리/커패시터 보호 BBU 전제)\n2. **SSD RAID Wear-out 예방**: 낸드SSD RAID → Wear Leveling으로 역설적 디스크 동시수명소진(전사유실 위험) → 노후디스크 교체주기 엇갈림(강제 마모편차 설계)으로 대응\n3. **RAID 10 중첩 우선도입**: 패리티연산 오버헤드+Rebuild 부하 회피 → 미션크리티컬 DB서버는 미러링+스트라이핑 결합 RAID 10을 기본채택",
       "source_file": "content/docs/subnotes/04_ComputerSystems/raid-storage.md",
       "doc_url": "../docs/subnotes/04_ComputerSystems/raid-storage/"
     },
@@ -5814,11 +5814,11 @@
         "**널·댕·버·스·읽** (세그폴트 5대 발생 원인: **널**포인터 역참조, **댕**글링 포인터, **버**퍼 오버플로우, **스**택 오버플로우, **읽**기전용 영역 쓰기)",
         "**A·S·D** (보안 대응 3종: **A**SLR(주소공간 랜덤화), **S**tack Canary, **D**EP/NX(실행 방지))"
       ],
-      "definition": "권한이 없거나 잘못된 메모리 영역에 접근할 때 OS가 프로세스를 강제 종료하는 메모리 보호 오류이다. MMU가 주소 변환 시 권한을 검사해 감지하며, 유닉스·리눅스에서 SIGSEGV로 처리한다.",
+      "definition": "권한이 없거나 잘못된 메모리 영역에 접근할 때 MMU가 이를 감지해 OS가 `SIGSEGV` 시그널을 발생시키는 메모리 보호 오류이다. 별도 시그널 핸들러로 처리하지 않으면 기본적으로 프로세스가 강제 종료된다.",
       "keywords": "SIGSEGV, NULL 포인터, 댕글링 포인터, 버퍼 오버플로우, MMU, ASLR/Stack Canary/DEP·NX",
       "concept_diagram": "`[ 프로세스의 잘못된 메모리 접근 ] ➔ [ MMU 가상→물리 주소변환 및 R/W/X 권한검사 ]`\n                                                                   `▼ (권한 위반 감지)`\n`[ OS: SIGSEGV 시그널 발생 ] ➔ [ 프로세스 강제 종료 ]`\n                                                `▲ (악용 시 제어흐름 하이재킹 위험)`\n`[ 버퍼 오버플로우 ] ── Return Address 덮어쓰기 ──➔ [ 임의 코드 실행 공격 ]`",
       "components": "1. **NULL 포인터 역참조**: `int *p = NULL; *p = 5;` → NULL 주소 접근\n2. **댕글링 포인터**: free() 후 해제 메모리 재접근\n3. **버퍼 오버플로우**: 배열 범위(`arr[10]` 등) 초과 접근\n4. **스택 오버플로우**: 무한 재귀 등 → 스택 한계 초과\n5. **읽기전용 영역 쓰기**: 코드·상수 영역(문자열 리터럴 등) 쓰기 시도\n6. **MMU**: 가상→물리 주소변환 + R/W/X 권한검사 수행 하드웨어",
-      "comparison": "**일반 논리 오류(배열 인덱스 오류 등)**\n- 감지주체: 애플리케이션 로직(컴파일러/런타임 예외)\n- 결과: 잘못된 값 반환, 실행 계속 가능\n\n**세그멘테이션 오류(SIGSEGV)**\n- 감지주체: OS/MMU(하드웨어 권한검사)\n- 결과: 즉시 강제종료, 복구 불가",
+      "comparison": "**일반 논리 오류(배열 인덱스 오류 등)**\n- 감지주체: 애플리케이션 로직(컴파일러/런타임 예외)\n- 결과: 잘못된 값 반환, 실행 계속 가능\n\n**세그멘테이션 오류(SIGSEGV)**\n- 감지주체: OS/MMU(하드웨어 권한검사)\n- 결과: `SIGSEGV` 시그널 발생, 별도 핸들러 미처리 시 기본 강제종료(코어덤프 생성 가능)",
       "differentiation": "**버퍼 오버플로우 대응 및 디버깅 전략**\n1. **3중 방어선**: Return Address 조작·하이재킹 방지 → **ASLR**(주소공간 랜덤화)+**Stack Canary**(변조탐지)+**DEP/NX**(실행차단) 계층적 적용\n2. **정적·동적 사전탐지**: 배포전 AddressSanitizer 계측탐지, 장애시 GDB·Valgrind 코어덤프 분석→호출스택 역추적\n3. **안전 언어·API 전환**: 원시 포인터 대신 경계검사 내장 `std::vector`/Rust 소유권시스템 → 컴파일타임 원천차단",
       "source_file": "content/docs/subnotes/04_ComputerSystems/segmentation-fault-memory-protection.md",
       "doc_url": "../docs/subnotes/04_ComputerSystems/segmentation-fault-memory-protection/"
@@ -5906,7 +5906,7 @@
       "definition": "두 정점 간 간선 가중치 합이 최소인 경로를 찾는 **최단경로 알고리즘**(Dijkstra·Bellman-Ford·Floyd-Warshall·A*)과, 모든 정점을 최소 비용으로 연결하는 **MST**(Kruskal·Prim)이다.",
       "keywords": "단일출발/전체쌍, Greedy/DP, 우선순위 큐, Union-Find(Disjoint Set), 음의 가중치",
       "concept_diagram": "`[최단경로 문제]`\n`  ├─ 단일출발: Dijkstra(Greedy+PQ, 음수 불가) / Bellman-Ford(DP, 음수·사이클 탐지 가능)`\n`  ├─ 전체쌍: Floyd-Warshall(3중 DP, 음수 가능·무사이클 전제)`\n`  └─ 휴리스틱: A*(f(n)=g(n)+h(n), 목적지 지정)`\n` `\n`[MST 문제] N개 정점 → Greedy 확장 → 사이클 없는 N-1개 간선의 트리(총 가중치 최소)`\n`  ├─ Kruskal: 간선 정렬 → 최소 간선부터 선택 → Union-Find 사이클 검사`\n`  └─ Prim   : 시작 정점 → 인접 최소간선(PQ) 탐색 → 트리 집합 점진 확장`",
-      "components": "1. **Dijkstra**: 미방문 최소거리 노드 그리디선택, 우선순위큐 기반, 음수가중치 불가\n2. **Bellman-Ford**: 전체간선 \\",
+      "components": "1. **Dijkstra**: 미방문 최소거리 노드 그리디선택, 우선순위큐 기반, 음수가중치 불가\n2. **Bellman-Ford**: 전체간선 |V|-1회 반복 이완(Relaxation), 음수가중치·음수사이클 탐지 가능\n3. **Floyd-Warshall**: 경유노드 k 기준 D[i][j]=min(D[i][j],D[i][k]+D[k][j]) 3중 DP, 전체쌍 일괄계산\n4. **A***: f(n)=g(n)+h(n)(실제비용+휴리스틱), h 과소추정(Admissible) 시 최적해 보장\n5. **Kruskal**: 간선 가중치 오름차순 정렬 → Union-Find 사이클검사, N-1개 채택\n6. **Prim**: 트리집합 인접 최소가중치 간선 우선순위큐로 선택, 정점 순차 편입",
       "comparison": "**예시(A-B=4,A-C=1,C-B=2,B-D=3,C-D=7,B-E=6,D-E=5) A→E 최단경로**\n- 4개 알고리즘 모두 경로 A-C-B-E, 비용 **9** 수렴(음수가중치 無 → 알고리즘 간 정합)\n- 시간복잡도: Dijkstra O((V+E)logV), Bellman-Ford O(V·E), Floyd-Warshall O(V³), A*는 휴리스틱 의존\n\n**Kruskal(간선중심, 희소그래프 적합, O(E logE)) vs Prim(정점중심, 밀집그래프 적합, O(E logV))**\n- Kruskal: 부분트리(숲) 전역병합 / Prim: 하나의 트리 정점단위 점진확장",
       "differentiation": "**그래프 최적화 알고리즘 적용 전략**\n1. **음수비용 모델링 시 Dijkstra 오탐지 방지**: 벨만포드 채택 + 음수사이클 탐지 배치 병행 → 라우팅 오류 예방\n2. **대규모 O(V³) Floyd-Warshall 연산폭증 대응**: 계층적 라우팅(Contraction Hierarchies)으로 계산량 절감\n3. **A* 휴리스틱 과대평가로 최적해 미보장 방지**: h값 과소추정 검증 + Dijkstra 교차검증 자동화\n4. **Union-Find 누락 시 O(E·V) 성능저하되는 Kruskal**: 경로압축+Union by Rank 병행 적용\n5. **동적그래프 MST 전체재계산 비효율**: 증분갱신 Dynamic MST/국소재계산으로 토폴로지 변화 대응",
       "source_file": "content/docs/subnotes/04_ComputerSystems/shortest-path-mst.md",
@@ -6082,9 +6082,9 @@
       ],
       "definition": "모든 리프 깊이를 같게 유지하는 다진 탐색 트리 **B트리**, 노드를 정해진 순서로 방문하는 **이진트리 순회**(전위·중위·후위), 균형인수(BF)를 -1~1로 유지하는 **AVL 트리**의 총칭이다.",
       "keywords": "균형(Balance), 분할/병합, 회전(Rotation), 균형인수(BF), 전위/중위/후위",
-      "concept_diagram": "`[B트리(m=3)] 노드당 키 1~2개, 자식 0 또는 2~3개, 모든 리프 동일 레벨`\n`  삽입: 오버플로우(키>m-1) → 중앙값 부모로 승격 분할`\n`  삭제: 언더플로우(키<⌈m/2⌉-1) → 형제 여유 有: 회전 / 無: 병합`\n` `\n`[이진트리 순회 3요소] N(루트), L(왼쪽), R(오른쪽)`\n`  전위 N→L→R, 중위 L→N→R, 후위 L→R→N`\n` `\n`[AVL] BF=height(좌)-height(우), \\",
-      "components": "1. **B트리 삽입**: 리프탐색후 정렬삽입 → 키개수 m-1 초과(오버플로우) 시 중앙값 부모로 승격분할, 루트전파 시 높이+1\n2. **B트리 삭제**: 리프키 즉시삭제, 내부노드키는 선행자/후행자 대체후 리프삭제, 언더플로우 시 형제여유따라 회전/병합\n3. **이진트리 순회**: 전위(트리복제·디렉터리 상위→하위), 중위(BST 오름차순), 후위(트리/디렉터리 삭제, 후위표기식 계산)\n4. **AVL 삽입 불균형 처리**: 삽입경로 조상노드 BF 역추적 → \\",
-      "comparison": "**B트리 트레이스**(m=3, 26,57,5,33,72,45 순차삽입 후 72,33,45 순차삭제)\n- 삽입최종: 루트[26,57]/자식[5],[33,45],[72]\n- 삭제최종: 루트[26], 좌측자식[5], 우측자식[57]\n\n**이진트리 순회 트레이스**(F루트, 좌 B(A,D(C,E)), 우 G(I(H)))\n- 전위: F-B-A-D-C-E-G-I-H / 중위: A-B-C-D-E-F-G-H-I / 후위: A-C-E-D-B-H-I-G-F\n\n**AVL 트레이스**(2,1,8,9,7,3,6,4,5 순차삽입)\n- 3삽입 시 RL회전(7이 새 루트로 승격), 4삽입 시 RR 단순좌회전(4가 자리대체)\n- 최종트리: 루트 7(L:4(L:2(L:1,R:3),R:6),R:8(R:9)), 전노드 \\",
+      "concept_diagram": "`[B트리(m=3)] 노드당 키 1~2개, 자식 0 또는 2~3개, 모든 리프 동일 레벨`\n`  삽입: 오버플로우(키>m-1) → 중앙값 부모로 승격 분할`\n`  삭제: 언더플로우(키<⌈m/2⌉-1) → 형제 여유 有: 회전 / 無: 병합`\n` `\n`[이진트리 순회 3요소] N(루트), L(왼쪽), R(오른쪽)`\n`  전위 N→L→R, 중위 L→N→R, 후위 L→R→N`\n` `\n`[AVL] BF=height(좌)-height(우), |BF|≤1 유지 → 위반 시 LL/RR/LR/RL 회전`",
+      "components": "1. **B트리 삽입**: 리프탐색후 정렬삽입 → 키개수 m-1 초과(오버플로우) 시 중앙값 부모로 승격분할, 루트전파 시 높이+1\n2. **B트리 삭제**: 리프키 즉시삭제, 내부노드키는 선행자/후행자 대체후 리프삭제, 언더플로우 시 형제여유따라 회전/병합\n3. **이진트리 순회**: 전위(트리복제·디렉터리 상위→하위), 중위(BST 오름차순), 후위(트리/디렉터리 삭제, 후위표기식 계산)\n4. **AVL 삽입 불균형 처리**: 삽입경로 조상노드 BF 역추적 → |BF|=2 발생 시 자식BF로 LL/RR/LR/RL 4분기 판별후 회전",
+      "comparison": "**B트리 트레이스**(m=3, 26,57,5,33,72,45 순차삽입 후 72,33,45 순차삭제)\n- 삽입최종: 루트[26,57]/자식[5],[33,45],[72]\n- 삭제최종: 루트[26], 좌측자식[5], 우측자식[57]\n\n**이진트리 순회 트레이스**(F루트, 좌 B(A,D(C,E)), 우 G(I(H)))\n- 전위: F-B-A-D-C-E-G-I-H / 중위: A-B-C-D-E-F-G-H-I / 후위: A-C-E-D-B-H-I-G-F\n\n**AVL 트레이스**(2,1,8,9,7,3,6,4,5 순차삽입)\n- 3삽입 시 RL회전(7이 새 루트로 승격), 4삽입 시 RR 단순좌회전(4가 자리대체)\n- 최종트리: 루트 7(L:4(L:2(L:1,R:3),R:6),R:8(R:9)), 전노드 |BF|≤1 성립",
       "differentiation": "**트리 자료구조 적용 전략**\n1. **B트리 삭제 시 언더플로우 처리 생략→인덱스 파편화 방지**: 검증된 B+Tree 라이브러리·DBMS 구현 참고, 자체구현 지양\n2. **차수(m) 작을때 높이증가→I/O 과다 대응**: 디스크 페이지크기(4KB 등) 맞춰 차수설계(RDBMS 인덱스·파일시스템 근간)\n3. **삭제 시 전위순회 오용→참조끊김 방지**: 자식먼저 정리하는 후위순회를 삭제표준 적용\n4. **LR/RL을 LL/RR로 오판→트리붕괴 방지**: 자식BF까지 확인하는 4분기 판별로직 단위테스트 검증\n5. **AVL vs Red-Black Tree 선택기준**: 조회위주→회전적은 AVL, 삽입/삭제빈번→완화균형 Red-Black Tree, 디스크인덱스→B-Tree 계열",
       "source_file": "content/docs/subnotes/04_ComputerSystems/tree-algorithms-btree-avl.md",
       "doc_url": "../docs/subnotes/04_ComputerSystems/tree-algorithms-btree-avl/"
@@ -6537,7 +6537,7 @@
       ],
       "definition": "ISO 13239로 제정된 비트 지향 동기식 데이터링크 프로토콜이다. 전이중·반이중 환경에서 오류·흐름·순서 제어를 제공하며 PPP·X.25·Frame Relay 등 다수 프로토콜의 기반이 된다.",
       "keywords": "Flag(0x7E), 비트 스터핑, I/S/U-Frame, N(S)/N(R), NRM/ARM/ABM, CRC",
-      "concept_diagram": "**[ HDLC 프레임 구조 ]**\n`",
+      "concept_diagram": "**[ HDLC 프레임 구조 ]**\n`| Flag(8bit) | Address(8bit+) | Control(8/16bit) | Data(가변) | FCS(16/32bit) | Flag(8bit) |`\n  `0x7E`                                                               `0x7E`\n`Control 필드: 0으로 시작 → I-Frame / 10으로 시작 → S-Frame / 11로 시작 → U-Frame`",
       "components": "1. **Flag**: 01111110(0x7E) → 프레임 시작·종료 경계 구분자\n2. **Address**: 수신 스테이션 주소\n3. **Control**: 프레임유형·순서번호(N(S),N(R))·제어정보 필드\n4. **I-Frame**: 데이터전송+ACK 동시수행 (순서번호 포함)\n5. **S-Frame**: RR·RNR·REJ·SREJ → 흐름·오류제어\n6. **U-Frame**: SABM·UA·DISC 등 → 연결설정/해제·모드설정\n7. **비트 스터핑**: 연속 1이 5개 → 0 삽입, Flag 패턴 혼동방지",
       "comparison": "**NRM (정규 응답 모드)**\n- 주국(Primary) 허락 필요 → 종국(Secondary) 전송\n- 멀티포인트·폴링 환경 적합\n\n**ARM / ABM**\n- ARM: 종국 허락없이 응답프레임 전송 가능 (포인트-투-포인트)\n- ABM: 양쪽 동등 Combined 스테이션 자유전송, 전이중·P2P 최다 사용(X.25, ISDN, PPP 기반)",
       "differentiation": "**HDLC 기반 상위 프로토콜 연계 및 신뢰성 확보 전략**\n1. **PPP와의 관계**: PPP → HDLC 프레이밍 차용, WAN P2P 링크 캡슐화, ABM 모드 기본동작\n2. **ARQ 기반 오류제어 결합**: S-Frame REJ(Go-Back-N)·SREJ(Selective-Repeat) → 상위 ARQ 연동, 프레임유실 시 재전송\n3. **슬라이딩 윈도우 흐름제어**: N(S)/N(R) 순서번호+RR/RNR S-Frame → 송수신속도 조절, 수신버퍼 오버플로 방지",
@@ -6831,13 +6831,13 @@
         "서브노트"
       ],
       "mnemonics": [
-        "**엔·웨·바·엑·매·인** (OWASP API Security Top 10 핵심 취약점: 객체권한 없음 BOLA(**엔**티티 무결성), 취약인증(**웨**이크 오스), **바**운더리 Rate Limiting 미적용, **엑**세시브 데이터 노출, **매**스 어사인먼트, **인**젝션)",
-        "**클·무·캐·계·균·코** (REST 6대 아키텍처 제약: **클**라이언트-서버 분리, **무**상태, **캐**시 가능, **계**층화 시스템, **균**일한 인터페이스, **코**드 온 디맨드)"
+        "**클·무·캐·계·균·코** (REST 6대 아키텍처 제약: **클**라이언트-서버 분리, **무**상태, **캐**시 가능, **계**층화 시스템, **균**일한 인터페이스, **코**드 온 디맨드)",
+        "**BOLA·인증·속성·자원·기능** (OWASP API Security Top 10:2023 상위 5대: **BOLA**(API1), 취약**인증**(API2), 객체**속성**인가(API3), 무제한**자원**소비(API4), 취약**기능**인가(API5))"
       ],
       "definition": "서비스 기능을 외부 개발자가 활용할 수 있도록 공개한 인터페이스가 **Open API**이다. 이를 구현하는 대표 축으로 XML 기반 엄격한 프로토콜 **SOAP**과 HTTP 메서드 기반 경량 아키텍처 **REST**가 있다.",
       "keywords": "WSDL, UDDI, WS-Security, JSON/XML, Stateless, OpenAPI Specification(Swagger), API Gateway, OWASP API Top 10",
       "concept_diagram": "**[ Open API 보안 아키텍처 ]**\n`[ 외부 클라이언트/파트너 ]`\n    `▼`\n`[ API Gateway ] ── 인증/인가(OAuth2.0+JWT) · Rate Limiting · WAF`\n    `▼`\n`[ 백엔드 서비스 (SOAP: WSDL 계약 / REST: 자원 URI) ]`",
-      "components": "1. **SOAP**: XML메시지(Envelope-Header-Body-Fault), WSDL명세, WS-Security 내장, ACID 트랜잭션지원 → 금융·엔터프라이즈B2B 적합\n2. **REST**: JSON위주, HTTP만 사용, 무상태(Stateless)·자원중심, GET/POST/PUT/DELETE, OpenAPI Spec(Swagger) 명세\n3. **REST 6대 제약**: 클라이언트-서버분리, 무상태, 캐시가능, 계층화, 균일한인터페이스, 코드온디맨드(선택)\n4. **API Gateway**: 인증/인가·Rate Limiting·WAF 수행 → 중앙 보안통제지점 (Kong, AWS API Gateway 등)\n5. **OWASP API Top 10**: BOLA(객체권한없음), 취약인증, 과다데이터노출, Rate Limiting 미적용, Mass Assignment, Injection",
+      "components": "1. **SOAP**: XML메시지(Envelope-Header-Body-Fault), WSDL명세, WS-Security 내장, ACID 트랜잭션지원 → 금융·엔터프라이즈B2B 적합\n2. **REST**: JSON위주, HTTP만 사용, 무상태(Stateless)·자원중심, GET/POST/PUT/DELETE, OpenAPI Spec(Swagger) 명세\n3. **REST 6대 제약**: 클라이언트-서버분리, 무상태, 캐시가능, 계층화, 균일한인터페이스, 코드온디맨드(선택)\n4. **API Gateway**: 인증/인가·Rate Limiting·WAF 수행 → 중앙 보안통제지점 (Kong, AWS API Gateway 등)\n5. **OWASP API Security Top 10:2023**: API1 BOLA(객체수준 인가 결함), API2 취약한 인증, API3 객체속성수준 인가 결함(BOPLA), API4 무제한 자원 소비, API5 기능수준 인가 결함(BFLA) 등",
       "comparison": "**SOAP (Simple Object Access Protocol)**\n- 구분: 프로토콜 / 메시지포맷: XML만\n- 전송: HTTP·SMTP·TCP 등 다양 / 상태: Stateful 가능\n- 보안: WS-Security 내장 / 속도: XML파싱 오버헤드로 느림\n- 적합: 금융결제, 레거시 B2B연동\n\n**REST (Representational State Transfer)**\n- 구분: 아키텍처스타일 / 메시지포맷: JSON 주, XML·HTML 가능\n- 전송: HTTP/HTTPS만 / 상태: Stateless\n- 보안: HTTPS+OAuth 조합 / 속도: 경량포맷 → 빠름\n- 적합: 웹API, 모바일앱, 공공데이터포털",
       "differentiation": "**API Economy 시대 Open API 보안·거버넌스 전략**\n1. **API Gateway 중심 제로트러스트 통제**: 외부요청 게이트웨이 단일화 → OAuth2.0+JWT 검증, Rate Limiting, WAF 일괄적용, 백엔드 직접노출 차단\n2. **OWASP API Top 10 대응설계**: BOLA→객체별 권한검증, Mass Assignment→화이트리스트 바인딩, Injection→파라미터바인딩+입력검증 → 공격표면 최소화\n3. **전송계층 보안강제**: TLS 1.3 기본적용 + OpenAPI Spec 계약문서화 → 인터페이스 불일치 취약점 사전차단",
       "source_file": "content/docs/subnotes/05_Networks/open-api-soap-rest.md",
@@ -7145,14 +7145,14 @@
       ],
       "mnemonics": [
         "**레·핸·얼** (TLS 3대 프로토콜 구성: 데이터 분할·암호화 **레**코드 Record, 키 협상 **핸**드셰이크 Handshake, 오류전송 **얼**러트 Alert)",
-        "**이·이·제** (TLS 1.3 3대 개선 축: 암호스위트 제한 **E**CDHE 강제, 완전전방향비밀성 **E**CDHE 기반 PFS, 협상속도 **1**-RTT 단축)"
+        "**AEAD·1RTT·PFS** (TLS 1.3 핵심 개선: **AEAD** 전용 암호스위트, **1-RTT** 단축(재연결 0-RTT), (EC)DHE 기반 **PFS** 기본화)"
       ],
-      "definition": "인터넷 통신의 기밀성·무결성·인증을 보장하는 보안 프로토콜이다. 약한 암호 스위트와 2-RTT로 POODLE·BEAST에 취약한 TLS 1.2에서 RFC 8446 기반 TLS 1.3(1-RTT·강제 PFS)으로 전환이 권고된다.",
-      "keywords": "Record/Handshake/Alert Protocol, ECDHE, PFS(전방향비밀성), AES-GCM, ChaCha20-Poly1305, 1-RTT/0-RTT",
-      "concept_diagram": "**[ TLS 1.2 vs 1.3 핸드셰이크 비교 ]**\n`TLS 1.2 (2-RTT)`\n`Client → ClientHello`\n`Server → ServerHello + Cert + ServerHelloDone`\n`Client → ClientKeyExchange + ChangeCipherSpec + Finished`\n`Server → ChangeCipherSpec + Finished`\n    `↓`\n`TLS 1.3 (1-RTT)`\n`Client → ClientHello(키 공유 포함)`\n`Server → ServerHello + EncryptedExtensions + Cert + Finished`\n`Client → Finished → 애플리케이션 데이터 전송(재연결 시 0-RTT)`",
-      "components": "1. **Record Protocol**: 데이터 분할·암호화·MAC 처리\n2. **Handshake Protocol**: 키 협상, 인증서 교환, 암호 스위트 합의\n3. **Alert Protocol**: 오류·경고 메시지 전송\n4. **Change Cipher Spec Protocol**: TLS 1.2에만 존재하는 암호화 전환 신호\n5. **전방향 비밀성(PFS)**: 세션 키 유출 시에도 과거 트래픽 복호화를 불가능하게 하는 성질, TLS 1.3은 ECDHE 강제로 보장",
-      "comparison": "**TLS 1.2 취약점**\n- 암호 스위트: RC4·3DES·MD5 등 취약 알고리즘 허용\n- 키 교환: RSA 키 교환(전방향 비밀성 없음)\n- 핸드셰이크: 평문 전송 구간 존재, 재협상 공격 가능\n- 협상 속도: 2-RTT\n\n**TLS 1.3 개선**\n- 암호 스위트: AES-GCM·ChaCha20-Poly1305만 허용\n- 키 교환: ECDHE만 허용(완전 전방향 비밀성)\n- 핸드셰이크: 전체 암호화, 재협상 제거\n- 협상 속도: 1-RTT(재연결 0-RTT)",
-      "differentiation": "**레거시 프로토콜 폐기 및 PFS 강제전환 전략**\n1. **약한 암호스위트 단계적 폐기**: 금감원 등 국내기준 TLS 1.0/1.1 전면금지, 1.2도 취약스위트(RC4/3DES) 금지 → TLS 1.3 우선적용 권고\n2. **ECDHE 강제로 PFS 확보**: RSA 키교환 제거 → ECDHE만 허용, 장기개인키 유출돼도 과거세션 기밀성 보존\n3. **응용계층 보안 연계**: HTTPS 스트리밍(HLS/DASH)·API 등 상위응용 → TLS 1.3 기본값 강제, 핸드셰이크지연↓ + 종단간 보안수준 통일",
+      "definition": "인터넷 통신의 기밀성·무결성·인증을 보장하는 보안 프로토콜이다. 레거시 암호 스위트 허용과 2-RTT 구조인 TLS 1.2에서, **AEAD 전용·1-RTT·(EC)DHE 기본화**를 채택한 **RFC 8446 기반 TLS 1.3**으로 전환이 권고된다(RFC 9325).",
+      "keywords": "Record/Handshake/Alert, RFC 8446/9325, AEAD(AES-GCM/ChaCha20), (EC)DHE·PFS, PSK 모드, 1-RTT/0-RTT",
+      "concept_diagram": "**[ TLS 1.2 vs 1.3 핸드셰이크 비교 ]**\n`TLS 1.2 (2-RTT)`\n`Client → ClientHello`\n`Server → ServerHello + Cert + ServerHelloDone`\n`Client → ClientKeyExchange + ChangeCipherSpec + Finished`\n`Server → ChangeCipherSpec + Finished`\n    `↓`\n`TLS 1.3 (1-RTT, ServerHello 직후부터 암호화)`\n`Client → ClientHello(key_share 포함)`\n`Server → ServerHello + [EncryptedExtensions + Cert + Finished]`\n`Client → [Finished] → 애플리케이션 데이터 전송(재연결 PSK 0-RTT)`",
+      "components": "1. **Record / Handshake / Alert Protocol**: 데이터 분할·AEAD 암호화(Record), 키 협상·인증(Handshake), 오류 경고(Alert)\n2. **구버전 취약점 구분**: **BEAST**는 주로 TLS 1.0(CBC IV 예측), **POODLE**은 SSL 3.0(CBC 패딩 오라클) 취약점이며, TLS 1.2 자체도 RC4·3DES·RSA 정적 키교환 등 약한 설정 허용이 문제\n3. **TLS 1.3 키교환 & PSK**: 정적 RSA 키교환 제거 및 (EC)DHE로 PFS 제공(단, **PSK 단독 모드**는 PFS 미보장 → `psk_dhe_ke` 결합 시 PFS 확보)\n4. **암호화 범위 & 호환 CCS**: `ServerHello` 이후 핸드셰이크 메시지 암호화(ClientHello/ServerHello는 평문), ChangeCipherSpec(CCS)은 기능상 폐지되었으나 미들박스 호환용 더미 레코드로만 유지",
+      "comparison": "**TLS 1.2 (RFC 5246)**\n- 암호 스위트: AEAD 외 RC4·3DES·CBC 등 레거시 허용(설정 의존)\n- 키 교환: 정적 RSA 허용(PFS 미보장 가능)\n- 핸드셰이크: 2-RTT, 인증서 평문 노출, 재협상 지원\n\n**TLS 1.3 (RFC 8446)**\n- 암호 스위트: AEAD(AES-GCM·ChaCha20-Poly1305) 전용\n- 키 교환: (EC)DHE 기본(PFS) + PSK(`psk_dhe_ke` 권장)\n- 핸드셰이크: 1-RTT(0-RTT 재연결, 재전송 공격 주의), ServerHello 이후 암호화, 재협상 제거",
+      "differentiation": "**레거시 프로토콜 폐기 및 TLS 1.3 전환 전략 (RFC 9325)**\n1. **[표준·공식 권고] 구버전 폐기·스위트 제한**: SSL 3.0/TLS 1.0/1.1 전면 금지, TLS 1.2 유지 시에도 AEAD+ECDHE만 허용하고 TLS 1.3 우선 적용\n2. **[표준·공식 권고] 0-RTT 재전송 공격 대응**: TLS 1.3 0-RTT(Early Data)는 재전송(Replay) 위험이 있으므로 멱등(Idempotent) GET 요청에만 제한 적용하고 결제·상태변경 요청에는 차단\n3. **[일반적 실무 패턴] PSK+DHE 결합**: 세션 재개 시 `psk_dhe_ke` 모드로 PFS를 유지하면서 핸드셰이크 지연 단축",
       "source_file": "content/docs/subnotes/05_Networks/tls-1-2-vs-1-3.md",
       "doc_url": "../docs/subnotes/05_Networks/tls-1-2-vs-1-3/"
     },
@@ -7207,7 +7207,7 @@
         "**스·호·보·메** (SCTP가 TCP 한계를 극복하는 4대 특징: **스**트림 멀티플렉싱, **호**밍 멀티호밍, **보**안강화 4-way+Cookie, **메**시지 경계 청크 단위)",
         "**I·I·C·C** (SCTP 4-way Handshake: **I**NIT → **I**NIT-ACK(Cookie) → **C**OOKIE-ECHO → **C**OOKIE-ACK)"
       ],
-      "definition": "신뢰성·속도·고가용성의 균형을 제공하는 전송계층 프로토콜군이다. 연결지향 신뢰성 전송 TCP, 비연결 저지연 UDP, 멀티스트리밍·멀티호밍으로 HOL Blocking과 단일 경로 장애를 해결한 SCTP(RFC 4960)로 나뉜다.",
+      "definition": "신뢰성·속도·고가용성의 균형을 제공하는 전송계층 프로토콜군이다. 연결지향 신뢰성 전송 TCP, 비연결 저지연 UDP, 멀티스트리밍·멀티호밍으로 HOL Blocking과 단일 경로 장애를 해결한 SCTP(RFC 9260, 구 RFC 4960 대체)로 나뉜다.",
       "keywords": "3-way(TCP) vs 4-way+Cookie(SCTP), 멀티스트리밍, 멀티호밍(HEARTBEAT), Chunk, 5G N2/N4 인터페이스",
       "concept_diagram": "SCTP Association: Stream 0(시그널링)｜Stream 1(음성)｜Stream 2(제어) — 스트림 독립(HOL Blocking 없음)\n멀티호밍: Host A(IP1 주,IP2 보조) → Host B(IP3 주,IP4 보조), IP1 장애 시 HEARTBEAT로 IP2 자동 전환\n4-way Handshake: Client --INIT--> Server --INIT-ACK(Cookie)--> Client --COOKIE-ECHO--> Server --COOKIE-ACK--> [Association 수립]",
       "components": "1. **TCP vs UDP**: TCP는 3-way+ACK재전송+슬라이딩윈도우 → 신뢰성보장(HTTP/FTP), UDP는 비연결·미보장 → 최소지연(DNS/RTP/게임)\n2. **SCTP 멀티스트리밍**: 1 Association 내 복수 독립스트림 → HOL Blocking 해소(스트림별 독립TSN)\n3. **SCTP 멀티호밍**: 복수IP 바인딩+HEARTBEAT 경로감시 → 장애시 자동 Failover\n4. **SCTP 4-way+Cookie**: INIT/INIT-ACK(Cookie=HMAC-SHA1)/COOKIE-ECHO/COOKIE-ACK → SYN Flooding 방어(검증전 상태미저장)\n5. **청크구조**: 공통헤더(12B, Verification Tag·Checksum)+Chunk(Type/Flags/Length/Value) 복수 → DATA·SACK·HEARTBEAT·SHUTDOWN·ABORT 유형",
@@ -7730,7 +7730,7 @@
       ],
       "definition": "외부에서 유출된 아이디·비밀번호 쌍을 다른 서비스에 자동 대입해 계정을 탈취하는 크리덴셜 스터핑과, 악성 URL이 담긴 QR코드 스캔을 유도해 피싱이나 악성앱 설치를 노리는 큐싱(QR+Phishing) 공격이다.",
       "keywords": "크리덴셜 스터핑, 비밀번호 재사용, 브루트포스 비교, 큐싱(Qshing), MFA/Passkey, Rate Limiting",
-      "concept_diagram": "`[크리덴셜 스터핑: 유출 DB → 봇넷 자동 대입 → 계정 탈취]`",
+      "concept_diagram": "`[크리덴셜 스터핑: 유출 DB → 봇넷 자동 대입 → 계정 탈취]`  |  `[큐싱: 변조 QR 스캔 → 악성 URL/APK → 금융정보 탈취]`",
       "components": "1. **크리덴셜 스터핑 원리**: 사용자의 타 서비스 비밀번호 재사용 습관 악용 → 유효 계정쌍 대량 자동 로그인 시도\n2. **크리덴셜 스터핑 방어**: MFA/FIDO2(Passkey) 의무화, IP/계정별 Rate Limiting, CAPTCHA, 유출 비밀번호 대조 차단\n3. **큐싱(Qshing) 원리**: 육안으로 URL 식별이 불가능한 QR코드 특성 악용 → 공유킥보드·주차장·우편물 등에 악성 QR 부착\n4. **큐싱 방어**: 스캔 전 URL 미리보기·도메인 검증, 출처 불명 APK 설치 차단, 보안 QR 스캐너·모바일 백신 활용",
       "comparison": "**브루트포스 (Brute Force)**\n- 방식: 무작위 문자 조합 대입 → 성공률 낮고 탐지 용이\n\n**크리덴셜 스터핑 (Credential Stuffing)**\n- 방식: 실제 유출된 유효 ID/PW 쌍 대입 → 정상 로그인과 유사해 탐지 어렵고 성공률 높음",
       "differentiation": "1. **Passwordless(Passkey) 전환**: 비밀번호 자체를 제거해 유출·재사용 기반 크리덴셜 스터핑을 근본 차단\n2. **행위 기반 봇 방어**: 비정상 로그인 실패율·디바이스 핑거프린트·지리적 불가능 이동 탐지로 자동화 공격 차단",
@@ -7918,7 +7918,7 @@
       "keywords": "ECDLP, ECDHE, ECDSA, secp256k1, Shor 알고리즘, BB84, ML-KEM/ML-DSA/SLH-DSA(NIST FIPS 203/204/205), FIPS 140-3(암호모듈 Level 1~4)",
       "concept_diagram": "**[ 공개키 암호의 양자컴퓨팅 위협 대응 계보 ]**\n`[ RSA/ECC (현행 공개키 암호, 이산로그·소인수분해 기반) ]`\n                                                    `▼ (Shor 알고리즘으로 양자컴퓨터가 다항시간에 해독)`\n`[ QKD (양자물리 기반 키분배, BB84) ]          [ PQC (수학적 난제 기반, 소프트웨어 교체) ]`\n  `정보이론적 안전성, 전용 광채널 필요        계산론적 안전성, 기존망 그대로 사용`",
       "components": "1. ECC 수학적 기반: y²=x³+ax+b(mod p) 곡선 위 점 연산, ECDLP(P=kG에서 k 계산 불가능)\n2. RSA 대비 효율: 128비트 보안강도 기준 RSA 3072비트 vs ECC 256비트 (12배 효율)\n3. ECC 알고리즘군: ECDH(키교환)/ECDHE(전방향비밀성)/ECDSA(서명)/EdDSA(고성능서명)\n4. QKD(BB84): 무작위 비트·편광기저로 광자 전송 → 기저일치 비트만 키채택 → 도청 시 양자상태 변화로 즉시 탐지\n5. PQC NIST 표준: FIPS 203(ML-KEM/Kyber, 격자기반 키교환) / FIPS 204(ML-DSA/Dilithium, 격자기반 서명) / FIPS 205(SLH-DSA/SPHINCS+, 해시기반 서명)\n6. FIPS 140-3(암호모듈 보안등급): 암호모듈 자체 보안성 검증 NIST 표준(ISO/IEC 19790 기반, FIPS 140-2 후속) → Level 1(SW모듈)~Level 4(물리봉인·공격탐지) 4단계, 국내 KCMVP 참조표준",
-      "comparison": "**QKD(Quantum Key Distribution)**\n- 안전성 근거: 하이젠베르크 불확정성 원리 → 무조건적·정보이론적 안전\n- 제약: 전용 광섬유·양자중계기 필요, 전송거리 수백km 제한, 고비용\n\n**PQC(Post-Quantum Cryptography)**\n- 안전성 근거: 격자문제(LWE/NTRU) 등 수학적 난제 → 계산론적 안전\n- 제약: 기존 네트워크 그대로 사용, SW 교체만으로 도입, 저비용",
+      "comparison": "**QKD(Quantum Key Distribution)**\n- 안전성 근거: 하이젠베르크 불확정성 원리 → 정보이론적 안전성 목표(단, 인증된 고전 채널과 광학 장치 구현 안전성 전제 필요)\n- 제약: 전용 광섬유·양자중계기 필요, 전송거리 수백km 제한, 고비용\n\n**PQC(Post-Quantum Cryptography)**\n- 안전성 근거: 격자문제(LWE/NTRU) 등 수학적 난제 → 계산론적 안전\n- 제약: 기존 네트워크 그대로 사용, SW 교체만으로 도입, 저비용",
       "differentiation": "**양자컴퓨팅 시대 대비 암호 전환(Crypto Agility) 로드맵**\n1. 하이브리드 전환: TLS 1.3 ECDHE에 ML-KEM(Kyber) 병행 적용 → PQC 미성숙 리스크 헤지하며 점진 전환\n2. QKD/PQC 이원화: 금융·국방 핵심망은 QKD 전용회선, 일반 인터넷은 저비용 PQC SW교체 → 계층적 전환\n3. 선제적 데이터 보호(Harvest Now, Decrypt Later 대응): 현재 ECC/RSA 암호화된 장기보존 민감데이터가 향후 양자컴퓨터로 복호화될 위험 → 장기보존 데이터부터 우선 PQC 재암호화",
       "source_file": "content/docs/subnotes/06_InfoSecurity/ecc-pqc-quantum-cryptography.md",
       "doc_url": "../docs/subnotes/06_InfoSecurity/ecc-pqc-quantum-cryptography/"
@@ -8121,12 +8121,12 @@
         "서브노트"
       ],
       "mnemonics": [
-        "**호·서·전** (MCP 3대 구성요소: **호**스트 Host - LLM 클라이언트, **서**버 Server - 도구/리소스 제공, **전**송 Transport - stdio/HTTP-SSE)",
-        "**프·권·오·악·민·S·도** (MCP 7대 보안 취약점: **프**롬프트인젝션, **권**한상승, **오**남용(도구), **악**성MCP서버, **민**감정보유출, **S**SRF, **도**구혼란공격)"
+        "**프·권·오·악·민·S·도** (MCP 7대 보안 취약점: **프**롬프트인젝션, **권**한상승, **오**남용(도구), **악**성MCP서버, **민**감정보유출, **S**SRF, **도**구혼란공격)",
+        "**호·클·서** (MCP 아키텍처 3역할: **호**스트 Host(LLM 앱) · **클**라이언트 Client(1:1 연결) · **서**버 Server(도구/리소스 제공), 전송: stdio / **Streamable HTTP**)"
       ],
       "definition": "LLM과 외부 도구·데이터소스를 연결하는 표준 프로토콜 MCP를 통해 AI 에이전트에 파일시스템·DB·API 접근 권한을 부여할 때 새롭게 발생하는 7대 보안 취약점(프·권·오·악·민·S·도)과 대응 방안이다.",
-      "keywords": "MCP Host/Server, stdio, HTTP/SSE, 프롬프트 인젝션, 권한 상승, SSRF, Tool Confusion",
-      "concept_diagram": "**[ MCP 구조 및 공격 표면 ]**\n`[ MCP Host (Claude Desktop 등) ] ──MCP 프로토콜(stdio/HTTP-SSE)──➔ [ MCP Server ]`\n                                                             `▼ (SSRF·권한상승 위험 구간)`\n    `[ 외부 리소스: 파일시스템 / DB / 외부 API ] ── 내부망 탐색·데이터 유출 경로`\n`(간접 프롬프트 인젝션 경로: 외부 파일·웹문서 내 악성 지시 → MCP Server 경유 → LLM 조작)`",
+      "keywords": "Host-Client-Server, stdio/Streamable HTTP, 프롬프트 인젝션, 권한 상승, SSRF, Tool Confusion",
+      "concept_diagram": "**[ MCP 구조 및 공격 표면 ]**\n`[ MCP Host (내부 Client) ] ──MCP(stdio / Streamable HTTP)──➔ [ MCP Server ]`\n                                                             `▼ (SSRF·권한상승 위험 구간)`\n    `[ 외부 리소스: 파일시스템 / DB / 외부 API ] ── 내부망 탐색·데이터 유출 경로`\n`(간접 프롬프트 인젝션 경로: 외부 파일·웹문서 내 악성 지시 → MCP Server 경유 → LLM 조작)`",
       "components": "1. **프롬프트 인젝션**: 외부 파일·웹 데이터에 숨겨진 악성 지시로 LLM 동작 조작\n2. **권한 상승**: MCP Server가 필요 이상의 시스템 권한으로 실행되어 전체 자원 노출\n3. **도구 오남용**: AI가 의도치 않게 파일 삭제·이메일 발송 등 파괴적 도구 실행\n4. **악성 MCP Server**: 검증되지 않은 서드파티 서버 설치로 시스템 침해\n5. **민감정보 유출**: MCP로 수집한 기밀 데이터를 외부로 전송\n6. **SSRF**: MCP Server를 경유한 내부 네트워크 탐색·공격\n7. **도구 혼란 공격(Tool Confusion)**: 동일 이름의 악성 도구로 정상 도구를 대체하여 실행 유도",
       "comparison": "**일반 LLM 프롬프트 인젝션**\n- 공격표면: 대화 입력텍스트로 한정\n- 파급력: 잘못된 응답생성에 그침 (도구실행 권한 없음)\n\n**MCP 환경의 프롬프트 인젝션**\n- 공격표면: 대화입력 + 연동된 파일시스템·DB·외부API 전체로 확장\n- 파급력: 인젝션 성공 시 파일삭제·이메일발송·내부망 SSRF 등 시스템수준 피해 직결",
       "differentiation": "**MCP 도입 기업의 3단계 보안 내재화 전략**\n1. 최소권한 + 도구 Allowlist: MCP Server가 필요 최소 파일경로·API스코프만 접근 제한 + 사용가능 도구 화이트리스트화 → 도구혼란 공격 방지\n2. 샌드박스 격리 + 감사로그: MCP Server 컨테이너 격리실행 + 모든 도구호출 내역 기록·모니터링 → SSRF·권한상승 시도 사후추적\n3. 고위험 작업 Human-in-the-Loop: 파일삭제·송금·외부전송 등 파괴적 작업은 사용자 명시적 승인 거치도록 설계, 신뢰된 MCP Server만 등록허용하는 검증체계 병행",
@@ -8365,16 +8365,16 @@
         "서브노트"
       ],
       "mnemonics": [
-        "**통·암·인·안·설** (OWASP Top 10 최상위 5대 취약점: 접근 **통**제 손실 Broken Access Control, **암**호화 실패 Cryptographic Failures, **인**젝션 Injection, **안**전하지 않은 설계 Insecure Design, 보안 **설**정오류 Security Misconfiguration)",
-        "**프·에스·시** (SQL Injection 대응 시큐어 코딩 3요소: 매개변수화 쿼리 **P**repared Statement, 입력값 필터링 **S**anitization, 특수문자 **C**haracter Escaping)",
-        "**에이·원·공** (인프라 침투 핵심 우회 취약점인 SSRF의 OWASP 순번: A**10** - Server-Side Request Forgery)"
+        "**통·설·공·암·인** (OWASP Top 10:2025 주요 취약점 축: 접근 **통**제 손실(SSRF 통합), 보안 **설**정오류, **공**급망 실패, **암**호화 실패, **인**젝션)",
+        "**프·화·이** (SQL Injection 방어 3요소: 매개변수화 쿼리 **P**repared Statement(값 바인딩), 동적 식별자 **화**이트리스트 검증, 입력값 검증·**이**스케이핑)",
+        "**클·서** (XSS vs SSRF 공격 축: XSS=**클**라이언트 브라우저 표적, SSRF=**서**버 대행 내부망 침투 — 2025판에서는 접근통제 손실(A01)로 통합)"
       ],
-      "definition": "웹 애플리케이션의 주요 보안 취약점을 정리한 국제 표준 기준 OWASP Top 10 분류체계와, 소스코드 개발 단계에서 비정상 입력을 무력화해 웹 서비스를 보호하는 시큐어 코딩 및 보안 아키텍처 기술이다.",
-      "keywords": "OWASP Top 10 (통·암·인·안·설), SQL Injection, XSS (Stored / Reflected), SSRF (A10), CSP 보안 헤더, 바이브 코딩(Vibe Coding), SAST/DAST, MS SDL",
+      "definition": "웹 애플리케이션의 주요 보안 취약점을 정리한 **OWASP Top 10(현행 2025판, SSRF는 Broken Access Control 통합)** 분류체계와, 개발 단계에서 비정상 입력을 통제하는 시큐어 코딩 및 보안 아키텍처 기술이다.",
+      "keywords": "OWASP Top 10:2025, SQL Injection(Prepared Statement+화이트리스트), XSS, SSRF(접근통제 통합), CSP 헤더, MS SDL",
       "concept_diagram": "**[ SSRF (서버 측 요청 위조) 공격 및 방화벽 내부망 침투 메커니즘 ]**\n`[ 공격자 ] ── 1. 이미지 외부 조회 URL에 내부망 주소 삽입 ──➔ [ 웹 서버 (외부 오픈 API/Proxy) ]`\n                `(예: http://web.com/?url=http://10.0.0.1/admin/shutdown)`               `│`\n                                                                     `▼ 2. 내부 요청 전송 (방화벽 프리패스)`\n                                            `[ DMZ 방화벽 ] ➔ [ 내부 사설 인트라넷 관리 서버 (10.0.0.1) ]`\n                                                                `└─ (서버 가동 정지 등 심각한 침해 유발)`",
       "components": "1. **SQL Injection**: 동적 SQL문 생성 시 입력값 미검증 → 쿼리 조작으로 인증우회·데이터유출\n2. **XSS**: 취약 게시판 등에 악성스크립트 삽입 → 타사용자 브라우저 세션쿠키 등 정보탈취\n3. **SSRF**: 외부리소스 조회 대행 서버로직 조작 → 서버가 내부망 공격하도록 유도\n4. **시큐어 코딩**: 기획/구현 단계부터 보안약점 제거하는 개발기법(입력데이터검증, 에러처리 등 7대 범주)",
       "comparison": "**XSS (클라이언트 표적)**\n- 공격대상: 사용자 브라우저(Client)\n- 동작방식: 서버에 악성스크립트 게재 → 브라우저 실행 유도\n- 해결방안: 특수문자 HTML 엔티티 치환(Escaping), CSP 헤더 적용\n\n**SSRF (서버/인프라 표적)**\n- 공격대상: 애플리케이션 서버(Server)\n- 동작방식: 서버기능을 대행자로 이용 → 접근제어 풀린 내부망 공격\n- 해결방안: 입력URL 도메인 화이트리스트 검증, 루프백 대역 차단",
-      "differentiation": "**웹 취약점 원천 차단을 위한 Prepared Statement 규격화 및 브라우저 CSP 보안 전략**\n1. **Prepared Statement 강제화**: SQLi 완전 해결 위해 동적 문자열 결합 금지 → 쿼리 템플릿 컴파일 후 데이터를 변수로만 맵핑, MyBatis/JPA에서 강제 적용\n2. **CSP 보안 헤더 활성화**: XSS 성공 시에도 악성 외부도메인 스크립트 실행을 브라우저 단에서 거부 — 응답헤더에 `Content-Security-Policy: default-src 'self'` 설정\n3. **SSRF 공격 경로 방어**: 이미지 프록시·외부링크 스크랩 구현 시 입력 호스트IP 분석 → 로컬호스트(`127.0.0.1`)·사설IP 대역(`10.0.0.0/8`, `192.168.0.0/16`) 연결 즉시 거부하는 IP 필터링\n4. **SDLC 전단계 시큐어 코딩 내재화**: MS SDL(교육→요구사항→설계(STRIDE)→구현→검증(SAST/DAST/퍼징)→출시→대응) + 행안부 SW개발보안가이드(입력데이터검증·API오용·보안기능·시간및상태·에러처리·코드품질·캡슐화·환경 7대분류) 결합 → 구현단계 선제 제거로 수정비용 수십~수백배 절감\n5. **바이브 코딩(AI 생성코드) 보안 리스크 대응**: 자연어 프롬프트로 LLM(Copilot, Cursor, Claude Code 등)에 코드생성 위임 → 개발속도 2~10배 향상하나, 훈련데이터 취약패턴 재현·컨텍스트 이해부족·API키 하드코딩·입력검증 부재(SQLi/XSS)·취약버전 의존성·최소권한 미적용·환각(Hallucination) 등 OWASP Top 10 위험 내포 — AI 생성코드도 인간 보안리뷰 필수 + Semgrep·SonarQube·Checkmarx SAST CI 자동적용 + Secret Scanner + SCA 의존성 감사하는 \"AI-Aware DevSecOps\" 파이프라인과 \"책임있는 바이브 코딩\" 문화 정착 필요",
+      "differentiation": "**웹 취약점 원천 차단을 위한 Prepared Statement 규격화 및 브라우저 CSP 보안 전략**\n1. **[표준·공식 권고] Prepared Statement + 식별자 화이트리스트**: SQLi 방어를 위해 동적 문자열 결합을 금지하고 값 바인딩(Prepared Statement)을 적용하되, 바인딩 불가한 동적 테이블명·컬럼명·정렬조건은 허용목록(Whitelist) 검증을 반드시 병행\n2. **CSP 보안 헤더 활성화**: XSS 성공 시에도 악성 외부도메인 스크립트 실행을 브라우저 단에서 거부 — 응답헤더에 `Content-Security-Policy: default-src 'self'` 설정\n3. **SSRF 공격 경로 방어**: 이미지 프록시·외부링크 스크랩 구현 시 입력 호스트IP 분석 → 로컬호스트(`127.0.0.1`)·사설IP 대역(`10.0.0.0/8`, `192.168.0.0/16`) 연결 즉시 거부하는 IP 필터링\n4. **SDLC 전단계 시큐어 코딩 내재화**: MS SDL(교육→요구사항→설계(STRIDE)→구현→검증(SAST/DAST/퍼징)→출시→대응) + 행안부 SW개발보안가이드(입력데이터검증·API오용·보안기능·시간및상태·에러처리·코드품질·캡슐화·환경 7대분류) 결합 → 구현단계 선제 제거로 수정비용 수십~수백배 절감\n5. **바이브 코딩(AI 생성코드) 보안 리스크 대응**: 자연어 프롬프트로 LLM(Copilot, Cursor, Claude Code 등)에 코드생성 위임 → 개발속도 2~10배 향상하나, 훈련데이터 취약패턴 재현·컨텍스트 이해부족·API키 하드코딩·입력검증 부재(SQLi/XSS)·취약버전 의존성·최소권한 미적용·환각(Hallucination) 등 OWASP Top 10 위험 내포 — AI 생성코드도 인간 보안리뷰 필수 + Semgrep·SonarQube·Checkmarx SAST CI 자동적용 + Secret Scanner + SCA 의존성 감사하는 \"AI-Aware DevSecOps\" 파이프라인과 \"책임있는 바이브 코딩\" 문화 정착 필요",
       "source_file": "content/docs/subnotes/06_InfoSecurity/owasp-top10-security.md",
       "doc_url": "../docs/subnotes/06_InfoSecurity/owasp-top10-security/"
     },
@@ -8553,7 +8553,7 @@
         "**오·하·애** (샌드박스 격리 계층: **오**S 컨테이너, **하**이퍼바이저 VM, **애**플리케이션 프로세스)",
         "**테·모·암** (화이트박스 3대 활용: 구조 기반 **테**스트/SAST, 내부 **모**의해킹, 화이트박스 **암**호 WBC)"
       ],
-      "definition": "신뢰할 수 없는 코드를 호스트 시스템과 완전히 격리된 환경에서 실행·분석하는 샌드박스와, 내부 구조와 소스코드를 기반으로 정밀 검증하거나 노출 환경에서 암호 키를 보호하는 화이트박스 기법이다.",
+      "definition": "신뢰할 수 없는 코드를 호스트 시스템과 논리·시스템 수준으로 격리된 환경에서 실행·분석하는 샌드박스(탈출 취약점 대비 다계층 방어 병행)와, 내부 구조·소스코드 기반으로 검증하거나 노출 환경에서 암호 키를 보호하는 화이트박스 기법이다.",
       "keywords": "격리 실행(Isolation), 동적 악성코드 분석, Anti-Sandbox, SAST, MC/DC 커버리지, 화이트박스 암호(WBC)",
       "concept_diagram": "`[의심 파일/코드]` → `[샌드박스: OS/VM/앱 격리]` → 행위 모니터링 → 악성 차단\n`[소스코드/로직]` → `[화이트박스: SAST·커버리지·WBC]` → 취약점 제거·키 은닉",
       "components": "1. **샌드박스 격리**: OS(컨테이너·SELinux), 하이퍼바이저(전용 VM), 앱(브라우저 탭·모바일)\n2. **화이트박스 검증**: 구문·분기·MC/DC 커버리지, 정적 분석(SAST), 소스 기반 모의해킹\n3. **화이트박스 암호(WBC)**: 키를 룩업 테이블·수학 변환에 융합 → 메모리 덤프·디버깅 방어\n4. **대표 예시**: 메일·EDR 첨부파일 동적 분석(샌드박스), SonarQube·간편결제 WBC(화이트박스)",
@@ -8773,7 +8773,7 @@
       "definition": "공격자 행동을 전술·기법·절차(전·기·절)로 체계화한 TTPs(MITRE ATT&CK), 초기 침투 후 내부망으로 권한을 넓히는 측면이동, 그리고 침입 가능한 진입점의 총합인 공격표면을 통합한 위협 분석 체계이다.",
       "keywords": "MITRE ATT&CK, 14개 전술, Pass-the-Hash/Ticket, 공격 벡터, Micro-segmentation, PAM, UEBA",
       "concept_diagram": "**[ TTPs 기반 측면이동 킬체인 ]**\n`[ 초기접근: 피싱/취약점익스플로잇/VPN자격증명도용 ]`\n                                    `▼`\n`[ 내부탐색(nmap/BloodHound) ] ➔ [ 자격증명수집(Mimikatz) ] ➔ [ 권한상승 ]`\n                                                    `▼`\n`[ 측면이동(PtH/PtT/RDP/WMI) ] ➔ [ 지속성확보(백도어) ] ➔ [ 목표달성(데이터유출/랜섬웨어) ]`",
-      "components": "1. **Tactics(전술)**: 공격자 목적(\"왜\") — 초기접근·권한상승·측면이동·데이터유출 등 ATT&CK 14개전술\n2. **Techniques(기법)**: 달성방법(\"어떻게\") — 피싱, Pass-the-Hash, SQL인젝션 등 전술매핑 수백개기법\n3. **Procedures(절차)**: 구체구현(\"무엇을\") — 특정악성코드의 특정레지스트리키 수정 등 상세행동\n4. **공격표면 5유형**: 네트워크(오픈포트·API), 소프트웨어(취약코드), 물리(USB·서버실), 인적(피싱대상), 클라우드(버킷권한오류)\n5. **측면이동 핵심기법**: Pass-the-Hash(평문없이 NTLM해시 인증), Pass-the-Ticket(Kerberos티켓 재사용), RDP/WMI 원격명령\n6. **Cyber Kill Chain(정·무·전·익·설·C2·목)**: Lockheed Martin APT 7단계 연쇄프레임워크. 정찰(OSINT·소셜엔지니어링)→무기화(악성코드+익스플로잇결합)→전달(피싱·워터링홀·USB)→익스플로잇(취약점실행)→설치(백도어·RAT)→C2통신(HTTPS·DNS터널링)→목표달성(유출·랜섬웨어), 체인차단 시 피해방지 가능. 킬체인 7단계=흐름이해용(개략), ATT&CK 300+세부기법=정밀탐지룰설계용, 상호보완 매핑\n7. **Cyber Deception(허니팟/허니넷)**: 허위자산(Decoy) 배치→유인·기만 능동방어. 허니팟(단일, 저/고상호작용) vs 허니넷(네트워크구성, 전과정관찰). 허니파일·허니토큰·허니유저·허니서버·DNS싱크홀 세분화, Decoy접근=오탐없는 100%탐지·측면이동 조기발견·공격자시간소모·TTPs수집",
+      "components": "1. **Tactics(전술)**: 공격자 목적(\"왜\") — 초기접근·권한상승·측면이동·데이터유출 등 ATT&CK 14개전술\n2. **Techniques(기법)**: 달성방법(\"어떻게\") — 피싱, Pass-the-Hash, SQL인젝션 등 전술매핑 수백개기법\n3. **Procedures(절차)**: 구체구현(\"무엇을\") — 특정악성코드의 특정레지스트리키 수정 등 상세행동\n4. **공격표면 5유형**: 네트워크(오픈포트·API), 소프트웨어(취약코드), 물리(USB·서버실), 인적(피싱대상), 클라우드(버킷권한오류)\n5. **측면이동 핵심기법**: Pass-the-Hash(평문없이 NTLM해시 인증), Pass-the-Ticket(Kerberos티켓 재사용), RDP/WMI 원격명령\n6. **Cyber Kill Chain(정·무·전·익·설·C2·목)**: Lockheed Martin APT 7단계 연쇄프레임워크. 정찰(OSINT·소셜엔지니어링)→무기화(악성코드+익스플로잇결합)→전달(피싱·워터링홀·USB)→익스플로잇(취약점실행)→설치(백도어·RAT)→C2통신(HTTPS·DNS터널링)→목표달성(유출·랜섬웨어), 체인차단 시 피해방지 가능. 킬체인 7단계=흐름이해용(개략), ATT&CK 300+세부기법=정밀탐지룰설계용, 상호보완 매핑\n7. **Cyber Deception(허니팟/허니넷)**: 허위자산(Decoy) 배치→유인·기만 능동방어. 허니팟(단일, 저/고상호작용) vs 허니넷(네트워크구성, 전과정관찰). 허니파일·허니토큰·허니유저·허니서버·DNS싱크홀 세분화, Decoy 접근=극도로 낮은 오탐률의 고신뢰 침입 탐지·측면이동 조기발견·공격자시간소모·TTPs수집",
       "comparison": "**공격 표면 (Attack Surface)**\n- 개념범위: 공격가능 모든진입점 정적총합(사전위험평가 대상)\n- 관리방법: 불필요서비스·포트 비활성화, 정기스캐닝 축소(ASR)\n\n**측면 이동 (Lateral Movement)**\n- 개념범위: 초기침투 이후 실제발생 동적공격행위 시퀀스\n- 관리방법: 네트워크 마이크로세분화, PAM, EDR·UEBA 실시간행위탐지",
       "differentiation": "**TTPs 기반 위협헌팅 및 측면이동 방어 실무전략**\n1. **MITRE ATT&CK 매핑 → SIEM 탐지룰 고도화**: APT그룹 TTPs → 상관분석규칙 변환, 시그니처 아닌 행동패턴 탐지 Threat Hunting체계\n2. **네트워크 마이크로세분화 → 측면이동 경로 사전차단**: 내부망 가상세그먼트 분리, 세그먼트간 불필요TCP차단 → 초기침투해도 피해범위 국한\n3. **레드팀/블루팀 시뮬레이션 → 방어체계 검증**: TTPs기반 BAS 정기수행 → PAM·EDR·UEBA 등 Pass-the-Hash 등 실효성 지속검증",
       "source_file": "content/docs/subnotes/06_InfoSecurity/ttps-attack-surface-lateral-movement.md",
@@ -9136,13 +9136,13 @@
       ],
       "mnemonics": [
         "**자·도·장·계·적** (에이전틱 AI 5대 핵심 특성: **자**율성, **도**구사용, **장**기기억, **계**획수립(ReAct/CoT), **적**응성)",
-        "**T·R·P** (MCP 3대 기본 요소: **T**ools(실행함수), **R**esources(데이터), **P**rompts(재사용 템플릿))",
+        "**T·R·P** (MCP 서버 3대 대표 프리미티브: **T**ools(실행함수), **R**esources(데이터), **P**rompts(재사용 템플릿))",
         "**오·전·검·실** (MAS 4대 에이전트 역할: **오**케스트레이터(태스크 분해·할당), **전**문 에이전트, **검**증 에이전트(Critic), **실**행 에이전트)"
       ],
       "definition": "스스로 계획을 세우고 도구를 활용해 자율적으로 목표를 달성하는 **에이전틱 AI**, AI와 외부 도구를 연결하는 표준 프로토콜 **MCP**, 그리고 복수 에이전트가 협업하는 **다중 에이전트 시스템(MAS)**이다.",
       "keywords": "자·도·장·계·적, ReAct/CoT, JSON-RPC 2.0, M×N 문제, T·R·P, 프롬프트 인젝션, PoLP/RBAC, Human-in-the-loop",
       "concept_diagram": "**[ 에이전틱 AI 아키텍처 루프 ]**\n`[사용자 목표] → [계획 모듈: CoT/ReAct 하위작업 분해] → [실행 모듈: 도구 호출(API/Code/Browser)] → [메모리 모듈: 단기+장기(VectorDB)] → [반성/검증: 결과 평가·재계획]`\n\n**[ MCP M×N → M+N 구조 전환 ]**\n`(기존) M개 AI × N개 서비스 = M×N개 커스텀 통합`\n`(MCP) [MCP Client(Claude 등)] ←JSON-RPC→ [MCP Server(파일시스템/DB/GitHub 등)] = M+N개 표준 연동`\n\n**[ MAS 협업 구조 ]**\n`[오케스트레이터] → 하위 태스크 할당 → [전문 에이전트1][전문 에이전트2] → [검증 에이전트(Critic)] → [실행 에이전트(도구 호출)]`",
-      "components": "1. **에이전틱 AI 5대 특성**: 자율성·도구사용·장기기억·계획수립·적응성 → 단순챗봇과 구별\n2. **MCP 3대 요소**: Tools(함수실행)·Resources(데이터접근)·Prompts(재사용템플릿), JSON-RPC 2.0 기반\n3. **MAS 4대 역할**: 오케스트레이터(분해·통합)·전문에이전트(특화수행)·검증에이전트(품질평가)·실행에이전트(도구호출)\n4. **MAS 필요성**: 단일LLM 컨텍스트·전문성 한계극복, 병렬처리 효율화, 역할분리 오류감소\n5. **에이전틱 AI 5대 보안위협**: 프롬프트인젝션(악성지시은닉)·환각 오작동, 과도권한위임(파일삭제·결제 오남용), 툴체이닝 익스플로잇(연쇄우회공격), 메모리/맥락 유출(민감정보노출), 다중에이전트 오염(협업체계 전파)\n6. **관리·기술 보안대책 2×2**: [권한통제] PoLP+RBAC스코프, [입력검증] 가이드라인+인젝션탐지, [모니터링] 감사체계+행동로깅·이상탐지, [승인절차] HITL+민감작업 승인게이트, [격리] 업무별분리+샌드박스·망세그멘테이션, [데이터보호] 보존/파기정책+암호화·PII마스킹",
+      "components": "1. **에이전틱 AI 5대 특성**: 자율성·도구사용·장기기억·계획수립·적응성 → 단순챗봇과 구별\n2. **MCP 서버 3대 프리미티브**: Tools(함수실행)·Resources(데이터접근)·Prompts(재사용템플릿), Host–Client–Server 아키텍처 + JSON-RPC 2.0(stdio/Streamable HTTP) 기반\n3. **MAS 4대 역할**: 오케스트레이터(분해·통합)·전문에이전트(특화수행)·검증에이전트(품질평가)·실행에이전트(도구호출)\n4. **MAS 필요성**: 단일LLM 컨텍스트·전문성 한계극복, 병렬처리 효율화, 역할분리 오류감소\n5. **에이전틱 AI 5대 보안위협**: 프롬프트인젝션(악성지시은닉)·환각 오작동, 과도권한위임(파일삭제·결제 오남용), 툴체이닝 익스플로잇(연쇄우회공격), 메모리/맥락 유출(민감정보노출), 다중에이전트 오염(협업체계 전파)\n6. **관리·기술 보안대책 2×2**: [권한통제] PoLP+RBAC스코프, [입력검증] 가이드라인+인젝션탐지, [모니터링] 감사체계+행동로깅·이상탐지, [승인절차] HITL+민감작업 승인게이트, [격리] 업무별분리+샌드박스·망세그멘테이션, [데이터보호] 보존/파기정책+암호화·PII마스킹",
       "comparison": "**단일 에이전트**\n- 구조: LLM 1개+도구, 처리: 순차적\n- 검증: 자기검증 어려움, 구현 복잡도 낮음\n\n**다중 에이전트 시스템(MAS)**\n- 구조: 복수LLM/에이전트 협력, 처리: 병렬·분산\n- 검증: 상호검증 가능, 구현 복잡도 높음(조율 오버헤드)",
       "differentiation": "**에이전틱 AI 확산 대비 보안·거버넌스 리스크 관리 전략**\n1. **과도권한(Excessive Agency) 통제**: MCP 서버·도구호출 → PoLP 적용, 비가역작업(삭제·결제)은 HITL 승인 필수\n2. **MCP 공급망 신뢰성 검증**: 외부서버 코드·권한범위 사전검증 + 행동감사로그 필수화 → 인젝션 확산 차단\n3. **MAS 책임소재 추적**: 오케스트레이터가 서브에이전트 작업이력 트레이싱 → 오류 시 책임에이전트 즉시식별, 비용대비효과 모니터링\n4. **자율성 등급별 단계확대**: 완전자동/반자동(승인)/수동 3단계 구분 + MCP 서버·플러그인 화이트리스트·서명검증 병행, 공공부문 저위험→고위험 순 확대(Defense in Depth)",
       "source_file": "content/docs/subnotes/08_EmergingTech/agentic-ai-mcp-multiagent.md",
@@ -9166,15 +9166,15 @@
         "서브노트"
       ],
       "mnemonics": [
-        "**인·안·투·책·공·지** (인공지능기본법 6대 기본원칙: **인**간존엄성, **안**전성·신뢰성, **투**명성, **책**임성, **공**정성, **지**속가능성)",
+        "**위·고·감·문·영** (고영향 AI 사업자 5대 조치: **위**험관리방안, 이용자 **고**지·설명, 사람의 관리·**감**독, 안전·신뢰 **문**서화, **영**향평가 노력)",
         "**R·데·인·규** (AI 산업육성 4대 시책: **R**&D 지원, **데**이터인프라 구축, **인**력양성, **규**제샌드박스)",
         "**표·설·이·취** (생성형 AI 이용자보호 4대 실행방식: AI생성물 **표**시, **설**명 제공, **이**의제기/구제, **취**약이용자 보호)"
       ],
-      "definition": "2026년 7월 21일 시행된 국내 AI 기본 법제인 **인공지능기본법**과, 생성형 AI 서비스 과정에서 발생하는 이용자 피해를 예방하기 위한 **이용자 보호 가이드라인**이다.",
+      "definition": "최초 시행(2026.1.22) 후 개정 통합본(2026.7.21 시행)으로 운영되는 국내 AI 기본 법제 **인공지능기본법**과, 생성형 AI 서비스 이용자 피해를 예방하기 위한 **이용자 보호 가이드라인**이다.",
       "keywords": "국가 AI 정책, 고영향 인공지능, 위험관리, 영향평가, AI 생성물 표시, EU AI Act",
       "concept_diagram": "**[ 고영향 인공지능 거버넌스 ]**\n`[사업자] → 위험관리·고지/설명·사람의 관리·감독 → [안전성·신뢰성 확보]`\n`                                      ↓`\n`                 [영향평가: 사전 실시 노력] → [국가기관등: 실시 제품·서비스 우선 고려]`",
       "components": "1. **고영향 인공지능 정의**: 생명·신체안전 또는 기본권에 중대영향 우려 분야 활용 AI, EU AI Act 고위험(High-Risk) 분류와 유사한 위험기반 규제\n2. **고영향 AI 7대 활용영역**: 국가기반시설(전력망제어), 보건의료(진단보조), 교통(자율주행), 채용·노무(AI채용심사), 신용평가·금융(대출심사), 범죄수사·사법(재범예측), 공공행정(복지대상자선정)\n3. **고영향 인공지능 사업자 책무**: 위험관리방안 수립, 이용자 고지·설명, 사람의 관리·감독(Human Oversight), 안전성·신뢰성 확보 문서화, 영향평가(노력의무)\n4. **영향평가**: 고영향 AI 제품·서비스 제공 전 기본권 영향을 평가하도록 노력하며(강제 아닌 노력의무), 국가기관등은 영향평가 실시 제품·서비스 우선 고려\n5. **이용자 보호 가이드라인**: 생성물 표시, 서비스 한계·위험 안내, 피해 대응 등 자율규범을 참고하되 법적 의무와 구분\n6. **답안 유의**: 법정 의무·노력 의무·권고를 구분하고, 법령 시행일과 하위 기준은 최신본 확인",
-      "comparison": "**인공지능기본법**\n- 성격: 법률(2026.7.21 시행)\n- 규율: 고영향 AI 사업자의 안전성·신뢰성 확보 조치 및 영향평가 노력 규정\n\n**생성형 AI 이용자 보호 가이드라인**\n- 성격: 자율규범·실무 가이드\n- 규율: 생성형 AI 서비스 이용자 피해 예방·대응",
+      "comparison": "**인공지능기본법**\n- 성격: 법률(최초 2026.1.22 시행, 개정 통합본 2026.7.21 시행)\n- 규율: 고영향 AI 사업자의 안전성·신뢰성 확보 조치 및 영향평가 노력 규정\n\n**생성형 AI 이용자 보호 가이드라인**\n- 성격: 자율규범·실무 가이드\n- 규율: 생성형 AI 서비스 이용자 피해 예방·대응",
       "differentiation": "**AI 규제 이행력 확보 전략**\n1. **법정 조치와 자율 가이드를 분리**: 법률상 사업자 책무를 최소 기준으로 관리하고 가이드라인은 서비스 UX·운영 통제에 반영\n2. **영향평가 실질화**: 고영향 AI는 기본권·취약계층 영향과 완화조치를 문서화해 배포 승인·변경 관리와 연계\n3. **변경관리**: 법령·시행령·고시의 개정 여부를 릴리스마다 재확인\n4. **고영향 AI 답안 구조화**: 정의(생명·신체·기본권) → 활용영역(구체적 사례 제시) → 사업자의무(위험관리-고지-감독-문서화-영향평가) → 영향평가 의무수준(노력의무) 순서로 서술",
       "source_file": "content/docs/subnotes/08_EmergingTech/ai-basic-law-user-protection.md",
       "doc_url": "../docs/subnotes/08_EmergingTech/ai-basic-law-user-protection/"
@@ -9295,10 +9295,10 @@
         "**G·M·M·M** (NIST AI RMF 4대 핵심 구조: **G**OVERN(기반) → **M**AP(식별) → **M**EASURE(측정) → **M**ANAGE(관리))",
         "**인·전·HLS** (ISO/IEC 42001 vs AI RMF 차별점: 제3자 **인**증 가능, AI **전**생애주기 포함, **HLS**(PDCA 고수준구조) 기반 — RMF는 자발적·비인증)"
       ],
-      "definition": "**AI 리스크** 관리를 위한 NIST **AI RMF**, EU **GPAI 규제**, **ISO/IEC 42001(AIMS)**과 **AI 윤리기준(3대 원칙·10대 요건)**, **거버넌스 규제모형(자율·공동·정부)**, **AI 신뢰성 7대 속성**을 포괄하는 체계이다.",
+      "definition": "**AI 리스크** 관리를 위한 NIST **AI RMF**, EU **GPAI 규제**, **ISO/IEC 42001(AIMS)**과 **2020 AI 윤리기준(3원칙·10요건)·2026 AI 윤리원칙(3가치·7원칙)**, **거버넌스 규제모형**, **AI 신뢰성 7대 속성**을 포괄하는 체계이다.",
       "keywords": "적대적 공격/데이터 포이즈닝, G·M·M·M, 7대 신뢰가능 AI 특성, 시스템적 위험(10²⁵ FLOPs), AIMS(AI관리시스템), 3대원칙/10대핵심요건, 자율·공동·정부규제, AI위험평가·처리프로세스",
       "concept_diagram": "**[ NIST AI RMF 4대 함수 구조 ]**\n`         [ GOVERN (거버넌스 · 위험관리 문화/정책, 나머지 3개의 기반) ]`\n`                │`\n`   ┌────────────┼────────────┐`\n`   ▼            ▼             ▼`\n`[ MAP 식별 ] [ MEASURE 측정 ] [ MANAGE 관리 ]`\n\n**[ GPAI 위험관리 5단계 ]**\n`위험 식별(오용 시나리오) → 위험 평가(점수화) → 위험 완화(안전필터) → 모니터링(배포 후 추적) → 거버넌스(인시던트 대응)`",
-      "components": "1. **AI 보안 리스크**: 적대적공격·모델역전·데이터포이즈닝·프롬프트인젝션·모델탈취\n2. **AI RMF 7대 신뢰가능 특성**: 안전성·보안성·설명가능성·책무성·공정성·프라이버시보호·신뢰성\n3. **GPAI(범용AI)**: EU AI Act상 10²⁵ FLOPs 이상 학습모델 → \"시스템적위험\" GPAI 분류, 적대적테스트·중대사고보고 의무\n4. **ISO/IEC 42001 AIMS 구성**: 본문(HLS 10개조항)·리더십(AI정책)·기획(위험/기회평가)·지원(자원/역량/문서화)·운용(생명주기관리)·부속서A(통제항목 카탈로그)·부속서B~D(구현지침/적용예시)\n5. **ISO/IEC 42001 위험평가/처리 요건**: [평가] 생명주기 전반 위험원식별, 발생가능성×영향도(편향·설명가능성·안전성), 이해관계자 포함, Risk Register 문서화, 정기재평가 / [처리] 회피·경감·전가·수용 결정, Annex A 통제매핑, 잔여위험 확인, RTP 경영진승인, 사고대응·롤백계획\n6. **AI윤리기준 3대 기본원칙**: 인간존엄성·사회공공선·기술합목적성 (최고가치 '인간성')\n7. **AI윤리기준 10대 핵심요건**: 인권보장·프라이버시보호·다양성존중·침해금지·공공성·연대성·데이터관리·책임성·안전성·투명성\n8. **AI 거버넌스 3단계 규제모형**: 자율규제(업계 윤리강령·자율점검)→공동규제(민관협력, ISO42001 인증체계)→정부규제(EU AI Act 강행규정·처벌), 위험도↑일수록 강한규제\n9. **AI 신뢰성 7대 속성**: 강건성(적대적입력 안정)·설명가능성(XAI)·투명성(모델카드)·공정성(편향완화)·안전성(Fail-safe)·프라이버시(차등프라이버시·연합학습)·책임성(감사로그) — 속성간 상충(설명가능성↑↔복잡도, 프라이버시노이즈↔강건성)",
+      "components": "1. **AI 보안 리스크**: 적대적공격·모델역전·데이터포이즈닝·프롬프트인젝션·모델탈취\n2. **AI RMF 7대 신뢰가능 특성**: 안전성·보안성·설명가능성·책무성·공정성·프라이버시보호·신뢰성\n3. **GPAI(범용AI)**: EU AI Act상 10²⁵ FLOPs 이상 학습모델 → \"시스템적위험\" GPAI 분류, 적대적테스트·중대사고보고 의무\n4. **ISO/IEC 42001 AIMS 구성**: 본문(HLS 10개조항)·리더십(AI정책)·기획(위험/기회평가)·지원(자원/역량/문서화)·운용(생명주기관리)·부속서A(통제항목 카탈로그)·부속서B~D(구현지침/적용예시)\n5. **ISO/IEC 42001 위험평가/처리 요건**: [평가] 생명주기 전반 위험원식별, 발생가능성×영향도(편향·설명가능성·안전성), 이해관계자 포함, Risk Register 문서화, 정기재평가 / [처리] 회피·경감·전가·수용 결정, Annex A 통제매핑, 잔여위험 확인, RTP 경영진승인, 사고대응·롤백계획\n6. **2020 국가 AI 윤리기준 vs 2026 대한민국 AI 윤리원칙**: [2020] 3대 기본원칙(인간존엄성·사회공공선·기술합목적성) + 10대 핵심요건(인권·프라이버시·다양성·침해금지·공공성·연대성·데이터관리·책임성·안전성·투명성) / [2026 개정] 3대 가치(인간존엄성·공동선·인간지속가능성) + 7대 원칙(인간중심성·프라이버시·공정성및포용성·책임성·안전성·신뢰성·투명성)\n7. **AI 거버넌스 3단계 규제모형**: 자율규제(업계 윤리강령·자율점검)→공동규제(민관협력, ISO42001 인증체계)→정부규제(EU AI Act 강행규정·처벌), 위험도↑일수록 강한규제\n8. **AI 신뢰성 7대 속성**: 강건성(적대적입력 안정)·설명가능성(XAI)·투명성(모델카드)·공정성(편향완화)·안전성(Fail-safe)·프라이버시(차등프라이버시·연합학습)·책임성(감사로그) — 속성간 상충(설명가능성↑↔복잡도, 프라이버시노이즈↔강건성)",
       "comparison": "**NIST AI RMF**\n- 성격: 자발적(Voluntary) 프레임워크, 인증없음\n- 목적: 위험 식별·측정·관리 가이드(G-M-M-M)\n\n**ISO/IEC 42001**\n- 성격: 제3자 인증가능 국제표준(AIMS)\n- 목적: PDCA/HLS 기반 AI관리시스템 지속개선·인증획득\n\n**자율규제**\n- 주체: 기업·업계 자율, 장점: 신속대응·혁신저해 최소화, 단점: 실효성 담보 어려움\n\n**정부규제**\n- 주체: 정부주도 법제화, 장점: 강한 이행력·형평성, 단점: 혁신속도 저해가능",
       "differentiation": "**다층적 AI 거버넌스 체계 통합 구축 전략**\n1. **프레임워크 계층화 적용**: 조직내부 위험관리문화 정착 → NIST AI RMF(GOVERN 우선), 대외신뢰성 입증 필요시 ISO/IEC 42001 인증 추가 (이중구조)\n2. **GPAI 시스템적 위험 대응**: 대규모 파운데이션모델 도입 시 EU AI Act 기준(10²⁵ FLOPs) 벤치마킹 → 자체 적대적테스트·중대사고 보고절차 내재화\n3. **보안-프라이버시-사회적 리스크 통합 대시보드**: 적대적공격탐지·모델역전/멤버십추론 방어·알고리즘편향 감사 → 통합 모니터링, AI RMF MEASURE·MANAGE와 연동\n4. **윤리원칙-신뢰성속성-거버넌스모형 위계적 연계**: 3대원칙(존엄성·공공선·합목적성)을 상위지향점 → 10대 핵심요건 착수전 체크리스트 의무화 → 신뢰성 7대속성 정량지표 매핑검증 → 위험도별 자율·공동·정부규제 차등적용 (위험기반 계층적 거버넌스)\n5. **AIMS 위험평가·처리 프로세스 실질 운영**: Risk Register·RTP를 PDCA Check-Act 단계에서 실질재검토, 편향·설명가능성 등 AI고유 위험을 ISO 27005식 정보보안 위험관리와 구분관리",
       "source_file": "content/docs/subnotes/08_EmergingTech/ai-risk-governance-standards.md",
@@ -9703,7 +9703,7 @@
       ],
       "definition": "지적 창작물에 부여되는 법적 권리 체계인 **지식재산권**(산업재산권·저작권·신지식재산권)과, 대기업·공공기관의 SW 시장 참여가 중소기업에 미치는 영향을 사전 평가하는 **소프트웨어 영향평가** 제도이다.",
       "keywords": "산업재산권/저작권/신지식재산권, SW 이중보호(저작권+특허), GPL/MIT 라이선스, SW영향평가위원회",
-      "concept_diagram": "**[ 지식재산권 3대 분류 체계 ]**\n`산업재산권(특허20년/실용신안10년/디자인20년/상표10년)",
+      "concept_diagram": "**[ 지식재산권 3대 분류 체계 ]**\n`산업재산권(특허20년/실용신안10년/디자인20년/상표10년) | 저작권(저작권 사후70년/저작인접권 공표후70년) | 신지식재산권(반도체배치설계10년/영업비밀/DB권5년/도메인이름)`\n\n**[ SW 영향평가 처리 절차 ]**\n`영향평가 신청 → 과기정통부 접수 → SW영향평가위원회 심의(중소기업/학계/전문가) → 현장조사·의견수렴 → 평가결과 통보 → 조건부허용/불허`",
       "components": "1. **SW 이중보호**: 소스코드→저작권(등록불요, 창작과 동시발생), 발명아이디어→특허권 별도보호\n2. **오픈소스 라이선스**: GPL(강한 카피레프트, 파생물도 동일라이선스) vs MIT/Apache(약한 카피레프트, 소스공개 의무無)\n3. **SW영향평가 대상**: 대기업(SW사업 직접수행), 공공기관(민간시장 직접개발·판매), 국가·지자체(민간경쟁서비스) — 내부 행정목적SW 제외\n4. **법정 평가항목**: 민간시장 침해여부(기개발·유통 유무), 대체가능성(민간SaaS·SW구매 대체여부), SW산업 생태계 영향(동반성장성)",
       "comparison": "**저작권 (소스코드 보호)**\n- 발생: 창작과 동시 자동발생, 등록불요\n- 보호대상: 표현(소스코드·목적코드) 자체\n\n**특허권 (SW 발명 보호)**\n- 발생: 출원·등록 필요\n- 보호대상: 기능·로직(아이디어) 구현방식, 존속 20년",
       "differentiation": "**IP 보호-SW 생태계 보호 균형 정책방향**\n1. **오픈소스 라이선스 컴플라이언스**: GPL 등 강한 카피레프트 코드 상용결합 시 소스공개 의무전이 위험 → SBOM기반 라이선스검증체계 내재화\n2. **SW영향평가 예외요건 명확화**: 국가안보·특수공공서비스 등 불가피성 인정 시만 조건부허용 → 엄격심사로 중소기업 시장잠식 최소화\n3. **SW특허-영향평가 연계**: 대기업 SW특허 다수보유 상태 공공사업참여 시 → 특허포트폴리오 시장영향까지 평가항목 포함",
@@ -9736,7 +9736,7 @@
       "keywords": "익·가·개, 통·과·공, 안전조치의무 (추가정보 분리), 대기업참여제한 (국·신·재), 상용 SW 직접구매",
       "concept_diagram": "**[ 개인정보의 가명정보 전환 및 법적 안전 활용 라이프사이클 ]**\n`[ 식별 개인정보 ] ➔ [ 비식별 조치 (삭제, 범주화, 해시 대체) ] ➔ [ 가명정보 ] ➔ [ 통·과·공 목적으로 동의 없이 활용 ]`\n                                                                     `│`\n                                                                     `▼ (안전조치의무 준수)`\n                                                 `[ 추가 정보 분리 보관 (물리/논리적) ]`\n                                                 `[ 식별 가능성 발생 시 즉시 처리 중단 ]`",
       "components": "1. **가명정보**: 추가정보 결합없이는 특정개인 식별불가 → 임시암호 대체정보\n2. **안전조치 의무**: 결합가능 추가정보 별도서버 저장 + 접근권한 철저차단\n3. **대기업 참여제한**: 공공SW 중소기업 육성 → 자산5조원+ 대기업 입찰금액 한도설정\n4. **상용SW 분리발주**: SI사업 발주 시 상용패키지SW 별도분리 조달구매",
-      "comparison": "**가명정보 (Pseudonymized)**\n- 재식별가능성: 추가정보 결합 시 개인식별 가능 (유사식별)\n- 법적적용: 개인정보보호법 적용범위 내 (동의면제 특례)\n\n**익명정보 (Anonymized)**\n- 재식별가능성: 어떤정보 결합해도 영구식별 불가 (완전비식별)\n- 법적적용: 개인정보보호법 전면제외 (자유유통)",
+      "comparison": "**가명정보 (Pseudonymized)**\n- 재식별가능성: 추가정보 결합 시 개인식별 가능 (유사식별)\n- 법적적용: 개인정보보호법 적용범위 내 (동의면제 특례)\n\n**익명정보 (Anonymized)**\n- 재식별가능성: 합리적 수단·다른 정보 결합으로도 재식별 불가 수준 목표(단, 결합 환경 변화에 따른 재식별 위험 고려 필요)\n- 법적적용: 개인정보보호법 적용 제외(적정 익명처리 전제)",
       "differentiation": "**대기업 참여제한 부작용 완화·상용SW 활성화 정책제언**\n1. **대형 공공시스템 품질관리 개선**: 참여제한 시스템장애(교육망 마비 등) → 핵심기간망 예외인정(국·신·재) 절차간소화 + 대-중-소 상생컨소시엄 지분조율 제도화\n2. **상용SW 직접구매 비율강화**: SI 하청통합 개발문화 탈피 → 나라장터 직접구매(분리발주 의무화 강화)로 국내SW 산업 체력강화\n3. **데이터 결합 전문기관 연동**: 이종 가명정보(통신+금융) 결합 → 3대 결합전문기관(KISA 등) 승인 후 안전병합·신사업발굴",
       "source_file": "content/docs/subnotes/08_EmergingTech/it-regulations-policies.md",
       "doc_url": "../docs/subnotes/08_EmergingTech/it-regulations-policies/"
@@ -10265,8 +10265,8 @@
       "definition": "양자 중첩·얽힘·간섭을 머신러닝에 적용해 특정 문제의 지수적 속도 향상을 노리는 **양자 머신러닝(QML)**과, 인간 뇌의 뉴런·시냅스를 하드웨어로 모방해 초저전력 이벤트 기반 처리를 구현하는 **뉴로모픽 컴퓨팅(SNN)**이다.",
       "keywords": "큐비트, NISQ, VQC/QSVM/HHL/QAOA/QNN/QGAN, In-Memory Computing, STDP, Intel Loihi/IBM TrueNorth",
       "concept_diagram": "**[ QML 하이브리드 양자-고전 처리 ]**\n`[고전 데이터] → [양자 회로 인코딩(큐비트)] → [VQC: 매개변수 양자연산] → [측정] → [고전 최적화 루프로 파라미터 갱신] (NISQ 시대는 이 하이브리드 구조가 현실적)`\n\n**[ SNN 스파이크 처리 흐름 ]**\n`[이전 뉴런 스파이크 입력] → [막전위 누적(가중합)] → [임계값 초과?] → Yes: [스파이크 발생 + 정보 시간부호화] → [불응기 진입]`",
-      "components": "1. **양자컴퓨팅 3대 특성**: 중첩(0·1 동시상태), 얽힘(거리 무관 상태연동), 간섭(정답 확률 증폭)\n2. **QML 대표 알고리즘**: 양자특징맵(Encoding, 고차원 힐베르트공간 활용), QSVM(양자커널 고차원 분류), VQC/VQE(NISQ 적합 하이브리드), QAOA(조합최적화 특화), QNN(양자게이트를 뉴런처럼 배열), QGAN(양자 생성자·판별자 확률분포 학습), HHL(선형방정식 O(logN)), 양자PCA\n3. **SNN 동작 원리**: 입력스파이크 수신→막전위 누적→임계값 비교→스파이크 발생→불응기, 학습은 STDP(역전파 아님)\n4. **뉴로모픽 하드웨어**: Intel Loihi, IBM TrueNorth — In-Memory Computing으로 폰노이만 병목 제거",
-      "comparison": "**폰 노이만 아키텍처**\n- 구조: CPU+메모리 분리, 처리: 클럭 동기, 전력: 높음(항상 동작)\n- 병목: 메모리 버스(폰노이만 병목)\n\n**뉴로모픽 컴퓨팅**\n- 구조: 연산·메모리 통합(In-Memory), 처리: 이벤트(스파이크) 비동기\n- 병목: 없음(지역 처리), 전력: 매우 낮음(이벤트 발생시만 동작)\n\n**고전(기존) 머신러닝**\n- 연산단위: 비트(0 또는 1), 특징공간: 다항식적 확장, 하드웨어: GPU/TPU\n- 성숙도: 상용화 완료, 학습방식: 역전파(Backpropagation)\n\n**양자 머신러닝(QML)**\n- 연산단위: 큐비트(중첩, 0과 1 동시표현), 특징공간: 큐비트 수에 지수적 확장(2ⁿ차원), 하드웨어: NISQ 양자컴퓨터\n- 성숙도: 연구·PoC 단계, 학습방식: 파라미터 시프트 규칙 등 양자 그래디언트 추정 — 조합최적화·고차원 커널 계산에 이론적 우위, 단 큐비트 잡음·디코히런스로 실질적 양자우위 입증은 제한적",
+      "components": "1. **양자컴퓨팅 3대 특성**: 중첩(0·1 동시상태), 얽힘(거리 무관 상태연동), 간섭(정답 확률 증폭)\n2. **QML 대표 알고리즘**: 양자특징맵(Encoding, 고차원 힐베르트공간 활용), QSVM(양자커널 고차원 분류), VQC/VQE(NISQ 적합 하이브리드), QAOA(조합최적화 특화), QNN(양자게이트를 뉴런처럼 배열), QGAN(양자 생성자·판별자 확률분포 학습), HHL(선형방정식 O(logN)), 양자PCA\n3. **SNN 동작 원리**: 입력스파이크 수신→막전위 누적→임계값 비교→스파이크 발생→불응기, 학습은 STDP(역전파 아님)\n4. **뉴로모픽 하드웨어**: Intel Loihi, IBM TrueNorth — In-Memory Computing으로 폰노이만 메모리 병목 완화(단, SNN 학습 알고리즘·도구체계·칩 간 통신 병목 과제 잔존)",
+      "comparison": "**폰 노이만 아키텍처**\n- 구조: CPU+메모리 분리, 처리: 클럭 동기, 전력: 높음(항상 동작)\n- 병목: 메모리 버스(폰노이만 병목)\n\n**뉴로모픽 컴퓨팅**\n- 구조: 연산·메모리 통합(In-Memory), 처리: 이벤트(스파이크) 비동기\n- 병목: 폰노이만 메모리 병목 완화(학습·도구체계·통신 병목 존재), 전력: 매우 낮음(이벤트 발생시만 동작)\n\n**고전(기존) 머신러닝**\n- 연산단위: 비트(0 또는 1), 특징공간: 다항식적 확장, 하드웨어: GPU/TPU\n- 성숙도: 상용화 완료, 학습방식: 역전파(Backpropagation)\n\n**양자 머신러닝(QML)**\n- 연산단위: 큐비트(중첩, 0과 1 동시표현), 특징공간: 큐비트 수에 지수적 확장(2ⁿ차원), 하드웨어: NISQ 양자컴퓨터\n- 성숙도: 연구·PoC 단계, 학습방식: 파라미터 시프트 규칙 등 양자 그래디언트 추정 — 조합최적화·고차원 커널 계산에 이론적 우위, 단 큐비트 잡음·디코히런스로 실질적 양자우위 입증은 제한적",
       "differentiation": "**NISQ 시대 QML 실용화 및 뉴로모픽 엣지 AI 확산 전략**\n1. **하이브리드 양자-고전 알고리즘 우선 적용**: NISQ(큐비트·오류율 제한) → 순수양자 대신 VQC 하이브리드, 신약개발·금융최적화 등 고부가가치 문제 선별 적용\n2. **뉴로모픽 초저전력 엣지AI 배포**: 배터리제약 IoT·웨어러블 → SNN기반 Loihi류 칩, 이벤트발생시만 연산하는 상시추론\n3. **이벤트카메라+SNN 결합 실시간처리**: 자율주행·로봇 → 이벤트센서+SNN, 프레임기반CNN 대비 지연시간·전력 동시절감",
       "source_file": "content/docs/subnotes/08_EmergingTech/quantum-ml-neuromorphic-computing.md",
       "doc_url": "../docs/subnotes/08_EmergingTech/quantum-ml-neuromorphic-computing/"
@@ -10390,7 +10390,7 @@
       "definition": "보상 최대화 정책을 학습하는 **강화학습**, 비유클리드 그래프 구조를 학습하는 **GNN**, 시간 패턴으로 미래를 예측하는 **시계열 딥러닝**을 결합해 가상발전소(VPP)의 전력 수급을 최적화하는 AI 융합 기술이다.",
       "keywords": "Q-Learning/DQN/PPO, 메시지패싱(GCN/GAT/GraphSAGE), LSTM/TFT/Informer, 개념 드리프트, 전력 토폴로지",
       "concept_diagram": "**[ VPP 최적화 3단 파이프라인 ]**\n`[시계열 딥러닝: 과거 전력소비+기온+시간대 → 향후 24~72시간 수요/발전량 예측(TFT/LSTM)]`\n`        ↓ 예측값 입력`\n`[GNN: 전력망 토폴로지(노드=발전원/부하, 엣지=송전선) 그래프 임베딩으로 계통 상태 파악]`\n`        ↓ 상태(State) 입력`\n`[강화학습: 에이전트가 태양광/풍력/ESS 출력을 행동으로 조절 → 보상=비용최소화+수급안정]`",
-      "components": "1. **강화학습 6요소**: 에이전트·환경·상태·행동·보상·정책, Q-Learning/DQN/PPO 알고리즘\n2. **MDP(Markov Decision Process) 튜플 (S, A, P, R, γ)**: 상태집합 S, 행동집합 A, 전이확률 P(s'\\",
+      "components": "1. **강화학습 6요소**: 에이전트·환경·상태·행동·보상·정책, Q-Learning/DQN/PPO 알고리즘\n2. **MDP(Markov Decision Process) 튜플 (S, A, P, R, γ)**: 상태집합 S, 행동집합 A, 전이확률 P(s'|s,a), 보상함수 R(s,a), 할인율 γ(0≤γ≤1) — 마르코프 특성상 현재 상태만으로 최적 정책 계산 가능\n3. **가치함수**: 상태가치함수 `Vπ(s)=Eπ[Gₜ|Sₜ=s]`, 액션가치함수 `Qπ(s,a)=Eπ[Gₜ|Sₜ=s,Aₜ=a]`, 관계식 `Vπ(s)=Σₐπ(a|s)·Qπ(s,a)`\n4. **벨만방정식**: 벨만기대방정식(정책 π 평가) `V(s)=Σₐπ(a|s)Σₛ'P(s'|s,a)[R(s,a)+γV(s')]`, 벨만최적방정식(최적정책 탐색) `V*(s)=maxₐ[R(s,a)+γΣₛ'P(s'|s,a)V*(s')]` — Q함수는 정책을 몰라도 argmax Q(s,a)로 최적행동 선택 가능\n5. **GNN 메시지 패싱**: 집계(이웃 임베딩 수집)→결합(자신+이웃)→갱신(신경망 갱신), GCN/GAT/GraphSAGE\n6. **시계열 모델 계보**: LSTM(Forget/Input/Output Gate로 장기의존성)→GRU(경량화)→Transformer계열(TFT/Informer, 전역 패턴 병렬처리)\n7. **VPP 적용**: RL(분산자원 출력 조절), GNN(전력망 토폴로지 모델링), 시계열(수요·발전량 예측)의 3중 결합",
       "comparison": "**강화학습 (RL)**\n- 학습 방식: 시행착오, 정답 레이블 없음, 목표: 누적 보상 최대화 정책 학습\n- VPP 역할: 실시간 자원 출력 조절 의사결정\n\n**시계열 딥러닝**\n- 학습 방식: 지도학습(과거→미래 값 예측), 목표: 예측 오차 최소화\n- VPP 역할: 사전 수요/발전량 예측으로 RL의 상태(State) 입력 제공",
       "differentiation": "**VPP 통합 AI 아키텍처의 실시간성·정확성 확보 전략**\n1. **예측-최적화 폐루프(Closed-loop) 설계**: 시계열 수요예측 결과 → RL 상태(State)로 실시간 주입, RL 최적제어 결과 → 다음 시계열예측 외부변수로 피드백\n2. **GNN 기반 계통 위상인식 제어**: 개별자원 최적화 아닌 전력망 전체토폴로지 임베딩 → 특정노드(변전소) 과부하 시 인접자원 우선조정하는 위상인식형 RL정책\n3. **개념드리프트 대응 재학습 파이프라인**: 계절·요금제 변화로 인한 시계열 분포변화(Concept Drift) 모니터링 → 예측모델·RL정책 주기적 재학습 MLOps",
       "source_file": "content/docs/subnotes/08_EmergingTech/vpp-ai-optimization-rl-gnn-timeseries.md",
