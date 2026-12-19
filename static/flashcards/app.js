@@ -1,6 +1,8 @@
 document.addEventListener('DOMContentLoaded', () => {
   const STORAGE_KEY = 'itpe_flashcard_srs';
   const INTERVALS = [1, 3, 7, 14, 30, 60];
+  const scriptUrl = document.querySelector('script[src*="app.js"]')?.src || window.location.href;
+  const dataUrl = new URL('data.json?v=20261220-1', new URL('.', scriptUrl));
 
   const state = {
     cards: [],
@@ -214,7 +216,7 @@ document.addEventListener('DOMContentLoaded', () => {
       state.results[card.id] = { status: 'again', interval: 0, due: startOfToday() };
     } else {
       const currentInterval = previous.status === 'known' ? previous.interval || 0 : 0;
-      const nextInterval = INTERVALS.find((interval) => interval > currentInterval) || INTERVALS.at(-1);
+      const nextInterval = INTERVALS.find((interval) => interval > currentInterval) || INTERVALS[INTERVALS.length - 1];
       state.results[card.id] = { status: 'known', interval: nextInterval, due: nextDueDate(nextInterval) };
     }
     saveResults();
@@ -287,7 +289,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
-  fetch('data.json')
+  fetch(dataUrl, { cache: 'no-store' })
     .then((response) => {
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       return response.json();
