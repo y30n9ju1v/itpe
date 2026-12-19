@@ -107,7 +107,7 @@ TITLE_OVERRIDES: dict[str, str] = {
     "08_EmergingTech_intelligent-edge-ondevice-ai": "지능형 엣지 · 온디바이스 AI",
     "08_EmergingTech_large-scale-ai-public-sector": "초거대 AI · 공공부문 LLM 가이드",
     "08_EmergingTech_large-sw-proposal-evaluation": "조달청 제안서평가 · 대형SW 전문평가",
-    "08_EmergingTech_llm-lightweight-inference-performance__1": "sLLM 경량화 · 양자화 (LoRA)",
+    "08_EmergingTech_llm-lightweight-inference-performance__1": "LLM 압축 · PEFT · KV 캐시",
     "08_EmergingTech_llm-lightweight-inference-performance__3": "Paged Attention (vLLM KV 캐시)",
     "08_EmergingTech_mcts-ai-fundamental-limits": "MCTS · 차원의 저주 · 모라벡 역설",
     "08_EmergingTech_multimodal-llm-generative-model-quality__3": "생성형 AI 학습데이터 품질검증",

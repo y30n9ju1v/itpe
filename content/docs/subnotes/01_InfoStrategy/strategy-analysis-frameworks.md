@@ -7,7 +7,7 @@ past_exam_refs: []
 core_topic_refs: ["mgmt/topic7-3", "mgmt/topic7-1", "mgmt/topic7-2"]
 source_status: "핵토 기반"
 priority: "C"
-verified_at: "2026-12-13"
+verified_at: "2026-12-19"
 ---
 
 # 경영전략 분석 프레임워크: SWOT/STP/3C/PEST/MECE/LISS 서브노트
@@ -22,9 +22,9 @@ verified_at: "2026-12-13"
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **경영환경 분석 프레임워크 (SWOT, STP, 3C, PEST) 및 컨설팅 구조화 원리 (MECE, LISS)** |
-| **정의** | 내·외부 환경을 분석하는 SWOT, 시장 공략용 STP, 미시 분석 3C, 거시 분석 PEST는 대표적인 경영전략 분석기법군이다. MECE(상호배타·전체포괄)와 LISS(선형독립·전체공간생성)는 분석의 중복과 누락을 막는 컨설팅 기본 원리이다. |
+| **정의** | SWOT·STP·3C·PEST는 대표 경영전략 분석기법이며, MECE는 중복·누락을 줄이는 구조화 원칙이다. LISS는 선형독립·생성집합 개념을 분석 축 설계에 차용한 보조 관점으로 구분한다. |
 | **키워드** | SO/ST/WO/WT 매트릭스, 세분화-타겟팅-포지셔닝, 미시(3C) vs 거시(PEST), 집합론(MECE) vs 선형대수(LISS), 로직트리 |
-| **개념도** | `[ PEST(거시환경) ] ─┐`<br>`[ 3C(미시시장) ]   ─┼─➔ [ SWOT(O/T 입력값) ] ──SO/ST/WO/WT──➔ [ 전략 대안 ]`<br>`[ 내부 역량 ]     ─┘                                              │`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▼`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`[ STP(세·타·포) 마케팅 전략 수립 ]`<br>`※ MECE(집합론) / LISS(선형대수)는 위 각 분석의 항목·요인 분해가 중복·누락 없도록 검증하는 메타 원리` |
-| **구성요소** | **SWOT**: 강점(S)·약점(W, 내부) × 기회(O)·위협(T, 외부) 매트릭스 → SO/ST/WO/WT 4대 전략 도출<br>**STP**: Segmentation(시장세분화)-Targeting(목표시장선정)-Positioning(차별적위치설정)<br>**3C**: Company(자사)·Customer(고객)·Competitor(경쟁사) 3주체 역학관계 분석(오마에 겐이치) → 신제품출시 전 포지셔닝 적합<br>**PEST**: 정치·경제·사회·기술 4대 거시환경요인 → 신시장/국가진출 장기전략 적합<br>**MECE**: 상호배타(중복없음)+전체포괄(누락없음) 분류원칙(McKinsey)<br>**LISS**: 요인 선형독립(다른차원)+전체해공간 생성(Span) 원리(선형대수학 차용)<br>**MECE/LISS 적용방법론**: 로직트리(MECE), 밸류체인분석(MECE), 가설트리(MECE+LISS), 요인분석(LISS) |
-| **비교** | **SWOT**<br>- 분석범위: 내부+외부 통합<br>- 초점: 전략 대안 도출<br><br>**3C**<br>- 분석범위: 시장 내 미시적 3주체<br>- 초점: 시장 포지셔닝<br><br>**PEST**<br>- 분석범위: 거시적 외부환경<br>- 초점: 장기 리스크/기회<br>- 상호관계: PEST/3C 결과가 SWOT의 O/T 입력값이 됨<br><br>**MECE (집합론 기반)**<br>- 핵심조건: 상호배타성 + 전체포괄성<br>- 정량화: 정성적 분류 중심<br><br>**LISS (선형대수 기반)**<br>- 핵심조건: 선형 독립성 + 전체공간 생성<br>- 정량화: 정량적 요인분석(회귀분석 등)에 적합 |
-| **차별화** | **다층 프레임워크의 순차적 연계 활용 전략**<br>1. **거시(PEST)→미시(3C)→통합(SWOT)→실행(STP) 계층적용**: PEST로 장기거시리스크 스크리닝 → 3C로 경쟁구도 분석 → SWOT O/T 입력 → SO/ST/WO/WT 도출 → STP로 실행전략 구체화<br>2. **MECE 검증 전단계 내재화**: SWOT/3C/PEST 항목 도출 시마다 MECE 체크리스트(중복·누락) 적용 → 논리적 완결성 사전검증<br>3. **정량분석 시 LISS로 다중공선성 방지**: 다수변수 정량분석(IT 성과지표 등) → LISS로 변수독립성 사전검증 → 회귀분석 다중공선성 예방 |
+| **개념도** | `[ PEST(거시환경) ] ─┐`<br>`[ 3C(미시시장) ]   ─┼─➔ [ SWOT(O/T 입력값) ] ──SO/ST/WO/WT──➔ [ 전략 대안 ]`<br>`[ 내부 역량 ]     ─┘                                              │`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▼`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`[ STP(세·타·포) 마케팅 전략 수립 ]`<br>`※ MECE=구조화 원칙 / LISS=선형대수 개념을 차용한 보조 관점(보편 컨설팅 표준 아님)` |
+| **구성요소** | **SWOT**: 강점·약점(내부) × 기회·위협(외부) → SO/ST/WO/WT 전략<br>**STP**: Segmentation-Targeting-Positioning<br>**3C**: Company·Customer·Competitor 미시환경 분석<br>**PEST**: Political·Economic·Social·Technological 거시환경 분석<br>**MECE**: 상호배타+전체포괄 → 분류 중복·누락 점검<br>**LISS**: 선형독립+생성집합 → 분석 축 독립성 설명에 차용, 공식 경영표준 아님 |
+| **비교** | **SWOT/3C/PEST/STP**<br>- 용도: 환경분석·전략대안·시장실행<br>- 성격: 경영전략 프레임워크<br><br>**MECE**<br>- 조건: 상호배타성+전체포괄성<br>- 용도: 로직트리·분류체계 구조화<br><br>**LISS**<br>- 조건: 선형독립성+전체공간 생성<br>- 용도: 수학적 비유를 통한 분석 축 설명<br>- 주의: 회귀·요인분석의 검정 절차를 대체하지 않음 |
+| **차별화** | **다층 프레임워크 연계 전략**<br>1. **거시→미시→통합→실행**: PEST → 3C → SWOT → STP<br>2. **MECE 점검 내재화**: 항목 도출 시 중복·누락 체크<br>3. **정량분석 별도 검증**: 상관행렬·VIF·요인분석 등 통계 절차 적용, LISS는 설명 보조로 한정 |
