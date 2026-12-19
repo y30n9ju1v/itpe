@@ -1,0 +1,69 @@
+---
+title: "5G 특화망·슬라이싱·Open RAN"
+date: 2026-12-19T18:20:00+09:00
+tags: ["논술노트", "2~4교시", "5G 특화망·슬라이싱·Open RAN"]
+draft: false
+priority: "A"
+source_subnotes: ["/docs/subnotes/05_Networks/5g-private-network", "/docs/subnotes/05_Networks/cellular-slicing-sba", "/docs/subnotes/05_Networks/open-ran-architecture"]
+---
+
+# 5G 특화망·슬라이싱·Open RAN
+
+> **출제 포인트**: 기업용 5G 특화망의 구조와 네트워크 슬라이싱 및 Open RAN 적용전략을 논하라
+
+## 1. 답안 개요
+
+**정의**: 5G 특화망은 조직 전용 주파수·코어·무선망으로 요구별 QoS를 제공하며 슬라이싱과 개방형 RAN으로 유연성을 높인다.
+
+**핵심 논지**: 개별 기술의 나열보다 요구사항과 위험을 먼저 제시하고, 구조·프로세스·통제·성과지표가 이어지는 논리로 전개한다.
+
+## 2. 권장 3페이지 목차
+
+| 구간 | 핵심 내용 | 권장 분량 |
+| :--- | :--- | :---: |
+| I. 개요 | 정의, 등장배경, 필요성 | 0.4p |
+| II. 구조·원리 | 구조, 격리 | 0.8p |
+| III. 적용·운영 | 개방화, 운영 | 0.9p |
+| IV. 쟁점·개선 | 위험, 대응방안, 단계적 로드맵 | 0.7p |
+| V. 결론 | 기대효과와 기술사 관점 제언 | 0.2p |
+
+## 3. 핵심 논리 구조
+
+```text
+[배경·업무요구] → [구조] → [격리] → [개방화] → [통제·운영] → [성과·지속개선]
+                      ↑                         │
+                      └──── 측정·피드백 ───────┘
+```
+
+## 4. 상세 전개
+
+| 영역 | 답안에 포함할 핵심 내용 |
+| :--- | :--- |
+| 1. 구조 | RAN·5GC·MEC·SBA |
+| 2. 격리 | Slice·QoS·SLA |
+| 3. 개방화 | O-RU·O-DU·O-CU·RIC |
+| 4. 운영 | 보안·관측·자동최적화 |
+
+## 5. 주요 쟁점과 개선방안
+
+| 쟁점·실패요인 | 개선방안 |
+| :--- | :--- |
+| 다벤더 상호운용 | 표준 인터페이스·인증 |
+| 슬라이스 침해 | 격리·Admission Control |
+| 운영역량 부족 | Managed Service·자동화 |
+
+## 6. 답안 차별화 포인트
+
+- **요구사항 기반 선택**: 정확성·지연·가용성·보안·비용 중 우선순위를 명시
+- **단계적 적용**: 기준선 측정 → 제한된 PoC → 핵심영역 확장 → 전사 표준화
+- **운영지표 연결**: 도입 여부가 아니라 품질·리드타임·장애·비용의 개선으로 효과 검증
+
+## 7. 결론
+
+특화망은 장비 도입보다 업무 SLA에 맞춘 종단 슬라이스와 운영체계가 핵심이다.
+
+## 연계 서브노트
+
+- [5g-private-network]({{< relref "/docs/subnotes/05_Networks/5g-private-network" >}})
+- [cellular-slicing-sba]({{< relref "/docs/subnotes/05_Networks/cellular-slicing-sba" >}})
+- [open-ran-architecture]({{< relref "/docs/subnotes/05_Networks/open-ran-architecture" >}})

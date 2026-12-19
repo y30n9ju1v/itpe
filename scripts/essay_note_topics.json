@@ -1,0 +1,290 @@
+[
+  {
+    "category": "01_InfoStrategy", "slug": "it-governance-cobit-value", "title": "IT 거버넌스·COBIT 기반 가치관리", "priority": "A",
+    "question": "경영전략과 IT 의사결정권·성과·위험을 어떻게 정렬할 것인가",
+    "definition": "IT 거버넌스는 이해관계자 요구를 바탕으로 IT의 가치 창출, 위험 최적화, 자원 최적화를 지휘·평가·모니터링하는 체계이다.",
+    "sources": ["01_InfoStrategy/it-governance-cobit", "01_InfoStrategy/it-investment-performance-management"],
+    "pillars": [["원칙", "전략정렬·가치전달·위험·자원·성과 책임"], ["구조", "이사회·IT전략위원회·CIO·업무 Owner의 의사결정권"], ["프로세스", "COBIT 목표체계와 EDM/APO/BAI/DSS/MEA 연계"], ["성과", "BSC·KPI·편익실현·위험지표로 가치 검증"]],
+    "risks": [["IT 부서 중심 운영", "이사회 책임과 업무 Owner 공동 KPI"], ["통제 과잉", "위험비례 통제와 Tailoring"], ["성과 측정 단절", "투자-서비스-업무성과 인과지도"]],
+    "conclusion": "IT 거버넌스는 통제 프레임워크 도입이 아니라 누가 어떤 기준으로 투자·위험·성과를 결정하는지 명확히 하는 경영체계여야 한다."
+  },
+  {
+    "category": "01_InfoStrategy", "slug": "itsm-itil-service-value", "title": "ITSM·ITIL 기반 서비스 가치관리", "priority": "A",
+    "question": "IT 운영을 기술 중심에서 고객 가치와 경험 중심 서비스로 어떻게 전환할 것인가",
+    "definition": "ITSM은 사람·프로세스·기술·공급자를 통합해 IT 서비스를 계획·제공·지원·개선하는 관리체계이다.",
+    "sources": ["01_InfoStrategy/itsm-itil-service-management", "02_SoftwareEngineering/sla-slo-error-budget"],
+    "pillars": [["가치체계", "수요·기회에서 가치 공동창출로 이어지는 SVS"], ["운영", "인시던트·문제·변경·구성·서비스수준 관리"], ["측정", "SLA·SLI·SLO·경험·오류예산의 계층적 KPI"], ["개선", "Continual Improvement와 자동화·지식관리"]],
+    "risks": [["프로세스 관료화", "가치흐름 단위 단순화"], ["SLA 달성·불만 지속", "경험지표와 업무성과 결합"], ["도구 중심 도입", "역할·데이터·프로세스 선행"]],
+    "conclusion": "서비스 관리는 티켓 처리량보다 고객 성과와 신뢰성을 공동 최적화해야 하며, 측정 가능한 가치흐름과 지속개선 문화가 핵심이다."
+  },
+  {
+    "category": "01_InfoStrategy", "slug": "ea-ita-ismp-enterprise-architecture", "title": "EA·ITA·ISMP 기반 기업 아키텍처", "priority": "A",
+    "question": "경영전략에서 목표 아키텍처와 이행과제를 어떻게 도출할 것인가",
+    "definition": "기업 아키텍처는 비즈니스·데이터·애플리케이션·기술의 현행과 목표 구조를 정의하고 전환 로드맵으로 전략 실행을 지원하는 청사진이다.",
+    "sources": ["01_InfoStrategy/ea-ita", "02_SoftwareEngineering/ismp-isp"],
+    "pillars": [["현행분석", "BA/DA/AA/TA 구조·비용·중복·기술부채 진단"], ["목표설계", "원칙·참조모델·표준·목표 아키텍처"], ["갭분석", "현행-목표 차이와 전환과제·의존성"], ["거버넌스", "Architecture Board·준수성 검토·예외관리"]],
+    "risks": [["문서형 EA", "투자심의·개발게이트와 연계"], ["과도한 중앙표준", "도메인 자율성과 예외 절차"], ["로드맵 노후화", "지속 갱신과 성과추적"]],
+    "conclusion": "EA는 정적인 산출물이 아니라 투자와 변화 의사결정을 일관되게 만드는 운영 거버넌스로 정착해야 한다."
+  },
+  {
+    "category": "01_InfoStrategy", "slug": "it-audit-pmo-assurance", "title": "IT 감리·PMO 통합 품질보증", "priority": "A",
+    "question": "상시 사업관리와 독립적 감리를 어떻게 분리·연계할 것인가",
+    "definition": "PMO는 사업 수행을 상시 지원·통제하고 IT 감리는 독립적 관점에서 효율성·안전성·준거성을 점검해 개선을 권고하는 보증 활동이다.",
+    "sources": ["01_InfoStrategy/it-audit-pmo", "01_InfoStrategy/it-audit-operation-maintenance", "01_InfoStrategy/pmc-vs-pmo"],
+    "pillars": [["역할", "발주자·PMO·수행사·감리의 책임과 독립성"], ["점검", "계획·분석설계·구현·시험·전환 단계별 게이트"], ["증적", "요구추적·형상·품질·위험·보안 산출물"], ["개선", "지적사항 조치·재검증·교훈의 조직자산화"]],
+    "risks": [["PMO와 감리 역할중복", "RACI와 독립성 기준 명확화"], ["문서 위주 점검", "실행·코드·테스트 증적 표본검증"], ["사후 지적", "위험기반 조기 게이트"]],
+    "conclusion": "PMO의 실행관리와 감리의 독립보증을 상호보완적으로 설계해 품질 문제를 조기에 발견하고 개선 이행까지 폐루프로 관리해야 한다."
+  },
+  {
+    "category": "01_InfoStrategy", "slug": "outsourcing-sla-multisourcing", "title": "IT 아웃소싱·멀티소싱 SLA 전략", "priority": "B",
+    "question": "외부 전문성을 활용하면서 종속·품질·연속성 위험을 어떻게 통제할 것인가",
+    "definition": "IT 아웃소싱은 IT 기능을 외부 전문조직에 위탁하고 계약·SLA·거버넌스로 성과와 위험을 관리하는 전략이다.",
+    "sources": ["01_InfoStrategy/outsourcing-sla-ola", "01_InfoStrategy/scm-white-label"],
+    "pillars": [["전략", "핵심/비핵심·비용·역량·위험 기반 Make-or-Buy"], ["계약", "서비스범위·SLA·OLA·가격·인센티브·Exit 조항"], ["운영", "공급자 통합관리·성과회의·변경·분쟁관리"], ["전환", "지식이전·데이터 반환·인소싱/재입찰 계획"]],
+    "risks": [["Vendor Lock-in", "개방표준·데이터 이동성·Exit Plan"], ["책임 공백", "End-to-End SIAM과 RACI"], ["비용절감 편향", "품질·혁신·회복탄력성 KPI"]],
+    "conclusion": "아웃소싱 성과는 계약 단가보다 서비스 통합과 종료 가능성에 좌우되므로 전 생명주기 공급자 거버넌스가 필요하다."
+  },
+  {
+    "category": "01_InfoStrategy", "slug": "it-investment-evm-benefits", "title": "IT 투자평가·EVM·편익실현 관리", "priority": "A",
+    "question": "투자 선정부터 프로젝트 통제와 운영 편익까지 어떻게 일관되게 측정할 것인가",
+    "definition": "IT 투자관리는 전략 정렬과 경제성으로 투자를 선정하고 EVM으로 실행을 통제하며 운영 이후 편익을 검증하는 전 생명주기 활동이다.",
+    "sources": ["01_InfoStrategy/it-investment-performance-management", "01_InfoStrategy/evm-project-management"],
+    "pillars": [["선정", "ROI·NPV·IRR·TCO와 전략·위험·필수성 평가"], ["통제", "PV·EV·AC, SV·CV·SPI·CPI 기반 예측"], ["편익", "산출물-성과-전략목표의 Benefit Map"], ["포트폴리오", "재평가·자원재배분·중단 의사결정"]],
+    "risks": [["낙관 편향", "Reference Class와 범위별 민감도"], ["완료=성공", "운영 KPI와 편익 Owner 지정"], ["매몰비용", "정기 재승인과 중단기준"]],
+    "conclusion": "IT 투자는 예산 집행이 아니라 가설 기반 가치 창출이며, 선정·실행·편익 데이터를 연결해 계속 투자할 근거를 검증해야 한다."
+  },
+  {
+    "category": "01_InfoStrategy", "slug": "rfp-procurement-evaluation", "title": "공공SW RFP·제안평가·계약관리", "priority": "A",
+    "question": "요구의 명확성·평가 공정성·계약 실행력을 어떻게 동시에 확보할 것인가",
+    "definition": "SW 조달관리는 사업목표와 요구를 RFP로 명세하고 객관적 평가·협상·계약·성과관리로 최적 공급자를 선정·통제하는 활동이다.",
+    "sources": ["01_InfoStrategy/rfp-proposal", "02_SoftwareEngineering/sw-procurement-process", "08_EmergingTech/large-sw-proposal-evaluation"],
+    "pillars": [["RFP", "배경·범위·기능/비기능 요구·인수·보안·데이터"], ["평가", "정량/정성 기준·배점·위원회·이해상충 통제"], ["계약", "산출물·검수·지급·변경·지식재산·SLA"], ["이행", "착수·진도·품질·위험·과업변경·종료"]],
+    "risks": [["모호한 요구", "요구 ID·수용기준·추적성"], ["최저가 편향", "기술·품질·생애주기 비용 반영"], ["과업변경 분쟁", "변경위원회·영향평가·대가조정"]],
+    "conclusion": "좋은 조달은 상세 기능 나열보다 검증 가능한 성과와 책임경계를 명확히 하며, 평가기준과 계약조건이 같은 목표를 향해야 한다."
+  },
+  {
+    "category": "01_InfoStrategy", "slug": "enterprise-risk-coso-iso31000", "title": "COSO·ISO 31000 기반 전사 위험관리", "priority": "A",
+    "question": "전략·운영·재무·준법 위험을 하나의 의사결정 체계로 어떻게 통합할 것인가",
+    "definition": "전사 위험관리는 조직 목표 달성에 영향을 주는 불확실성을 식별·평가·대응·모니터링하고 위험선호 내에서 기회와 위협을 최적화하는 체계이다.",
+    "sources": ["01_InfoStrategy/coso-iso31000-risk-governance", "01_InfoStrategy/project-risk-management"],
+    "pillars": [["거버넌스", "이사회 감독·위험선호·3선 모델·책임"], ["평가", "목표-위험 연계·발생가능성/영향·상관위험"], ["대응", "회피·감소·공유·수용과 통제 설계"], ["모니터링", "KRI·시나리오·스트레스·보고·개선"]],
+    "risks": [["부서별 사일로", "공통 Taxonomy와 통합 위험지도"], ["정적 위험등록부", "변화 신호·KRI 상시감시"], ["위험회피 문화", "위험선호 기반 기회관리"]],
+    "conclusion": "ERM은 위험 목록 관리가 아니라 전략 대안의 위험조정 가치를 비교하는 의사결정 시스템으로 운영되어야 한다."
+  },
+  {
+    "category": "01_InfoStrategy", "slug": "digital-transformation-esg-data-value", "title": "디지털 전환·ESG·데이터 가치전략", "priority": "B",
+    "question": "디지털 기술 투자를 지속가능성과 데이터 기반 사업성과로 어떻게 연결할 것인가",
+    "definition": "디지털 전환은 데이터와 디지털 기술을 활용해 고객가치·운영모델·조직역량을 재설계하는 경영혁신 활동이다.",
+    "sources": ["01_InfoStrategy/esg-it-management", "01_InfoStrategy/data-economy-value-chain", "01_InfoStrategy/bpr-pi"],
+    "pillars": [["전략", "고객·운영·비즈니스모델 목표와 디지털 포트폴리오"], ["데이터", "수집-분석-활용 가치사슬과 데이터 제품"], ["ESG", "Green IT·IT for Green·공급망·공시 데이터"], ["변화", "프로세스 혁신·역량·문화·성과관리"]],
+    "risks": [["기술 도입 중심", "고객·업무 성과 기준 Use Case"], ["그린워싱", "측정경계·원천데이터·감사추적"], ["현장 저항", "공동설계·역량·인센티브"]],
+    "conclusion": "디지털 전환은 기술 현대화와 함께 업무·데이터·지속가능성 목표를 재설계하고 측정 가능한 성과로 검증해야 한다."
+  },
+  {
+    "category": "02_SoftwareEngineering", "slug": "agile-devops-sre-platform", "title": "Agile·DevOps·SRE·플랫폼 엔지니어링", "priority": "A",
+    "question": "개발속도와 운영신뢰성을 조직·자동화·플랫폼 관점에서 어떻게 양립할 것인가",
+    "definition": "Agile·DevOps·SRE·플랫폼 엔지니어링은 고객 피드백, 개발운영 협업, 신뢰성 공학, 셀프서비스 플랫폼을 연결해 빠르고 안정적인 가치흐름을 만드는 접근이다.",
+    "sources": ["02_SoftwareEngineering/agile-sw-development", "02_SoftwareEngineering/devops-sre-platform", "02_SoftwareEngineering/observability-logs-metrics-traces"],
+    "pillars": [["흐름", "작은 배치·WIP 제한·CI/CD·빠른 피드백"], ["신뢰성", "SLI/SLO·오류예산·Toil·Postmortem"], ["관측성", "로그·메트릭·트레이스와 서비스 의존성"], ["플랫폼", "IDP·Golden Path·셀프서비스·DevEx"]],
+    "risks": [["속도만 강조", "오류예산으로 기능·신뢰성 균형"], ["도구 난립", "가치흐름과 표준 플랫폼"], ["인지부하 증가", "팀 토폴로지와 Golden Path"]],
+    "conclusion": "빠른 배포와 높은 신뢰성은 상충하지 않으며, 측정 가능한 SLO와 개발자 경험을 제공하는 플랫폼이 두 목표를 연결한다."
+  },
+  {
+    "category": "02_SoftwareEngineering", "slug": "requirements-traceability-change", "title": "요구공학·추적성·변경관리", "priority": "A",
+    "question": "이해관계자 요구를 검증 가능한 명세로 전환하고 변경 영향을 어떻게 통제할 것인가",
+    "definition": "요구공학은 요구를 도출·분석·명세·검증·관리하고, 추적성과 변경통제로 사업목표와 설계·구현·시험의 일관성을 유지하는 활동이다.",
+    "sources": ["02_SoftwareEngineering/requirements-engineering", "02_SoftwareEngineering/configuration-management-baseline"],
+    "pillars": [["도출", "인터뷰·워크숍·관찰·프로토타입과 이해관계자 분석"], ["명세", "기능/비기능·유스케이스·품질속성·수용기준"], ["추적", "목표-요구-설계-코드-테스트 양방향 RTM"], ["변경", "Baseline·영향분석·CCB·버전·감사"]],
+    "risks": [["모호·충돌 요구", "품질기준과 우선순위 협상"], ["추적성 형식화", "자동 링크와 변경영향 활용"], ["범위증가", "Baseline·CCB·가치기반 우선순위"]],
+    "conclusion": "좋은 요구는 상세한 문장이 아니라 검증 가능하고 추적 가능하며 변경 비용을 드러내는 합의된 기준이다."
+  },
+  {
+    "category": "02_SoftwareEngineering", "slug": "software-architecture-evaluation", "title": "SW 아키텍처 설계·ATAM 평가", "priority": "A",
+    "question": "품질속성 간 트레이드오프를 어떻게 구조화하고 아키텍처 위험을 조기에 검증할 것인가",
+    "definition": "SW 아키텍처는 시스템의 주요 구성요소·관계·원칙이며, ATAM은 시나리오를 통해 품질속성의 민감점·트레이드오프·위험을 평가한다.",
+    "sources": ["02_SoftwareEngineering/sw-architecture-styles", "02_SoftwareEngineering/information-hiding", "02_SoftwareEngineering/ta-aa-architect"],
+    "pillars": [["요구", "이해관계자·Business Driver·품질속성 시나리오"], ["설계", "스타일·패턴·모듈화·정보은닉·ADR"], ["평가", "Utility Tree·민감점·트레이드오프점·위험"], ["거버넌스", "Architecture Review·Fitness Function·진화"]],
+    "risks": [["기능 중심 설계", "측정 가능한 품질속성 시나리오"], ["Big Design Upfront", "점진 설계와 ADR"], ["평가 후 미추적", "위험 Backlog와 Fitness Function"]],
+    "conclusion": "아키텍처 품질은 도식의 완성도가 아니라 중요한 품질속성의 선택 근거와 지속 검증 가능성으로 판단해야 한다."
+  },
+  {
+    "category": "02_SoftwareEngineering", "slug": "configuration-release-deployment", "title": "형상·릴리스·배포 통합관리", "priority": "A",
+    "question": "변경의 식별·승인·빌드·배포·복구를 어떻게 재현 가능하게 만들 것인가",
+    "definition": "형상·릴리스·배포관리는 산출물의 버전과 기준선을 통제하고 승인된 변경을 재현 가능한 빌드와 안전한 배포로 운영환경에 전달하는 활동이다.",
+    "sources": ["02_SoftwareEngineering/configuration-management-baseline", "02_SoftwareEngineering/ci-cd", "02_SoftwareEngineering/deployment-strategy"],
+    "pillars": [["형상", "CI 식별·Baseline·버전·변경통제·감사"], ["빌드", "소스-의존성-환경 고정과 재현 가능한 Artifact"], ["릴리스", "승인·Release Note·서명·추적·환경승격"], ["배포", "Blue/Green·Canary·Feature Flag·Rollback"]],
+    "risks": [["환경 드리프트", "IaC·Immutable Infrastructure"], ["수동 승인 병목", "위험기반 자동 게이트"], ["롤백 불가", "DB 호환성·점진 전환·복구훈련"]],
+    "conclusion": "변경 속도는 통제를 줄여서가 아니라 모든 변경을 추적·재현·복구 가능하게 자동화할 때 향상된다."
+  },
+  {
+    "category": "02_SoftwareEngineering", "slug": "software-maintenance-technical-debt", "title": "SW 유지보수·재공학·기술부채", "priority": "A",
+    "question": "레거시 시스템의 품질과 변경비용을 어떻게 진단하고 점진적으로 현대화할 것인가",
+    "definition": "SW 유지보수와 재공학은 운영 중 시스템의 오류·환경·기능·잠재결함을 개선하고 내부구조를 재구성해 수명과 변경성을 높이는 활동이다.",
+    "sources": ["02_SoftwareEngineering/sw-maintenance-3r", "02_SoftwareEngineering/sw-technical-debt", "02_SoftwareEngineering/sw-refactoring-badsmells"],
+    "pillars": [["진단", "변경빈도·결함·복잡도·의존성·업무중요도"], ["유형", "수정·적응·완전·예방 유지보수와 3R"], ["개선", "리팩토링·모듈화·테스트 안전망·Strangler"], ["부채", "원금·이자·위험·상환 Roadmap과 KPI"]],
+    "risks": [["Big Bang 재개발", "업무 Slice별 점진 교체"], ["기능회귀", "특성화 테스트·자동회귀"], ["부채 은닉", "Backlog·이자지표·예산 할당"]],
+    "conclusion": "레거시 현대화는 전면 교체보다 위험과 가치가 큰 변경 경로부터 테스트 안전망 아래 점진적으로 부채를 상환해야 성공한다."
+  },
+  {
+    "category": "02_SoftwareEngineering", "slug": "software-cost-estimation-capacity", "title": "SW 비용산정·공수·용량계획", "priority": "B",
+    "question": "불확실한 초기 요구에서 비용·일정·자원·인프라 규모를 어떻게 합리적으로 추정할 것인가",
+    "definition": "SW 추정은 규모·생산성·복잡도·위험을 바탕으로 공수·기간·비용과 운영 용량을 예측하고 진행 중 실적으로 보정하는 활동이다.",
+    "sources": ["02_SoftwareEngineering/sw-cost-estimation", "02_SoftwareEngineering/agile-estimation", "02_SoftwareEngineering/hw-capacity-planning"],
+    "pillars": [["규모", "FP·Story Point·Use Case·기능/비기능 범위"], ["산정", "COCOMO·유사/상향식·3점추정·생산성"], ["일정", "의존성·Critical Path·팀 속도·버퍼"], ["용량", "TPS·동시사용자·성장률·N+1·부하시험"]],
+    "risks": [["단일값 확정", "범위와 신뢰구간 제시"], ["낙관 편향", "Reference Class·위험예비비"], ["초기 추정 고정", "Rolling Wave 재추정"]],
+    "conclusion": "추정은 약속이 아니라 현재 정보에 기반한 확률적 예측이며, 가정과 오차범위를 공개하고 실적으로 지속 갱신해야 한다."
+  },
+  {
+    "category": "02_SoftwareEngineering", "slug": "functional-safety-v-model", "title": "기능안전·V모델·안전성 검증", "priority": "A",
+    "question": "안전중요 SW의 위험을 요구에서 시험까지 어떻게 추적·검증할 것인가",
+    "definition": "기능안전은 전기·전자 시스템의 오동작으로 인한 위험을 허용 수준으로 낮추기 위해 위험분석·안전요구·체계적 개발·독립 검증을 수행하는 공학 활동이다.",
+    "sources": ["02_SoftwareEngineering/functional-safety-iso26262", "02_SoftwareEngineering/sil-hil-testing", "02_SoftwareEngineering/mcdc-coverage"],
+    "pillars": [["위험분석", "Hazard·Severity·Exposure·Controllability와 안전등급"], ["요구", "Safety Goal→기능/기술 안전요구·추적성"], ["개발", "V모델·독립성·Tool Qualification·Freedom from Interference"], ["검증", "SIL/HIL·Fault Injection·MC/DC·Safety Case"]],
+    "risks": [["문서 준수 편향", "위험감소 근거 중심 Safety Case"], ["후반 시험 집중", "모델·SIL·HIL 단계 검증"], ["변경 영향 누락", "안전요구 양방향 추적"]],
+    "conclusion": "기능안전의 핵심은 시험량이 아니라 위험에서 안전요구와 검증 증거까지 끊김 없는 논리와 독립적 확인을 확보하는 것이다."
+  },
+  {
+    "category": "02_SoftwareEngineering", "slug": "ai-generated-code-governance", "title": "AI 생성 코드·오픈소스 거버넌스", "priority": "A",
+    "question": "생성형 AI 개발생산성을 활용하면서 보안·품질·라이선스·책임 위험을 어떻게 통제할 것인가",
+    "definition": "AI 생성 코드 거버넌스는 코드 생성·검토·검증·출처·사용권·운영책임 기준을 정해 AI 보조개발의 위험을 관리하는 체계이다.",
+    "sources": ["02_SoftwareEngineering/ai-generated-code-license-risk", "02_SoftwareEngineering/opensource-license-sbom", "02_SoftwareEngineering/ai-sw-testing"],
+    "pillars": [["정책", "허용도구·데이터 입력금지·코드 소유권·책임"], ["품질", "Human Review·테스트·정적분석·성능검증"], ["보안", "비밀·취약패턴·의존성·Prompt/Model 공급망"], ["라이선스", "유사코드·저작권·SBOM·고지의무"]],
+    "risks": [["무검토 병합", "보호브랜치·필수 리뷰·품질게이트"], ["기밀 유출", "승인 모델·DLP·입력정책"], ["출처 불명", "생성기록·SCA·SBOM·법무 예외"]],
+    "conclusion": "AI가 코드를 생성해도 품질과 법적 책임은 조직에 남으므로 기존 SDLC 통제에 AI 특유의 출처·데이터·모델 위험을 추가해야 한다."
+  },
+  {
+    "category": "02_SoftwareEngineering", "slug": "api-superapp-platform-architecture", "title": "API·슈퍼앱·플랫폼 아키텍처", "priority": "B",
+    "question": "다양한 내부·외부 서비스를 안전하게 조합하는 플랫폼 생태계를 어떻게 설계할 것인가",
+    "definition": "플랫폼 아키텍처는 공통 기능과 API·미니앱 실행환경을 제공해 다수 생산자와 소비자의 서비스 조합과 생태계 확장을 지원하는 구조이다.",
+    "sources": ["02_SoftwareEngineering/super-app-mini-app", "01_InfoStrategy/eai-esb-api-gateway", "05_Networks/open-api-soap-rest"],
+    "pillars": [["플랫폼", "계정·결제·메시징·검색·관측 공통서비스"], ["API", "Gateway·Developer Portal·버전·Quota·계약"], ["미니앱", "Sandbox·SDK·Lifecycle·검수·권한"], ["생태계", "파트너 온보딩·수익배분·품질·퇴출"]],
+    "risks": [["플랫폼 집중위험", "도메인 격리·다중화·Graceful Degradation"], ["파트너 품질편차", "인증·검수·SLA·평판"], ["개인정보 결합", "동의·목적제한·권한 최소화"]],
+    "conclusion": "플랫폼 성공은 기능 수보다 안정된 공통능력, 예측 가능한 API 계약, 안전한 제3자 실행환경과 공정한 생태계 규칙에 달려 있다."
+  },
+  {
+    "category":"03_DataProcessing","slug":"db-concurrency-recovery","title":"DB 동시성 제어와 회복","priority":"A","question":"트랜잭션의 격리성과 장애 복구를 함께 보장하는 DBMS 통제체계를 설명하라","definition":"동시성 제어와 회복은 충돌 실행을 직렬가능하게 조정하고 로그와 체크포인트로 장애 전 일관 상태를 복원하는 DBMS 핵심 메커니즘이다.","sources":["03_DataProcessing/db-concurrency-control","03_DataProcessing/db-recovery-aries","03_DataProcessing/db-integrity-constraints"],"pillars":[["트랜잭션","ACID·스케줄·직렬가능성"],["동시성","Lock·MVCC·Timestamp·Deadlock"],["회복","WAL·Checkpoint·ARIES"],["통합통제","격리수준·무결성·백업복구"]],"risks":[["교착·대기","탐지·회피·타임아웃"],["격리수준 오용","업무 정합성별 기준"],["복구 미검증","정기 복구훈련·RPO/RTO"]],"conclusion":"성능을 위한 병행성과 정합성을 위한 격리·회복을 업무 중요도에 맞게 균형화해야 한다."
+  },
+  {
+    "category":"03_DataProcessing","slug":"db-performance-index-optimizer","title":"DB 성능·인덱스·옵티마이저","priority":"A","question":"DB 성능저하의 원인을 계층적으로 진단하고 SQL·인덱스·구조를 최적화하라","definition":"DB 성능관리는 측정 가능한 병목을 기준으로 실행계획, 접근경로, 메모리·I/O와 데이터 배치를 개선하는 활동이다.","sources":["03_DataProcessing/db-performance-tuning","03_DataProcessing/db-index-structures","03_DataProcessing/sql-join-optimizer"],"pillars":[["측정","응답시간·처리량·Wait Event"],["SQL","실행계획·Join 순서·통계"],["인덱스","B-Tree·Hash·선택도·Covering"],["구조","Partition·Shard·Cache·Capacity"]],"risks":[["감각적 튜닝","Baseline·AWR·재현시험"],["과도한 인덱스","쓰기비용·사용률 관리"],["통계 노후화","자동수집·Plan 안정화"]],"conclusion":"단건 SQL 처방보다 업무 부하와 자원 대기를 측정해 가장 큰 병목부터 제거해야 한다."
+  },
+  {
+    "category":"03_DataProcessing","slug":"data-modeling-normalization-integrity","title":"데이터 모델링·정규화·무결성","priority":"A","question":"업무규칙을 데이터 모델과 무결성 제약으로 구현하는 방안을 설명하라","definition":"데이터 모델링은 현실 업무의 개체·관계·규칙을 개념·논리·물리 구조로 변환하고 정규화와 제약으로 품질을 보장하는 과정이다.","sources":["03_DataProcessing/data-modeling-erd-relationship","03_DataProcessing/db-normalization","03_DataProcessing/db-integrity-constraints"],"pillars":[["개념","주제영역·개체·관계"],["논리","식별자·속성·정규화"],["물리","타입·인덱스·반정규화"],["통제","PK·FK·도메인·CRUD 검증"]],"risks":[["업무규칙 누락","현업 검증·용어사전"],["과도한 정규화","조회패턴 기반 반정규화"],["논리-물리 불일치","모델-DB CI 검증"]],"conclusion":"좋은 모델은 구조도가 아니라 업무 의미와 변경 영향을 지속 통제하는 공통 계약이다."
+  },
+  {
+    "category":"03_DataProcessing","slug":"dw-olap-dimensional-analytics","title":"DW·OLAP·차원 모델링","priority":"B","question":"전사 분석을 위한 DW와 OLAP의 구조 및 차원 모델 설계방안을 제시하라","definition":"DW는 주제지향·통합·시계열·비휘발 데이터를 축적하고 OLAP과 차원 모델로 다차원 분석을 지원하는 플랫폼이다.","sources":["03_DataProcessing/dw-ldw-dimensional-modeling","03_DataProcessing/olap-oltp-comparison","03_DataProcessing/data-lake-data-fabric"],"pillars":[["수집","Source·ETL/ELT·CDC"],["저장","EDW·Data Mart·Lakehouse"],["모델","Fact·Dimension·Grain·SCD"],["활용","MOLAP·ROLAP·Semantic Layer"]],"risks":[["지표 불일치","공통 차원·Metric Store"],["배치 지연","증분·Streaming"],["데이터 사일로","메타데이터·계보·Fabric"]],"conclusion":"분석 플랫폼의 핵심은 저장 규모보다 동일 지표를 재현하는 차원·메타데이터 계약이다."
+  },
+  {
+    "category":"03_DataProcessing","slug":"bigdata-streaming-lambda-kappa","title":"빅데이터 스트리밍·Lambda·Kappa","priority":"B","question":"대규모 실시간 데이터 처리 아키텍처의 선택 기준과 운영방안을 논하라","definition":"스트리밍 아키텍처는 지속 유입 데이터를 분산 로그와 상태 처리로 낮은 지연에 분석하며 Lambda와 Kappa는 배치·실시간 경로 구성 방식이다.","sources":["03_DataProcessing/bigdata-platform-lambda-kappa-kafka","03_DataProcessing/db-cap-pacelc","03_DataProcessing/distributed-db-transparency"],"pillars":[["수집","Kafka·Partition·Offset"],["처리","Window·State·Event Time"],["구조","Lambda 이중경로·Kappa 단일경로"],["운영","Exactly-once·Schema·Replay"]],"risks":[["중복·순서오류","Idempotency·Watermark"],["운영 복잡성","표준 Pipeline·관측"],["스키마 파괴","Registry·호환성 검사"]],"conclusion":"실시간성 자체보다 정합성·재처리·운영역량을 기준으로 처리 구조를 선택해야 한다."
+  },
+  {
+    "category":"03_DataProcessing","slug":"dataops-observability-quality","title":"DataOps·데이터 관측성·품질","priority":"A","question":"데이터 파이프라인의 신뢰성과 변경 속도를 동시에 높이는 운영체계를 설계하라","definition":"DataOps는 데이터 개발·배포·운영을 자동화하고 관측성으로 신선도·분포·계보·품질 이상을 조기에 탐지하는 협업체계이다.","sources":["03_DataProcessing/dataops-vs-devops","03_DataProcessing/data-observability-swamp","03_DataProcessing/data-quality-iso8000"],"pillars":[["개발","Contract·Test·Version"],["배포","CI/CD·Orchestration·IaC"],["관측","Freshness·Volume·Schema·Lineage"],["거버넌스","Owner·SLA·Incident·개선"]],"risks":[["늪지화","Catalog·Lifecycle·폐기"],["침묵 오류","자동 품질규칙·경보"],["책임 불명","Data Product Owner·SLO"]],"conclusion":"데이터 품질은 사후 정제가 아니라 파이프라인 전 과정의 자동 검증과 책임운영으로 확보한다."
+  },
+  {
+    "category":"03_DataProcessing","slug":"ai-training-data-synthetic-annotation","title":"AI 학습데이터·합성데이터·라벨링","priority":"A","question":"고품질 AI 학습데이터를 확보하면서 편향·개인정보·비용을 통제하라","definition":"학습데이터 관리는 수집·정제·라벨링·합성·버전·평가 전 과정에서 대표성과 정확성, 적법성을 보장하는 활동이다.","sources":["03_DataProcessing/ai-training-data-quality","03_DataProcessing/synthetic-data","03_DataProcessing/data-annotation"],"pillars":[["설계","목표·표본·대표성·분할"],["구축","수집·정제·Annotation·QA"],["보완","증강·합성·희귀사례"],["통제","동의·편향·Lineage·Version"]],"risks":[["라벨 오류","다중검수·합의도"],["합성 왜곡","실데이터 비교·Utility 검증"],["누출·편향","PII 탐지·Slice 평가"]],"conclusion":"모델 성능의 상한은 데이터의 목적 적합성과 추적 가능성에 의해 결정된다."
+  },
+  {
+    "category":"03_DataProcessing","slug":"vector-db-semantic-retrieval","title":"벡터 DB·의미 검색·RAG 검색층","priority":"A","question":"벡터 데이터베이스 기반 의미 검색의 구조와 정확도·성능 개선방안을 설명하라","definition":"벡터 DB는 임베딩의 근사 최근접 탐색과 메타데이터 필터를 제공해 의미 기반 검색과 RAG 문맥 검색을 지원한다.","sources":["03_DataProcessing/vector-database-hnsw-ivf","03_DataProcessing/hashing-multidimensional-index","08_EmergingTech/llm-rag-technology"],"pillars":[["변환","Chunk·Embedding·Metadata"],["색인","HNSW·IVF·PQ·LSH"],["검색","ANN·Hybrid·Filter·Rerank"],["운영","Recall·Latency·Freshness·ACL"]],"risks":[["낮은 재현율","색인 파라미터·Hybrid"],["권한 누출","문서단위 ACL 필터"],["갱신 지연","증분 임베딩·버전"]],"conclusion":"벡터 검색은 모델 선택보다 청킹·색인·재순위·권한의 종단 설계가 품질을 좌우한다."
+  },
+  {
+    "category":"03_DataProcessing","slug":"ml-lifecycle-validation","title":"ML 생명주기·모델 검증·드리프트","priority":"A","question":"머신러닝 모델을 재현 가능하게 개발하고 운영 성능을 지속 검증하는 방안을 논하라","definition":"ML 생명주기관리는 데이터 준비부터 학습·검증·배포·모니터링·재학습까지 산출물과 성능을 통제하는 MLOps 체계이다.","sources":["03_DataProcessing/crisp-dm-semma","03_DataProcessing/ml-performance-metrics","03_DataProcessing/overfitting-underfitting"],"pillars":[["기획","업무 KPI·CRISP-DM"],["학습","분할·교차검증·튜닝"],["검증","정확도·강건성·공정성"],["운영","Registry·Serving·Drift·재학습"]],"risks":[["과적합","교차검증·규제·Early Stop"],["데이터 누수","시점분리·Pipeline 통제"],["운영 드리프트","Slice 감시·Champion/Challenger"]],"conclusion":"모델 배포는 완료가 아니라 운영 데이터로 가설을 계속 재검증하는 시작점이다."
+  },
+  {
+    "category":"04_ComputerSystems","slug":"cpu-pipeline-cache-performance","title":"CPU 파이프라인·캐시·성능","priority":"A","question":"명령어 병렬성과 메모리 계층을 중심으로 CPU 성능향상 원리와 한계를 설명하라","definition":"CPU 성능은 파이프라인으로 명령 처리량을 높이고 캐시로 메모리 지연을 은닉하며 병목을 균형화해 개선한다.","sources":["04_ComputerSystems/pipeline-hazard","04_ComputerSystems/cache-coherence","04_ComputerSystems/memory-hierarchy-wall"],"pillars":[["처리","Pipeline·ILP·CPI"],["위험","Data·Control·Structural Hazard"],["메모리","Cache·Locality·AMAT"],["멀티코어","Coherence·Consistency·확장성"]],"risks":[["분기 손실","예측·Speculation"],["Cache Miss","계층·Prefetch·배치"],["일관성 비용","프로토콜·NUMA 최적화"]],"conclusion":"성능은 클록 하나가 아니라 CPI·캐시 실패·병렬성의 균형으로 설명해야 한다."
+  },
+  {
+    "category":"04_ComputerSystems","slug":"os-process-scheduling-synchronization","title":"OS 프로세스·스케줄링·동기화","priority":"A","question":"운영체제의 프로세스 관리와 CPU 스케줄링, 동기화 및 교착상태 대응을 논하라","definition":"운영체제는 프로세스 상태와 문맥을 관리하고 스케줄링·동기화로 공유자원을 안전하고 공정하게 배분한다.","sources":["04_ComputerSystems/process-lifecycle-context-switch","04_ComputerSystems/os-scheduling","04_ComputerSystems/os-synchronization","04_ComputerSystems/deadlock-banker"],"pillars":[["프로세스","PCB·상태·Context Switch"],["스케줄링","FCFS·SJF·RR·Priority"],["동기화","Mutex·Semaphore·Monitor"],["교착","조건·예방·회피·탐지"]],"risks":[["기아","Aging·공정 큐"],["경쟁조건","임계구역·원자연산"],["교착","자원순서·Banker·복구"]],"conclusion":"효율·응답성·공정성·안전성의 상충을 워크로드 특성에 맞게 조정해야 한다."
+  },
+  {
+    "category":"04_ComputerSystems","slug":"virtual-memory-protection","title":"가상메모리·메모리 보호","priority":"A","question":"가상메모리의 주소변환과 페이지 교체, 보호 메커니즘을 설명하라","definition":"가상메모리는 논리주소를 물리주소에 매핑해 격리와 큰 주소공간을 제공하고 요구 페이징으로 제한된 메모리를 효율화한다.","sources":["04_ComputerSystems/mmu-virtual-memory","04_ComputerSystems/segmentation-fault-memory-protection","04_ComputerSystems/memory-areas-dynamic-allocation"],"pillars":[["변환","MMU·Page Table·TLB"],["할당","Demand Paging·Frame"],["교체","LRU·Clock·Working Set"],["보호","권한 Bit·Ring·Segfault"]],"risks":[["Thrashing","Working Set·부하제어"],["단편화","Paging·Allocator 개선"],["메모리 침해","NX·ASLR·경계검사"]],"conclusion":"가상메모리는 용량 확장뿐 아니라 프로세스 격리와 보호를 제공하는 핵심 추상화다."
+  },
+  {
+    "category":"04_ComputerSystems","slug":"storage-raid-virtualization","title":"스토리지·RAID·가상화","priority":"B","question":"기업 스토리지의 성능·가용성·확장성을 위한 RAID와 가상화 설계를 제시하라","definition":"스토리지 아키텍처는 블록·파일·객체 저장을 계층화하고 RAID와 가상화로 용량·성능·복구를 논리적으로 제공한다.","sources":["04_ComputerSystems/storage-types-block-file-object","04_ComputerSystems/raid-storage","04_ComputerSystems/storage-virtualization"],"pillars":[["유형","Block·File·Object"],["보호","RAID 0/1/5/6/10"],["가상화","In-band·Out-of-band·SDS"],["운영","Tiering·Snapshot·Replication"]],"risks":[["RAID 오해","백업·복제 별도 설계"],["재구축 위험","Hot Spare·Scrub·분산 EC"],["병목 은폐","종단 IOPS·Latency 관측"]],"conclusion":"저장장치 선택은 용량보다 접근패턴·복구목표·장애영역을 함께 고려해야 한다."
+  },
+  {
+    "category":"04_ComputerSystems","slug":"kubernetes-virtualization-infrastructure","title":"가상화·컨테이너·Kubernetes 인프라","priority":"A","question":"VM과 컨테이너의 차이를 비교하고 Kubernetes 기반 운영체계를 설계하라","definition":"클라우드 네이티브 인프라는 VM의 강한 격리와 컨테이너의 이식성을 조합하고 Kubernetes로 선언적 배치·확장·복구를 자동화한다.","sources":["04_ComputerSystems/k8s-virtualization","04_ComputerSystems/serverless-faas","04_ComputerSystems/server-network-redundancy"],"pillars":[["격리","Hypervisor·Namespace·cgroup"],["오케스트레이션","Pod·Deployment·Service"],["운영","Scheduler·Autoscale·Self-healing"],["신뢰성","보안정책·관측·DR"]],"risks":[["공유커널 위험","Runtime 격리·정책"],["상태관리 실패","PV·Backup·Operator"],["복잡성 증가","Platform 표준·SRE"]],"conclusion":"Kubernetes 도입은 배포도구가 아니라 표준 실행환경과 운영책임모델의 전환이다."
+  },
+  {
+    "category":"04_ComputerSystems","slug":"parallel-computing-npu-acceleration","title":"병렬컴퓨팅·GPU/NPU 가속","priority":"A","question":"AI 워크로드를 위한 병렬처리 구조와 전용가속기의 성능 향상 방안을 설명하라","definition":"병렬컴퓨팅은 작업·데이터를 동시 처리하고 GPU·NPU 등 가속기는 행렬연산과 데이터 이동을 특화해 처리량과 전력효율을 높인다.","sources":["04_ComputerSystems/parallel-computing-npu","04_ComputerSystems/hbm-cxl-pim","04_ComputerSystems/pollacks-rule-multicore"],"pillars":[["병렬성","Task·Data·Pipeline"],["가속기","SIMD/SIMT·Tensor Core·NPU"],["메모리","HBM·CXL·PIM·대역폭"],["평가","Throughput·Latency·Utilization·Watt"]],"risks":[["통신 병목","분할·Overlap·Topology"],["메모리 Wall","압축·재사용·근접연산"],["종속성","표준 Runtime·이식 계층"]],"conclusion":"가속 성능은 연산량보다 데이터 이동과 병렬 효율을 함께 최적화할 때 실현된다."
+  },
+  {
+    "category":"05_Networks","slug":"5g-private-slicing-openran","title":"5G 특화망·슬라이싱·Open RAN","priority":"A","question":"기업용 5G 특화망의 구조와 네트워크 슬라이싱 및 Open RAN 적용전략을 논하라","definition":"5G 특화망은 조직 전용 주파수·코어·무선망으로 요구별 QoS를 제공하며 슬라이싱과 개방형 RAN으로 유연성을 높인다.","sources":["05_Networks/5g-private-network","05_Networks/cellular-slicing-sba","05_Networks/open-ran-architecture"],"pillars":[["구조","RAN·5GC·MEC·SBA"],["격리","Slice·QoS·SLA"],["개방화","O-RU·O-DU·O-CU·RIC"],["운영","보안·관측·자동최적화"]],"risks":[["다벤더 상호운용","표준 인터페이스·인증"],["슬라이스 침해","격리·Admission Control"],["운영역량 부족","Managed Service·자동화"]],"conclusion":"특화망은 장비 도입보다 업무 SLA에 맞춘 종단 슬라이스와 운영체계가 핵심이다."
+  },
+  {
+    "category":"05_Networks","slug":"ai-native-6g-network","title":"AI-Native 6G·촉각인터넷","priority":"B","question":"6G의 AI-Native 네트워크와 초저지연 서비스 실현방안을 설명하라","definition":"AI-Native 6G는 AI를 네트워크 설계·제어·운영에 내재화하고 통신·감지·컴퓨팅을 통합해 초저지연 지능 서비스를 지향한다.","sources":["05_Networks/ai-native-6g-tactile-internet","05_Networks/zsm-ibn-autonomous-network","04_ComputerSystems/edge-computing"],"pillars":[["비전","Tbps·Sub-ms·초연결"],["구조","AI-Native Air/Core·ISAC"],["서비스","Tactile·XR·Digital Twin"],["운영","Intent·ZSM·Edge Intelligence"]],"risks":[["과도한 기대","단계별 KPI·Use Case"],["AI 오판","설명·Fallback·Human Control"],["에너지 증가","Green AI·Sleep·Edge 배치"]],"conclusion":"6G 논의는 최고속도보다 AI 기반 자율운영과 통신·감지·컴퓨팅 융합 가치에 초점을 둬야 한다."
+  },
+  {
+    "category":"05_Networks","slug":"tcp-quic-congestion-control","title":"TCP·QUIC·혼잡제어","priority":"A","question":"신뢰성 전송과 혼잡제어의 원리 및 QUIC의 개선점을 비교 설명하라","definition":"전송계층은 순서·재전송·흐름 및 혼잡제어를 제공하며 QUIC은 UDP 위에서 보안과 스트림 다중화를 통합한다.","sources":["05_Networks/transport-tcp-udp-sctp","05_Networks/sliding-window-congestion","05_Networks/http-quic"],"pillars":[["신뢰성","Sequence·ACK·ARQ"],["제어","Sliding Window·Flow Control"],["혼잡","Slow Start·AIMD·CUBIC/BBR"],["QUIC","TLS 1.3·0-RTT·Stream 격리"]],"risks":[["혼잡 붕괴","종단 혼잡제어·AQM"],["HOL Blocking","독립 Stream·QUIC"],["0-RTT Replay","멱등 요청·정책"]],"conclusion":"전송 프로토콜 선택은 지연·손실·보안·중간장비 환경을 종합해 결정해야 한다."
+  },
+  {
+    "category":"05_Networks","slug":"routing-ipv6-resilience","title":"라우팅·IPv6·네트워크 회복탄력성","priority":"A","question":"IPv6 전환과 동적 라우팅을 기반으로 확장 가능하고 회복탄력적인 네트워크를 설계하라","definition":"라우팅은 목적지까지 최적 경로를 선택하고 IPv6는 확장된 주소와 자동설정을 제공하며 이중화·수렴으로 장애를 복구한다.","sources":["05_Networks/routing-protocol","05_Networks/ipv6","04_ComputerSystems/server-network-redundancy"],"pillars":[["주소","IPv6 Prefix·SLAAC·ND"],["경로","IGP·BGP·Metric·Policy"],["전환","Dual Stack·Tunneling·Translation"],["회복","ECMP·BFD·Fast Reroute"]],"risks":[["전환 복잡성","단계적 Dual Stack·IPAM"],["경로 누출","Filter·RPKI·검증"],["수렴 지연","BFD·요약·튜닝"]],"conclusion":"주소 전환과 라우팅 정책, 장애수렴을 하나의 종단 아키텍처로 관리해야 한다."
+  },
+  {
+    "category":"05_Networks","slug":"secure-name-transport-wireless","title":"DNSSEC·TLS·무선 보안","priority":"A","question":"이름해석부터 전송·무선접속까지 계층별 네트워크 보안체계를 제시하라","definition":"네트워크 보안은 DNS 응답의 진위, 전송구간의 기밀·무결성, 무선접속의 인증을 계층별로 결합하는 심층방어다.","sources":["05_Networks/dns-dnssec","05_Networks/tls-1-2-vs-1-3","05_Networks/wifi7-standard"],"pillars":[["이름","DNSSEC·DoT/DoH·Resolver"],["전송","TLS 1.3·Handshake·PFS"],["무선","WPA3·802.1X·격리"],["운영","인증서·키·로그·정책"]],"risks":[["DNS 위변조","검증 Resolver·서명관리"],["인증서 만료","자동발급·갱신감시"],["Rogue AP","NAC·WIDS/WIPS"]],"conclusion":"단일 암호기술이 아니라 이름·세션·접속 전 구간의 신뢰사슬을 운영해야 한다."
+  },
+  {
+    "category":"05_Networks","slug":"iot-industrial-protocol-interoperability","title":"IoT·산업 프로토콜 상호운용","priority":"B","question":"스마트홈과 산업현장의 이기종 IoT 프로토콜 상호운용 및 보안방안을 논하라","definition":"IoT 상호운용은 장치·게이트웨이·플랫폼 간 데이터 모델과 통신규약을 표준화해 이기종 서비스를 안전하게 연계하는 체계이다.","sources":["05_Networks/matter-smart-home-standard","05_Networks/modbus-protocol","08_EmergingTech/opc-ua-industrial-protocol"],"pillars":[["현장","Sensor·Modbus·Legacy"],["표준","Matter·OPC UA·정보모델"],["연계","Gateway·Broker·API"],["보안","장치신원·암호·분리·OTA"]],"risks":[["레거시 무인증","보안 Gateway·망분리"],["의미 불일치","공통 정보모델·Mapping"],["취약 장치","Secure Boot·서명 OTA"]],"conclusion":"연결성보다 공통 의미모델과 수명주기 보안이 지속 가능한 IoT 생태계를 만든다."
+  },
+  {
+    "category":"06_InfoSecurity","slug":"fido-passwordless-continuous-auth","title":"FIDO 패스워드리스·지속 인증","priority":"A","question":"피싱 저항형 패스워드리스와 위험기반 지속 인증체계를 설계하라","definition":"패스워드리스 인증은 공개키 기반 FIDO로 공유비밀을 제거하고 지속 인증은 행위·환경 위험을 세션 중 계속 평가한다.","sources":["06_InfoSecurity/fido-passwordless","06_InfoSecurity/continuous-authentication","06_InfoSecurity/oauth-saml"],"pillars":[["등록","Authenticator·Attestation·Binding"],["인증","Challenge·서명·RP 검증"],["연합","OAuth/OIDC·SAML·Token"],["지속성","Risk Signal·Step-up·세션통제"]],"risks":[["기기 분실","복구·다중 Authenticator"],["Token 탈취","수명·Binding·회전"],["사용자 마찰","위험기반 단계 인증"]],"conclusion":"비밀번호 제거와 세션 전 과정의 위험평가를 결합해야 실질적인 계정탈취 저항성을 얻는다."
+  },
+  {
+    "category":"06_InfoSecurity","slug":"privacy-governance-pia-pet","title":"개인정보 거버넌스·PIA·PET","priority":"A","question":"데이터 활용과 정보주체 권리를 조화시키는 개인정보 보호체계를 논하라","definition":"개인정보 거버넌스는 생명주기별 책임과 영향평가를 두고 PET를 적용해 목적 내 안전한 데이터 활용을 보장한다.","sources":["06_InfoSecurity/privacy-governance-pbd-pia-iso","06_InfoSecurity/pet-privacy-enhancing-technology","06_InfoSecurity/pseudonymization-data-safe-zone"],"pillars":[["원칙","목적제한·최소수집·PbD"],["평가","PIA·위험·정보주체 영향"],["기술","가명·암호·DP·연합학습"],["운영","동의·권리·파기·제3자 관리"]],"risks":[["재식별","결합위험 평가·접근통제"],["목적 외 이용","사용정책·Audit"],["형식적 PIA","설계 Gate·잔여위험 승인"]],"conclusion":"준법 문서가 아니라 설계 의사결정과 기술통제에 개인정보 원칙을 내재화해야 한다."
+  },
+  {
+    "category":"06_InfoSecurity","slug":"soc-siem-soar-ctem","title":"SOC·SIEM·SOAR·CTEM","priority":"A","question":"위협 탐지·대응과 지속적 노출관리를 통합한 보안운영체계를 설계하라","definition":"현대 SOC는 SIEM 분석, SOAR 자동대응과 CTEM의 노출 우선순위를 결합해 탐지부터 개선까지 폐루프를 구성한다.","sources":["06_InfoSecurity/siem-soar-ctem","06_InfoSecurity/ttps-attack-surface-lateral-movement","06_InfoSecurity/fds-fraud-detection-system"],"pillars":[["가시성","Asset·Log·Telemetry"],["탐지","SIEM·UEBA·TTP Mapping"],["대응","SOAR Playbook·Case"],["개선","CTEM·검증·위험감축"]],"risks":[["경보 피로","Use Case 튜닝·위험점수"],["자동화 오작동","승인단계·Rollback"],["자산 누락","공격표면 지속 발견"]],"conclusion":"경보 수가 아니라 실제 노출 감소와 탐지·대응시간 개선으로 SOC 성과를 측정해야 한다."
+  },
+  {
+    "category":"06_InfoSecurity","slug":"cloudnative-supply-chain-security","title":"클라우드 네이티브·공급망 보안","priority":"A","question":"컨테이너와 CI/CD 공급망의 무결성을 보장하는 보안통제를 제시하라","definition":"소프트웨어 공급망 보안은 소스·빌드·의존성·이미지·배포 산출물의 출처와 무결성을 검증하는 종단 통제다.","sources":["06_InfoSecurity/supply-chain-cloud-native-security","02_SoftwareEngineering/opensource-license-sbom","06_InfoSecurity/tpm-hardware-root-of-trust"],"pillars":[["소스","Branch 보호·서명·Secret"],["빌드","격리 Builder·SLSA·Provenance"],["산출물","SBOM·서명·Registry"],["배포","Admission·Runtime·Attestation"]],"risks":[["의존성 오염","Pinning·SCA·Private Repo"],["빌드 변조","Ephemeral Build·Provenance"],["취약 이미지 실행","정책 Gate·서명검증"]],"conclusion":"취약점 검색을 넘어 누가 무엇으로 어떻게 만들고 배포했는지 증명할 수 있어야 한다."
+  },
+  {
+    "category":"06_InfoSecurity","slug":"api-aiot-security","title":"API·AIoT 보안","priority":"A","question":"외부 API와 대규모 IoT 장치의 인증·권한·데이터 보호체계를 설계하라","definition":"API·AIoT 보안은 기계 신원과 최소권한, 입력·행위 검증, 장치 수명주기 통제로 서비스와 물리 장치를 보호한다.","sources":["06_InfoSecurity/api-aiot-security","06_InfoSecurity/owasp-top10-security","06_InfoSecurity/non-human-identity"],"pillars":[["신원","Device Identity·mTLS·Key"],["API","Gateway·OAuth·Schema·Quota"],["장치","Secure Boot·OTA·격리"],["운영","Inventory·Telemetry·폐기"]],"risks":[["Broken Authorization","객체·기능 권한검사"],["키 대량유출","HSM·회전·장치별 키"],["좀비 장치","수명주기·격리·폐기"]],"conclusion":"사람 중심 IAM을 기계·장치 신원과 물리적 수명주기까지 확장해야 한다."
+  },
+  {
+    "category":"06_InfoSecurity","slug":"ot-ics-security","title":"OT·ICS 보안·IEC 62443","priority":"A","question":"가용성과 안전을 우선하는 OT/ICS 환경의 심층방어체계를 논하라","definition":"OT 보안은 산업제어의 안전·가용성을 보존하면서 Purdue 계층과 Zone/Conduit로 자산·통신을 분리하고 통제한다.","sources":["06_InfoSecurity/ot-ics-security-purdue-62443","08_EmergingTech/opc-ua-industrial-protocol","06_InfoSecurity/n2sf-network-security"],"pillars":[["분류","Asset·Criticality·Purdue"],["분리","Zone·Conduit·DMZ·단방향"],["통제","Allowlist·Jump Server·MFA"],["운영","Passive Monitoring·Patch 대안·복구"]],"risks":[["레거시 취약성","보상통제·망분리"],["가동중단","시험환경·정비창구"],["IT-OT 확산","경계통제·원격접속 관리"]],"conclusion":"OT에서는 최신 보안기능보다 공정 안전과 가용성을 해치지 않는 계층적 보상통제가 중요하다."
+  },
+  {
+    "category":"06_InfoSecurity","slug":"digital-forensics-evidence","title":"디지털 포렌식·증거보전","priority":"A","question":"디지털 사고의 증거를 적법하고 재현 가능하게 수집·분석하는 절차를 설명하라","definition":"디지털 포렌식은 무결성과 관리연속성을 유지하며 전자정보를 식별·수집·보존·분석·보고하는 과학적 절차다.","sources":["06_InfoSecurity/digital-forensics-principles","06_InfoSecurity/digital-forensics-artifact","06_InfoSecurity/info-security-compliance"],"pillars":[["준비","권한·도구검증·Runbook"],["수집","휘발성 순서·이미징·Hash"],["분석","Timeline·Artifact·상관분석"],["증거","Chain of Custody·보고·보관"]],"risks":[["증거 훼손","Write Blocker·원본보존"],["절차 위법","영장·범위·개인정보"],["재현 불가","도구버전·작업기록"]],"conclusion":"분석기술보다 증거의 무결성·적법성·재현성을 입증하는 절차가 우선한다."
+  },
+  {
+    "category":"06_InfoSecurity","slug":"ddos-resilience","title":"DDoS 대응·서비스 회복탄력성","priority":"A","question":"대규모 DDoS 공격에 대한 예방·탐지·완화·복구체계를 설계하라","definition":"DDoS 대응은 네트워크·프로토콜·애플리케이션 자원고갈을 다계층에서 탐지하고 우회·차단·흡수해 서비스 연속성을 유지하는 활동이다.","sources":["06_InfoSecurity/ddos-attack-defense","05_Networks/cdn","05_Networks/traffic-policing-shaping"],"pillars":[["예방","분산구조·용량·Rate Limit"],["탐지","Baseline·Flow·행위분석"],["완화","CDN·Anycast·Scrubbing·WAF"],["복구","Runbook·우회·사후개선"]],"risks":[["오탐 차단","단계 정책·예외·관측"],["원점 노출","Origin ACL·주소 은닉"],["비용 폭증","Budget Alarm·공급자 SLA"]],"conclusion":"DDoS는 차단장비 한 대가 아니라 분산 흡수와 신속한 운영전환 능력으로 대응해야 한다."
+  },
+  {
+    "category":"06_InfoSecurity","slug":"ai-llm-security","title":"AI·LLM 보안·적대적 공격","priority":"A","question":"생성형 AI 서비스의 모델·데이터·프롬프트·도구연계 위험을 통합 통제하라","definition":"AI 보안은 학습·추론·에이전트 전 과정의 적대적 입력, 데이터 유출, 모델 오용과 도구권한 위험을 관리하는 체계다.","sources":["06_InfoSecurity/owasp-llm-top10-prompt-injection","06_InfoSecurity/ai-adversarial-attacks","06_InfoSecurity/mcp-security"],"pillars":[["모델","Poisoning·Evasion·Extraction"],["입출력","Prompt Injection·검증·필터"],["데이터","PII·RAG ACL·Leakage"],["에이전트","MCP Tool 권한·Sandbox·승인"]],"risks":[["간접 주입","콘텐츠 격리·도구정책"],["과도한 권한","최소권한·Human Gate"],["민감정보 출력","DLP·Redaction·평가"]],"conclusion":"LLM을 신뢰경계 안의 결정자가 아니라 검증과 최소권한이 필요한 비결정적 구성요소로 다뤄야 한다."
+  },
+  {
+    "category":"07_SystemEvaluation","slug":"availability-reliability-resilience","title":"가용성·신뢰성·회복탄력성","priority":"A","question":"고가용 시스템의 신뢰성 지표와 장애예방·복구 설계방안을 논하라","definition":"가용성과 회복탄력성은 장애 빈도와 복구시간을 관리하고 중복·격리·자동복구로 서비스 목표를 지속 충족하는 능력이다.","sources":["07_SystemEvaluation/system-availability","04_ComputerSystems/dr-strategy-availability","04_ComputerSystems/server-network-redundancy"],"pillars":[["지표","MTBF·MTTR·Availability·SLO"],["예방","이중화·격리·용량"],["복구","Failover·Backup·DR"],["검증","Chaos·훈련·Error Budget"]],"risks":[["공통원인 장애","Failure Domain 분리"],["자동전환 실패","정기 Failover 시험"],["지표 착시","사용자 여정 SLI"]],"conclusion":"가용성은 부품 중복이 아니라 사용자 관점 목표와 검증된 복구능력으로 확보한다."
+  },
+  {
+    "category":"07_SystemEvaluation","slug":"hw-sizing-benchmark-capacity","title":"HW 사이징·벤치마크·용량관리","priority":"A","question":"신규 정보시스템의 하드웨어 용량을 산정하고 벤치마크로 검증하는 절차를 설명하라","definition":"HW 사이징은 업무량과 서비스 목표를 CPU·메모리·I/O·네트워크 자원으로 변환하고 시험과 실적으로 보정하는 과정이다.","sources":["07_SystemEvaluation/hw-sizing-benchmark","04_ComputerSystems/hw-sizing-guideline","03_DataProcessing/db-capacity-planning"],"pillars":[["요구","사용자·TPS·데이터·SLA"],["산정","참조·수식·시뮬레이션"],["검증","Benchmark·부하·Stress"],["운영","Headroom·Forecast·Scale"]],"risks":[["과대산정","가정 공개·단계증설"],["피크 누락","동시성·성장률·계절성"],["시험 왜곡","운영유사 Workload"]],"conclusion":"사이징 수치는 확정값이 아니라 가정·시험·운영실적으로 지속 보정하는 용량계획이다."
+  },
+  {
+    "category":"07_SystemEvaluation","slug":"performance-laws-queuing","title":"성능 법칙·대기행렬·병목분석","priority":"A","question":"Little·Amdahl 법칙과 IOPS 지표를 활용해 시스템 병목을 분석하라","definition":"성능 법칙은 처리량·체류시간·동시성과 병렬화 한계의 관계를 정량화해 개선 우선순위를 찾는 도구다.","sources":["07_SystemEvaluation/littles-amdahl-law","07_SystemEvaluation/iops-throughput","04_ComputerSystems/algorithm-complexity-big-o"],"pillars":[["수요","Arrival Rate·동시성"],["서비스","Latency·Service Time·Queue"],["법칙","Little·Amdahl·Utilization"],["측정","IOPS·Throughput·Percentile"]],"risks":[["평균값 의존","P95/P99·분포"],["국소 최적화","종단 Critical Path"],["포화구간 무시","부하곡선·Headroom"]],"conclusion":"측정값을 법칙과 연결하면 병목과 투자효과를 정량적으로 설명할 수 있다."
+  },
+  {
+    "category":"07_SystemEvaluation","slug":"ai-inference-tco-benchmark","title":"AI 추론 벤치마크·TCO","priority":"B","question":"AI 추론 플랫폼의 성능·품질·비용을 공정하게 평가하는 기준을 제시하라","definition":"AI 추론 평가는 모델 품질을 유지하는 조건에서 지연·처리량·전력·비용을 실제 워크로드로 비교하는 활동이다.","sources":["07_SystemEvaluation/ai-inference-benchmark","08_EmergingTech/llm-lightweight-inference-performance","08_EmergingTech/ai-hardware-gpu-tpu-multigpu"],"pillars":[["품질","정확도·동일 모델조건"],["성능","TTFT·TPOT·Throughput"],["효율","Watt·Utilization·Batch"],["경제성","CapEx·OpEx·Token TCO"]],"risks":[["체리피킹","표준 시나리오·공개 설정"],["품질 희생","정확도 하한·회귀검사"],["유휴비용","Autoscale·혼합배치"]],"conclusion":"최고 처리량이 아니라 품질 SLA를 만족하는 단위 요청당 총비용으로 비교해야 한다."
+  },
+  {
+    "category":"08_EmergingTech","slug":"transformer-moe-multimodal","title":"Transformer·MoE·멀티모달 AI","priority":"A","question":"Transformer와 MoE 및 멀티모달 모델의 구조·효율·품질 이슈를 설명하라","definition":"Transformer는 Attention으로 장거리 의존성을 학습하고 MoE는 일부 전문가만 활성화하며 멀티모달 모델은 서로 다른 신호를 공동 표현한다.","sources":["08_EmergingTech/transformer-self-attention-moe","08_EmergingTech/multimodal-llm-generative-model-quality","08_EmergingTech/llm-lightweight-inference-performance"],"pillars":[["기반","Token·Self-Attention·FFN"],["확장","Sparse MoE·Router·Expert"],["융합","Encoder·Projection·Cross-Attention"],["효율","Quantization·KV Cache·Serving"]],"risks":[["계산량 증가","희소화·경량화"],["Expert 편향","Load Balancing"],["모달 환각","Grounding·교차검증"]],"conclusion":"모델 규모보다 필요한 전문가와 모달 정보를 정확히 선택·근거화하는 구조가 중요하다."
+  },
+  {
+    "category":"08_EmergingTech","slug":"edge-ondevice-ai-hardware","title":"Edge·온디바이스 AI·AI 반도체","priority":"A","question":"온디바이스 AI의 아키텍처와 모델·하드웨어 최적화 및 운영방안을 논하라","definition":"온디바이스 AI는 데이터가 생성되는 장치에서 모델을 실행해 지연·프라이버시·연결 의존성을 낮추는 컴퓨팅 방식이다.","sources":["08_EmergingTech/intelligent-edge-ondevice-ai","08_EmergingTech/ai-hardware-gpu-tpu-multigpu","04_ComputerSystems/edge-computing"],"pillars":[["배치","Cloud-Edge-Device 분할"],["모델","Pruning·Quantization·Distillation"],["가속","GPU·NPU·Memory"],["운영","OTA·Telemetry·Fallback"]],"risks":[["자원 제약","경량화·동적 모델"],["모델 탈취","TEE·암호·난독화"],["버전 파편화","Fleet 관리·Canary"]],"conclusion":"온디바이스 AI는 모델 정확도와 지연·전력·프라이버시를 공동 최적화해야 한다."
+  },
+  {
+    "category":"08_EmergingTech","slug":"public-ai-cloud-procurement","title":"공공 AI·클라우드 도입·조달","priority":"A","question":"공공부문의 AI·클라우드 서비스를 안전하고 공정하게 도입·평가하는 방안을 논하라","definition":"공공 AI 조달은 업무효과·데이터 주권·보안·책임성과 공급자 경쟁을 요구사항과 계약·평가에 반영하는 체계다.","sources":["08_EmergingTech/public-cloud-procurement-safety-review","08_EmergingTech/large-scale-ai-public-sector","08_EmergingTech/large-sw-proposal-evaluation"],"pillars":[["기획","공공가치·업무재설계·데이터"],["조달","성능기반 RFP·PoC·평가"],["안전","보안성·개인정보·AI 영향"],["계약","SLA·Exit·감사·성과지표"]],"risks":[["벤더 종속","표준·이식성·Exit Plan"],["시연 편향","실데이터 Blind Test"],["책임 불명","역할·로그·이의제기"]],"conclusion":"최신 기술 구매보다 검증 가능한 공공성과 책임·전환조건을 계약하는 것이 핵심이다."
+  },
+  {
+    "category":"08_EmergingTech","slug":"autonomous-physical-ai-safety","title":"자율주행·Physical AI 안전","priority":"A","question":"Physical AI와 자율시스템의 인지·판단·제어 안전성 확보방안을 제시하라","definition":"Physical AI는 센서로 환경을 인지하고 모델이 판단해 물리 행동을 수행하므로 기능안전과 SOTIF, AI 검증을 통합해야 한다.","sources":["08_EmergingTech/physical-ai-vla","08_EmergingTech/autonomous-driving-navigation-safety","02_SoftwareEngineering/functional-safety-iso26262"],"pillars":[["인지","Sensor Fusion·Localization"],["판단","VLA·Planning·불확실성"],["제어","Actuator·Real-time·Fallback"],["안전","ODD·SOTIF·Safety Case"]],"risks":[["미지 상황","Scenario 생성·시뮬레이션"],["센서 고장","중복·진단·최소위험"],["모델 오판","Confidence·Rule Guard"]],"conclusion":"평균 정확도보다 운행영역과 실패 시 안전상태를 명확히 증명해야 한다."
+  },
+  {
+    "category":"08_EmergingTech","slug":"digital-twin-smart-city","title":"디지털트윈·스마트시티","priority":"A","question":"도시·산업 디지털트윈의 데이터 통합과 시뮬레이션 기반 의사결정 체계를 논하라","definition":"디지털트윈은 현실 객체의 상태를 데이터로 동기화하고 모델·시뮬레이션으로 예측과 최적화를 수행하는 가상 대응체다.","sources":["08_EmergingTech/digitaltwin-edge","08_EmergingTech/smart-city-data-sustainability","03_DataProcessing/spatial-database-gis"],"pillars":[["현실","IoT·GIS·BIM·Edge"],["동기화","Event·Context·시간공간"],["모델","Simulation·AI·What-if"],["활용","관제·예측정비·도시정책"]],"risks":[["현실-모델 불일치","동기화 SLA·Calibration"],["데이터 사일로","표준·공간정보 모델"],["감시 우려","목적제한·Privacy by Design"]],"conclusion":"화려한 3D 화면보다 현실과 모델의 신뢰 가능한 동기화와 의사결정 폐루프가 핵심이다."
+  },
+  {
+    "category":"08_EmergingTech","slug":"blockchain-web3-cbdc","title":"블록체인·Web3·CBDC","priority":"B","question":"분산원장과 Web3 및 CBDC의 구조·신뢰모델·적용기준을 비교 논하라","definition":"분산원장은 합의와 암호로 다수 참여자의 공유상태를 유지하며 Web3와 CBDC는 각각 탈중앙 서비스와 공공 디지털화폐에 이를 응용한다.","sources":["08_EmergingTech/blockchain-consensus","08_EmergingTech/web3-decentralized-web","04_ComputerSystems/cbdc"],"pillars":[["원장","Block·Hash·Merkle·Node"],["합의","PoW·PoS·BFT"],["응용","Smart Contract·DID·Token"],["CBDC","발행구조·중개·프라이버시"]],"risks":[["확장성","L2·Sharding·권한형"],["계약 취약점","검증·감사·업그레이드"],["프라이버시","선택적 공개·정책통제"]],"conclusion":"탈중앙화가 목적이 아니라 참여자 간 신뢰비용과 공공통제 요구에 맞는 구조를 선택해야 한다."
+  },
+  {
+    "category":"08_EmergingTech","slug":"quantum-neuromorphic-computing","title":"양자·뉴로모픽 컴퓨팅","priority":"B","question":"차세대 컴퓨팅인 양자와 뉴로모픽의 원리·적용영역·기술적 한계를 비교하라","definition":"양자컴퓨팅은 중첩·얽힘을, 뉴로모픽은 이벤트 기반 신경모사를 활용해 특정 문제의 계산·에너지 효율을 높인다.","sources":["08_EmergingTech/quantum-ml-neuromorphic-computing","04_ComputerSystems/intermittent-computing","06_InfoSecurity/ecc-pqc-quantum-cryptography"],"pillars":[["양자","Qubit·Gate·Annealing"],["뉴로모픽","SNN·Synapse·Event"],["적용","최적화·과학·Edge AI"],["준비","Hybrid·PQC·Benchmark"]],"risks":[["오류·노이즈","QEC·NISQ Hybrid"],["성숙도 과장","문제별 실증·고전 비교"],["암호 위협","Crypto Inventory·PQC 전환"]],"conclusion":"범용 대체재가 아니라 문제 적합성과 고전시스템 대비 실효성을 검증하며 준비해야 한다."
+  },
+  {
+    "category":"08_EmergingTech","slug":"hyperautomation-dark-factory","title":"하이퍼오토메이션·다크팩토리","priority":"B","question":"RPA·AI·프로세스마이닝을 결합한 지능형 자동화와 무인공장 전환전략을 논하라","definition":"하이퍼오토메이션은 프로세스 발견부터 RPA·AI 실행과 성과개선을 연결하며 다크팩토리는 이를 물리 생산까지 확장한 무인운영 형태다.","sources":["08_EmergingTech/rpa-hyperautomation","08_EmergingTech/dark-factory","08_EmergingTech/digitaltwin-edge"],"pillars":[["발견","Process Mining·Task Mining"],["자동화","RPA·Workflow·AI Agent"],["물리화","Robot·MES·Digital Twin"],["운영","CoE·예외·KPI·재설계"]],"risks":[["나쁜 절차 자동화","BPR 선행·가치평가"],["예외 폭증","Human-in-the-loop"],["고용·안전 우려","전환교육·안전통제"]],"conclusion":"자동화 수가 아니라 프로세스 재설계와 인간의 예외판단을 포함한 종단 성과로 평가해야 한다."
+  }
+]
