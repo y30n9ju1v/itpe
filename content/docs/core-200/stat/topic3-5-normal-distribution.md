@@ -5,6 +5,7 @@ tags: ["통계", "정규분포", "확률분포", "핵토200"]
 topic_no1: 3
 topic_no2: 5
 topic_large: "기술통계"
+topic_small: "정규분포"
 exam_ref: "126회"
 exam_type: "관리"
 question_no: 1
@@ -19,6 +20,7 @@ question_no: 1
 | 항목 | 내용 |
 |------|------|
 | 토픽(대) | 기술통계 |
+| 토픽(소) | 정규분포 |
 | 출제 | 126회 |
 | 유형 | 관리 |
 | 번호 | 1 |

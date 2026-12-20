@@ -22,7 +22,7 @@ RTO(Recovery Time Objective)와 RPO(Recovery Point Objective)는 재해복구(DR
 
 - **정의**: 재해 발생 시점 기준으로 허용 가능한 최대 데이터 손실 시점(마지막 백업/복제 시점과의 시간 간격)
 - **의미**: 목표 RPO가 짧을수록 더 빈번한(또는 실시간) 데이터 복제·백업 필요
-- **결정 요인**: 데이터 손실이 비즈니스에 미치는 영향(금융 거래 등은 RPO≈0 요구)
+- **결정 요인**: 데이터 손실이 비즈니스에 미치는 영향(금융 거래 등은 near-zero RPO를 목표로 설정)
 
 ### RTO/RPO와 DR 전략의 관계
 
@@ -37,7 +37,7 @@ Cold Backup → Pilot Light → Warm Standby(Active-Passive) → Hot Standby/Act
 | 백업/복원(Backup & Restore) | 수 시간~수일 | 수 시간~수일 | 최저 |
 | Pilot Light | 수십 분~수 시간 | 수 분~수십 분 | 낮음 |
 | Warm Standby(Active-Passive) | 수 분~수십 분 | 수 초~수 분 | 중간 |
-| Active-Active | 수 초 이내(≈0) | ≈0 | 최고 |
+| Active-Active | near-zero 목표 (수 초~수 분) | near-zero 목표 (복제 방식에 따라 상이) | 최고 |
 
 ### 산정 절차
 
@@ -48,7 +48,7 @@ Cold Backup → Pilot Light → Warm Standby(Active-Passive) → Hot Standby/Act
 
 ## 실무 적용 예시
 
-금융권 거래 시스템은 RPO≈0(데이터 유실 절대 불가)을 요구하여 동기식 복제 기반 Active-Active를 채택하는 반면, 사내 인트라넷 게시판 같은 비핵심 시스템은 RTO 수 시간, RPO 수 시간의 백업/복원 전략으로 비용을 절감한다.
+금융권 거래 시스템은 데이터 유실을 최소화하는 **near-zero RPO**(예: 동기식 복제·이중 원장 검증 등)를 목표로 Active-Active 구성을 검토하는 반면 *(물리적·네트워크 한계로 절대적 무유실은 보장되지 않음)*, 사내 인트라넷 게시판 같은 비핵심 시스템은 RTO 수 시간, RPO 수 시간의 백업/복원 전략으로 비용을 절감한다.
 
 ## 출제 포인트
 
@@ -59,7 +59,7 @@ Cold Backup → Pilot Light → Warm Standby(Active-Passive) → Hot Standby/Act
 ## 연관 개념
 
 - [DR 전략: Active-Passive와 Pilot Light]({{< relref "/docs/past-exams/04_ComputerSystems/06_InfraArchitecture/dr-strategy-active-passive-pilot-light" >}}) — RTO/RPO에 대응하는 구체적 DR 아키텍처 비교
-- [다중지역 Active-Active]({{< relref "/docs/past-exams/04_ComputerSystems/06_InfraArchitecture/multi-region-active-active" >}}) — RTO≈0/RPO≈0을 달성하는 최고 등급 DR 아키텍처
+- [다중지역 Active-Active]({{< relref "/docs/past-exams/04_ComputerSystems/06_InfraArchitecture/multi-region-active-active" >}}) — near-zero RTO/RPO를 목표로 하는 최고 등급 DR 아키텍처
 - [FTS/HA]({{< relref "/docs/past-exams/04_ComputerSystems/06_InfraArchitecture/fts-ha" >}}) — 단일 지역 내 고가용성과의 차이
 
 ## 참고 기출

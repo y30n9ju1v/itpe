@@ -119,13 +119,14 @@ TMR 구조:
 
 | 지표 | 공식 | 의미 |
 |------|------|------|
-| **MTBF** (Mean Time Between Failures) | 총 정상 운영 시간 / 장애 횟수 | 장애와 장애 사이 평균 정상 운영 시간 — 클수록 신뢰성 높음 |
+| **MTTF** (Mean Time To Failure) | 총 정상 운영 시간 / 고장 횟수 | 비수리 또는 고장 발생까지의 평균 정상 가동 시간 |
 | **MTTR** (Mean Time To Repair) | 총 복구 시간 / 장애 횟수 | 장애 후 복구까지 평균 시간 — 작을수록 유지보수성 높음 |
-| **가용률** | MTBF / (MTBF + MTTR) × 100% | 전체 시간 중 정상 운영 비율 |
+| **MTBF** (Mean Time Between Failures) | **MTTF + MTTR** (수리계 시스템 평균 고장 간격) | 장애와 장애 사이 평균 주기 — ※ 국내 기출에서는 간략히 `MTTF`와 혼용해 `MTBF/(MTBF+MTTR)`로 표기하는 관용 존재 |
+| **가용률** | **MTTF / (MTTF + MTTR) = MTTF / MTBF × 100%** | 전체 시간 중 정상 운영 비율 |
 
-예: MTBF=9,000시간, MTTR=1시간 → A = 9,000/9,001 ≈ 99.989% (약 4-nine)
+예: MTTF=9,000시간, MTTR=1시간 → MTBF=9,001시간 → A = 9,000/9,001 ≈ 99.989% (약 4-nine)
 
-가용률(Availability): A = MTBF / (MTBF + MTTR) × 100%
+가용률(Availability): `A = MTTF / (MTTF + MTTR) = MTTF / MTBF` (× 100%)
 
 ```
 시간 축:
@@ -146,8 +147,8 @@ TMR 구조:
 | 구분 | FTS | HA | DR |
 |------|------|------|------|
 | 목표 | 장애 중에도 서비스 지속 | 빠른 장애 전환 | 재해로부터 복구 |
-| RTO | ~0 | 수초~수분 | 수분~수시간 |
-| RPO | ~0 | 수초 | 수분~수시간 |
+| RTO | near-zero 목표 (수밀리초~수초 이내) | 수초~수분 | 수분~수시간 |
+| RPO | near-zero 목표 (무손실 지향) | 수초 | 수분~수시간 |
 | 비용 | 매우 높음 | 높음 | 중간 |
 | 예시 | 항공기 제어, 원전 | 은행 코어 시스템 | 재해 복구 사이트 |
 
@@ -165,4 +166,4 @@ MTBF를 높이고 MTTR을 낮추는 이중화·자동화 설계가 FTS의 핵심
 
 **RPO·RTO 요건 기반 DR 전략 설계**
 - **챌린지**: 모든 시스템에 동일한 DR 수준을 적용하면 비용이 과다하고, 차등 없이 낮은 수준을 적용하면 중요 시스템 복구 실패 위험
-- **제언**: 업무 영향도 분석(BIA)으로 시스템별 RTO·RPO를 정의하고, 핵심 시스템은 Active-Active(RTO~0), 중요 시스템은 Hot Standby(RTO 수초), 일반 시스템은 Warm/Cold Standby로 차등 적용
+- **제언**: 업무 영향도 분석(BIA)으로 시스템별 RTO·RPO를 정의하고, 핵심 시스템은 Active-Active(RTO near-zero 목표), 중요 시스템은 Hot Standby(RTO 수초), 일반 시스템은 Warm/Cold Standby로 차등 적용

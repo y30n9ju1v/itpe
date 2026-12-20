@@ -28,16 +28,16 @@ T1: SELECT * FROM orders WHERE amount > 1000  → 4건 조회 (팬텀!)
 |---------|-----------|--------------------|-----------| 
 | READ UNCOMMITTED | 발생 | 발생 | 발생 |
 | READ COMMITTED | 방지 | 발생 | 발생 |
-| REPEATABLE READ | 방지 | 방지 | **발생** |
+| REPEATABLE READ | 방지 | 방지 | **발생 가능** *(ANSI SQL 표준 기준)* |
 | SERIALIZABLE | 방지 | 방지 | 방지 |
 
 ### 팬텀 충돌 방지 기법
 
 | 기법 | 설명 |
 |------|------|
-| **SERIALIZABLE 격리** | 범위 잠금(Range Lock)으로 완전 방지. 성능 저하 |
+| **SERIALIZABLE 격리** | 범위 잠금(Range Lock)·직렬화 검증 등으로 방지 (동시성·성능 저하 수반) |
 | **갭 잠금(Gap Lock)** | MySQL InnoDB에서 범위 내 삽입을 막는 잠금 |
-| **MVCC(다중버전 동시성 제어)** | 스냅샷 기반 읽기로 팬텀 읽기 방지 (PostgreSQL) |
+| **MVCC(다중버전 동시성 제어)** | 스냅샷 기반 읽기로 팬텀 읽기 완화/방지 (예: PostgreSQL REPEATABLE READ는 팬텀 읽기는 방지하나 Write Skew는 가능하므로 SERIALIZABLE 필요) |
 | **넥스트 키 잠금(Next-Key Lock)** | 레코드 잠금 + 갭 잠금 조합 |
 
 ### Non-Repeatable Read와의 비교

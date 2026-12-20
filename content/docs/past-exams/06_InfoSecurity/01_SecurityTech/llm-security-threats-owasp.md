@@ -10,7 +10,7 @@ exam_pecs: ["138회"]
 
 OWASP LLM Top 10은 대규모 언어 모델 기반 애플리케이션의 주요 보안 취약점을 정리한 가이드라인이다. LLM이 서버·클라우드·엣지 환경에 배포되면서 기존 소프트웨어 보안 위협과는 다른 AI 특유의 새로운 공격 표면이 등장했다.
 
-> **버전 주의**: 아래 표는 기출 맥락을 위한 **2023 버전 아카이브**다. OWASP는 2025·2026 버전을 별도로 공개했으며 위험 명칭·번호가 달라질 수 있다. 최신 답안에는 반드시 [OWASP GenAI Security Project](https://genai.owasp.org/initiatives/top-10-for-llm-and-genai/)의 발행 버전과 기준일을 병기한다.
+> **버전·중복 노트 안내**: 아래 표는 기출 맥락을 위한 **2023 버전 아카이브**다. 현행 **OWASP LLM Top 10:2025**(LLM07 System Prompt Leakage, LLM08 Vector and Embedding Weaknesses 신설, LLM09 Misinformation, LLM10 Unbounded Consumption 등) 및 이후 개정판은 위험 명칭·번호가 달라지므로 최신 답안에는 반드시 [OWASP GenAI Security Project](https://genai.owasp.org/initiatives/top-10-for-llm-and-genai/)의 발행 버전과 기준일을 병기한다. 동일 2023판 아카이브를 다룬 [LLM 보안 위험과 대응방안]({{< relref "/docs/past-exams/06_InfoSecurity/01_SecurityTech/llm-security-risks" >}})(SW 개발 관점)·[OWASP LLM Top 10]({{< relref "/docs/past-exams/06_InfoSecurity/02_SecuritySystems/owasp-llm-top10" >}})(목록·기업 대응 개요)과 함께 참고한다.
 
 ## 핵심 내용
 

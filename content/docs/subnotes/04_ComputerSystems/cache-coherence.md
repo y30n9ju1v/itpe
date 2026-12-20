@@ -15,7 +15,7 @@ verified_at: "2026-12-13"
 > **두음 머리에 박기 🧠**
 > - **직·완·세** (캐시 주소 매핑 3대 기법: **직**접 매핑 Direct, **완**전 연관 Fully, **세**트 연관 Set)
 > - **엠·이·에스·아이** (MESI 프로토콜 4대 상태: **M**odified 수정, **E**xclusive 독점, **S**hared 공유, **I**nvalid 무효)
-> - **시·공** (캐시 Locality 국한성 2종: 시간적 **시**간 Locality, 공간적 **공**간 Locality)
+> - **시·공** (캐시 Locality 국한성 2종: **시**간적(Temporal) Locality, **공**간적(Spatial) Locality)
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "FTS와 HA (장애허용시스템 vs 고가용성)"
 date: 2026-05-08T00:00:00+09:00
-tags: ["peim", "pecs", "컴퓨터시스템", "인프라아키텍처", "FTS", "HA", "고가용성", "가용성"]
+tags: ["peim", "pecs", "컴퓨터시스템및정보통신", "인프라아키텍처", "FTS", "HA", "고가용성", "가용성"]
 draft: false
 exam_peim: ["138회"]
 exam_pecs: ["135회"]
@@ -51,10 +51,14 @@ FTS(Fault Tolerant System)는 구성 요소 장애 발생 시에도 서비스 �
 ### 가용성(Availability) 계산
 
 ```
-가용성 = MTBF / (MTBF + MTTR)
-- MTBF: 평균 무고장 시간
-- MTTR: 평균 복구 시간
+MTBF = MTTF + MTTR
+가용성(A) = MTTF / (MTTF + MTTR) = MTTF / MTBF
+- MTTF: 평균 무고장 시간 (Mean Time To Failure)
+- MTTR: 평균 복구 시간 (Mean Time To Repair)
+- MTBF: 평균 고장 간격 (Mean Time Between Failures)
 ```
+
+> ※ 일부 국내 기출·교재에서는 MTBF를 MTTF 의미로 관용 표기하여 `MTBF / (MTBF + MTTR)`로 적는 경우가 있으므로, 답안에는 `MTTF / (MTTF + MTTR) = MTTF / MTBF` 표준 정의를 명시하는 것이 안전하다.
 
 ## 출제 포인트
 

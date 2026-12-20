@@ -40,7 +40,7 @@ ECC(Elliptic Curve Cryptography)는 타원곡선 위의 점 연산을 기반으�
 
 **양자 컴퓨팅 위협**
 - Shor 알고리즘으로 ECDLP 문제도 해결 가능 → ECC도 양자 취약
-- 대응: NIST 후양자암호(PQC) 표준화 (CRYSTALS-Kyber, CRYSTALS-Dilithium)
+- 대응: NIST 후양자암호(PQC) 표준화 — **FIPS 203(ML-KEM, 구 CRYSTALS-Kyber)**, **FIPS 204(ML-DSA, 구 CRYSTALS-Dilithium)**, **FIPS 205(SLH-DSA, 구 SPHINCS+)**
 
 ## 출제 포인트
 

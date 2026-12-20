@@ -8,7 +8,9 @@ exam_peim: ["136회"]
 
 ## 개요
 
-OWASP LLM Top 10은 LLM(Large Language Model) 애플리케이션의 안전한 개발·운영을 위해 OWASP가 제시한 보안 위험 목록이다. 이 문서의 10개 항목은 **2023판 아카이브**이며, 적용·답안 작성 시에는 OWASP 최신판의 버전과 항목명을 확인한다.
+OWASP LLM Top 10은 LLM(Large Language Model) 애플리케이션의 안전한 개발·운영을 위해 OWASP가 제시한 보안 위험 목록이다. 이 문서의 10개 항목은 **2023판 아카이브**이며, 현행 기준인 **OWASP LLM Top 10:2025**(LLM07 System Prompt Leakage, LLM08 Vector and Embedding Weaknesses 신설, LLM09 Misinformation, LLM10 Unbounded Consumption 등으로 개편)와 다르므로 적용·답안 작성 시에는 반드시 최신판 버전과 항목명을 확인한다.
+
+> **중복 노트 안내**: 동일 2023판 아카이브를 관점별로 다룬 연관 노트가 함께 존재한다 — SW 개발 관점은 [LLM 보안 위험과 대응방안]({{< relref "/docs/past-exams/06_InfoSecurity/01_SecurityTech/llm-security-risks" >}}), 시스템 자원·대응 관점은 [LLM 보안 위협 (OWASP)]({{< relref "/docs/past-exams/06_InfoSecurity/01_SecurityTech/llm-security-threats-owasp" >}})을 참고한다.
 
 ## 핵심 내용
 

@@ -5,7 +5,7 @@ tags: ["최신기술", "블록체인", "합의알고리즘", "PoW", "PoS", "PBFT
 draft: false
 past_exam_refs: []
 core_topic_refs: []
-source_status: "기출·표준 보강"
+source_status: "표준·기본서 보강"
 priority: "B"
 verified_at: "2026-12-13"
 ---
@@ -27,4 +27,4 @@ verified_at: "2026-12-13"
 | **개념도** | **[ 블록체인 트릴레마 (Blockchain Trilemma) 꼭짓점 매핑 ]**<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`[ 탈중앙화 (Decentralization) ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`/ \`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`/ &nbsp;&nbsp;\`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/ &nbsp;&nbsp;&nbsp;&nbsp;\<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`[ 보안성 Security ] ─────── [ 확장성 Scalability ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;`* PoW : 탈중앙화/보안성 우수 ➔ 확장성(TPS) 극히 저조`<br>&nbsp;&nbsp;&nbsp;&nbsp;`* DPoS / PBFT : 소수 대표 참여로 확장성(고성능) 우수 ➔ 탈중앙화 희생 (중앙화 경향 노출)` |
 | **구성요소** | 1. **PoW(작업증명)**: 목표해시값 미만 Nonce 탐색 경쟁 → 컴퓨팅파워 승부 (51% 공격 취약)<br>2. **PoS(지분증명)**: 지분(보유코인) 비례 블록생성권 획득 → 검증실패 시 Slashing 패널티<br>3. **DPoS(위임지분증명)**: 투표선출 소수 대표노드(BP) 합의전담 → 초고속 성능<br>4. **PBFT(비잔틴장애허용)**: $3f+1$ 노드 중 $f$ 배신노드 있어도 → 3단계 투표교환 다수결 합의 |
 | **비교** | **PoW (작업증명)**<br>- 합의수단: 전용장비 해싱속도경쟁 (ASIC)<br>- 확정시간: 느림 (10분 주기, 분기 시 수시간 대기)<br>- 에너지: 극비효율 (연산전력 과다소모)<br><br>**PBFT (실용적 비잔틴합의)**<br>- 합의수단: 신뢰노드 3단계 투표메시지 교환<br>- 확정시간: 즉각확정 (Finality 보장, 분기無)<br>- 에너지: 효율적 (단순메시지 통신) |
-| **차별화** | **트릴레마 극복 오프체인 Layer 2·롤업 실무 아키텍처**<br>1. **Layer 2 Roll-up 연계**: L1(보안성·탈중앙화) 가스비·속도한계 → L2에서 거래수천건 묶어처리 후 요약값만 L1동기화 (Optimistic/ZK-Rollup)<br>2. **정족수 투표 O(N²) 극복**: 노드증가 시 PBFT 메시지량 기하급수 병목 → 그룹화 후 대표그룹만 PBFT, 나머지 참관 (하이브리드)<br>3. **슬래싱 거버넌스**: PoS 검증노드 이중서명·부정검증 시 → 기탁(Staking) 코인 즉시영구소멸 (합의조작 방지) |
+| **차별화** | **트릴레마 극복 오프체인 Layer 2·롤업 실무 아키텍처**<br>1. **[일반적 실무 패턴] Layer 2 Roll-up 연계**: L1(보안성·탈중앙화) 가스비·속도한계 → L2에서 거래수천건 묶어처리 후 요약값만 L1동기화 (Optimistic/ZK-Rollup)<br>2. **[일반적 실무 패턴] 정족수 투표 O(N²) 극복**: 노드증가 시 PBFT 메시지량 기하급수 병목 → 그룹화 후 대표그룹만 PBFT, 나머지 참관 (하이브리드)<br>3. **[일반적 실무 패턴] 슬래싱 거버넌스**: PoS 검증노드 이중서명·부정검증 시 → 기탁(Staking) 코인 즉시영구소멸 (합의조작 방지) |

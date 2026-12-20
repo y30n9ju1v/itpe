@@ -5,7 +5,7 @@
       "title": "범정부 정보기술 아키텍처(EA) 도입·운영 지침",
       "tags": [
         "pecs",
-        "정보전략",
+        "정보전략및관리",
         "정보전략계획",
         "EA",
         "엔터프라이즈아키텍처",
@@ -20,7 +20,6 @@
       "tags": [
         "peim",
         "정보전략및관리",
-        "정보전략",
         "ISP",
         "ISMP",
         "EA"
@@ -33,7 +32,6 @@
       "tags": [
         "peim",
         "정보전략및관리",
-        "정보전략",
         "IT거버넌스",
         "COBIT",
         "ITIL",
@@ -47,7 +45,6 @@
       "tags": [
         "peim",
         "정보전략및관리",
-        "정보전략",
         "공공SLA",
         "정보시스템등급제",
         "전자정부법",
@@ -61,7 +58,6 @@
       "tags": [
         "peim",
         "정보전략및관리",
-        "정보전략",
         "대가산정",
         "소프트웨어사업",
         "AI서비스비용"
@@ -223,7 +219,7 @@
       "title": "지능정보기술 감리 실무 가이드 (빅데이터·클라우드)",
       "tags": [
         "pecs",
-        "정보전략",
+        "정보전략및관리",
         "IT감리",
         "빅데이터감리",
         "클라우드감리",
@@ -236,7 +232,7 @@
       "title": "NIA 클라우드 정보화사업 감리 점검가이드",
       "tags": [
         "pecs",
-        "정보전략",
+        "정보전략및관리",
         "IT감리",
         "클라우드",
         "NIA",
@@ -1059,7 +1055,7 @@
       "tags": [
         "pecs",
         "자료처리",
-        "자료구조",
+        "자료구조론",
         "블룸필터",
         "확률적자료구조",
         "해시함수"
@@ -1086,7 +1082,7 @@
       "tags": [
         "pecs",
         "컴퓨터기초이론",
-        "자료구조",
+        "자료구조론",
         "연결리스트",
         "단순연결",
         "이중연결",
@@ -1225,7 +1221,7 @@
       "tags": [
         "pecs",
         "자료처리",
-        "DBMS및분산",
+        "DBMS분산파일처리",
         "LSM-Tree",
         "NoSQL",
         "쓰기최적화",
@@ -1586,7 +1582,7 @@
       "tags": [
         "peim",
         "pecs",
-        "컴퓨터시스템",
+        "컴퓨터시스템및정보통신",
         "알고리즘",
         "캐시메모리",
         "쓰기정책",
@@ -1600,8 +1596,7 @@
       "title": "CPU 내부 레지스터 종류",
       "tags": [
         "pecs",
-        "컴퓨터시스템",
-        "하드웨어",
+        "하드웨어시스템",
         "CPU",
         "레지스터",
         "명령어사이클"
@@ -1613,8 +1608,7 @@
       "title": "CPU 상태 레지스터 조건 플래그",
       "tags": [
         "pecs",
-        "컴퓨터시스템",
-        "하드웨어",
+        "하드웨어시스템",
         "CPU",
         "상태레지스터",
         "조건플래그",
@@ -1627,8 +1621,7 @@
       "title": "FRAM (강유전체 RAM)",
       "tags": [
         "pecs",
-        "컴퓨터시스템",
-        "하드웨어",
+        "하드웨어시스템",
         "FRAM",
         "메모리",
         "비휘발성메모리"
@@ -1710,7 +1703,7 @@
       "title": "병렬 컴퓨팅 (Parallel Computing)",
       "tags": [
         "pecs",
-        "컴퓨터시스템",
+        "하드웨어시스템",
         "HW설계",
         "병렬컴퓨팅",
         "Flynn분류",
@@ -1738,8 +1731,7 @@
       "title": "ROM (Read Only Memory) 종류",
       "tags": [
         "pecs",
-        "컴퓨터시스템",
-        "하드웨어",
+        "하드웨어시스템",
         "ROM",
         "비휘발성메모리",
         "펌웨어",
@@ -1752,8 +1744,7 @@
       "title": "SSD (Solid State Drive) 장단점",
       "tags": [
         "pecs",
-        "컴퓨터시스템",
-        "하드웨어",
+        "하드웨어시스템",
         "SSD",
         "저장장치",
         "NAND플래시"
@@ -1766,7 +1757,7 @@
       "tags": [
         "peim",
         "컴퓨터시스템및정보통신",
-        "HW구성설계운영",
+        "HW설계운영",
         "블록스토리지",
         "파일스토리지",
         "오브젝트스토리지",
@@ -1780,7 +1771,7 @@
       "tags": [
         "pecs",
         "하드웨어시스템",
-        "HW구성설계",
+        "HW설계",
         "시스템버스",
         "버스중재",
         "데이지체인",
@@ -1823,7 +1814,7 @@
       "title": "은행가 알고리즘 (Banker's Algorithm)",
       "tags": [
         "peim",
-        "컴퓨터시스템",
+        "컴퓨터시스템및정보통신",
         "알고리즘",
         "은행가알고리즘",
         "교착상태",
@@ -1836,7 +1827,7 @@
       "title": "데드락 (Deadlock, 교착 상태)",
       "tags": [
         "pecs",
-        "컴퓨터시스템",
+        "시스템소프트웨어및응용소프트웨어",
         "운영체제",
         "데드락",
         "교착상태",
@@ -1905,7 +1896,7 @@
       "title": "프로그램 메모리 4가지 영역 (Code/Data/Heap/Stack)",
       "tags": [
         "peim",
-        "컴퓨터시스템",
+        "컴퓨터시스템및정보통신",
         "운영체제",
         "메모리구조",
         "스택",
@@ -1920,7 +1911,7 @@
       "tags": [
         "peim",
         "pecs",
-        "컴퓨터시스템",
+        "컴퓨터시스템및정보통신",
         "운영체제",
         "CPU스케줄링",
         "디스크스케줄링",
@@ -1935,7 +1926,7 @@
       "tags": [
         "peim",
         "pecs",
-        "컴퓨터시스템",
+        "컴퓨터시스템및정보통신",
         "운영체제",
         "동기화",
         "뮤텍스",
@@ -1992,7 +1983,7 @@
       "title": "시스템 콜 (System Call)",
       "tags": [
         "pecs",
-        "컴퓨터시스템",
+        "시스템소프트웨어및응용소프트웨어",
         "운영체제",
         "시스템콜",
         "커널",
@@ -2007,7 +1998,7 @@
       "tags": [
         "peim",
         "pecs",
-        "컴퓨터시스템",
+        "컴퓨터시스템및정보통신",
         "운영체제",
         "가상메모리",
         "페이징",
@@ -2035,7 +2026,7 @@
       "title": "쿠버네티스 (Kubernetes)",
       "tags": [
         "peim",
-        "컴퓨터시스템",
+        "컴퓨터시스템및정보통신",
         "가상화",
         "쿠버네티스",
         "컨테이너",
@@ -2092,7 +2083,7 @@
       "title": "유전 알고리즘 (Genetic Algorithm)",
       "tags": [
         "peim",
-        "컴퓨터시스템",
+        "컴퓨터시스템및정보통신",
         "알고리즘",
         "유전알고리즘",
         "진화연산",
@@ -2210,7 +2201,7 @@
       "tags": [
         "peim",
         "pecs",
-        "컴퓨터시스템",
+        "컴퓨터시스템및정보통신",
         "인프라아키텍처",
         "FTS",
         "HA",
@@ -2239,7 +2230,7 @@
       "title": "다중지역 동시 가동방식 재해복구 (Multi-Region Active-Active)",
       "tags": [
         "peim",
-        "컴퓨터시스템",
+        "컴퓨터시스템및정보통신",
         "인프라아키텍처",
         "재해복구",
         "Active-Active",
@@ -2296,7 +2287,7 @@
       "tags": [
         "peim",
         "컴퓨터시스템및정보통신",
-        "네트워크",
+        "네트워크프로토콜",
         "오류제어",
         "ARQ",
         "오류검출",
@@ -2378,7 +2369,7 @@
       "title": "HDLC (High-level Data Link Control) 프로토콜",
       "tags": [
         "pecs",
-        "네트워크",
+        "컴퓨터통신및네트워크",
         "네트워크프로토콜",
         "HDLC",
         "데이터링크",
@@ -2435,7 +2426,7 @@
       "title": "네트워크 프로토콜 (개념·3요소·기능)",
       "tags": [
         "pecs",
-        "네트워크",
+        "컴퓨터통신및네트워크",
         "네트워크프로토콜",
         "프로토콜",
         "신택스",
@@ -2463,7 +2454,7 @@
       "title": "OSI 7계층 (Open Systems Interconnection)",
       "tags": [
         "pecs",
-        "네트워크",
+        "컴퓨터통신및네트워크",
         "네트워크프로토콜",
         "OSI7계층",
         "프로토콜",
@@ -2562,7 +2553,7 @@
       "title": "PoE (Power over Ethernet)",
       "tags": [
         "pecs",
-        "네트워크",
+        "컴퓨터통신및네트워크",
         "네트워크설계",
         "PoE",
         "IEEE802.3",
@@ -2591,7 +2582,7 @@
       "tags": [
         "peim",
         "pecs",
-        "네트워크",
+        "네트워크설계",
         "무선네트워크",
         "Wi-Fi7",
         "802.11be",
@@ -2649,7 +2640,7 @@
       "title": "디지털 계위 (PDH·SDH·SONET)",
       "tags": [
         "pecs",
-        "네트워크",
+        "컴퓨터통신및네트워크",
         "통신시스템",
         "PDH",
         "SDH",
@@ -2693,7 +2684,7 @@
       "title": "촉각 인터넷 (Tactile Internet)",
       "tags": [
         "pecs",
-        "네트워크",
+        "컴퓨터통신및네트워크",
         "통신시스템",
         "촉각인터넷",
         "초저지연",
@@ -3230,6 +3221,19 @@
       "category": "06_InfoSecurity"
     },
     {
+      "id": "past-exams/06_InfoSecurity/05_DigitalForensics/digital-forensics",
+      "title": "디지털 포렌식 (Digital Forensics)",
+      "tags": [
+        "peim",
+        "정보보안",
+        "디지털포렌식",
+        "증거수집",
+        "포렌식원칙",
+        "포렌식절차"
+      ],
+      "category": "06_InfoSecurity"
+    },
+    {
       "id": "past-exams/06_InfoSecurity/05_DigitalForensics/digital-forensics-artifact",
       "title": "디지털 포렌식 아티팩트 (Digital Forensics Artifact)",
       "tags": [
@@ -3241,19 +3245,6 @@
         "증거수집",
         "포렌식분석",
         "포렌식소프트웨어"
-      ],
-      "category": "06_InfoSecurity"
-    },
-    {
-      "id": "past-exams/06_InfoSecurity/05_DigitalForensics/digital-forensics",
-      "title": "디지털 포렌식 (Digital Forensics)",
-      "tags": [
-        "peim",
-        "정보보안",
-        "디지털포렌식",
-        "증거수집",
-        "포렌식원칙",
-        "포렌식절차"
       ],
       "category": "06_InfoSecurity"
     },
@@ -4195,7 +4186,7 @@
       "title": "인공지능 데이터센터 산업 진흥에 관한 특별법",
       "tags": [
         "pecs",
-        "법규정책",
+        "법규및정책",
         "AIDC",
         "데이터센터",
         "특별법",
@@ -4209,7 +4200,7 @@
       "title": "공공기관 클라우드 서비스 안전성 검토 항목",
       "tags": [
         "pecs",
-        "법규정책",
+        "법규및정책",
         "클라우드",
         "안전성검토",
         "공공클라우드",
@@ -4222,7 +4213,7 @@
       "title": "디지털서비스 전문계약제도",
       "tags": [
         "pecs",
-        "법규정책및표준",
+        "법규및정책",
         "전자정부법",
         "디지털서비스",
         "공공조달",
@@ -4261,7 +4252,7 @@
       "title": "지식재산권의 종류",
       "tags": [
         "pecs",
-        "법규정책표준",
+        "법규및정책",
         "지식재산권",
         "저작권",
         "특허권",
@@ -4275,7 +4266,7 @@
       "tags": [
         "peim",
         "최신기술",
-        "법규정책",
+        "법규및정책",
         "조달청",
         "제안서평가",
         "대형SW사업",
@@ -4288,7 +4279,7 @@
       "title": "공공 마이데이터 활용 방안",
       "tags": [
         "pecs",
-        "법규정책및표준",
+        "법규및정책",
         "개인정보보호",
         "마이데이터",
         "공공데이터",
@@ -4302,7 +4293,7 @@
       "title": "소프트웨어 영향평가",
       "tags": [
         "pecs",
-        "법규정책및표준",
+        "법규및정책",
         "SW진흥법",
         "소프트웨어영향평가",
         "공공SW",
@@ -6010,6 +6001,14 @@
     },
     {
       "source": "past-exams/06_InfoSecurity/01_SecurityTech/llm-security-risks",
+      "target": "past-exams/06_InfoSecurity/01_SecurityTech/llm-security-threats-owasp"
+    },
+    {
+      "source": "past-exams/06_InfoSecurity/01_SecurityTech/llm-security-risks",
+      "target": "past-exams/06_InfoSecurity/02_SecuritySystems/owasp-llm-top10"
+    },
+    {
+      "source": "past-exams/06_InfoSecurity/01_SecurityTech/llm-security-risks",
       "target": "past-exams/06_InfoSecurity/01_SecurityTech/prompt-injection"
     },
     {
@@ -6019,6 +6018,14 @@
     {
       "source": "past-exams/06_InfoSecurity/01_SecurityTech/llm-security-risks",
       "target": "past-exams/08_EmergingTech/01_AI_IoT_Cloud/agentic-ai"
+    },
+    {
+      "source": "past-exams/06_InfoSecurity/01_SecurityTech/llm-security-threats-owasp",
+      "target": "past-exams/06_InfoSecurity/01_SecurityTech/llm-security-risks"
+    },
+    {
+      "source": "past-exams/06_InfoSecurity/01_SecurityTech/llm-security-threats-owasp",
+      "target": "past-exams/06_InfoSecurity/02_SecuritySystems/owasp-llm-top10"
     },
     {
       "source": "past-exams/06_InfoSecurity/01_SecurityTech/llm-security-threats-owasp",
@@ -6151,6 +6158,10 @@
     {
       "source": "past-exams/06_InfoSecurity/02_SecuritySystems/owasp-llm-top10",
       "target": "past-exams/06_InfoSecurity/01_SecurityTech/llm-security-risks"
+    },
+    {
+      "source": "past-exams/06_InfoSecurity/02_SecuritySystems/owasp-llm-top10",
+      "target": "past-exams/06_InfoSecurity/01_SecurityTech/llm-security-threats-owasp"
     },
     {
       "source": "past-exams/06_InfoSecurity/02_SecuritySystems/owasp-llm-top10",
@@ -6301,20 +6312,20 @@
       "target": "past-exams/06_InfoSecurity/06_PrivacyProtection/pet-privacy-enhancing-technology"
     },
     {
-      "source": "past-exams/06_InfoSecurity/05_DigitalForensics/digital-forensics-artifact",
-      "target": "past-exams/06_InfoSecurity/01_SecurityTech/ttps"
-    },
-    {
-      "source": "past-exams/06_InfoSecurity/05_DigitalForensics/digital-forensics-artifact",
-      "target": "past-exams/06_InfoSecurity/02_SecuritySystems/bpfdoor"
-    },
-    {
       "source": "past-exams/06_InfoSecurity/05_DigitalForensics/digital-forensics",
       "target": "past-exams/06_InfoSecurity/05_DigitalForensics/digital-forensics-artifact"
     },
     {
       "source": "past-exams/06_InfoSecurity/05_DigitalForensics/digital-forensics",
       "target": "past-exams/06_InfoSecurity/02_SecuritySystems/siem-soar"
+    },
+    {
+      "source": "past-exams/06_InfoSecurity/05_DigitalForensics/digital-forensics-artifact",
+      "target": "past-exams/06_InfoSecurity/01_SecurityTech/ttps"
+    },
+    {
+      "source": "past-exams/06_InfoSecurity/05_DigitalForensics/digital-forensics-artifact",
+      "target": "past-exams/06_InfoSecurity/02_SecuritySystems/bpfdoor"
     },
     {
       "source": "past-exams/06_InfoSecurity/06_PrivacyProtection/ai-privacy-issues",
@@ -7071,6 +7082,10 @@
     {
       "source": "past-exams/08_EmergingTech/03_Regulations_Policies/large-sw-proposal-evaluation",
       "target": "past-exams/08_EmergingTech/03_Regulations_Policies/digital-service-contract"
+    },
+    {
+      "source": "past-exams/08_EmergingTech/03_Regulations_Policies/large-sw-proposal-evaluation",
+      "target": "past-exams/01_InfoStrategy/04_IT_Audit/pmo-vs-audit"
     },
     {
       "source": "past-exams/08_EmergingTech/03_Regulations_Policies/public-mydata",

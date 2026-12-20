@@ -1,7 +1,7 @@
 ---
 title: "병렬 컴퓨팅 (Parallel Computing)"
 date: 2026-05-09T14:07:16+09:00
-tags: ["pecs", "컴퓨터시스템", "HW설계", "병렬컴퓨팅", "Flynn분류", "SIMD", "MIMD", "GPU"]
+tags: ["pecs", "하드웨어시스템", "HW설계", "병렬컴퓨팅", "Flynn분류", "SIMD", "MIMD", "GPU"]
 draft: false
 exam_pecs: ["134회"]
 ---

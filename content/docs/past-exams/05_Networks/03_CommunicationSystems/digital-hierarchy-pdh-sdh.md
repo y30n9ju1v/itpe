@@ -1,7 +1,7 @@
 ---
 title: "디지털 계위 (PDH·SDH·SONET)"
 date: 2026-05-09T14:07:16+09:00
-tags: ["pecs", "네트워크", "통신시스템", "PDH", "SDH", "SONET", "디지털계위", "전송시스템"]
+tags: ["pecs", "컴퓨터통신및네트워크", "통신시스템", "PDH", "SDH", "SONET", "디지털계위", "전송시스템"]
 draft: false
 exam_pecs: ["134회"]
 ---

@@ -15,14 +15,15 @@ MCP(Model Context Protocol)는 Anthropic이 제안한 LLM과 외부 도구·데�
 ### MCP 구조
 
 ```
-[MCP Host (Claude, GPT)]
-        ↓ MCP 프로토콜
+[MCP Host (AI 앱: Claude Desktop 등)]
+        ↓ MCP Client
 [MCP Server] ← → [외부 리소스: 파일시스템, DB, API]
 ```
 
-- **MCP Host**: LLM 클라이언트 (Claude Desktop 등)
-- **MCP Server**: 도구/리소스 제공 서버
-- **Transport**: stdio, HTTP/SSE 방식
+- **MCP Host**: LLM 애플리케이션 (Claude Desktop, IDE 등)
+- **MCP Client**: Host 내부에서 MCP Server와 1:1 세션을 유지하는 클라이언트
+- **MCP Server**: 도구/리소스/프롬프트를 제공하는 서버
+- **Transport**: `stdio`, **`Streamable HTTP`** *(구 `HTTP/SSE` 방식을 대체)*
 
 ### 주요 보안 취약점
 
@@ -53,7 +54,7 @@ MCP(Model Context Protocol)는 Anthropic이 제안한 LLM과 외부 도구·데�
 
 ## 출제 포인트
 
-- MCP 구조(Host-Server-Resource) 먼저 설명
+- MCP 구조(Host-Client-Server)와 Transport(stdio, Streamable HTTP) 먼저 설명
 - 7가지 취약점을 프롬프트 인젝션·권한·데이터 유출 범주로 분류
 - 대응 방안을 기술적·관리적으로 구분하여 서술
 

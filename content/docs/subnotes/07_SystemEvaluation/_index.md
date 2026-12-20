@@ -5,7 +5,7 @@ title: "시스템 평가"
 
 | 번호 | 토픽명 | 정의 |
 | :--- | :--- | :--- |
-| 1 | [전자정부 정보시스템 성과 측정지표]({{< relref "/docs/subnotes/07_SystemEvaluation/e-government-performance-metrics" >}}) | 「전자정부법」과 「정보화사업 성과관리 지침」에 근거해 공공기관 정보화사업의 효과를 정량·정성적으로 평가하는 지표 체계이다. 투자 대비 효과(ROI)를 측정하여 사업의 지속·개선·종료 여부를 결정하는 근거로 활용한다. |
+| 1 | [전자정부 정보시스템 성과 측정지표]({{< relref "/docs/subnotes/07_SystemEvaluation/e-government-performance-metrics" >}}) | 「전자정부법」과 「**전자정부 성과관리 지침**」에 근거해 공공기관 정보화사업의 효과를 정량·정성적으로 평가하는 지표 체계이다. 투자 대비 효과(ROI)를 측정하여 사업의 지속·개선·종료 여부를 결정하는 근거로 활용한다. |
 | 2 | [하드웨어 벤치마크 테스트(BMT) 및 도입검증 절차]({{< relref "/docs/subnotes/07_SystemEvaluation/hw-sizing-benchmark" >}}) | 규모산정(Sizing)으로 도출한 HW 요구사양을 바탕으로, 도입 전 이종 장비의 성능과 기능을 계측해 정량 비교·검증하는 절차가 BMT이다. 아울러 신기술의 도입 타당성을 사전에 확인하는 절차를 PoC라 한다. |
 | 3 | [IEEE 표준과 IEC 국제표준 비교]({{< relref "/docs/subnotes/07_SystemEvaluation/ieee-iec-standards-comparison" >}}) | IEEE와 IEC는 정보통신 및 전기·전자 분야의 양대 국제표준 기구이다. IEEE는 네트워크·컴퓨팅 등 정보통신 기술 표준을 주도하며, IEC는 전기·전자기기의 안전성과 상호운용성 표준을 담당한다. |
 | 4 | [시스템 응답 성능 분석 모델]({{< relref "/docs/subnotes/07_SystemEvaluation/littles-amdahl-law" >}}) | 리틀의 법칙(L=λW)은 대기행렬 시스템의 평균 작업 수와 응답시간의 관계를 수치화한 법칙이다. 암달의 법칙과 구스타프슨의 법칙은 병렬 컴퓨팅에서 직렬 구간에 따른 가속 한계와 확장성을 분석하는 성능 모델이다. |

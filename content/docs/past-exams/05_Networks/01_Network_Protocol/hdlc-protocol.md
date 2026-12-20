@@ -1,7 +1,7 @@
 ---
 title: "HDLC (High-level Data Link Control) 프로토콜"
 date: 2026-05-09T14:07:16+09:00
-tags: ["pecs", "네트워크", "네트워크프로토콜", "HDLC", "데이터링크", "프레임구조", "동작모드"]
+tags: ["pecs", "컴퓨터통신및네트워크", "네트워크프로토콜", "HDLC", "데이터링크", "프레임구조", "동작모드"]
 draft: false
 exam_pecs: ["134회"]
 ---

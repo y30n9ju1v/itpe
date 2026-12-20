@@ -1,7 +1,7 @@
 ---
 title: "Wi-Fi 7 (IEEE 802.11be)"
 date: 2026-05-09T14:07:16+09:00
-tags: ["peim", "pecs", "네트워크", "무선네트워크", "Wi-Fi7", "802.11be", "MLO", "4096-QAM"]
+tags: ["peim", "pecs", "네트워크설계", "무선네트워크", "Wi-Fi7", "802.11be", "MLO", "4096-QAM"]
 draft: false
 exam_peim: ["139회"]
 exam_pecs: ["134회"]

@@ -3,7 +3,7 @@ title: "메모리 인터리빙(Memory Interleaving)"
 date: 2026-07-12T13:24:19+09:00
 tags: ["컴퓨터시스템", "컴퓨터구조", "메모리인터리빙", "MemoryInterleaving", "뱅크", "서브노트"]
 draft: false
-past_exam_refs: ["PECS 137회 (dma-direct-memory-access)", "PECS 140회 (memory-hierarchy)", "PECS 140회 (memory-wall)", "PEIM 134회·PECS 137회·PECS 140회 (high-bandwidth-memory)"]
+past_exam_refs: ["PECS 140회 (memory-hierarchy)", "PECS 140회 (memory-wall)", "PEIM 134회·PECS 137회·PECS 140회 (high-bandwidth-memory)"]
 core_topic_refs: ["caos/topic14-1"]
 source_status: "기출+핵토 통합"
 priority: "A"
@@ -25,4 +25,4 @@ verified_at: "2026-12-13"
 | **개념도** | `4-Way 저위 인터리빙: 주소0→Bank0, 주소1→Bank1, 주소2→Bank2, 주소3→Bank3`<br>`→ t=0 동시 읽기 시작 → t=40ns 동시 완료 → 4워드를 단일 뱅크의 1/4 시간에 획득`<br>`고위 인터리빙: 주소0~3→Bank0(집중), 주소4~7→Bank1(집중)` |
 | **구성요소** | 1. **저위 인터리빙(Low-Order)**: Bank번호=주소 mod k(하위비트) → 연속주소 분산배치, 캐시라인채우기·파이프라인 최적, stride=k 시 뱅크충돌<br>2. **고위 인터리빙(High-Order)**: Bank번호=주소/뱅크크기(상위비트) → 연속주소 동일뱅크 집중, 멀티프로세서 독립뱅크 전담 적합, 뱅크충돌 낮음<br>3. **파이프라인 연계접근**: 뱅크접근시간(40ns)보다 짧은간격(10ns)으로 순차개시 → 매 10ns마다 1워드 공급, 캐시미스 시 라인채우기 효과적 |
 | **비교** | **저위 인터리빙**<br>- 주소결정: 하위비트(주소 mod k)<br>- 연속접근성능: 우수(병렬접근)<br>- 독립접근성능: 충돌가능(stride=k)<br>- 현대적용: DDR 채널인터리빙, RAID 0<br><br>**고위 인터리빙**<br>- 주소결정: 상위비트<br>- 연속접근성능: 불량(동일뱅크 직렬)<br>- 독립접근성능: 우수(뱅크독립)<br>- 현대적용: NUMA 메모리노드 분리, GPU VRAM 독립파티션 |
-| **차별화** | **AI 서버·스토리지 영역 인터리빙 응용실무**<br>1. **AI 학습서버 채널 인터리빙**: DIMM 불균등 장착 → 채널인터리빙 비활성화, 대역폭 절반이하↓ → 채널별 균등장착+`dmidecode -t memory`로 활성채널 확인, 8채널 DDR5 완전활성 시 20~50%↑<br>2. **GPU VRAM 뱅크충돌 최소화**: CUDA stride 접근이 특정뱅크 집중 → 충돌발생 → 패딩(Padding) 추가 or stride=1 재설계로 방지<br>3. **SSD NAND 다이 인터리빙**: 단일 Die 접근지연(70~100μs) 병목 → 컨트롤러가 여러 Die 인터리빙 동시R/W → 처리량 Die수 비례 향상 (스토리지에도 동일원리 적용) |
+| **차별화** | **AI 서버·스토리지 영역 인터리빙 응용실무**<br>1. **[일반적 실무 패턴] AI 학습서버 채널 인터리빙**: DIMM 불균등 장착 → 채널인터리빙 비활성화, 대역폭 절반이하↓ → 채널별 균등장착+`dmidecode -t memory`로 활성채널 확인(불균등 장착 대비 8채널 DDR5 완전활성 시 약 20~50%↑)<br>2. **[특정 제품 구현] GPU VRAM 뱅크충돌 최소화**: CUDA stride 접근이 특정뱅크 집중 → 충돌발생 → 패딩(Padding) 추가 or stride=1 재설계로 방지<br>3. **[일반적 실무 패턴] SSD NAND 다이 인터리빙**: 단일 Die 접근지연(70~100μs) 병목 → 컨트롤러가 여러 Die 인터리빙 동시R/W → 처리량 Die수 비례 향상 (스토리지에도 동일원리 적용) |

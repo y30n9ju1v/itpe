@@ -24,7 +24,7 @@ GPU(Graphics Processing Unit)는 병렬 부동소수점 연산에 특화된 범�
 | 에너지 효율 | 보통 | 매우 높음 |
 | 프레임워크 지원 | PyTorch, TensorFlow, CUDA | TensorFlow, JAX (제한적) |
 | 유연성 | 높음 (다양한 연산) | 낮음 (행렬 연산 중심) |
-| 비용 | H100: $30,000+ | Cloud TPU 시간당 과금 |
+| 비용 | H100: \$30,000+ | Cloud TPU 시간당 과금 |
 
 ### Systolic Array (TPU 핵심 구조)
 

@@ -58,16 +58,19 @@ question_no: 2
 
 ### 2. 구현 단계의 시큐어 코딩
 
-1) OWASP Top 10(2021) 기반 주요 취약점 및 방어
+1) OWASP Top 10:2025 기반 주요 취약점 및 방어 (구 2021판 대비 개편)
 
-| 취약점 | 설명 | 방어 코딩 |
+| 취약점 (2025 기준) | 설명 | 방어 코딩 |
 |--------|------|-----------|
-| **A01 취약한 접근제어** | 권한 없는 기능 접근 | 서버 측 권한 검증, RBAC 적용 |
-| **A02 암호화 실패** | 민감 데이터 평문 전송·저장 | TLS 적용, 강력한 해시(bcrypt) |
-| **A03 SQL Injection** | 입력값을 SQL에 직접 삽입 | 파라미터화 쿼리, Prepared Statement |
-| **A04 보안 설계 실패** | 보안 미고려 설계 | 위협 모델링, Secure-by-Design |
-| **A07 인증 실패** | 취약한 세션 관리·패스워드 | MFA, 강력한 패스워드 정책 |
-| **A09 보안 로깅·모니터링 실패** | 공격 탐지 불가 | 보안 이벤트 로깅, SIEM 연동 |
+| **A01 Broken Access Control (SSRF 통합)** | 권한 없는 기능 접근 및 서버 측 요청 위조(구 2021 A10 통합) | 서버 측 권한 검증, RBAC, 아웃바운드 허용 목록 |
+| **A02 Security Misconfiguration** | 불필요한 기본 설정·권한 과다 등 보안 설정 오류 | 최소 권한, 하드닝 체크리스트, IaC 자동 검증 |
+| **A03 Software Supply Chain Failures** | 취약·변조된 오픈소스/서드파티 의존성 및 빌드 파이프라인 침해(구 A06 확대) | SBOM 관리, SCA 스캔, 서명 검증 |
+| **A04 Cryptographic Failures** | 민감 데이터 평문 전송·저장, 취약 암호(구 2021 A02) | TLS 적용, 강력한 해시(Argon2/bcrypt) |
+| **A05 Injection** | 입력값을 SQL·명령어에 직접 삽입(구 2021 A03) | 파라미터화 쿼리, Prepared Statement |
+| **A06 Insecure Design** | 보안 미고려 설계(구 2021 A04) | 위협 모델링, Secure-by-Design |
+| **A07 Authentication Failures** | 취약한 세션 관리·패스워드 | MFA, 강력한 패스워드 정책 |
+| **A09 Security Logging and Alerting Failures** | 보안 이벤트 로깅·경보 미흡으로 탐지 지연 | 보안 이벤트 로깅, SIEM 연동·실시간 경보 |
+| **A10 Mishandling of Exceptional Conditions** | 예외 상황 미처리·부적절한 오류 복구(2025 신설) | Fail-secure 오류 처리, 민감 정보 노출 차단 |
 
 2) 행안부 시큐어 코딩 규칙 주요 항목
 

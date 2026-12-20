@@ -47,7 +47,7 @@ exam_peim: ["134회"]
 
 | 지표 | 공식 | 특징 |
 |------|------|------|
-| **MAE** (Mean Absolute Error) | Σ|y-ŷ|/n | 이상치에 강건 |
+| **MAE** (Mean Absolute Error) | Σ\|y-ŷ\|/n | 이상치에 강건 |
 | **MSE** (Mean Squared Error) | Σ(y-ŷ)²/n | 큰 오차 가중 처벌 |
 | **RMSE** | √MSE | 원래 단위로 해석 가능 |
 | **R²** (결정계수) | 1-(SS_res/SS_tot) | 0~1, 모델 설명력 |

@@ -66,7 +66,7 @@ RDBMS (1970s~)          NoSQL (2000s~)           NewSQL (2010s~)
 | ACID(RDBMS) | Consistency | 항상 일관된 상태 유지 (무결성 제약 보장) |
 | ACID(RDBMS) | Isolation | 트랜잭션 간 격리 보장 (잠금/MVCC) |
 | ACID(RDBMS) | Durability | 커밋된 데이터 영구 보존 (WAL/Redo Log) |
-| BASE(NoSQL) | Basically Available | 항상 응답 가능 (가용성 최우선) |
+| BASE(NoSQL) | Basically Available | 부분 장애 시에도 높은 가용성 지향 (시스템·설정별 CP/AP 특성 상이) |
 | BASE(NoSQL) | Soft-state | 시스템 상태가 시간에 따라 변할 수 있음 |
 | BASE(NoSQL) | Eventually Consistent | 최종적 일관성 (Eventual Consistency) |
 

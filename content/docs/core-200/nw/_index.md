@@ -457,7 +457,7 @@ TCP가 신뢰성을 보장하는 세 가지 핵심 제어 메커니즘이 있습
 
 **UDP(User Datagram Protocol)**는 TCP와 반대입니다. 연결 설정 없이 데이터를 그냥 보냅니다. 오류 제어도, 흐름 제어도, 혼잡 제어도 없습니다. 그 대신 **속도가 빠르고 오버헤드가 적습니다**. DNS 조회처럼 질문 하나에 응답 하나인 짧은 통신, 또는 실시간 스트리밍처럼 약간의 패킷 손실을 감수하더라도 지연이 없어야 하는 경우에 씁니다.
 
-**SCTP(Stream Control Transmission Protocol)**는 TCP와 UDP의 장점을 합친 똑똑한 전송 프로토콜입니다. 5G 코어 네트워크(AMF-RAN 간 N2, SMF-UPF 간 N4) 및 통신사 IMS/VoIP 인프라의 표준 전송 규격으로 맹활약하고 있으며, TCP의 오랜 구조적 한계를 다음의 세 가지 핵심 카드로 해결합니다.
+**SCTP(Stream Control Transmission Protocol)**는 TCP와 UDP의 장점을 합친 똑똑한 전송 프로토콜입니다. 5G 코어 네트워크(AMF-RAN 간 N2; SMF-UPF 간 N4는 PFCP over UDP 사용) 및 통신사 IMS/VoIP 인프라의 표준(RFC 9260, 구 RFC 4960 대체) 전송 규격으로 맹활약하고 있으며, TCP의 오랜 구조적 한계를 다음의 세 가지 핵심 카드로 해결합니다.
 
 ##### 1. 멀티스트리밍(Multi-streaming) — "차선 분리로 병목 해결"
 TCP는 하나의 연결에 단 하나의 데이터 흐름(바이트 스트림)만 다룹니다. 따라서 중간에 패킷 하나만 유실되거나 손상되어도 그 뒤에 오는 모든 멀티미디어/시그널링 패킷들이 대기실에 갇혀 멈춰버리는 **HOL Blocking(Head-of-Line Blocking)**이 발생합니다.

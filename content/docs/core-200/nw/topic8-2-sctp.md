@@ -31,14 +31,14 @@ SCTP(Stream Control Transmission Protocol)와 관련하여 다음을 설명하�
 
 ### 출제 배경 및 의도
 
-SCTP(Stream Control Transmission Protocol)는 2000년 IETF RFC 2960으로 초안 제정되어 SS7 시그널링의 IP 망 수용이라는 구체적 요구를 배경으로 탄생하였으며, 이후 2007년 **RFC 4960**으로 개정·대체되어 현재의 표준으로 운용된다. VoIP 확산, 4G/5G 코어 네트워크 구축, IMS 아키텍처 도입과 함께 통신 인프라의 핵심 전송 프로토콜로 자리잡았다.
+SCTP(Stream Control Transmission Protocol)는 2000년 IETF RFC 2960으로 초안 제정되어 SS7 시그널링의 IP 망 수용이라는 구체적 요구를 배경으로 탄생하였으며, 2007년 RFC 4960을 거쳐 2022년 **RFC 9260**(구 RFC 4960 대체)으로 개정·대체되어 현재의 표준으로 운용된다. VoIP 확산, 4G/5G 코어 네트워크 구축, IMS 아키텍처 도입과 함께 통신 인프라의 핵심 전송 프로토콜로 자리잡았다.
 
 132회 관리 문제로 출제된 것은 통신사·SI 현장에서의 실무 중요성을 반영한다. TCP의 구조적 한계인 HOL Blocking·단일 경로를 SCTP가 어떻게 극복하였는지, 그리고 4-way Handshake + Cookie 메커니즘으로 SYN Flooding을 방어하는 방식이 핵심 평가 포인트다.
 
 ### 1. SCTP(Stream Control Transmission Protocol), 개요
 
 정 의  • SCTP를 멀티스트리밍·멀티호밍으로 TCP의 구조적 한계를 극복한 연결 지향 전송 프로토콜
-       - RFC 4960 기반, SS7-over-IP 시그널링 및 5G 코어 네트워크 표준 전송 프로토콜
+       - RFC 9260(구 RFC 4960 대체) 기반, SS7-over-IP 시그널링 및 5G 코어 네트워크 표준 전송 프로토콜
 
 ```
 [SCTP Association 구조]
@@ -113,10 +113,10 @@ Client                           Server
 | 멀티호밍 | 있음 (복수 IP Failover) | 없음 | 없음 (연결 마이그레이션) |
 | 핸드셰이크 | 4-way + Cookie | 3-way | 0/1-RTT |
 | 보안 | 별도 TLS | 별도 TLS | TLS 1.3 내장 |
-| 주요 적용 | 5G N2/N4, IMS, SS7/IP | 범용 | 웹 (HTTP/3) |
-| 표준 | RFC 4960 | RFC 9293 | RFC 9000 |
+| 주요 적용 | 5G N2, IMS, SS7/IP (N4는 PFCP/UDP) | 범용 | 웹 (HTTP/3) |
+| 표준 | RFC 9260 (구 RFC 4960 대체) | RFC 9293 | RFC 9000 |
 
-- 5G 코어에서 AMF-RAN 간 N2, SMF-UPF 간 N4 인터페이스에 SCTP가 표준 전송으로 채택되었으며, QUIC는 웹 영역에서 유사한 목표를 UDP 위에서 실현하며 공존한다.  "끝"
+- 5G 코어에서 AMF-RAN 간 N2 인터페이스에 SCTP가 표준 전송으로 채택되었으며(SMF-UPF 간 N4는 PFCP over UDP 사용), QUIC는 웹 영역에서 유사한 목표를 UDP 위에서 실현하며 공존한다.  "끝"
 
 ### 실무 제언
 

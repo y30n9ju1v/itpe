@@ -19,7 +19,7 @@ exam_peim: ["134회", "137회"]
 | **READ UNCOMMITTED** | 커밋되지 않은 데이터도 읽기 가능 | Dirty Read, Non-Repeatable Read, Phantom Read |
 | **READ COMMITTED** | 커밋된 데이터만 읽기 (Oracle 기본값) | Non-Repeatable Read, Phantom Read |
 | **REPEATABLE READ** | 같은 트랜잭션 내 동일 조회 결과 보장 (MySQL InnoDB 기본값) | Phantom Read |
-| **SERIALIZABLE** | 트랜잭션을 순차 실행한 것과 동일한 결과 보장 | 없음 (완전한 격리) |
+| **SERIALIZABLE** | 트랜잭션을 직렬 실행한 것과 동일한 결과(직렬가능성) 목표 | 3대 이상 현상 방지 *(구현체별 성능·충돌 트레이드오프 유의)* |
 
 ### 이상 현상 (Anomaly) 3가지
 
@@ -46,7 +46,7 @@ T1: 나이 > 20인 행 조회 → 3건
 T2: 나이 25인 새 행 삽입 후 커밋
 T1: 동일 조건 재조회 → 4건 (幽靈처럼 새 행 등장!)
 ```
-방지: SERIALIZABLE만 완전 방지 (InnoDB REPEATABLE READ는 Next-Key Lock으로 부분 방지)
+방지: ANSI SQL 표준 기준 SERIALIZABLE에서 방지 *(InnoDB REPEATABLE READ는 MVCC·Next-Key Lock으로 대부분 방지, PostgreSQL은 스냅샷 격리로 팬텀 읽기를 방지하나 Write Skew는 SERIALIZABLE 필요)*
 
 ### 격리 수준별 이상 현상 매트릭스
 
@@ -54,7 +54,7 @@ T1: 동일 조건 재조회 → 4건 (幽靈처럼 새 행 등장!)
 |----------|-----------|---------------------|-------------|
 | READ UNCOMMITTED | 발생 | 발생 | 발생 |
 | READ COMMITTED | 방지 | 발생 | 발생 |
-| REPEATABLE READ | 방지 | 방지 | 발생 |
+| REPEATABLE READ | 방지 | 방지 | 발생 가능 *(표준 기준)* |
 | SERIALIZABLE | 방지 | 방지 | 방지 |
 
 ### 실무 선택 기준

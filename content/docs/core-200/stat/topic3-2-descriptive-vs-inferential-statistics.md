@@ -5,6 +5,7 @@ tags: ["통계", "기술통계", "추론통계", "핵토200"]
 topic_no1: 3
 topic_no2: 2
 topic_large: "기술통계"
+topic_small: "기술통계 vs 추론통계"
 exam_ref: "123회"
 exam_type: "관리"
 question_no: 3
@@ -22,6 +23,7 @@ question_no: 3
 | 항목 | 내용 |
 |------|------|
 | 토픽(대) | 기술통계 |
+| 토픽(소) | 기술통계 vs 추론통계 |
 | 출제 | 123회 |
 | 유형 | 관리 |
 | 번호 | 3 |

@@ -8,7 +8,7 @@ exam_peim: ["139회"]
 
 ## 개요
 
-RLHF(Reinforcement Learning from Human Feedback)와 RAFT(Retrieval Augmented Fine-Tuning)는 LLM을 사용자 의도에 맞게 정렬(Alignment)하거나 특정 도메인에 적응시키는 학습 파이프라인이다.
+RLHF(Reinforcement Learning from Human Feedback)와 RAFT는 LLM을 사용자 의도에 맞게 정렬(Alignment)하거나 특정 도메인에 적응시키는 학습 파이프라인이다. 특히 **RAFT**는 문헌에 따라 **A: Retrieval-Augmented Fine-Tuning(검색 증강 미세조정, UC Berkeley 2024)**과 **B: Reward rAnked Fine-Tuning(보상 순위 기반 미세조정, Dong et al. 2023)** 두 가지 독립적 의미로 혼용되므로 개요에서부터 구분해 명시하는 것이 중요하다.
 
 ## 핵심 내용
 

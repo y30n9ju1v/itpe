@@ -8,7 +8,9 @@ exam_peim: ["136회"]
 
 ## 개요
 
-LLM(Large Language Model)을 소프트웨어 개발에 도입할 때 기존 보안 취약점과는 다른 새로운 위협이 발생한다. 아래 목록은 OWASP LLM Top 10 **2023판 아카이브**를 학습용으로 정리한 것이며, 실제 설계·감사에는 OWASP의 최신판을 확인한다.
+LLM(Large Language Model)을 소프트웨어 개발에 도입할 때 기존 보안 취약점과는 다른 새로운 위협이 발생한다. 아래 목록은 OWASP LLM Top 10 **2023판 아카이브**를 학습용으로 정리한 것이며, 현행 기준인 **OWASP LLM Top 10:2025**(LLM07 System Prompt Leakage, LLM08 Vector and Embedding Weaknesses 신설, LLM09 Misinformation, LLM10 Unbounded Consumption 등으로 개편)와 항목 번호·명칭이 다르므로 실제 설계·감사·최신 답안에서는 반드시 최신판을 함께 확인한다.
+
+> **중복 노트 안내**: 동일 2023판 아카이브를 관점별로 다룬 연관 노트가 함께 존재한다 — 시스템 자원 관점은 [LLM 보안 위협 (OWASP)]({{< relref "/docs/past-exams/06_InfoSecurity/01_SecurityTech/llm-security-threats-owasp" >}}), 목록·기업 대응 개요는 [OWASP LLM Top 10]({{< relref "/docs/past-exams/06_InfoSecurity/02_SecuritySystems/owasp-llm-top10" >}})을 참고한다.
 
 ## 핵심 내용
 

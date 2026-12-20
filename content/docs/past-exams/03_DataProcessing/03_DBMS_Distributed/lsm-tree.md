@@ -1,7 +1,7 @@
 ---
 title: "LSM-Tree (Log-Structured Merge-Tree)"
 date: 2026-09-07T22:56:39+09:00
-tags: ["pecs", "자료처리", "DBMS및분산", "LSM-Tree", "NoSQL", "쓰기최적화", "컴팩션"]
+tags: ["pecs", "자료처리", "DBMS분산파일처리", "LSM-Tree", "NoSQL", "쓰기최적화", "컴팩션"]
 draft: false
 exam_pecs: ["140회"]
 ---

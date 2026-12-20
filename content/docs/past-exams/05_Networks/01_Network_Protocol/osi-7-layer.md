@@ -1,7 +1,7 @@
 ---
 title: "OSI 7계층 (Open Systems Interconnection)"
 date: 2026-05-09T14:07:16+09:00
-tags: ["pecs", "네트워크", "네트워크프로토콜", "OSI7계층", "프로토콜", "계층구조", "TCP/IP"]
+tags: ["pecs", "컴퓨터통신및네트워크", "네트워크프로토콜", "OSI7계층", "프로토콜", "계층구조", "TCP/IP"]
 draft: false
 exam_pecs: ["134회"]
 ---

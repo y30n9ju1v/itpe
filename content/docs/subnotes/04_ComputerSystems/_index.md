@@ -5,7 +5,7 @@ title: "컴퓨터시스템"
 
 | 번호 | 토픽명 | 정의 |
 | :--- | :--- | :--- |
-| 1 | [AI 데이터센터·슈퍼컴퓨팅 인프라 구축 기술]({{< relref "/docs/subnotes/04_ComputerSystems/ai-datacenter-infra" >}}) | GPU·NPU AI 가속기를 대규모 집적한 **AI 데이터센터**를 마이크로초급 저지연 **인터커넥트**와 사이트 간 고대역폭 **DCI**로 구성하며, 「AIDC 특별법」이 국가전략시설 지정을 뒷받침한다. |
+| 1 | [AI 데이터센터·슈퍼컴퓨팅 인프라 구축 기술]({{< relref "/docs/subnotes/04_ComputerSystems/ai-datacenter-infra" >}}) | GPU·NPU AI 가속기를 대규모 집적한 **AI 데이터센터**를 마이크로초급 저지연 **인터커넥트**와 사이트 간 고대역폭 **DCI**로 구성하며, 「AIDC 특별법」(2026.6.9 공포, 2027.3.10 시행 예정)이 국가적 구축·지원 체계를 뒷받침한다. |
 | 2 | [알고리즘 복잡도와 O-Notation]({{< relref "/docs/subnotes/04_ComputerSystems/algorithm-complexity-big-o" >}}) | 입력 크기 n에 따른 연산 횟수(시간복잡도)와 메모리 사용량(공간복잡도)을 수학적으로 표현하고, 최악 성능의 상한을 **O-Notation(Big-O)**으로 표기하는 분석 기법이다. |
 | 3 | [알고리즘 설계기법(분할정복/DP/탐욕법/백트래킹)과 그래프 순회]({{< relref "/docs/subnotes/04_ComputerSystems/algorithm-design-paradigms" >}}) | 문제를 부분 문제로 나누어 푸는 **분할정복·DP·탐욕법·백트래킹** 설계 전략과, 그래프의 모든 정점이나 목표 정점을 방문하는 **그래프 순회(DFS·BFS)**를 아우르는 개념이다. |
 | 4 | [ASIC (주문형 반도체)]({{< relref "/docs/subnotes/04_ComputerSystems/asic" >}}) | 특정 용도와 연산에 최적화해 처음부터 전용으로 설계·제작하는 반도체이다. 범용 CPU·GPU보다 성능과 전력 효율이 뛰어나지만 설계 후 기능 변경은 불가능하다. |
@@ -31,10 +31,10 @@ title: "컴퓨터시스템"
 | 24 | [메모리 계층구조와 메모리 벽 (Memory Hierarchy & Memory Wall)]({{< relref "/docs/subnotes/04_ComputerSystems/memory-hierarchy-wall" >}}) | 저장장치를 레지스터부터 보조기억장치까지 계층 배치해 평균 접근 시간을 줄이는 **메모리 계층구조**와, 연산·메모리 속도 격차인 **메모리 벽**을 CXL 3.0 풀링·공유로 완화하는 개념이다. |
 | 25 | [메모리 인터리빙(Memory Interleaving)]({{< relref "/docs/subnotes/04_ComputerSystems/memory-interleaving" >}}) | 주기억장치를 k개의 독립 뱅크(Bank)로 나누고 연속 주소를 분산 배치해 동시 접근하는 대역폭 향상 기법이다. 단일 뱅크 접근 시간(t)이 같아도 k-way 구성 시 이론상 k배 대역폭을 얻는다. |
 | 26 | [MMU 및 가상메모리]({{< relref "/docs/subnotes/04_ComputerSystems/mmu-virtual-memory" >}}) | 물리 메모리의 용량 한계를 극복하기 위해 보조기억장치를 확장 활용하는 **가상 메모리 기술**과, 가상·물리 주소를 하드웨어로 고속 변환하고 불법 접근을 막는 **MMU 장치**이다. |
-| 27 | [비휘발성 메모리·저장장치 기술 (ROM/FRAM/SSD)]({{< relref "/docs/subnotes/04_ComputerSystems/nonvolatile-memory-rom-fram-ssd" >}}) | 전원이 꺼져도 데이터를 유지하는 비휘발성 저장 기술로, 펌웨어용 **ROM 계열**, 강유전체 분극을 이용한 고속·고내구 **FRAM**, NAND 플래시 기반 대용량 **SSD**로 구분한다. |
+| 27 | [비휘발성 메모리·저장장치 기술 (ROM/FRAM/SSD)]({{< relref "/docs/subnotes/04_ComputerSystems/nonvolatile-memory-rom-fram-ssd" >}}) | 전원이 꺼져도 데이터를 유지하는 비휘발성 저장 기술로, 펌웨어용 **ROM 계열**, 강유전체 분극을 이용한 고속·고내구 비휘발성 RAM인 **FRAM**(ROM 아님), NAND 플래시 기반 대용량 **SSD**로 구분한다. |
 | 28 | [운영체제 스케줄링 (CPU·디스크)]({{< relref "/docs/subnotes/04_ComputerSystems/os-scheduling" >}}) | 한정된 CPU·디스크 자원을 프로세스와 I/O 요청에 배분하는 정책이다. CPU 실행 순서, 디스크 탐색·회전 지연 최소화, 실시간 마감 시간(Deadline) 준수(RM·EDF)를 목표로 한다. |
 | 29 | [OS 동기화 기법]({{< relref "/docs/subnotes/04_ComputerSystems/os-synchronization" >}}) | 다중 스레드 환경에서 데이터 정합성을 지키기 위해 공유 자원 동시 접근을 제어하는 **동기화 기술**이다. **임계영역 조건(상·진·한)**과 락으로 인한 **우선순위 역전 극복 기법**을 포함한다. |
-| 30 | [병렬 컴퓨팅 및 GPU·NPU AI 가속기]({{< relref "/docs/subnotes/04_ComputerSystems/parallel-computing-npu" >}}) | 다수 코어가 문제를 동시 분할 처리하는 **병렬 컴퓨팅**과, 대규모 병렬 연산용 **GPU(GPGPU)** 및 딥러닝 행렬곱·컨볼루션에 특화되어 전력 효율(TOPS/W)이 높은 **NPU**를 아우르는 개념이다. |
+| 30 | [병렬 컴퓨팅 및 NPU AI 가속기]({{< relref "/docs/subnotes/04_ComputerSystems/parallel-computing-npu" >}}) | 다수 코어가 문제를 동시 분할 처리하는 **병렬 컴퓨팅**과, 대규모 병렬 연산용 **GPU(GPGPU)** 및 딥러닝 행렬곱·컨볼루션에 특화되어 전력 효율(TOPS/W)이 높은 **NPU**를 아우르는 개념이다. |
 | 31 | [파이프라인 및 해저드]({{< relref "/docs/subnotes/04_ComputerSystems/pipeline-hazard" >}}) | CPU 명령어 처리 과정을 여러 단계(IF-ID-EX-MEM-WB)로 분할해 중첩 실행하는 **파이프라이닝**과, 명령어 간 의존성으로 실행이 지연되는 **해저드(구·데·제)**를 통제하는 기술이다. |
 | 32 | [프로세스 생명주기와 문맥교환(Context Switch)]({{< relref "/docs/subnotes/04_ComputerSystems/process-lifecycle-context-switch" >}}) | 실행 중인 프로그램인 **프로세스**의 New·Ready·Running·Waiting·Terminated 상태 전이를 **PCB**로 관리하며, CPU가 현재 문맥을 저장하고 다른 프로세스를 복원하는 **문맥교환** 체계이다. |
 | 33 | [저장장치 다중화 및 신뢰성 RAID]({{< relref "/docs/subnotes/04_ComputerSystems/raid-storage" >}}) | 복수의 독립된 물리 디스크를 논리적으로 통합하는 저장장치 다중화 기술이다. 데이터 분산(Striping)과 오류 정정(Parity)을 결합해 디스크 I/O 속도와 가용성·신뢰도를 높인다. |

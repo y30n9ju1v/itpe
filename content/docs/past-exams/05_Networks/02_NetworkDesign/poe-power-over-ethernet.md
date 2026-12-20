@@ -1,7 +1,7 @@
 ---
 title: "PoE (Power over Ethernet)"
 date: 2026-05-09T14:07:16+09:00
-tags: ["pecs", "네트워크", "네트워크설계", "PoE", "IEEE802.3", "유선네트워크", "전력공급"]
+tags: ["pecs", "컴퓨터통신및네트워크", "네트워크설계", "PoE", "IEEE802.3", "유선네트워크", "전력공급"]
 draft: false
 exam_pecs: ["134회"]
 ---

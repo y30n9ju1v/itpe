@@ -81,11 +81,11 @@ question_no: 2
     | Push(10) | 0→1 | [10] | 정상 삽입 |
     | Push(20) | 1→2 | [10,20] | 정상 삽입 |
     | Push(30) | 2→3 | [10,20,30] | 정상 삽입 |
-    | Push(40) | 3→4(4>K) | [10,20,30] | |Overflow|, Top 원복(3) |
-    | Pop() | 3→2 | [10,20] | Item=|30| |
-    | Pop() | 2→1 | [10] | Item=|20| |
-    | Pop() | 1→0 | (empty) | Item=|10| |
-    | Pop() | Top=0 | (empty) | |Underflow| |
+    | Push(40) | 3→4(4>K) | [10,20,30] | **Overflow**, Top 원복(3) |
+    | Pop() | 3→2 | [10,20] | Item=**30** |
+    | Pop() | 2→1 | [10] | Item=**20** |
+    | Pop() | 1→0 | (empty) | Item=**10** |
+    | Pop() | Top=0 | (empty) | **Underflow** |
 
     - K=3 스택에서 4번째 Push 시 Overflow, 4번째 Pop 시 Underflow가 정확히 재현됨을 확인.
 

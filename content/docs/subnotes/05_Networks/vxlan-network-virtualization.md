@@ -5,7 +5,7 @@ tags: ["네트워크", "VXLAN", "오버레이네트워크", "VTEP", "VNI", "클�
 draft: false
 past_exam_refs: []
 core_topic_refs: []
-source_status: "기출·표준 보강"
+source_status: "표준·기본서 보강"
 priority: "B"
 verified_at: "2026-12-13"
 ---
@@ -26,4 +26,4 @@ verified_at: "2026-12-13"
 | **개념도** | `[VM L2 프레임]` → `[VTEP 캡슐화: Outer IP + UDP(4789) + VXLAN(VNI 24bit) + Inner Frame]` → `[L3 Underlay 망]` → `[수신 VTEP 역캡슐화]` |
 | **구성요소** | 1. **VNI (VXLAN Network Identifier)**: 24비트 식별자로 최대 약 1,677만 개 가상 테넌트 네트워크 격리<br>2. **VTEP (VXLAN Tunnel Endpoint)**: 캡슐화·역캡슐화 수행 종단점(하이퍼바이저 vSwitch 또는 ToR 스위치)<br>3. **MAC-in-UDP 캡슐화**: UDP 포트 4789 사용 → 기존 L3 ECMP(다중경로) 부하분산 그대로 활용<br>4. **제어평면 진화**: 초기 멀티캐스트 플러딩 한계 → BGP EVPN 제어평면으로 MAC/IP 학습 효율화 |
 | **비교** | **VLAN (IEEE 802.1Q)**<br>- ID/범위: 12비트(4,094개) / 단일 L2 도메인, STP 경로 차단<br><br>**VXLAN (RFC 7348)**<br>- ID/범위: 24비트(1,677만개) / L3 망 위 L2 오버레이, ECMP 전경로 활용 |
-| **차별화** | 1. **MTU 오버헤드 관리**: VXLAN 헤더 약 50바이트 추가 → 언더레이 망 Jumbo Frame(MTU 1600+ / 9000) 설정 필수<br>2. **쿠버네티스 CNI 적용**: Flannel·Calico·Cilium 등 컨테이너 오버레이 네트워크 기본 터널링 프로토콜로 활용 |
+| **차별화** | 1. **[일반적 실무 패턴] MTU 오버헤드 관리**: VXLAN 헤더 약 50바이트 추가 → 언더레이 망 Jumbo Frame(MTU 1600+ / 9000) 설정 필수<br>2. **[특정 제품 구현] 쿠버네티스 CNI 적용**: Flannel·Calico·Cilium 등 컨테이너 오버레이 네트워크 기본 터널링 프로토콜로 활용 |
