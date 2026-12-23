@@ -1,4 +1,24 @@
 {
+  "01_InfoStrategy_ai-ethics-governance-legal": [
+    {
+      "title": "AI 윤리원칙 (2020·2026)",
+      "definition": "AI 개발·활용 시 지켜야 할 국내 윤리 기준이다. 2020년 **국가 AI 윤리기준**(3대 원칙·10대 요건)에서 **2026년 대한민국 AI 윤리원칙**(3대 가치·7대 원칙)으로 체계가 고도화되었다.",
+      "keywords": "2026 AI 윤리원칙, 2020 윤리기준, 인간중심성, 공정성·투명성·책임성",
+      "mnemonics": [
+        "**존·공·지** (2026 AI 윤리원칙 3대 가치: 인간의 **존**엄성·사회의 **공**공선·인류의 **지**속가능성)",
+        "**인·프·공·책·안·신·투** (2026 7대 원칙: **인**간중심성·**프**라이버시·**공**정성및포용성·**책**임성·**안**전성·**신**뢰성·**투**명성)",
+        "**존·공·합** (2020 국가 AI 윤리기준 3대 원칙: 인간 **존**엄성·사회의 **공**공선·기술의 **합**목적성)"
+      ]
+    },
+    {
+      "title": "AI 거버넌스 · 법적·기술적 이슈",
+      "definition": "AI 개발·배포·운영 전반에서 책임성·안전성·투명성을 확보하는 정책·조직·기술 거버넌스이다. 생성형 AI 확산에 따른 **법적**(책임·저작권), **윤리적**(편향), **기술적**(환각·적대적 공격) 위험을 3계층으로 통제한다.",
+      "keywords": "AI 거버넌스, 인공지능기본법, EU AI Act, XAI, 저작권·편향·환각",
+      "mnemonics": [
+        "**법·윤·기** (AI 시스템 문제 3대 분류: **법**적·**윤**리적·**기**술적 이슈 — 거버넌스·프로세스·기술 3계층 대응)"
+      ]
+    }
+  ],
   "01_InfoStrategy_bcp-drs-business-continuity": [
     {
       "title": "사업연속성계획 (BCP, Business Continuity Planning)",
@@ -98,6 +118,42 @@
       ]
     }
   ],
+  "01_InfoStrategy_project-program-portfolio-pmbok": [
+    {
+      "title": "IT 프로젝트 관리 (PMBOK 6판·7·8판)",
+      "definition": "고유 산출물을 만드는 한시적 프로젝트를 **6판(5프로세스·10지식영역)**, **7판(12원칙·8성과영역)**, **8판(6핵심원칙·7성과영역)** 프레임으로 관리해 가치·범위·일정·비용·품질을 달성하는 PMI 표준 체계이다.",
+      "keywords": "PMBOK 6판(5·10), 7판(12·8), 8판(6·7), WBS, EVM",
+      "mnemonics": [
+        "**착·기·실·감·종** (PMBOK 6판 5대 프로세스: **착**수·**기**획·**실**행·**감**시통제·**종**료)"
+      ]
+    },
+    {
+      "title": "프로젝트·프로그램·포트폴리오 3계층 관리 체계",
+      "definition": "단일 산출물 중심의 **프로젝트(PM)**, 상호 연관된 프로젝트 묶음으로 시너지를 내는 **프로그램(PgM)**, 조직 전략 목표에 맞춰 투자 우선순위와 자원을 배분하는 **포트폴리오(PfM)**의 3계층 관리 구조이다.",
+      "keywords": "Project(PM), Program(PgM), Portfolio(PfM), PMO, 전략 연계성",
+      "mnemonics": [
+        "**프·프·포** (3계층 관리: **프**로젝트(산출물) → **프**로그램(시너지) → **포**트폴리오(전략투자))"
+      ]
+    }
+  ],
+  "01_InfoStrategy_startup-data-analysis": [
+    {
+      "title": "Funnel · Cohort 분석",
+      "definition": "사용자 행동 데이터를 단계와 집단으로 나누어 서비스 성장을 진단하는 기법이다. **Funnel**은 전환 단계별 이탈률(Drop-off)을, **Cohort**는 가입·유입 시기별 집단의 리텐션(잔존율) 변화를 추적한다.",
+      "keywords": "전환율(Conversion), 이탈률(Drop-off), 리텐션(Retention), AAAARR",
+      "mnemonics": [
+        "**퍼·코** (성장 진단 2축: **퍼**널=단계별 이탈 진단, **코**호트=동질 집단 시간별 리텐션 추적)"
+      ]
+    },
+    {
+      "title": "A/B Test · VDT 분석",
+      "definition": "가설의 인과효과를 검증하는 실험 기법과 핵심 지표를 분해하는 의사결정 도구이다. **A/B Test**는 대조·실험군의 통계적 유의성을 검정하고, **VDT**(Value Driver Tree)는 목표 지표를 하위 동인으로 분해한다.",
+      "keywords": "대조군/실험군, p-value, 통계적 유의성, 지표 분해(Tree Decomposition)",
+      "mnemonics": [
+        "**A·V** (개선·검증 2축: **A**/B Test=인과 검증, **V**DT=매출·KPI를 하위 가치동인으로 트리 분해)"
+      ]
+    }
+  ],
   "01_InfoStrategy_strategy-analysis-frameworks": [
     {
       "title": "경영환경 분석 프레임워크 (SWOT·STP·3C·PEST)",
@@ -114,24 +170,6 @@
       "keywords": "MECE(중복배제/누락방지), LISS(수학적 보조관점), 로직트리, 이슈트리",
       "mnemonics": [
         "**중·누** (MECE=**중**복 없이·**누**락 없이 / LISS는 수학적 보조 관점)"
-      ]
-    }
-  ],
-  "01_InfoStrategy_project-program-portfolio-pmbok": [
-    {
-      "title": "IT 프로젝트 관리 (PMBOK 6판·7·8판)",
-      "definition": "고유 산출물을 만드는 한시적 프로젝트를 **6판(5프로세스·10지식영역)**, **7판(12원칙·8성과영역)**, **8판(6핵심원칙·7성과영역)** 프레임으로 관리해 가치·범위·일정·비용·품질을 달성하는 PMI 표준 체계이다.",
-      "keywords": "PMBOK 6판(5·10), 7판(12·8), 8판(6·7), WBS, EVM",
-      "mnemonics": [
-        "**착·기·실·감·종** (PMBOK 6판 5대 프로세스: **착**수·**기**획·**실**행·**감**시통제·**종**료)"
-      ]
-    },
-    {
-      "title": "프로젝트·프로그램·포트폴리오 3계층 관리 체계",
-      "definition": "단일 산출물 중심의 **프로젝트(PM)**, 상호 연관된 프로젝트 묶음으로 시너지를 내는 **프로그램(PgM)**, 조직 전략 목표에 맞춰 투자 우선순위와 자원을 배분하는 **포트폴리오(PfM)**의 3계층 관리 구조이다.",
-      "keywords": "Project(PM), Program(PgM), Portfolio(PfM), PMO, 전략 연계성",
-      "mnemonics": [
-        "**프·프·포** (3계층 관리: **프**로젝트(산출물) → **프**로그램(시너지) → **포**트폴리오(전략투자))"
       ]
     }
   ],
@@ -180,6 +218,25 @@
       ]
     }
   ],
+  "02_SoftwareEngineering_sw-architecture-styles": [
+    {
+      "title": "소프트웨어 아키텍처 스타일 & ATAM 평가",
+      "definition": "시스템의 컴포넌트 구조와 상호작용 패턴을 규정한 **아키텍처 스타일(계층·이벤트·파이프필터·MSA)**과, 품질속성 간 **감도점·트레이드오프점·위험점**을 유틸리티 트리로 검증하는 **ATAM** 평가 기법이다.",
+      "keywords": "Layered, Event-Driven, Pipe-Filter, MSA, ATAM(감·트·위·비), 유틸리티 트리",
+      "mnemonics": [
+        "**계·이·파·마** (아키텍처 스타일: **계**층·**이**벤트기반·**파**이프필터·**마**이크로서비스)",
+        "**감·트·위·비** (ATAM 산출물: **감**도점·**트**레이드오프점·**위**험점·**비**위험점)"
+      ]
+    },
+    {
+      "title": "4+1 아키텍처 뷰 모델 (Kruchten)",
+      "definition": "다양한 이해관계자 관점에서 아키텍처를 다각도로 명세하기 위해 **논리(기능)·구현(개발)·프로세스(동시성)·배포(물리)** 4개 뷰를 중심 시나리오인 **유스케이스(+1) 뷰**로 통합 검증하는 모델이다.",
+      "keywords": "논리 뷰, 구현 뷰, 프로세스 뷰, 배포 뷰, 유스케이스(+1) 뷰, Kruchten",
+      "mnemonics": [
+        "**논·구·프·배·유** (4+1 뷰: **논**리·**구**현·**프**로세스·**배**포 뷰 + **유**스케이스)"
+      ]
+    }
+  ],
   "02_SoftwareEngineering_sw-maintenance-3r": [
     {
       "title": "Lehman의 소프트웨어 진화 법칙 & ISO/IEC 14764",
@@ -192,7 +249,7 @@
     },
     {
       "title": "소프트웨어 유지보수 3R 기술 (역공학·재공학·재개발)",
-      "definition": "노후 레거시 SW의 유지보수 위기를 극복하기 위해 코드를 분석해 설계 정보를 복원하는 **역공학**, 기존 기능을 유지하며 구조를 개선하는 **재공학**, 신규 기술로 시스템을 전면 교체하는 **재개발(재구조화)** 기술이다.",
+      "definition": "노후 레거시 SW의 유지보수 위기를 극복하기 위해 코드를 분석해 설계 정보를 복원하는 **역공학**, 기존 기능을 유지하며 구조를 개선하는 **재공학**, 신규 아키텍처·기술로 전면 재구축하는 **재개발(Reconstruction)** 기술이다.",
       "keywords": "역공학(Reverse), 재공학(Reengineering), 재개발(Reconstruction), 리팩토링, Strangler Fig",
       "mnemonics": [
         "**역·재·재** (SW 위기 극복 3R: **역**공학 Reverse·**재**공학 Reengineering·**재**개발 Reconstruction)"
@@ -245,22 +302,22 @@
       ]
     }
   ],
-  "02_SoftwareEngineering_sw-architecture-styles": [
+  "03_DataProcessing_bigdata-platform-lambda-kappa-kafka": [
     {
-      "title": "소프트웨어 아키텍처 스타일 & ATAM 평가",
-      "definition": "시스템의 컴포넌트 구조와 상호작용 패턴을 규정한 **아키텍처 스타일(계층·이벤트·파이프필터·MSA)**과, 품질속성 간 **감도점·트레이드오프점·위험점**을 유틸리티 트리로 검증하는 **ATAM** 평가 기법이다.",
-      "keywords": "Layered, Event-Driven, Pipe-Filter, MSA, ATAM(감·트·위·비), 유틸리티 트리",
+      "title": "빅데이터 람다 · 카파 아키텍처",
+      "definition": "대규모 데이터를 저지연·고정확으로 처리하기 위한 대표 아키텍처 패턴이다. **람다**는 배치·스피드·서빙 3계층을 병행하고, **카파**는 로그 스트림 단일 파이프라인으로 재처리와 실시간성을 단순화한다.",
+      "keywords": "6V, Lambda(배·스·서), Kappa, Polyglot Processing, 재처리",
       "mnemonics": [
-        "**계·이·파·마** (아키텍처 스타일: **계**층·**이**벤트기반·**파**이프필터·**마**이크로서비스)",
-        "**감·트·위·비** (ATAM 산출물: **감**도점·**트**레이드오프점·**위**험점·**비**위험점)"
+        "**배·스·서** (람다 아키텍처 3레이어: **배**치 레이어, **스**피드 레이어, **서**빙 레이어)",
+        "**규·다·속·진·시·가 (6V)** (규모·다양성·속도·진실성·시각화·가치)"
       ]
     },
     {
-      "title": "4+1 아키텍처 뷰 모델 (Kruchten)",
-      "definition": "다양한 이해관계자 관점에서 아키텍처를 다각도로 명세하기 위해 **논리(기능)·구현(개발)·프로세스(동시성)·배포(물리)** 4개 뷰를 중심 시나리오인 **유스케이스(+1) 뷰**로 통합 검증하는 모델이다.",
-      "keywords": "논리 뷰, 구현 뷰, 프로세스 뷰, 배포 뷰, 유스케이스(+1) 뷰, Kruchten",
+      "title": "하둡 (HDFS) · 아파치 카프카",
+      "definition": "대용량 분산 저장·배치 처리를 담당하는 **하둡(HDFS)**과, 고처리량 분산 이벤트 스트리밍 플랫폼 **카프카**(Pub/Sub·Topic·Partition·Offset)의 조합이다. 현대 빅데이터 플랫폼의 저장·수집 핵심 축을 이룬다.",
+      "keywords": "HDFS NameNode/DataNode, Kafka Producer/Broker/Consumer, Partition, Pub/Sub",
       "mnemonics": [
-        "**논·구·프·배·유** (4+1 뷰: **논**리·**구**현·**프**로세스·**배**포 뷰 + **유**스케이스)"
+        "**P·B·C** (Kafka 3대 핵심 주체: **P**roducer 발행 → **B**roker/Topic 저장 → **C**onsumer 구독)"
       ]
     }
   ],
@@ -288,6 +345,25 @@
       "keywords": "PK 전이, 실선(식별자) vs 점선(비식별자), 복합키 비대화, SQL 조인 복잡도",
       "mnemonics": [
         "**실PK·점FK** (식별자=**실**선·자식**PK** 포함, 비식별자=**점**선·일반**FK** 배치)"
+      ]
+    }
+  ],
+  "03_DataProcessing_ensemble-bagging-boosting-randomforest": [
+    {
+      "title": "배깅 (Bagging) 및 랜덤포레스트 (Random Forest)",
+      "definition": "**배깅**은 원본 데이터에서 **부트스트랩(복원추출)**으로 여러 부분집합을 만들어 모델을 **병렬 학습**한 뒤 다수결·평균으로 결합해 **분산(과적합)을 줄이는** 앙상블이며, **랜덤포레스트**는 여기에 **변수(피처) 무작위 선택**까지 더한 결정트리 앙상블이다.",
+      "keywords": "Bootstrap(복원추출), 병렬 학습, 분산 감소, 다수결(Majority Voting), 피처 무작위성",
+      "mnemonics": [
+        "**훈·집·결·앙** (앙상블 절차: **훈**련집합 도출 → **집**합별 학습 → **결**과 조합 → **앙**상블)",
+        "**배·부·랜** (앙상블 3대 기법: **배**깅·**부**스팅·**랜**덤포레스트)"
+      ]
+    },
+    {
+      "title": "부스팅 (Boosting: AdaBoost·GBM·XGBoost·LightGBM)",
+      "definition": "약한 학습기들을 **순차적(직렬)**으로 학습시키되, 이전 모델이 틀린 오차(잔차)에 **가중치를 높여 다음 모델이 집중 보완**함으로써 **편향(Bias)을 줄이고 예측 정확도를 극대화**하는 앙상블 기법이다.",
+      "keywords": "순차(직렬) 학습, 오차 가중치/잔차 학습, 편향 감소, AdaBoost/GBM/XGBoost/LightGBM",
+      "mnemonics": [
+        "**배·부·랜** (배깅=병렬·분산감소 vs **부**스팅=직렬·편향감소)"
       ]
     }
   ],
@@ -370,22 +446,79 @@
       ]
     }
   ],
-  "03_DataProcessing_ensemble-bagging-boosting-randomforest": [
+  "04_ComputerSystems_algorithm-design-paradigms": [
     {
-      "title": "배깅 (Bagging) 및 랜덤포레스트 (Random Forest)",
-      "definition": "**배깅**은 원본 데이터에서 **부트스트랩(복원추출)**으로 여러 부분집합을 만들어 모델을 **병렬 학습**한 뒤 다수결·평균으로 결합해 **분산(과적합)을 줄이는** 앙상블이며, **랜덤포레스트**는 여기에 **변수(피처) 무작위 선택**까지 더한 결정트리 앙상블이다.",
-      "keywords": "Bootstrap(복원추출), 병렬 학습, 분산 감소, 다수결(Majority Voting), 피처 무작위성",
+      "title": "알고리즘 설계기법 (분·동·탐·백)",
+      "definition": "복잡한 문제를 체계적으로 해결하는 4대 설계 전략이다. **분할정복**(독립 분할), **동적계획법**(중복 부분문제·메모이제이션), **탐욕법**(지역 최적 선택), **백트래킹**(상태공간 트리·가지치기)으로 구분한다.",
+      "keywords": "분할정복, DP(메모이제이션), 탐욕법(Greedy), 백트래킹(Pruning), 최적 부분구조",
       "mnemonics": [
-        "**훈·집·결·앙** (앙상블 절차: **훈**련집합 도출 → **집**합별 학습 → **결**과 조합 → **앙**상블)",
-        "**배·부·랜** (앙상블 3대 기법: **배**깅·**부**스팅·**랜**덤포레스트)"
+        "**분·동·탐·백** (4대 설계기법: **분**할정복, **동**적계획법, **탐**욕법, **백**트래킹)",
+        "**선·최** (탐욕법 최적해 조건: 탐욕 **선**택 속성, **최**적 부분구조)"
       ]
     },
     {
-      "title": "부스팅 (Boosting: AdaBoost·GBM·XGBoost·LightGBM)",
-      "definition": "약한 학습기들을 **순차적(직렬)**으로 학습시키되, 이전 모델이 틀린 오차(잔차)에 **가중치를 높여 다음 모델이 집중 보완**함으로써 **편향(Bias)을 줄이고 예측 정확도를 극대화**하는 앙상블 기법이다.",
-      "keywords": "순차(직렬) 학습, 오차 가중치/잔차 학습, 편향 감소, AdaBoost/GBM/XGBoost/LightGBM",
+      "title": "그래프 순회 (DFS vs BFS)",
+      "definition": "그래프의 모든 정점을 중복 없이 방문하는 기본 탐색 기법이다. **DFS**(깊이 우선)는 스택·재귀를 사용해 경로·사이클 탐색에 적합하고, **BFS**(너비 우선)는 큐를 사용해 비가중치 그래프 최단경로를 보장한다.",
+      "keywords": "DFS(스택/재귀), BFS(큐), 시간복잡도 O(V+E), 최단경로, 위상정렬",
       "mnemonics": [
-        "**배·부·랜** (배깅=병렬·분산감소 vs **부**스팅=직렬·편향감소)"
+        "**D(스택) · B(큐)** (그래프 순회 2대 방식: **D**FS=깊이우선(스택/재귀), **B**FS=너비우선(큐/최단경로))"
+      ]
+    }
+  ],
+  "04_ComputerSystems_nonvolatile-memory-rom-fram-ssd": [
+    {
+      "title": "비휘발성 메모리 (ROM · FRAM)",
+      "definition": "전원 차단 시에도 데이터를 유지하는 반도체 메모리이다. 펌웨어용 **ROM 계열**(Mask·PROM·EPROM·EEPROM·Flash)과, 강유전체 분극으로 고속·고내구를 제공하는 비휘발성 RAM인 **FRAM**(ROM 아님)으로 구분한다.",
+      "keywords": "Mask ROM, PROM/EPROM/EEPROM, NOR/NAND Flash, XIP, FRAM 분극",
+      "mnemonics": [
+        "**마·프·이·이·플** (ROM 발전 5단계: **마**스크 ROM → **P**ROM → **E**PROM → **E**EPROM → **플**래시; FRAM은 비휘발성 RAM)"
+      ]
+    },
+    {
+      "title": "NAND 플래시 · SSD (FTL · 수명관리)",
+      "definition": "NAND 플래시 셀을 기반으로 블록·페이지 단위 읽기와 블록 단위 소거 특성을 갖는 대용량 저장장치이다. **SLC~QLC** 다치화 기술과 **FTL·웨어 레벨링·TRIM·오버 프로비저닝**으로 쓰기 증폭(WA)과 수명 저하를 완화한다.",
+      "keywords": "SLC/MLC/TLC/QLC, Write Amplification, FTL, Wear Leveling, TRIM, Over-Provisioning",
+      "mnemonics": [
+        "**웨·트·오** (SSD 성능·수명 유지 3대 기법: **웨**어 레벨링, **T**RIM, **오**버 프로비저닝)",
+        "**S·M·T·Q** (NAND 셀당 비트 수: **S**LC(1) → **M**LC(2) → **T**LC(3) → **Q**LC(4))"
+      ]
+    }
+  ],
+  "04_ComputerSystems_os-scheduling": [
+    {
+      "title": "CPU 스케줄링 (선점·비선점·실시간)",
+      "definition": "한정된 CPU 코어를 준비 큐의 프로세스·스레드에 배분하는 커널 정책이다. 평균 대기시간·응답시간 최적화(**FCFS·SJF·RR·MLFQ**)와 실시간 마감 시간 준수(**RM·EDF**)를 목표로 한다.",
+      "keywords": "FCFS, SJF/SRTF, Round Robin, HRN, MLFQ, Aging, RM/EDF, CFS/EEVDF",
+      "mnemonics": [
+        "**F·S·R·M** (대표 CPU 스케줄링 4종: **F**CFS, **S**JF/SRTF, **R**ound Robin, **M**LQ/MLFQ)",
+        "**HRN = (대기+서비스)/서비스** (SJF 기아 보완: 대기시간 길수록 응답률↑)"
+      ]
+    },
+    {
+      "title": "디스크 스케줄링 (탐색·회전지연)",
+      "definition": "기계식 디스크(HDD)의 헤드 이동거리(탐색시간)와 회전지연을 최소화하도록 I/O 요청 순서를 재배열하는 기법이다. **SSTF·SCAN·C-SCAN·LOOK**과 섹터 도달 시간 기준의 **SLTF**가 대표적이다.",
+      "keywords": "SSTF, SCAN(엘리베이터), C-SCAN, LOOK, SLTF, 기아(Starvation)",
+      "mnemonics": [
+        "**SSTF vs SLTF** (2대 기준: **SSTF**=최단 탐색시간(실린더 이동), **SLTF**=최단 회전지연(섹터 대기))"
+      ]
+    }
+  ],
+  "04_ComputerSystems_os-synchronization": [
+    {
+      "title": "프로세스 동기화 및 임계 영역 (Mutex·Semaphore)",
+      "definition": "다중 프로세스·스레드가 공유 자원에 동시 접근해 발생하는 경쟁 상태(Race Condition)를 막기 위해 **임계 영역의 3대 조건(상·진·한)**을 보장하는 제어 기법이다. **뮤텍스(1개 소유권)·세마포어(P/V 카운터)·모니터**로 구현한다.",
+      "keywords": "임계영역(상·진·한), Race Condition, Mutex, Semaphore(P/V), Monitor, Spinlock",
+      "mnemonics": [
+        "**상·진·한** (임계영역 3대 조건: **상**호배제·**진**행·**한**계대기)",
+        "**피·브이** (세마포어 연산: **P** 대기/감소·**V** 신호/증가)"
+      ]
+    },
+    {
+      "title": "우선순위 역전 (Priority Inversion) 및 해결 기법",
+      "definition": "저우선순위 태스크가 공유 락을 점유한 상태에서 중우선순위 태스크에 선점되어, **고우선순위 태스크의 실행이 무한 지연**되는 실시간 OS 장애 현상이다. **우선순위 상속(PIP)**과 **우선순위 올림(PCP)**으로 해결한다.",
+      "keywords": "실시간 OS(RTOS), 락 점유 지연, 우선순위 상속(PIP), 우선순위 올림(PCP)",
+      "mnemonics": [
+        "**상·올** (우선순위 역전 해결책 2종: 우선순위 **상**속 PIP·우선순위 **올**림 PCP)"
       ]
     }
   ],
@@ -432,25 +565,6 @@
       "keywords": "PCB 저장/복원, 타임슬라이스 만료/인터럽트, TLB 플러시, ASID, 스레드 경량 전환",
       "mnemonics": [
         "**피·에스·알·피** (문맥 구성요소: **P**C·**S**P·범용레지스터(**R**)·**P**SW)"
-      ]
-    }
-  ],
-  "04_ComputerSystems_os-synchronization": [
-    {
-      "title": "프로세스 동기화 및 임계 영역 (Mutex·Semaphore)",
-      "definition": "다중 프로세스·스레드가 공유 자원에 동시 접근해 발생하는 경쟁 상태(Race Condition)를 막기 위해 **임계 영역의 3대 조건(상·진·한)**을 보장하는 제어 기법이다. **뮤텍스(1개 소유권)·세마포어(P/V 카운터)·모니터**로 구현한다.",
-      "keywords": "임계영역(상·진·한), Race Condition, Mutex, Semaphore(P/V), Monitor, Spinlock",
-      "mnemonics": [
-        "**상·진·한** (임계영역 3대 조건: **상**호배제·**진**행·**한**계대기)",
-        "**피·브이** (세마포어 연산: **P** 대기/감소·**V** 신호/증가)"
-      ]
-    },
-    {
-      "title": "우선순위 역전 (Priority Inversion) 및 해결 기법",
-      "definition": "저우선순위 태스크가 공유 락을 점유한 상태에서 중우선순위 태스크에 선점되어, **고우선순위 태스크의 실행이 무한 지연**되는 실시간 OS 장애 현상이다. **우선순위 상속(PIP)**과 **우선순위 올림(PCP)**으로 해결한다.",
-      "keywords": "실시간 OS(RTOS), 락 점유 지연, 우선순위 상속(PIP), 우선순위 올림(PCP)",
-      "mnemonics": [
-        "**상·올** (우선순위 역전 해결책 2종: 우선순위 **상**속 PIP·우선순위 **올**림 PCP)"
       ]
     }
   ],
@@ -557,6 +671,44 @@
       ]
     }
   ],
+  "06_InfoSecurity_ai-adversarial-attacks": [
+    {
+      "title": "AI 적대적 공격 (포·이·엑·전)",
+      "definition": "학습 데이터 오염이나 미세한 입력 노이즈(Perturbation)를 주입해 AI 모델의 오분류·역공학·데이터 유출을 유도하는 공격이다. 공격 단계와 목적에 따라 **포이즈닝·이베이전·추출·전도** 4유형으로 나뉜다.",
+      "keywords": "Poisoning, Evasion, Extraction, Inversion, FGSM, AI Red Team",
+      "mnemonics": [
+        "**포·이·엑·전** (AI 4대 공격: 학습 오염 **포**이즈닝, 추론 회피 **이**베이전, 모델 복제 **엑**스트랙션, 원데이터 역산 **전**도)",
+        "**FGSM** (대표 회피 공격 기울기 부호 알고리즘: Fast Gradient Sign Method)"
+      ]
+    },
+    {
+      "title": "AI 프라이버시 보호 (동·차·연)",
+      "definition": "AI 학습·추론 과정에서 개인정보와 민감 학습 데이터의 노출을 완화하는 프라이버시 보존 기술이다. **동형암호**(암호문 연산), **차분프라이버시**(노이즈 주입), **연합학습**(로컬 학습·가중치 집계)이 핵심 3축이다.",
+      "keywords": "동형암호(FHE), 차분프라이버시(DP), 연합학습(FL), PET, ε-프라이버시",
+      "mnemonics": [
+        "**동·차·연** (AI 프라이버시 3대 기술: 암호 상태 연산 **동**형암호, 노이즈 주입 **차**분프라이버시, 가중치 집계 **연**합학습)"
+      ]
+    }
+  ],
+  "06_InfoSecurity_ciphertext-attack-hash-function": [
+    {
+      "title": "암호문 공격 4유형 (COA~CCA)",
+      "definition": "암호 해독 공격자가 확보할 수 있는 정보와 오라클 접근 수준에 따라 분류한 4단계 공격 모델이다. **COA → KPA → CPA → CCA** 순으로 공격 능력이 강해지며, 현대 암호는 IND-CPA/CCA2 안전성을 요구한다.",
+      "keywords": "COA, KPA, CPA, CCA, IND-CPA, IND-CCA2",
+      "mnemonics": [
+        "**COA·KPA·CPA·CCA** (강도 순: 암호문만 **C**OA → 기지평문 **K**PA → 선택평문 **C**PA → 선택암호문 **C**CA)"
+      ]
+    },
+    {
+      "title": "해시함수 취약점 · Rainbow Table 방어",
+      "definition": "단방향 해시함수로 비밀번호를 저장할 때 사전·무차별·**레인보우 테이블** 공격과 충돌 위험이 존재한다. 이를 완화하기 위해 사용자별 고유 **솔트(Salt)**와 느린 **키 스트레칭**(bcrypt·PBKDF2·scrypt·Argon2)을 적용한다.",
+      "keywords": "Rainbow Table, Reduction Function, Salt, Key Stretching, PBKDF2/bcrypt/Argon2",
+      "mnemonics": [
+        "**b·P·s·A** (키 스트레칭 4대 알고리즘: **b**crypt, **P**BKDF2, **s**crypt, **A**rgon2)",
+        "**사·무·레·충·동** (해시 5대 문제점: **사**전·**무**차별·**레**인보우·**충**돌·**동**일입력동일출력)"
+      ]
+    }
+  ],
   "06_InfoSecurity_covert-social-engineering-attacks": [
     {
       "title": "워터링홀 & 스피어피싱 (표적형 사회공학 공격)",
@@ -580,6 +732,24 @@
       "keywords": "서피스/딥/다크웹, Tor 양파 라우팅, .onion, CTI 위협 인텔리전스, 크리덴셜 모니터링",
       "mnemonics": [
         "**서·딥·다** (인터넷 3계층: **서**피스 웹 → **딥** 웹 → **다**크 웹)"
+      ]
+    }
+  ],
+  "06_InfoSecurity_digital-envelope-dual-signature": [
+    {
+      "title": "전자봉투 (Digital Envelope)",
+      "definition": "대칭키의 **고속 암호화**와 비대칭키의 **안전한 키 배송**을 결합한 하이브리드 암호화 기법이다. 평문은 일회성 세션키(대칭키)로 암호화하고, 그 세션키만 수신자 공개키로 암호화해 함께 전송한다.",
+      "keywords": "하이브리드 암호화, 세션키, 공개키 암호화, 기밀성, S/MIME·PGP",
+      "mnemonics": [
+        "**세·대·봉** (전자봉투 3단계: **세**션키 생성 → **대**칭키로 평문 암호화 → 수신자 공개키로 세션키 암호화해 **봉**투 완성)"
+      ]
+    },
+    {
+      "title": "이중서명 (Dual Signature, SET)",
+      "definition": "전자결제 프로토콜 **SET**에서 주문정보(OI)와 결제정보(PI)를 연결해 고객이 단일 서명을 생성하는 기법이다. **상점은 주문정보만**, **은행은 결제정보만** 열람하면서도 두 정보의 변조 여부를 동시에 검증할 수 있다.",
+      "keywords": "SET, OI/PI 해시, POMD, 프라이버시 분리, 부인방지",
+      "mnemonics": [
+        "**주·결·연·서** (생성 절차: **주**문 해시 + **결**제 해시 → **연**결·재해시 → 개인키 **서**명; 상=주문, 은=결제)"
       ]
     }
   ],
@@ -607,6 +777,43 @@
       "keywords": "ML-KEM(키 캡슐화), ML-DSA/SLH-DSA(서명), FIPS 203~205, 프로토콜 통합, 암호 민첩성",
       "mnemonics": [
         "**격·해·코·다** (PQC 4대 난제 분류: **격**자·**해**시·**코**드·**다**변수 기반)"
+      ]
+    }
+  ],
+  "06_InfoSecurity_hash-collision-resolution": [
+    {
+      "title": "해시함수 종류 (자료구조 관점)",
+      "definition": "탐색키를 고정 크기의 해시테이블 버킷 인덱스로 매핑해 평균 O(1) 조회를 가능하게 하는 함수이다. **나머지연산(제산)법·제곱중간법·폴딩법·문자열 해싱** 등이 대표적이다.",
+      "keywords": "해시테이블, 버킷/슬롯, 로드팩터(Load Factor), 제산법, 폴딩법",
+      "mnemonics": [
+        "**나·제·폴·문** (자료구조 해시함수 4종: **나**머지연산법, **제**곱연산법, **폴**딩법, **문**자열해싱)"
+      ]
+    },
+    {
+      "title": "해시 충돌 · 오버플로우 해결 기법",
+      "definition": "서로 다른 키가 동일 버킷 주소로 매핑되는 **충돌(Collision)**과 슬롯 포화(**오버플로우**)를 해결하는 기법이다. 별도 연결 리스트를 쓰는 **체이닝**과 빈 슬롯을 찾는 **개방 주소법**(선형·이차·이중 해싱)으로 구분한다.",
+      "keywords": "Chaining, Open Addressing, 선형조사, 이차조사(1²·2²·3²), 이중해싱, 클러스터링",
+      "mnemonics": [
+        "**체·개 / 선·이·이** (2대 방식: **체**이닝·**개**방주소법 / 개방 탐사 3종: **선**형·**이**차·**이**중 해싱)"
+      ]
+    }
+  ],
+  "06_InfoSecurity_isms-isms-p-simplified": [
+    {
+      "title": "ISMS · ISMS-P 인증체계 (80·101)",
+      "definition": "국내 정보보호 관리체계 인증 **ISMS(80개: 관리체계 16 + 보호대책 64)**와 개인정보보호를 통합한 **ISMS-P(101개: +개인정보 처리 21)**이다. 2023.10 고시 개정으로 현행 101개 기준이 적용되며, 유효기간은 3년(연간 사후심사)이다.",
+      "keywords": "정보통신망법 §47, 개인정보보호법 §32의2, PDCA, KISA, 101개 기준",
+      "mnemonics": [
+        "**80 · 101** (통제항목 수: ISMS **80**(16+64) vs ISMS-P **101**(16+64+21))",
+        "**정·범·위·구·사** (관리과정 5단계: **정**책수립→**범**위설정→**위**험관리→**구**현→**사**후관리)"
+      ]
+    },
+    {
+      "title": "ISMS-P 간편인증 제도 (2024.7 시행)",
+      "definition": "소규모·중소 사업자의 인증 비용·기간 부담을 낮추어 보안 사각지대를 줄이기 위해 **2024년 7월 24일 시행**된 특례 제도이다. 항목·현장심사를 간소화했으나 **인증 유효기간(3년)과 사후심사**는 동일하게 유지된다.",
+      "keywords": "간편인증 특례, 2024.7.24 시행, 자가진단도구, 심사기간 단축, 유효기간 3년",
+      "mnemonics": [
+        "**사·기·비·현·유** (간편인증 5대 축: **사**각지대 해소, **기**간단축, **비**용절감, **현**장심사 간소화, **유**효기간 3년 동일)"
       ]
     }
   ],
@@ -661,6 +868,25 @@
       "keywords": "개인정보보호법 제33조, ISO/IEC 29134, DPIA(GDPR 제35조), 사전적정성 검토제",
       "mnemonics": [
         "**사·영·검·제·이·기** (PIA 6단계: **사**전준비 → **영**향평가 → **검**토 → **제**출 → **이**행확인 → **기**록유지)"
+      ]
+    }
+  ],
+  "06_InfoSecurity_pseudonymization-data-safe-zone": [
+    {
+      "title": "가명처리 8대 기법 · 처리 절차",
+      "definition": "추가 정보 없이는 특정 개인을 식별할 수 없도록 일부를 삭제·대체하는 비식별 처리 기법이다. 개인정보보호법 §28의2에 근거해 **목적설정 → 가명처리 → 적정성 검토 → 사후관리**(및 결합) 절차를 따른다.",
+      "keywords": "개인정보보호법 §28의2, 재식별 금지, 추가정보 분리보관, 결합전문기관",
+      "mnemonics": [
+        "**가·총·삭·범·마·잡·교·토** (8대 기법: **가**명화·**총**계처리·**삭**제·**범**주화·**마**스킹·**잡**음추가·**교**환·**토**큰화)",
+        "**목·가·적·사·결** (가명정보 처리 5단계)"
+      ]
+    },
+    {
+      "title": "개인정보 · 데이터 안심구역",
+      "definition": "민감·가명·미개방 데이터를 반출 없이 안전한 폐쇄·격리 환경에서 분석·활용하도록 지원하는 법정 구역이다. **개인정보 안심구역**(개보위·개보법)과 **데이터 안심구역**(K-DATA·데이터산업법)으로 이원화된다.",
+      "keywords": "개보위, K-DATA, 데이터산업법, 폐쇄망 분석, 반출 통제(제로 반출)",
+      "mnemonics": [
+        "**개·데** (2대 주관기관: **개**인정보안심구역=개보위(개인정보보호법), **데**이터안심구역=K-DATA(데이터산업법))"
       ]
     }
   ],
@@ -729,6 +955,25 @@
       ]
     }
   ],
+  "06_InfoSecurity_transport-layer-security-ssl-ipsec-vpn": [
+    {
+      "title": "SSL/TLS 핸드셰이크 · 전송보안",
+      "definition": "응용·전송계층 사이(L4/L7)에서 공개키 인증과 대칭키 암호화로 통신 구간을 보호하는 표준 프로토콜이다. **TLS 1.2(2-RTT)**에서 **TLS 1.3(1-RTT·AEAD·RFC 8446)**으로 보안성과 성능이 개선되었다.",
+      "keywords": "TLS 1.2/1.3, Handshake, Pre-Master/Master Secret, AEAD, PFS",
+      "mnemonics": [
+        "**핸·인·키·암** (TLS 4단계 흐름: **핸**드셰이크 협상 → 서버 **인**증 → 세션 **키** 교환 → 대칭 **암**호 통신)"
+      ]
+    },
+    {
+      "title": "IPSec · VPN 아키텍처",
+      "definition": "네트워크계층(L3)에서 IP 패킷 자체를 보호하는 **IPSec**(IKE·AH·ESP, 전송/터널 모드)과, 공중망에 사설망 수준의 암호화 터널을 구성하는 **VPN**(IPSec VPN vs SSL VPN) 기술이다.",
+      "keywords": "IKEv2, AH/ESP, SA(SPI), 전송/터널 모드, Site-to-Site/Remote Access",
+      "mnemonics": [
+        "**IKE·AH·ESP** (IPSec 3대 프로토콜: 키교환 **IKE**, 인증 **AH**, 암호화+인증 **ESP**)",
+        "**전·터** (2대 동작 모드: **전**송모드(원본 IP 유지), **터**널모드(전체 캡슐화))"
+      ]
+    }
+  ],
   "06_InfoSecurity_ttps-attack-surface-lateral-movement": [
     {
       "title": "TTPs 및 MITRE ATT&CK 프레임워크",
@@ -756,6 +1001,25 @@
       ]
     }
   ],
+  "06_InfoSecurity_wifi-security-network-devices": [
+    {
+      "title": "네트워크 보안 장비 (FW·IDS·IPS·VPN)",
+      "definition": "경계·내부망에서 차단·탐지·방지·암호화를 계층적으로 수행하는 4대 보안 장비이다. **방화벽**(접근 차단), **IDS**(비인라인 탐지), **IPS**(인라인 탐지+차단), **VPN**(암호화 터널링)으로 역할을 분담한다.",
+      "keywords": "패킷필터링, Stateful, WAF, NGFW, 서명/이상기반 IDS, IPS, VPN",
+      "mnemonics": [
+        "**차·탐·방·암** (4대 장비 역할: 방화벽 **차**단, IDS **탐**지, IPS 탐지+**방**지, VPN **암**호화 터널)",
+        "**정·동·앱·차** (방화벽 4대 유형: **정**적 필터링, **동**적 상태기반, **앱** WAF, **차**세대 NGFW)"
+      ]
+    },
+    {
+      "title": "무선랜 보안 계보 (WEP → WPA3)",
+      "definition": "IEEE 802.11 무선랜의 기밀성·인증을 강화해 온 보안 표준 계보이다. RC4·24비트 IV 취약점을 가진 **WEP**에서 802.1X·RADIUS 기반 동적 WEP, **WPA(TKIP) → WPA2(CCMP/AES) → WPA3(SAE·PMF)**로 발전했다.",
+      "keywords": "WEP(RC4/24bit IV), 802.1X/RADIUS, WPA(TKIP), WPA2(CCMP/AES), WPA3(SAE)",
+      "mnemonics": [
+        "**동·8·라** (동적 WEP 3요소: **동**적 키 갱신, IEEE **8**02.1X 인증, **라**디우스 RADIUS 서버)"
+      ]
+    }
+  ],
   "08_EmergingTech_agentic-ai-mcp-multiagent": [
     {
       "title": "에이전틱 AI (Agentic AI)",
@@ -780,6 +1044,44 @@
       "keywords": "오케스트레이터, 전문/검증(Critic)/실행 에이전트, 역할 분담, A2A 협업, 신뢰경계 관리",
       "mnemonics": [
         "**오·전·검·실** (MAS 4대 역할: **오**케스트레이터·**전**문·**검**증 Critic·**실**행 에이전트)"
+      ]
+    }
+  ],
+  "08_EmergingTech_ai-basic-law-user-protection": [
+    {
+      "title": "인공지능기본법 (2026 시행)",
+      "definition": "AI 산업 진흥과 신뢰 기반 조성을 동시에 규율하는 국내 기본 법제이다. **2026.1.22 최초 시행** 후 **2026.7.21 개정 통합본**이 시행되었으며, **고영향 AI 10대 법정 영역** 사업자의 위험관리·고지·감시 의무를 규정한다.",
+      "keywords": "인공지능기본법, 고영향 AI(10대 영역), AI 생성물 표시, 규제샌드박스, 영향평가",
+      "mnemonics": [
+        "**위·고·감·문·영** (고영향 AI 사업자 5대 조치: **위**험관리, 이용자 **고**지·설명, 사람 관리·**감**독, 안전·신뢰 **문**서화, **영**향평가 노력)",
+        "**R·데·인·규** (산업육성 4대 시책: **R**&D 지원, **데**이터 인프라, **인**력 양성, **규**제샌드박스)"
+      ]
+    },
+    {
+      "title": "생성형 AI 이용자 보호 가이드라인",
+      "definition": "생성형 AI 서비스 이용 중 발생하는 오정보·편향·권리침해·과도한 의존 피해를 예방하기 위한 자율·행정 지침이다. **AI 생성물 표시·설명 제공·이의제기/구제·취약이용자 보호**를 핵심 실행축으로 삼는다.",
+      "keywords": "AI 생성물 표시, 워터마크, 설명 제공, 이의제기·구제, 취약이용자 보호",
+      "mnemonics": [
+        "**표·설·이·취** (이용자 보호 4대 실행방식: AI 생성물 **표**시, **설**명 제공, **이**의제기/구제, **취**약이용자 보호)"
+      ]
+    }
+  ],
+  "08_EmergingTech_ai-hardware-gpu-tpu-multigpu": [
+    {
+      "title": "AI 학습 하드웨어 (GPU vs TPU)",
+      "definition": "대규모 행렬·텐서 연산에 특화된 대표 AI 가속기 비교이다. **GPU**는 수천 개 코어 기반 범용 병렬 연산에 강점이 있고, **TPU**는 **시스톨릭 어레이** 기반 행렬 곱셈 전용 ASIC으로 높은 전력 효율(FLOPS/W)을 지향한다.",
+      "keywords": "CUDA Core, Tensor Core, Systolic Array, ASIC, FLOPS/Watt, HBM",
+      "mnemonics": [
+        "**CUDA · 시스톨릭** (연산 단위 대비: GPU=**CUDA/Tensor** Core(범용), TPU=**시스톨릭** Array(텐서 전용 ASIC))"
+      ]
+    },
+    {
+      "title": "멀티 GPU 분산학습 (DP·MP·PP·TP)",
+      "definition": "단일 GPU의 메모리·연산 한계를 넘는 초거대 모델을 복수 GPU에 분산해 학습하는 기법이다. **데이터·모델·파이프라인·텐서 병렬화**(3D 병렬화)와 All-reduce, ZeRO 메모리 분할, 고속 인터커넥트가 핵심이다.",
+      "keywords": "DP/MP/PP/TP, All-reduce, DeepSpeed ZeRO, NVLink, InfiniBand",
+      "mnemonics": [
+        "**데·모·파·텐** (멀티 GPU 4대 병렬화: **데**이터, **모**델, **파**이프라인, **텐**서 병렬화)",
+        "**인·메·배·통** (구축 4대 고려사항: **인**터커넥트, **메**모리 용량, **배**치 크기, **통**신 최적화)"
       ]
     }
   ],
@@ -846,6 +1148,44 @@
       ]
     }
   ],
+  "08_EmergingTech_cloud-service-model-multicloud": [
+    {
+      "title": "클라우드 서비스 유형 (IaaS~FaaS)",
+      "definition": "CSP가 관리하는 인프라·플랫폼 추상화 수준에 따라 **IaaS → PaaS → SaaS → FaaS(서버리스)**로 구분되는 서비스 모델이다. 상위 모델일수록 운영 부담이 줄어드는 대신 제어권은 축소되며, **공유 책임 모델**로 보안을 분담한다.",
+      "keywords": "IaaS, PaaS, SaaS, FaaS, 공유 책임 모델, 추상화 스펙트럼",
+      "mnemonics": [
+        "**I·P·S·F** (추상화 증가 순: **I**aaS 인프라 → **P**aaS 플랫폼 → **S**aaS SW → **F**aaS 함수/서버리스)"
+      ]
+    },
+    {
+      "title": "멀티클라우드 전략",
+      "definition": "특정 벤더 종속(**Vendor Lock-in**)을 완화하고 CSP별 강점 서비스·가용성·데이터 주권·비용 최적화를 달성하기 위해 복수의 퍼블릭 클라우드를 병행 활용하는 아키텍처 전략이다.",
+      "keywords": "Vendor Lock-in, Egress Cost, Kubernetes/Terraform, IAM/SSO 통합, 하이브리드 클라우드",
+      "mnemonics": [
+        "**벤·서·가·규·비** (도입 5대 필요성: **벤**더Lock-in 방지, **서**비스 최적화, **가**용성/DR, **규**제/주권, **비**용)",
+        "**통·네·아·데·보·모** (6대 요구사항: 통합관리·네트워크·IAM·데이터이동·보안·모니터링)"
+      ]
+    }
+  ],
+  "08_EmergingTech_intelligent-edge-ondevice-ai": [
+    {
+      "title": "지능형 엣지 컴퓨팅",
+      "definition": "데이터 발생지 인접 노드(디바이스·게이트웨이·MEC)에서 직접 AI 추론·의사결정을 수행하는 분산 컴퓨팅 체계이다. **저지연·대역폭 절감·프라이버시·오프라인 동작·연합학습**이 핵심 강점이다.",
+      "keywords": "MEC, 연합학습(Federated Learning), 엣지 게이트웨이, 실시간 추론, 저지연",
+      "mnemonics": [
+        "**저·대·프·오·연** (5대 특성: **저**지연, **대**역폭 절감, **프**라이버시, **오**프라인 동작, **연**합학습)",
+        "**디·엣·M·클** (4계층: **디**바이스 → **엣**지서버 → **M**EC → **클**라우드)"
+      ]
+    },
+    {
+      "title": "온디바이스 AI (vs 클라우드 AI)",
+      "definition": "원격 클라우드 서버에 의존하지 않고 스마트폰·IoT 등 단말 내 **NPU**에서 AI 모델을 직접 추론하는 기술이다. 메모리·전력 제약 극복을 위해 **양자화·프루닝·지식 증류** 경량화 기법과 **하이브리드 AI**가 결합된다.",
+      "keywords": "NPU, TinyML, ONNX Runtime, 양자화/프루닝/증류, 하이브리드 AI",
+      "mnemonics": [
+        "**양·프·증** (온디바이스 AI 3대 경량화 기법: **양**자화 Quantization, **프**루닝 Pruning, 지식 **증**류 Distillation)"
+      ]
+    }
+  ],
   "08_EmergingTech_llm-alignment-prompt-engineering": [
     {
       "title": "LLM 정렬 학습 (RLHF · RAFT 2종)",
@@ -900,6 +1240,32 @@
       ]
     }
   ],
+  "08_EmergingTech_mcts-ai-fundamental-limits": [
+    {
+      "title": "몬테카를로 트리탐색 (MCTS)",
+      "definition": "무작위 시뮬레이션(Rollout) 통계로 유망한 탐색 경로를 확장해 최적 의사결정을 찾는 휴리스틱 트리 탐색 알고리즘이다. **UCT**로 탐색-활용 균형을 맞추며 AlphaGo 등에서 정책·가치망과 결합해 활용된다.",
+      "keywords": "Selection/Expansion/Simulation/Backpropagation, UCT, AlphaGo, Rollout",
+      "mnemonics": [
+        "**선·확·시·역** (MCTS 4단계 반복: **선**택(UCT최대) → **확**장 → **시**뮬레이션(Rollout) → **역**전파)"
+      ]
+    },
+    {
+      "title": "차원의 저주 · 모라벡의 역설",
+      "definition": "AI의 대표적 근본 한계 개념이다. **차원의 저주**는 차원 증가 시 데이터가 희소해져 거리·밀도 추정이 붕괴하는 현상이고, **모라벡의 역설**은 추론은 쉽지만 감각·운동 제어가 AI에게 훨씬 어려운 현상이다.",
+      "keywords": "공간 희소성(Sparsity), 차원축소(PCA), 암묵지(Tacit Knowledge), 체화 AI",
+      "mnemonics": [
+        "**진·암** (모라벡의 역설 2대 원인: **진**화적 신경회로 최적화, 명시화 어려운 **암**묵지)"
+      ]
+    },
+    {
+      "title": "AI 발전 3단계 (ANI · AGI · ASI)",
+      "definition": "인공지능의 지능 범위와 일반화 수준에 따른 3단계 발전 분류이다. 특정 과업에 특화된 **ANI**(약인공지능), 인간 수준의 범용 지능 **AGI**(강인공지능), 인간을 초월하는 이론적 **ASI**(초지능)로 나뉜다.",
+      "keywords": "ANI(Narrow), AGI(General), ASI(Super), 전이학습, 범용성",
+      "mnemonics": [
+        "**ANI · AGI · ASI** (특화 **N**arrow → 범용 **G**eneral → 초지능 **S**uper, 이론적 3단계)"
+      ]
+    }
+  ],
   "08_EmergingTech_multimodal-llm-generative-model-quality": [
     {
       "title": "멀티모달 LLM (Multimodal LLM)",
@@ -945,6 +1311,24 @@
       ]
     }
   ],
+  "08_EmergingTech_quantum-ml-neuromorphic-computing": [
+    {
+      "title": "양자 머신러닝 (QML)",
+      "definition": "양자역학의 **중첩·얽힘·간섭** 특성을 머신러닝에 적용해 특정 고차원 최적화·커널·선형대수 문제의 속도 향상을 탐색하는 차세대 컴퓨팅 분야이다. 현행 NISQ 시대는 **VQC·QSVM·QAOA** 같은 하이브리드 방식이 중심이다.",
+      "keywords": "큐비트, NISQ, VQC/QSVM/QAOA/HHL, 중첩·얽힘·간섭",
+      "mnemonics": [
+        "**중·얽·간** (양자컴퓨팅 3대 원리: **중**첩 Superposition, **얽**힘 Entanglement, **간**섭 Interference)"
+      ]
+    },
+    {
+      "title": "뉴로모픽 컴퓨팅 (SNN)",
+      "definition": "인간 뇌의 뉴런·시냅스 구조를 하드웨어로 모방해 연산과 메모리를 통합하고 **이벤트 기반 비동기 스파이크(SNN)**로 처리하는 초저전력 아키텍처이다. 폰 노이만 메모리 병목을 완화하나 학습 알고리즘·도구체계 성숙 과제가 남는다.",
+      "keywords": "SNN, STDP, In-Memory Computing, Intel Loihi, IBM TrueNorth",
+      "mnemonics": [
+        "**수·누·임·스** (SNN 스파이크 4단계: 입력 **수**신 → 막전위 **누**적 → **임**계값 비교 → **스**파이크 발생)"
+      ]
+    }
+  ],
   "08_EmergingTech_transformer-self-attention-moe": [
     {
       "title": "Transformer & Self-Attention",
@@ -969,6 +1353,25 @@
       "keywords": "DiffAttn=(A1-λA2)V, 어텐션 노이즈 캔슬링, 학습가능 λ, 장문맥(Long-Context), 환각 억제",
       "mnemonics": [
         "**A1·λ·A2** (차등 어텐션: 독립맵 **A1** - 차감비율 **λ** × 노이즈맵 **A2**)"
+      ]
+    }
+  ],
+  "08_EmergingTech_vpp-ai-optimization-rl-gnn-timeseries": [
+    {
+      "title": "강화학습 · MDP 구성요소",
+      "definition": "에이전트가 환경과 상호작용하며 누적 보상을 최대화하는 정책(Policy)을 학습하는 머신러닝 패러다임이다. 의사결정 문제는 **MDP(마르코프 결정 과정)** 5튜플로 정형화되며 Q-Learning·DQN·PPO 등이 활용된다.",
+      "keywords": "MDP, Q-Learning, DQN, PPO, 보상함수(Reward), 탐색-활용",
+      "mnemonics": [
+        "**에·환·상·행·보·정** (강화학습 6요소: **에**이전트·**환**경·**상**태·**행**동·**보**상·**정**책)",
+        "**S·A·P·R·γ** (MDP 5튜플: State·Action·전이확률 P·Reward·할인율 γ)"
+      ]
+    },
+    {
+      "title": "VPP AI 적용 (GNN · 시계열 딥러닝)",
+      "definition": "분산 에너지원을 통합 운영하는 **가상발전소(VPP)**의 전력망 토폴로지와 수요·발전을 예측하는 AI 융합 기술이다. **GNN**(메시지 패싱)으로 계통 연결성을 학습하고, **시계열 딥러닝**(LSTM·TFT·Informer)으로 변동을 예측한다.",
+      "keywords": "VPP, GNN(GCN/GAT/GraphSAGE), 메시지 패싱, LSTM/TFT/Informer, 개념 드리프트",
+      "mnemonics": [
+        "**집·결·갱** (GNN 메시지 패싱 3단계: 이웃 **집**계(Aggregation) → **결**합(Combination) → 가중치 **갱**신(Update))"
       ]
     }
   ]
