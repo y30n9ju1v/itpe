@@ -127,17 +127,37 @@ def korean_topic_particle(text: str) -> str:
     return "는"
 
 
-def definition_kind(defn: str) -> str:
+def definition_kind(defn: str, title: str = "") -> str:
     kinds = (
         "아키텍처", "프레임워크", "방법론", "알고리즘", "메커니즘", "품질모델",
         "관리체계", "평가체계", "보안모델", "분류체계", "프로토콜", "패러다임", "체계",
-        "프로세스", "메트릭", "가이드라인", "전략", "원칙", "표준", "제도",
-        "모델", "구조", "기법", "기술", "활동", "도구", "개념",
+        "프로세스", "메트릭", "가이드라인", "명세서", "문서", "전략", "원칙", "표준", "제도",
+        "공격 기법", "공격", "위협", "취약점", "정리", "법칙", "이론", "모형", "모델",
+        "패턴", "구조", "기법", "기술", "활동", "도구", "지표", "분포", "개념",
     )
-    tail = strip_md_inline(defn)[-45:]
+    cleaned = strip_md_inline(defn)
+    first_sent = re.split(r"(?<=다\.)\s+", cleaned)[0] if cleaned else ""
+    tail = first_sent[-55:] if first_sent else cleaned[-55:]
     matches = [(tail.rfind(kind), kind) for kind in kinds if kind in tail]
     if matches:
-        return max(matches)[1]
+        best = max(matches)[1]
+        if best != "개념":
+            return best
+    # Check title for strong explicit type cues before falling back to "개념"
+    title_hints = (
+        ("모델", "모델"), ("모형", "모형"), ("프레임워크", "프레임워크"),
+        ("아키텍처", "아키텍처"), ("방법론", "방법론"), ("프로토콜", "프로토콜"),
+        ("알고리즘", "알고리즘"), ("패턴", "패턴"), ("정리", "정리"), ("법칙", "법칙"),
+        ("분포", "확률분포"), ("제안요청서", "문서·명세서"), ("RFP", "문서·명세서"),
+        ("감리", "제도"), ("검인증", "제도"), ("등급제", "체계"), ("예비타당성", "제도"),
+        ("공격", "위협·공격"), ("취약점", "위협·취약점"), ("위협", "위협"),
+        ("테스트", "기법"), ("테스팅", "기법"), ("기법", "기법"), ("전략", "전략"),
+        ("표준", "표준"), ("ISO", "표준"), ("프로세스", "프로세스"), ("체계", "체계"),
+        ("거버넌스", "체계"), ("관리", "관리체계"), ("분석", "분석기법"),
+    )
+    for token, mapped in title_hints:
+        if token in title:
+            return mapped
     return "개념"
 
 
@@ -301,12 +321,17 @@ def extract_concept_diagram_labels(concept_diagram: str) -> list[str]:
     """Extract the semantic start/middle/end labels from a subnote concept diagram."""
     if not concept_diagram:
         return []
+    title_leak_re = re.compile(
+        r"(?:관계도|개념도|구성도|흐름도|아키텍처도|구조도|보안\s*아키텍처|\d+대\s*축|\d+\s*(?:층|계층|단계)\s*(?:처리\s*)?구조|전송\s*구조|대응\s*구조|개요)$"
+    )
     labels = []
     for raw in re.findall(r"\[([^\[\]\n]{2,80})\]", concept_diagram):
         lbl = clean_box_label(raw, max_len=20)
         if not lbl or lbl in labels:
             continue
         if lbl.lower() in ("yes", "no", "true", "false"):
+            continue
+        if title_leak_re.search(lbl):
             continue
         labels.append(lbl)
 
@@ -319,6 +344,26 @@ def extract_concept_diagram_labels(concept_diagram: str) -> list[str]:
     return list(dict.fromkeys(selected))
 
 
+def extract_comparison_axes(cmp_text: str, max_axes: int = 3) -> list[str]:
+    """Extract real comparison axes from bullet lines like `- 혁신강도: ...`."""
+    if not cmp_text:
+        return []
+    skip = {
+        "구분", "항목", "비고", "예시", "설명", "개요", "특징", "요약", "참고",
+        "장점", "단점", "한계", "사례", "정의", "기타",
+    }
+    raw_axes = re.findall(r"(?:^|\n)\s*-\s*([가-힣A-Za-z0-9/·\s]{2,14}?)\s*:", cmp_text)
+    axes: list[str] = []
+    for a in raw_axes:
+        cleaned = re.sub(r"\s+", "", a.strip())
+        if len(cleaned) < 2 or cleaned in skip or cleaned in axes:
+            continue
+        axes.append(cleaned)
+        if len(axes) == max_axes:
+            break
+    return axes
+
+
 def is_comparison_topic(title: str, comparison: str) -> bool:
     explicit = bool(re.search(r"\bvs\.?\b|비교|대비|차이|&", title, re.I))
     paired_korean = bool(re.search(r"\S+(?:와|과)\s+\S+", title))
@@ -326,13 +371,19 @@ def is_comparison_topic(title: str, comparison: str) -> bool:
 
 
 def compact_cue_phrase(text: str, max_len: int = 24) -> str:
+    """Cleanly shorten a Korean/English cue phrase without chopping noun syllables."""
     s = strip_md_inline(text)
     s = re.sub(r"\s*\([^)]*\)", "", s).strip()
-    s = re.sub(r"^[^가-힣A-Za-z0-9]+|[^가-힣A-Za-z0-9]+$", "", s).strip()
-    s = re.sub(r"^(?:을|를|이|가|은|는|의|에|로|으로|와|과)\s+", "", s).strip()
-    s = re.sub(r"(?:을|를|이|가|은|는|의|에|로|으로|와|과|하는|하기|위해|위하여|기반으로|통해|활용해|이용해)$", "", s).strip()
+    s = re.sub(r"^[^가-힣A-Za-z0-9]+", "", s).strip()
+    s = re.sub(r"[\s,.;:]+$", "", s).strip()
+    # Only strip multi-word trailing functional endings, NEVER single-char noun syllables like 과/가/이
+    s = re.sub(
+        r"\s*(?:하기\s*위해|하기\s*위하여|위해|위하여|목적으로|기반으로|통해|통하여|활용해|이용해)$",
+        "",
+        s,
+    ).strip()
     if len(s) > max_len:
-        for sep in (", ", "·", "/", " 및 ", " "):
+        for sep in (", ", " · ", "·", " / ", "/", " 및 ", " "):
             if sep in s:
                 parts = [p.strip() for p in s.split(sep) if p.strip()]
                 acc = ""
@@ -346,56 +397,152 @@ def compact_cue_phrase(text: str, max_len: int = 24) -> str:
                     s = acc
                     break
     if len(s) > max_len:
-        # Cut cleanly at word boundary rather than mid-syllable when possible
         cut = s[:max_len]
         sp = cut.rfind(" ")
         s = cut[:sp].rstrip("·/,- ") if sp >= 6 else cut.rstrip("·/,- ")
-    s = re.sub(r"^(?:을|를|이|가|은|는|의|에|로|으로|와|과)\s+", "", s).strip()
-    s = re.sub(r"(?:을|를|이|가|은|는|의|에|로|으로|와|과)$", "", s).strip()
+    s = s.strip(" ,.;:-·/")
+    if len(s) >= 4 and not s.endswith(("가을", "마을")):
+        s = re.sub(r"(?:을|를|이며|이고|하고)$", "", s).strip()
     return s
 
 
-def build_definition_cues(defn: str, box3: str, kws: list[str]) -> str:
-    """Build Option-A 3-cue assembly hint (목적 · 수단 · 유형) without duplicating ring-note prose."""
+def _strip_leading_subject_or_verb(phrase: str) -> str:
+    """Remove leading topic-subject ('X은/는 ') or dangling verb fragment ('맞춰 ', '미치는 ') from a cue."""
+    s = phrase.strip()
+    # Drop leading "주어은/는 " or "주어이/가 "
+    s = re.sub(r"^[가-힣A-Za-z0-9·/\-]{1,16}(?:은|는)\s+", "", s).strip()
+    # Drop dangling leading connective verb tokens
+    s = re.sub(
+        r"^(?:맞춰|미치는|않은|없는|있는|되는|하는|위한|통한|따른|만들고|검토해|생성해|분석해|선정·요약하고)\s+",
+        "",
+        s,
+    ).strip()
+    # Drop trailing unambiguous object particle 을/를
+    if len(s) >= 4 and not s.endswith(("가을", "마을")):
+        s = re.sub(r"(?:을|를)$", "", s).strip()
+    return s
+
+
+def _strip_clause_particle(phrase: str) -> str:
+    """Strip a trailing Korean object/instrumental particle ONLY from a regex-captured verb complement."""
+    s = _strip_leading_subject_or_verb(phrase)
+    s = re.sub(r"(?:을|를|으로)$", "", s).strip()
+    return s
+
+
+def _extract_purpose_from_definition(defn: str) -> str:
+    raw = re.sub(r"\s*\([^)]*\)", "", strip_md_inline(defn)).strip()
+    first_sent = re.split(r"(?<=다\.)\s+", raw)[0] if raw else raw
+    # Remove leading "토픽명은/는 " so it never leaks into purpose/means
+    body = re.sub(r"^[^.]{1,36}?(?:은|는)\s+", "", first_sent, count=1).strip()
+
+    # Pattern 1: "...을/를 위해 / 위하여 / 목적으로"
+    m = re.search(
+        r"([가-힣A-Za-z0-9·/\-]{2,}(?:\s+[가-힣A-Za-z0-9·/\-]{1,}){0,3}?)\s*(?:을|를)?\s*(?:위해|위하여|목적으로)",
+        body,
+    )
+    if m:
+        cand = compact_cue_phrase(_strip_clause_particle(m.group(1)), max_len=24)
+        cand = _strip_leading_subject_or_verb(cand)
+        if len(cand) >= 3:
+            return cand
+
+    # Pattern 2: "...을/를 [동사명사]하는/하여/해"
+    m = re.search(
+        r"([가-힣A-Za-z0-9·/\-]{2,}(?:\s+[가-힣A-Za-z0-9·/\-]{1,}){0,2}?)(?:을|를)\s+"
+        r"([가-힣·]{2,10})(?:하는|하여|해|하고|시키|제공하|지원하|보장하|확보하|개선하|예측하|방지하|통제하|보호하|최적화하|검증하|평가하|측정하|설명하|해결하|줄이|높이|판단하|식별하|분류하|탐지하|차단하|관리하)",
+        body,
+    )
+    if m:
+        obj = compact_cue_phrase(_strip_leading_subject_or_verb(m.group(1)), max_len=14)
+        act = m.group(2)
+        if obj and act and len(obj) >= 2:
+            return compact_cue_phrase(f"{obj} {act}", max_len=24)
+
+    return ""
+
+
+def _extract_means_from_definition(defn: str) -> str:
+    raw = re.sub(r"\s*\([^)]*\)", "", strip_md_inline(defn)).strip()
+    first_sent = re.split(r"(?<=다\.)\s+", raw)[0] if raw else raw
+    body = re.sub(r"^[^.]{1,36}?(?:은|는)\s+", "", first_sent, count=1).strip()
+
+    # Pattern 1: "...을/를 기반으로 / 통해 / 활용해 / 이용해"
+    m = re.search(
+        r"([가-힣A-Za-z0-9·/\-]{2,}(?:\s+[가-힣A-Za-z0-9·/\-]{1,}){0,3}?)\s*(?:을|를|에)?\s*(?:기반으로|기반해|통해|통하여|활용해|활용하여|이용해|이용하여|적용해|적용하여|바탕으로)",
+        body,
+    )
+    if m:
+        cand = compact_cue_phrase(_strip_clause_particle(m.group(1)), max_len=24)
+        cand = _strip_leading_subject_or_verb(cand)
+        if len(cand) >= 2:
+            return cand
+
+    # Pattern 2: "...으로 / 로 ...하는" (never split '으로' into '으'+'로')
+    m = re.search(
+        r"([가-힣A-Za-z0-9·/\-]{2,}(?:\s+[가-힣A-Za-z0-9·/\-]{1,}){0,2}?)(?:으로|(?<!으)로)\s+[가-힣]{2,}",
+        body,
+    )
+    if m:
+        cand = compact_cue_phrase(_strip_leading_subject_or_verb(m.group(1)), max_len=24)
+        if len(cand) >= 2 and not re.search(r"(?:목적|기준|대상|중심|수학적|근본적|지속적|체계적|효율적|자동적)$", cand):
+            return cand
+
+    return ""
+
+
+def build_definition_cues(
+    defn: str,
+    box3: str,
+    kws: list[str],
+    title: str = "",
+    cue_override: dict | None = None,
+) -> str:
+    """Build decoupled 3-cue assembly hint (목적 · 수단 · 유형) from definition text + overrides."""
+    if cue_override:
+        p = cue_override.get("purpose", "").strip()
+        m = cue_override.get("means", "").strip()
+        k = cue_override.get("kind", "").strip()
+        if p and m and k:
+            return f"`목적: {p}` · `수단: {m}` · `유형: {k}`"
+
     raw = strip_md_inline(defn)
     box_parts = [p.strip(" []") for p in re.split(r"\s*(?:→|↔)\s*", box3) if p.strip()]
     is_compare = "↔" in box3
 
-    # 1. 목적/맥락: prefer clean outcome box (non-generic), else regex goal phrase
-    purpose = ""
-    if len(box_parts) >= 3 and box_parts[-1] not in ("선택·적용 기준", "적용 기준"):
-        purpose = compact_cue_phrase(box_parts[-1], max_len=24)
-    if not purpose and len(box_parts) >= 1:
-        if is_compare:
-            purpose = f"{compact_cue_phrase(box_parts[0], 11)} vs {compact_cue_phrase(box_parts[1], 11)}"
-        else:
-            raw_clean = re.sub(r"\s*\([^)]*\)", "", raw).strip()
-            m_purpose = re.search(
-                r"(?:^|[.,]\s*|\s)([가-힣A-Za-z0-9·/]+(?:\s+[가-힣A-Za-z0-9·/]+){0,3})\s*(?:을|를)?\s*(?:위해|위하여|목적으로)",
-                raw_clean,
-            )
-            if m_purpose:
-                purpose = compact_cue_phrase(m_purpose.group(1), max_len=24)
-    if not purpose and box_parts:
-        purpose = compact_cue_phrase(box_parts[-1], max_len=24)
+    # 1. 목적: prefer extracting real purpose from definition text (NOT blindly copying box3)
+    purpose = (cue_override or {}).get("purpose", "").strip()
+    if not purpose:
+        purpose = _extract_purpose_from_definition(raw)
+    if not purpose and len(box_parts) >= 3 and not is_compare:
+        last_box = box_parts[-1]
+        if not last_box.startswith("비교축:") and last_box not in ("선택·적용 기준", "적용 기준", "상황별 적용") and ":" not in last_box:
+            purpose = compact_cue_phrase(last_box, max_len=24)
+    if not purpose:
+        # Clean fallback from first clause of definition
+        first_sent = re.split(r"(?<=다\.)\s+", re.sub(r"\s*\([^)]*\)", "", raw))[0]
+        parts = re.split(r"(?:은|는)\s+", first_sent, maxsplit=1)
+        body = parts[1] if len(parts) == 2 else first_sent
+        purpose = compact_cue_phrase(_strip_leading_subject_or_verb(body), max_len=24)
 
-    # 2. 핵심 수단: prefer middle box (distinct from purpose), else top keyword
-    means = ""
-    if len(box_parts) >= 2 and not is_compare:
+    # 2. 수단: prefer extracting real means from definition text, then distinct keywords
+    means = (cue_override or {}).get("means", "").strip()
+    if not means:
+        means = _extract_means_from_definition(raw)
+    if not means and kws:
+        clean_kws = [compact_cue_phrase(k, max_len=14) for k in kws]
+        clean_kws = [k for k in clean_kws if k and k not in purpose]
+        if clean_kws:
+            means = compact_cue_phrase("·".join(clean_kws[:2]), max_len=24)
+    if not means and len(box_parts) >= 2 and not is_compare:
         cand = compact_cue_phrase(box_parts[1], max_len=24)
         if cand and cand != purpose:
             means = cand
-    if not means and kws:
-        for k in kws:
-            cand = compact_cue_phrase(k, max_len=24)
-            if cand and cand != purpose:
-                means = cand
-                break
     if not means:
-        means = compact_cue_phrase(box_parts[0] if box_parts else "", max_len=24)
+        means = compact_cue_phrase(kws[0] if kws else (box_parts[0] if box_parts else ""), max_len=24)
 
     # 3. 유형 cue
-    kind = definition_kind(raw)
+    kind = (cue_override or {}).get("kind", "").strip() or definition_kind(raw, title=title)
 
     return f"`목적: {purpose}` · `수단: {means}` · `유형: {kind}`"
 
@@ -409,7 +556,13 @@ def build_three_box_diagram(card: dict, keywords: list[str]) -> str:
     if is_compare:
         sides = extract_comparison_sides(cmp_text)
         if len(sides) == 2:
-            return f"[{sides[0]}]  ↔  [{sides[1]}]  →  [선택·적용 기준]"
+            axes = extract_comparison_axes(cmp_text, max_axes=3)
+            if axes:
+                axis_str = "·".join(axes)
+                if len(axis_str) > 18:
+                    axis_str = "·".join(axes[:2])
+                return f"[{sides[0]}]  ↔  [{sides[1]}]  →  [비교축: {axis_str}]"
+            return f"[{sides[0]}]  ↔  [{sides[1]}]  →  [핵심 차이·적용]"
 
     labels = extract_concept_diagram_labels(card.get("concept_diagram", ""))
     for label in extract_comp_labels(comp_text):
@@ -537,7 +690,13 @@ def main():
                 kw_disp = " · ".join(f"`{k}`" for k in kws) if kws else "-"
                 box3 = override.get("diagram") or build_three_box_diagram(c, kws)
                 def_source = override.get("definition") or one_line_definition(c.get("definition", ""))
-                def_cues = build_definition_cues(def_source, box3, kws)
+                def_cues = build_definition_cues(
+                    def_source,
+                    box3,
+                    kws,
+                    title=title,
+                    cue_override=override.get("cues"),
+                )
                 relref_path = sanitize_relref_path(c.get("doc_url", ""), c.get("source_file", ""), cat_id)
 
                 lines.append("<details>")

@@ -1,7 +1,12 @@
 {
   "overrides": {
     "06_InfoSecurity_ai-adversarial-attacks": {
-      "diagram": "[분산 원본데이터]  →  [로컬학습·Secure Aggregation]  →  [글로벌모델·프라이버시]"
+      "cues": {
+        "purpose": "AI 모델 오분류·데이터 유출 위협 대응 및 강건성 확보",
+        "means": "Poisoning·Evasion·Inversion 대응·적대적 훈련·PET",
+        "kind": "보안기술"
+      },
+      "diagram": "[학습·추론 입력]  →  [Poisoning·Evasion·Inversion]  →  [적대적 훈련·PET 방어]"
     },
     "06_InfoSecurity_ai-privacy-biometric-threats": {
       "diagram": "[수집·학습·추론 생애주기]  →  [재식별·생체·딥페이크 위협]  →  [PET·동의·통제]"
@@ -10,6 +15,11 @@
       "diagram": "[Host·Client·Server·Tool]  →  [Prompt·권한·공급망 공격]  →  [격리·승인·검증]"
     },
     "06_InfoSecurity_ciphertext-attack-hash-function": {
+      "cues": {
+        "purpose": "암호문·해시 패스워드 역산 및 Rainbow Table 공격 방어",
+        "means": "COA/KPA/CPA 모델 대응·Salt·Key Stretching",
+        "kind": "보안기법"
+      },
       "diagram": "[암호문·해시 저장값]  →  [COA·KPA·CPA·Rainbow]  →  [Salt·반복·강한 해시]"
     },
     "06_InfoSecurity_pet-privacy-enhancing-technology": {
@@ -78,6 +88,35 @@
     },
     "06_InfoSecurity_zero-knowledge-proof-zkp": {
       "diagram": "[증명자·비밀 Witness]  →  [상호작용·Commit/Challenge]  →  [완전성·건전성·영지식성]"
+    },
+    "06_InfoSecurity_access-control-secure-os": {
+      "cues": {
+        "purpose": "인가된 주체만 자원에 접근하도록 OS 커널 수준 통제",
+        "means": "MAC·DAC·RBAC·ABAC·참조모니터(Reference Monitor)",
+        "kind": "보안체계"
+      }
+    },
+    "06_InfoSecurity_ai-frontier-model-security-threat": {
+      "cues": {
+        "purpose": "프론티어 AI의 악용 및 자율 에이전트 통제불능 위험 완화",
+        "means": "Dual-use 위험평가·Red Teaming·가드레일",
+        "kind": "보안위협"
+      },
+      "diagram": "[프론티어 AI 모델]  →  [공격자 악용 ↔ 자율행동 리스크]  →  [Red Teaming·통제]"
+    },
+    "06_InfoSecurity_continuous-authentication": {
+      "cues": {
+        "purpose": "사용자 개입 없이 세션 중 신원을 실시간 지속 검증",
+        "means": "행동생체인식·컨텍스트 기반 Trust Score 평가",
+        "kind": "인증기술"
+      }
+    },
+    "06_InfoSecurity_non-human-identity": {
+      "cues": {
+        "purpose": "API키·토큰 등 비인간 신원 탈취 및 권한 남용 방지",
+        "means": "Shadow NHI 식별·단기 자격증명·자동 순환/폐기",
+        "kind": "보안체계"
+      }
     }
   }
 }

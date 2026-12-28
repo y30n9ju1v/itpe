@@ -65,6 +65,35 @@
     },
     "02_SoftwareEngineering_super-app-mini-app": {
       "diagram": "[Super App 플랫폼]  →  [Mini App·공통 API]  →  [통합 생태계·확장]"
+    },
+    "02_SoftwareEngineering_ai-generated-code-license-risk": {
+      "cues": {
+        "purpose": "AI 생성 코드·오픈웨이트 모델의 라이선스 오염·저작권 분쟁 예방",
+        "means": "커밋단계 SCA 스캔·Provenance 추적·Copyleft 통제",
+        "kind": "거버넌스·관리"
+      }
+    },
+    "02_SoftwareEngineering_ci-cd": {
+      "cues": {
+        "purpose": "코드 통합·테스트·배포 자동화로 릴리즈 주기 단축 및 품질 확보",
+        "means": "CI 파이프라인·자동화 테스트·무중단 배포(카나리/블루그린)",
+        "kind": "개발방법론"
+      },
+      "diagram": "[코드 커밋·빌드(CI)]  →  [자동 테스트·패키징]  →  [자동 배포·모니터링(CD)]"
+    },
+    "02_SoftwareEngineering_iso-25010": {
+      "cues": {
+        "purpose": "SW 제품·사용 품질을 국제표준 특성으로 정량 평가·보증",
+        "means": "SQuaRE 시리즈·25010:2023(9대 제품품질)·25019(사용품질)",
+        "kind": "품질표준모델"
+      }
+    },
+    "02_SoftwareEngineering_lowcode-productline": {
+      "cues": {
+        "purpose": "비개발자 신속 앱 구축 및 도메인 공통자산 기반 대규모 재사용",
+        "means": "로우코드/노코드(시각적 조합) vs SPL(핵심자산·가변성 관리)",
+        "kind": "개발기법"
+      }
     }
   }
 }

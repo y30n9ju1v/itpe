@@ -16,6 +16,11 @@
       "diagram": "[기초 LLM]  →  [SFT·RLHF·RAFT·Prompt]  →  [정렬된 모델·Agent Harness]"
     },
     "08_EmergingTech_transformer-self-attention-moe": {
+      "cues": {
+        "purpose": "병렬 문맥 이해 극대화 및 대규모 파라미터의 희소 추론 효율화",
+        "means": "Self-Attention(QKV)·Multi-Head·MoE Router(Top-K)",
+        "kind": "딥러닝아키텍처"
+      },
       "diagram": "[Token·QKV]  →  [Self-Attention·MoE Router]  →  [문맥표현·효율적 추론]"
     },
     "08_EmergingTech_multimodal-llm-generative-model-quality": {

@@ -8,6 +8,13 @@
     },
     "07_SystemEvaluation_littles-amdahl-law": {
       "diagram": "[부하·병렬화 조건]  →  [Little L=λW / Amdahl 가속비]  →  [용량·성능 한계 예측]"
+    },
+    "07_SystemEvaluation_iops-throughput": {
+      "cues": {
+        "purpose": "스토리지 랜덤 I/O 응답성과 순차 대용량 전송 성능 정량 평가",
+        "means": "IOPS(초당 I/O 횟수) × Block Size = Throughput(MB/s)",
+        "kind": "성능지표"
+      }
     }
   }
 }
