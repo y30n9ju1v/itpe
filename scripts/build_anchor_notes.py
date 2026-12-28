@@ -659,7 +659,7 @@ def main():
             f"# {cat_name} — 3줄 앵커노트 ({len(cards)}개)",
             "",
             f"> **분포**: **A급 {cat_tiers['A']}개** · B급 {cat_tiers['B']}개 · C급 {cat_tiers['C']}개  ",
-            "> **사용법**: 토픽명만 보고 빈 종이에 **① 정의 3어절(목적·수단·유형) ② 구성도(네모 3개) ③ 키워드 3개**를 **2분 안에** 먼저 적은 뒤 펼쳐서 확인하세요. *(완성형 정의 문장과 두음은 링노트에서 반복 암기)*",
+            "> **사용법**: 토픽명만 보고 빈 종이에 **① 정의 (1줄) ② 구성도 (네모 3개) ③ 키워드 (3개)**를 **2분 안에** 먼저 적은 뒤 펼쳐서 확인하세요. *(두음과 상세 답안은 링노트·서브노트 참고)*",
             "",
         ]
 
@@ -683,26 +683,20 @@ def main():
                 title = (c.get("doc_title") or c.get("title", "")).strip()
                 # Escape HTML inside summary safely (keep Korean/symbols readable)
                 title_disp = title.replace("<", "&lt;").replace(">", "&gt;")
-                defn = override.get("definition") or one_line_definition(c.get("definition", ""))
+                defn = override.get("definition") or one_line_definition(c.get("definition", ""), max_len=165)
                 kws = override.get("keywords") or extract_keywords(c.get("keywords", ""), n=3)
                 if not isinstance(kws, list) or len(kws) != 3:
                     raise ValueError(f"anchor keywords must contain exactly 3 items: {c['id']}")
+                if "…" in defn:
+                    defn = compact_anchor_definition(title, kws, c.get("definition", ""))
                 kw_disp = " · ".join(f"`{k}`" for k in kws) if kws else "-"
                 box3 = override.get("diagram") or build_three_box_diagram(c, kws)
-                def_source = override.get("definition") or one_line_definition(c.get("definition", ""))
-                def_cues = build_definition_cues(
-                    def_source,
-                    box3,
-                    kws,
-                    title=title,
-                    cue_override=override.get("cues"),
-                )
                 relref_path = sanitize_relref_path(c.get("doc_url", ""), c.get("source_file", ""), cat_id)
 
                 lines.append("<details>")
                 lines.append(f"<summary><strong>{idx_num:02d}. [{tier}] {title_disp}</strong></summary>")
                 lines.append("")
-                lines.append(f"- **1. 정의 3어절**: {def_cues}")
+                lines.append(f"- **1. 정의 (1줄)**: {defn}")
                 lines.append(f"- **2. 구성도 (네모 3개)**: `{box3}`")
                 lines.append(f"- **3. 키워드 (3개)**: {kw_disp}")
                 lines.append(f"- **원문**: [서브노트 보기]({{{{< relref \"{relref_path}\" >}}}})")
@@ -731,11 +725,11 @@ def main():
         "",
         "어떤 토픽이 나오든 생각하지 말고 아래 **3칸만** 먼저 빈 종이에 채운 뒤, 토픽을 클릭해 정답 앵커를 펼쳐 보세요.",
         "",
-        "1. **정의 3어절 (조립 힌트)**: `목적` · `수단` · `유형` 3어절만 보고 내 말로 1문장 조립 *(완성 문장·두음은 링노트 담당)*",
-        "2. **구성도 (네모 3개)**: `[입력/환경] → [핵심 처리/엔진] → [출력/활용]` *(비교형은 `↔` 관계 허용 — 앵커노트의 핵심!)*",
+        "1. **정의 (1줄)**: `[목적]을 위해 [수단]을 활용해 … 하는 [유형]이다` 구조로 내 말로 1문장 쓰기",
+        "2. **구성도 (네모 3개)**: `[입력/환경] → [핵심 처리/엔진] → [출력/활용]` *(비교형은 `↔` + `[비교축: ...]`)*",
         "3. **키워드 (3개)**: 채점자가 찾을 핵심 기술 용어 3개만 던져놓기 *(문장으로 안 써도 됨)*",
         "",
-        "> **링노트와의 역할 분담**: **링노트** = 눈으로 외우는 암기장(`정의·키워드·두음`) / **앵커노트** = 2분 백지 착화 훈련장(`3어절·네모 3개 구성도·키워드 3개`).  ",
+        "> **링노트와의 역할 분담**: **링노트** = 눈으로 외우는 암기장(`두음·정의·키워드`) / **앵커노트** = 2분 백지 착화 훈련장(`1줄 정의·네모 3개 구성도·키워드 3개`).  ",
         "> **규칙**: 이 3칸을 채우고 나면 그제야 각 키워드를 한 줄씩 설명하며 본문을 늘립니다. 피곤한 날에는 **이 3칸만 채우고 덮어도 오늘의 출력 습관은 성공**입니다.",
         "",
         "## 영역별 앵커노트 목록",

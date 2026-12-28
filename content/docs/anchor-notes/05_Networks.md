@@ -8,7 +8,7 @@ draft: false
 # 네트워크 — 3줄 앵커노트 (38개)
 
 > **분포**: **A급 13개** · B급 13개 · C급 12개  
-> **사용법**: 토픽명만 보고 빈 종이에 **① 정의 3어절(목적·수단·유형) ② 구성도(네모 3개) ③ 키워드 3개**를 **2분 안에** 먼저 적은 뒤 펼쳐서 확인하세요. *(완성형 정의 문장과 두음은 링노트에서 반복 암기)*
+> **사용법**: 토픽명만 보고 빈 종이에 **① 정의 (1줄) ② 구성도 (네모 3개) ③ 키워드 (3개)**를 **2분 안에** 먼저 적은 뒤 펼쳐서 확인하세요. *(두음과 상세 답안은 링노트·서브노트 참고)*
 
 ## A급 — 매일 2분 착화 (최우선) (13개)
 
@@ -17,7 +17,7 @@ draft: false
 <details>
 <summary><strong>01. [A] 5G/6G 이동통신 아키텍처</strong></summary>
 
-- **1. 정의 3어절**: `목적: 5G 요건을 만족시키기` · `수단: 마이크로서비스화해 REST API` · `유형: 아키텍처`
+- **1. 정의 (1줄)**: 코어망 제어 평면 기능을 마이크로서비스화해 REST API로 연동하는 SBA와, 5G 요건(광·저·다)을 만족시키기 위해 단일 물리 망을 용도별로 가상 분할하는 네트워크 슬라이싱이다.
 - **2. 구성도 (네모 3개)**: `[eMBB·URLLC·mMTC 요구]  →  [SBA Core·Slice·MEC]  →  [서비스별 가상망]`
 - **3. 키워드 (3개)**: `eMBB / URLLC / mMTC` · `SBA` · `Network Slicing`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/cellular-slicing-sba" >}})
@@ -27,7 +27,7 @@ draft: false
 <details>
 <summary><strong>02. [A] AI-Native 6G 및 촉각 인터넷</strong></summary>
 
-- **1. 정의 3어절**: `목적: 초저지연 구현` · `수단: AI-RAN·디지털트윈` · `유형: 개념`
+- **1. 정의 (1줄)**: 설계 단계부터 AI를 내재화해 자율 최적화하는 6G 핵심 개념 AI-Native Network와, 촉각 반응(1ms 이하) 수준의 초저지연·초고신뢰 실시간 상호작용을 구현하는 ITU-T 촉각 인터넷이다.
 - **2. 구성도 (네모 3개)**: `[센싱·초저지연 요구]  →  [AI-Native 6G·Digital Twin]  →  [촉각·실감 서비스]`
 - **3. 키워드 (3개)**: `AI-RAN` · `디지털트윈` · `Near-RT RIC`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/ai-native-6g-tactile-internet" >}})
@@ -37,7 +37,7 @@ draft: false
 <details>
 <summary><strong>03. [A] HDLC 데이터링크 프로토콜</strong></summary>
 
-- **1. 정의 3어절**: `목적: 동기식 링크 전송` · `수단: ISO 13239` · `유형: 프로토콜`
+- **1. 정의 (1줄)**: ISO 13239로 제정된 비트 지향 동기식 데이터링크 프로토콜이다.
 - **2. 구성도 (네모 3개)**: `[상위 데이터]  →  [Flag·Address·Control·FCS]  →  [동기식 링크 전송]`
 - **3. 키워드 (3개)**: `Flag(0x7E)` · `비트 스터핑` · `I/S/U-Frame`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/hdlc-protocol" >}})
@@ -47,7 +47,7 @@ draft: false
 <details>
 <summary><strong>04. [A] MODBUS 산업용 통신 프로토콜</strong></summary>
 
-- **1. 정의 3어절**: `목적: Slave 응답·제어` · `수단: 마스터-슬레이브·RTU/ASCII/TCP` · `유형: 프로토콜`
+- **1. 정의 (1줄)**: 1979년 Modicon이 개발한 산업용 직렬 통신 오픈 표준 프로토콜이다.
 - **2. 구성도 (네모 3개)**: `[Master 요청]  →  [MODBUS Function·Register]  →  [Slave 응답·제어]`
 - **3. 키워드 (3개)**: `마스터-슬레이브` · `RTU/ASCII/TCP` · `Coil/Discrete Input/Holding/Input Register`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/modbus-protocol" >}})
@@ -57,7 +57,7 @@ draft: false
 <details>
 <summary><strong>05. [A] NAT(Network Address Translation) 핵심 기능</strong></summary>
 
-- **1. 정의 3어절**: `목적: 주소 부족 문제 해소` · `수단: Static·PAT` · `유형: 기술`
+- **1. 정의 (1줄)**: 사설 IP와 공인 IP를 상호 변환해 IPv4 주소 부족 문제를 해소하는 네트워크 기술이다.
 - **2. 구성도 (네모 3개)**: `[Static NAT]  →  [Dynamic NAT]  →  [PAT/NAPT]`
 - **3. 키워드 (3개)**: `Static/Dynamic NAT` · `PAT(NAPT)` · `SNAT/DNAT`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/nat" >}})
@@ -67,7 +67,7 @@ draft: false
 <details>
 <summary><strong>06. [A] OSI 7계층 및 TCP Handshake</strong></summary>
 
-- **1. 정의 3어절**: `목적: TCP 신뢰성 전송` · `수단: 통신 과정을 7단계` · `유형: 개념`
+- **1. 정의 (1줄)**: 네트워크 통신 과정을 7단계로 표준화한 OSI 7계층 참조모델과, TCP 신뢰성 전송을 위해 단말 간 논리 연결을 수립하는 3-Way Handshake 및 종료하는 4-Way Handshake이다.
 - **2. 구성도 (네모 3개)**: `[응용 데이터]  →  [OSI/TCP-IP 캡슐화·Handshake]  →  [세션·신뢰 전송]`
 - **3. 키워드 (3개)**: `OSI 7 Layer` · `TCP/IP 4계층` · `SYN / ACK / FIN`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/osi-tcp-handshake" >}})
@@ -77,7 +77,7 @@ draft: false
 <details>
 <summary><strong>07. [A] Open RAN (개방형 무선 접속망)</strong></summary>
 
-- **1. 정의 3어절**: `목적: 멀티벤더·지능화 RAN` · `수단: 기지국을 하드웨어와 소프트웨어` · `유형: 개념`
+- **1. 정의 (1줄)**: 특정 벤더에 종속된 폐쇄형 기지국(RAN)을 하드웨어와 소프트웨어로 분리한 차세대 무선 접속망이다.
 - **2. 구성도 (네모 3개)**: `[RU·DU·CU 분리]  →  [O-RAN Open Interface·RIC]  →  [멀티벤더·지능화 RAN]`
 - **3. 키워드 (3개)**: `Open RAN` · `O-RAN Alliance` · `O-RU/O-DU/O-CU`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/open-ran-architecture" >}})
@@ -87,7 +87,7 @@ draft: false
 <details>
 <summary><strong>08. [A] TCP/UDP/SCTP 전송계층 프로토콜 비교</strong></summary>
 
-- **1. 정의 3어절**: `목적: 전송계층 프로토콜군이다` · `수단: 3-way vs·멀티스트리밍` · `유형: 프로토콜`
+- **1. 정의 (1줄)**: 신뢰성·속도·고가용성의 균형을 제공하는 전송계층 프로토콜군이다.
 - **2. 구성도 (네모 3개)**: `[TCP: 신뢰·연결]  ↔  [UDP: 저지연·비연결]  ↔  [SCTP: 멀티스트림]`
 - **3. 키워드 (3개)**: `3-way vs 4-way+Cookie` · `멀티스트리밍` · `멀티호밍(HEARTBEAT)`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/transport-tcp-udp-sctp" >}})
@@ -97,7 +97,7 @@ draft: false
 <details>
 <summary><strong>09. [A] 개방형 API 및 SOAP/REST</strong></summary>
 
-- **1. 정의 3어절**: `목적: 백엔드 서비스` · `수단: WSDL·UDDI` · `유형: 개념`
+- **1. 정의 (1줄)**: 서비스 기능을 외부 개발자가 활용할 수 있도록 공개한 인터페이스가 Open API이다.
 - **2. 구성도 (네모 3개)**: `[외부 클라이언트/파트너]  →  [API Gateway]  →  [백엔드 서비스]`
 - **3. 키워드 (3개)**: `WSDL` · `UDDI` · `WS-Security`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/open-api-soap-rest" >}})
@@ -107,7 +107,7 @@ draft: false
 <details>
 <summary><strong>10. [A] 네트워크 스위치 유형과 L4/L7 스위치</strong></summary>
 
-- **1. 정의 3어절**: `목적: 네트워크 중계 장비이다` · `수단: MAC Learning·VLAN` · `유형: 개념`
+- **1. 정의 (1줄)**: 수신 패킷의 목적지 주소를 분석해 해당 포트로만 선택 전달하는 네트워크 중계 장비이다.
 - **2. 구성도 (네모 3개)**: `[L4 스위치]  ↔  [L7 스위치]  →  [비교축: 분석계층·처리속도·SSL처리]`
 - **3. 키워드 (3개)**: `MAC Learning` · `VLAN` · `STP/RSTP`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/network-switch" >}})
@@ -117,7 +117,7 @@ draft: false
 <details>
 <summary><strong>11. [A] 다중 접근 프로토콜</strong></summary>
 
-- **1. 정의 3어절**: `목적: 쓰도록 채널 접근 조율` · `수단: ALOHA·CSMA/CD` · `유형: 프로토콜`
+- **1. 정의 (1줄)**: 공유 통신 매체를 다수 장치가 효율적이고 공정하게 쓰도록 채널 접근을 조율하는 데이터링크 프로토콜군이다.
 - **2. 구성도 (네모 3개)**: `[CSMA/CD]  →  [CSMA/CA]  →  [Token Ring/Polling]`
 - **3. 키워드 (3개)**: `ALOHA` · `CSMA/CD` · `CSMA/CA`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/multiple-access" >}})
@@ -127,7 +127,7 @@ draft: false
 <details>
 <summary><strong>12. [A] 라우팅 프로토콜 분류 및 알고리즘</strong></summary>
 
-- **1. 정의 3어절**: `목적: 목적지까지 최적 경로 계산·유지` · `수단: 라우터 간 경` · `유형: 체계`
+- **1. 정의 (1줄)**: 네트워크 계층(L3)에서 라우터 간 경로 정보를 동적 교환해 송신지부터 목적지까지 최적 경로를 계산·유지하는 프로토콜 체계이다.
 - **2. 구성도 (네모 3개)**: `[네트워크 토폴로지]  →  [RIP·OSPF·IS-IS / BGP]  →  [최적경로·라우팅표]`
 - **3. 키워드 (3개)**: `IGP vs EGP` · `RIP` · `OSPF`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/routing-protocol" >}})
@@ -137,7 +137,7 @@ draft: false
 <details>
 <summary><strong>13. [A] 오류 제어 및 ARQ</strong></summary>
 
-- **1. 정의 3어절**: `목적: 채널로 송신측에 재전송 요청` · `수단: 역방향 피드백 채널` · `유형: 프로토콜`
+- **1. 정의 (1줄)**: 패킷 유실이나 비트 에러가 발생했을 때 수신측이 역방향 피드백 채널로 송신측에 재전송을 요청해 오류를 복구하는 후방향 에러 제어(BEC) 기술 및 ARQ 프로토콜이다.
 - **2. 구성도 (네모 3개)**: `[Go-Back-N ARQ]  →  [Selective Repeat ARQ]  →  [FEC]`
 - **3. 키워드 (3개)**: `FEC vs BEC` · `정·고·셀 ARQ` · `CRC 다항식 검출`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/arq-error-control" >}})
@@ -151,7 +151,7 @@ draft: false
 <details>
 <summary><strong>14. [B] ARP와 보안 취약점</strong></summary>
 
-- **1. 정의 3어절**: `목적: MAC 주소 획득` · `수단: ARP Request` · `유형: 프로토콜`
+- **1. 정의 (1줄)**: IP 주소를 브로드캐스트로 질의해 대응하는 MAC 주소를 획득하는 데이터링크 계층 주소 변환 프로토콜이다.
 - **2. 구성도 (네모 3개)**: `[ARP]  ↔  [NDP]  →  [비교축: 주소변환·질의방식·보안]`
 - **3. 키워드 (3개)**: `ARP Request/Reply` · `Gratuitous ARP` · `RARP`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/arp" >}})
@@ -161,7 +161,7 @@ draft: false
 <details>
 <summary><strong>15. [B] DNS 및 DNSSEC 보안</strong></summary>
 
-- **1. 정의 3어절**: `목적: 캐시 포이즈닝 공격을 방어하기` · `수단: Recursive·Cache` · `유형: 표준`
+- **1. 정의 (1줄)**: 도메인 이름을 IP 주소로 매핑하는 DNS와, 캐시 포이즈닝(스푸핑) 공격을 방어하기 위해 공개키 전자서명을 도입해 응답 데이터의 무결성과 출처를 검증하는 보안 표준 DNSSEC이다.
 - **2. 구성도 (네모 3개)**: `[DNSSEC 신뢰 체인 검증 매커니즘]  →  [Root RRSIG]  →  [상향식 전자서명 정합성 검증 성공]`
 - **3. 키워드 (3개)**: `Recursive/Iterative Query` · `Cache Poisoning` · `RRSIG/DNSKEY/DS/NSEC`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/dns-dnssec" >}})
@@ -171,7 +171,7 @@ draft: false
 <details>
 <summary><strong>16. [B] IPv6 헤더구조와 IPv4 전환 방안</strong></summary>
 
-- **1. 정의 3어절**: `목적: 128비트 주소 체계로 사실상 무한한 주소` · `수단: 128비트 주소 체계` · `유형: 프로토콜`
+- **1. 정의 (1줄)**: 128비트 주소 체계로 사실상 무한한 주소 공간을 제공하며 보안·QoS·자동설정을 기본 탑재한 차세대 인터넷 프로토콜이다.
 - **2. 구성도 (네모 3개)**: `[IPv4]  ↔  [IPv6]  →  [비교축: 주소·헤더·단편화]`
 - **3. 키워드 (3개)**: `128비트 주소` · `고정 40바이트 헤더` · `확장 헤더 체인`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/ipv6" >}})
@@ -181,7 +181,7 @@ draft: false
 <details>
 <summary><strong>17. [B] QoS 스케줄링, 모델, 측정요소</strong></summary>
 
-- **1. 정의 3어절**: `목적: 지연·손실·대역폭 보장` · `수단: PQ/WFQ/CBWFQ·IntServ vs` · `유형: 체계`
+- **1. 정의 (1줄)**: 트래픽 유형별 지연·지터·손실·대역폭을 보장하기 위한 패킷 처리 우선순위와 자원 관리 체계이다.
 - **2. 구성도 (네모 3개)**: `[트래픽·SLA 요구]  →  [분류·큐잉·IntServ·DiffServ]  →  [지연·손실·대역폭 보장]`
 - **3. 키워드 (3개)**: `PQ/WFQ/CBWFQ/LLQ` · `IntServ vs DiffServ` · `WRED`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/qos-architecture" >}})
@@ -191,7 +191,7 @@ draft: false
 <details>
 <summary><strong>18. [B] TLS 1.2 취약점과 TLS 1.3 개선사항</strong></summary>
 
-- **1. 정의 3어절**: `목적: 보안 프로토콜이다` · `수단: Record·RFC 8446/9325` · `유형: 프로토콜`
+- **1. 정의 (1줄)**: 인터넷 통신의 기밀성·무결성·인증을 보장하는 보안 프로토콜이다.
 - **2. 구성도 (네모 3개)**: `[TLS 1.2]  ↔  [TLS 1.3]  →  [비교축: 암호스위트·키교환·핸드셰이크]`
 - **3. 키워드 (3개)**: `Record/Handshake/Alert` · `RFC 8446/9325` · `AEAD(AES-GCM/ChaCha20)`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/tls-1-2-vs-1-3" >}})
@@ -201,7 +201,7 @@ draft: false
 <details>
 <summary><strong>19. [B] VXLAN (Virtual eXtensible LAN)</strong></summary>
 
-- **1. 정의 3어절**: `목적: L2 브로드캐스트 제약 극복` · `수단: VXLAN·VNI` · `유형: 기술`
+- **1. 정의 (1줄)**: 기존 VLAN의 4,094개 세그먼트 한계와 L2 브로드캐스트 제약을 극복하는 네트워크 가상화 기술(RFC 7348)이다.
 - **2. 구성도 (네모 3개)**: `[VM L2 프레임]  →  [L3 Underlay 망]  →  [수신 VTEP 역캡슐화]`
 - **3. 키워드 (3개)**: `VXLAN` · `VNI(24-bit)` · `VTEP`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/vxlan-network-virtualization" >}})
@@ -211,7 +211,7 @@ draft: false
 <details>
 <summary><strong>20. [B] WiFi 7 및 차세대 무선 표준</strong></summary>
 
-- **1. 정의 3어절**: `목적: 고처리량·저지연·신뢰성` · `수단: 320MHz·4096-QAM` · `유형: 기술`
+- **1. 정의 (1줄)**: 최대 46Gbps 속도와 극저지연을 실현하는 7세대 무선 규격 WiFi 7과, 속도 경쟁을 넘어 밀집 환경에서 초고신뢰성(Ultra High Reliability) 확보에 초점을 둔 차세대 WiFi 8 무선랜 표준 기술이다.
 - **2. 구성도 (네모 3개)**: `[밀집·고속 무선 요구]  →  [320MHz·4K-QAM·MLO]  →  [고처리량·저지연·신뢰성]`
 - **3. 키워드 (3개)**: `320MHz` · `4096-QAM` · `MLO (Multi-Link Operation)`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/wifi7-standard" >}})
@@ -221,7 +221,7 @@ draft: false
 <details>
 <summary><strong>21. [B] ZSM 및 IBN 기반 자율 네트워크</strong></summary>
 
-- **1. 정의 3어절**: `목적: 5G·6G 완전 자율 운영` · `수단: 비즈니스 의도를 정책` · `유형: 개념`
+- **1. 정의 (1줄)**: 인간 개입 없이 AI·ML로 망을 자율 운영·치유하는 ETSI 표준 ZSM과, 관리자의 비즈니스 의도(Intent)를 정책으로 자동 변환·배포·검증하는 IBN으로, 5G·6G 완전 자율 운영을 위해 연계된다.
 - **2. 구성도 (네모 3개)**: `[비즈니스 Intent]  →  [IBN 번역·ZSM 폐루프 자동화]  →  [자율운영·최적화]`
 - **3. 키워드 (3개)**: `Zero-touch` · `Self-Configuration/Optimization/Healing/Protection` · `Intent Layer`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/zsm-ibn-autonomous-network" >}})
@@ -231,7 +231,7 @@ draft: false
 <details>
 <summary><strong>22. [B] 멀티미디어 스트리밍 프로토콜</strong></summary>
 
-- **1. 정의 3어절**: `목적: 시청자` · `수단: 주문형` · `유형: 프로토콜`
+- **1. 정의 (1줄)**: 오디오와 영상 데이터를 실시간(Live) 또는 주문형(VOD)으로 전송하기 위한 네트워크 통신 규약이다.
 - **2. 구성도 (네모 3개)**: `[OTT 스트리밍 파이프라인]  →  [CDN]  →  [시청자]`
 - **3. 키워드 (3개)**: `RTMP` · `HLS(m3u8)` · `DASH(mpd)`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/multimedia-streaming-protocols" >}})
@@ -241,7 +241,7 @@ draft: false
 <details>
 <summary><strong>23. [B] 서브네팅 및 VLSM/CIDR</strong></summary>
 
-- **1. 정의 3어절**: `목적: 가변 크기 마스크 적용` · `수단: 비트 단위` · `유형: 기술`
+- **1. 정의 (1줄)**: 고정 IP 클래스 낭비를 막기 위해 호스트 비트를 빌려 분할하는 서브네팅, 가변 크기 마스크를 적용하는 VLSM, 비트 단위로 네트워크를 통합·분할하는 CIDR 기술이다.
 - **2. 구성도 (네모 3개)**: `[주소공간·호스트 요구]  →  [Subnetting·VLSM·CIDR]  →  [주소절약·경로요약]`
 - **3. 키워드 (3개)**: `Classless` · `VLSM` · `CIDR Prefix (접두사)`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/subnetting-vlsm" >}})
@@ -251,7 +251,7 @@ draft: false
 <details>
 <summary><strong>24. [B] 소프트웨어 정의 네트워크 SDN/NFV</strong></summary>
 
-- **1. 정의 3어절**: `목적: 프로그래머블 가상망` · `수단: x86 서버 가상머신` · `유형: 기술`
+- **1. 정의 (1줄)**: 제어부(Control)와 전송부(Data)를 분리해 소프트웨어로 망을 유연하게 통제하는 SDN과, 전용 네트워크 장비 기능을 범용 x86 서버 가상머신(VNF)으로 구동하는 NFV 기술이다.
 - **2. 구성도 (네모 3개)**: `[서비스·정책 요구]  →  [SDN Controller·NFV MANO]  →  [프로그래머블 가상망]`
 - **3. 키워드 (3개)**: `Control/Data Plane 분리` · `OpenFlow` · `North/Southbound API`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/sdn-nfv-architecture" >}})
@@ -261,7 +261,7 @@ draft: false
 <details>
 <summary><strong>25. [B] 슬라이딩 윈도우 및 혼잡 제어</strong></summary>
 
-- **1. 정의 3어절**: `목적: 라우터와 네트워크 정체를 예방하기` · `수단: 위해 송신율을 동적` · `유형: 기술`
+- **1. 정의 (1줄)**: 송·수신 단말 간 처리 속도 차이를 조율하는 흐름 제어(정·슬)와, 중간 라우터와 네트워크 정체를 예방하기 위해 송신율을 동적으로 조절하는 혼잡 제어(슬·회·임·빠) 기술이다.
 - **2. 구성도 (네모 3개)**: `[TCP 혼잡 윈도우 제어 흐름 추이]  →  [SSThresh]  →  [Fast Recovery]`
 - **3. 키워드 (3개)**: `Sliding Window (RWND)` · `Congestion Window (CWND)` · `Slow Start`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/sliding-window-congestion" >}})
@@ -271,7 +271,7 @@ draft: false
 <details>
 <summary><strong>26. [B] 트래픽 폴리싱과 트래픽 쉐이핑</strong></summary>
 
-- **1. 정의 3어절**: `목적: QoS 구현을 위한 네트워크 트래픽 제어` · `수단: CIR/PIR/CBS/TC·토큰 버킷` · `유형: 기법`
+- **1. 정의 (1줄)**: QoS 구현을 위한 네트워크 트래픽 제어 기법이다. 폴리싱은 허용 대역폭을 초과한 트래픽을 즉시 드롭·마킹하고, 쉐이핑은 버퍼에 지연 저장해 전송 속도를 평탄화(Smoothing)한다.
 - **2. 구성도 (네모 3개)**: `[트래픽 폴리싱]  ↔  [트래픽 쉐이핑]  →  [비교축: 초과처리·지연·적용위치]`
 - **3. 키워드 (3개)**: `CIR/PIR/CBS/TC` · `토큰 버킷` · `리키 버킷`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/traffic-policing-shaping" >}})
@@ -285,7 +285,7 @@ draft: false
 <details>
 <summary><strong>27. [C] 5G 특화망 (이음 5G)</strong></summary>
 
-- **1. 정의 3어절**: `목적: MEC 엣지서버` · `수단: 이음 5G·Standalone` · `유형: 개념`
+- **1. 정의 (1줄)**: 이동통신사가 아닌 개별 기업·기관이 건물이나 산업단지 등 한정 구역에 자체 구축·운영하는 5G 네트워크이다.
 - **2. 구성도 (네모 3개)**: `[기업 전용구역]  →  [코어망]  →  [MEC 엣지서버]`
 - **3. 키워드 (3개)**: `이음 5G` · `Standalone/하이브리드/위탁/공동사용형` · `RAN/5GC/UE/MEC 보안위협`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/5g-private-network" >}})
@@ -295,7 +295,7 @@ draft: false
 <details>
 <summary><strong>28. [C] Ad-hoc 네트워킹 라우팅 프로토콜</strong></summary>
 
-- **1. 정의 3어절**: `목적: 동적 MANET 연결` · `수단: 역할을 수행하며 멀티홉` · `유형: 프로토콜`
+- **1. 정의 (1줄)**: 기지국이나 AP 같은 고정 인프라 없이 단말들이 직접 라우터 역할을 수행하며 멀티홉으로 연결되는 분산형 무선 네트워크이다.
 - **2. 구성도 (네모 3개)**: `[인프라 없는 이동노드]  →  [AODV·DSR·OLSR 경로탐색]  →  [동적 MANET 연결]`
 - **3. 키워드 (3개)**: `MANET` · `Proactive(OLSR/DSDV)` · `Reactive(AODV/DSR)`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/adhoc-manet-routing" >}})
@@ -305,7 +305,7 @@ draft: false
 <details>
 <summary><strong>29. [C] CDN 동작원리와 캐싱</strong></summary>
 
-- **1. 정의 3어절**: `목적: 엣지 서버에 콘텐츠 캐싱` · `수단: PoP·Anycast` · `유형: 개념`
+- **1. 정의 (1줄)**: 전 세계 분산 엣지 서버(PoP)에 콘텐츠를 캐싱해 사용자와 가까운 위치에서 빠르게 전송하는 분산 네트워크이다.
 - **2. 구성도 (네모 3개)**: `[CDN]  ↔  [웹 가속기 / 로드밸런서]  →  [비교축: 주기능·위치·적용범위]`
 - **3. 키워드 (3개)**: `PoP(Point of Presence)` · `Anycast` · `Push/Pull 캐싱`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/cdn" >}})
@@ -315,7 +315,7 @@ draft: false
 <details>
 <summary><strong>30. [C] DHCP 구조와 동작</strong></summary>
 
-- **1. 정의 3어절**: `목적: 응용 계층 프로토콜이다` · `수단: 정보를 클라이언트에 자동` · `유형: 프로토콜`
+- **1. 정의 (1줄)**: IP 주소·서브넷·게이트웨이·DNS 등 네트워크 구성 정보를 클라이언트에 자동으로 동적 할당하는 응용 계층 프로토콜이다.
 - **2. 구성도 (네모 3개)**: `[DHCP]  ↔  [BOOTP / RARP]  →  [비교축: IP할당·추가정보·서브넷간]`
 - **3. 키워드 (3개)**: `DORA` · `Lease(임대)` · `Relay Agent`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/dhcp" >}})
@@ -325,7 +325,7 @@ draft: false
 <details>
 <summary><strong>31. [C] HTTP 프로토콜과 QUIC</strong></summary>
 
-- **1. 정의 3어절**: `목적: 무상태 요청-응답 프로토콜이다` · `수단: HOL Blocking·멀티플렉싱` · `유형: 프로토콜`
+- **1. 정의 (1줄)**: 클라이언트와 서버 간 하이퍼텍스트를 전송하는 무상태(Stateless) 요청-응답 프로토콜이다.
 - **2. 구성도 (네모 3개)**: `[HTTP/2]  ↔  [HTTP/3]  →  [비교축: 전송기반·멀티플렉싱]`
 - **3. 키워드 (3개)**: `HOL Blocking` · `멀티플렉싱` · `HPACK/QPACK`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/http-quic" >}})
@@ -335,7 +335,7 @@ draft: false
 <details>
 <summary><strong>32. [C] PoE (Power over Ethernet)</strong></summary>
 
-- **1. 정의 3어절**: `목적: PD 수전·동작` · `수단: 이더넷 케이블 하나` · `유형: 기술`
+- **1. 정의 (1줄)**: IEEE 802.3 기반 Cat5e 이상 이더넷 케이블 하나로 데이터와 DC 전력을 동시 전송하는 기술이다.
 - **2. 구성도 (네모 3개)**: `[PSE 탐지·분류]  →  [Ethernet 전력·데이터 전송]  →  [PD 수전·동작]`
 - **3. 키워드 (3개)**: `PSE/PD` · `IEEE 802.3af/at/bt` · `전력 클래스 협상`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/poe-power-over-ethernet" >}})
@@ -345,7 +345,7 @@ draft: false
 <details>
 <summary><strong>33. [C] 네트워크 프로토콜 기본 개념</strong></summary>
 
-- **1. 정의 3어절**: `목적: 오류 없이 데이터를 송수신하기` · `수단: Syntax·캡슐화` · `유형: 프로토콜`
+- **1. 정의 (1줄)**: 이기종 통신 개체 간에 오류 없이 데이터를 송수신하기 위해 사전에 합의한 규칙과 절차의 집합이다.
 - **2. 구성도 (네모 3개)**: `[송신 데이터]  →  [Syntax·Semantics·Timing·캡슐화]  →  [계층 간 통신]`
 - **3. 키워드 (3개)**: `Syntax/Semantics/Timing` · `캡슐화` · `흐름제어`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/network-protocol-basics" >}})
@@ -355,7 +355,7 @@ draft: false
 <details>
 <summary><strong>34. [C] 디지털 계위 (PDH·SDH·SONET)</strong></summary>
 
-- **1. 정의 3어절**: `목적: SDH` · `수단: 준동기·STM-1` · `유형: 체계`
+- **1. 정의 (1줄)**: 여러 통신 채널을 계층적으로 다중화해 고속 전송하는 광통신망 표준 체계이다.
 - **2. 구성도 (네모 3개)**: `[PDH → SDH 계위 발전]  →  [PDH]  →  [SDH]`
 - **3. 키워드 (3개)**: `준동기(Plesiochronous)` · `STM-1(155.52Mbps)` · `STS-1/OC-1`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/digital-hierarchy-pdh-sdh" >}})
@@ -365,7 +365,7 @@ draft: false
 <details>
 <summary><strong>35. [C] 매터 (Matter) 스마트홈 연결 표준</strong></summary>
 
-- **1. 정의 3어절**: `목적: 멀티벤더 상호운용` · `수단: Matter·CSA` · `유형: 표준`
+- **1. 정의 (1줄)**: 애플·구글·아마존·삼성 등이 참여하는 CSA가 제정한 IPv6 기반 통합 스마트홈 표준이다.
 - **2. 구성도 (네모 3개)**: `[스마트홈 기기]  →  [Matter·IPv6·공통 데이터모델]  →  [멀티벤더 상호운용]`
 - **3. 키워드 (3개)**: `Matter(매터)` · `CSA` · `IPv6`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/matter-smart-home-standard" >}})
@@ -375,7 +375,7 @@ draft: false
 <details>
 <summary><strong>36. [C] 차등적 맨체스터 부호화</strong></summary>
 
-- **1. 정의 3어절**: `목적: 극성반전 강인성` · `수단: 0과 1을 상대적` · `유형: 개념`
+- **1. 정의 (1줄)**: 비트 구간 중앙이 아니라 구간 시작(경계) 시점의 전이 여부로 0과 1을 상대적으로 구분하는 디지털 부호화 방식이다.
 - **2. 구성도 (네모 3개)**: `[중앙전이]  →  [경계전이]  →  [극성반전 강인성]`
 - **3. 키워드 (3개)**: `자체동기화(Self-clocking)` · `극성 독립성` · `DC 성분 제거`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/differential-manchester-encoding" >}})
@@ -385,7 +385,7 @@ draft: false
 <details>
 <summary><strong>37. [C] 채널용량과 샤논 정리</strong></summary>
 
-- **1. 정의 3어절**: `목적: 정보 전송 속도 정의` · `수단: C=B×log₂·소스코딩/채널코딩` · `유형: 정리`
+- **1. 정의 (1줄)**: 잡음이 있는 채널에서 달성 가능한 최대 정보 전송 속도(채널 용량)를 정의하는 정보이론의 기본 정리이다.
 - **2. 구성도 (네모 3개)**: `[대역폭 B·SNR]  →  [C=B log₂(1+S/N)]  →  [이론적 최대 전송률]`
 - **3. 키워드 (3개)**: `C=B×log₂(1+S/N)` · `소스코딩/채널코딩/정보용량 정리` · `Shannon Limit`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/shannon-channel-capacity" >}})
@@ -395,7 +395,7 @@ draft: false
 <details>
 <summary><strong>38. [C] 회선교환과 패킷교환</strong></summary>
 
-- **1. 정의 3어절**: `목적: 2대 교환 방식이다` · `수단: 전용회선 예약·가상회선 vs 데이터그램` · `유형: 개념`
+- **1. 정의 (1줄)**: 통신망에서 경로와 대역폭을 할당하는 2대 교환 방식이다. 통신 전 전용 물리 경로를 예약하는 회선교환(Circuit)과, 데이터를 패킷 단위로 분할해 동적으로 공유 전달하는 패킷교환(Packet)으로 나뉜다.
 - **2. 구성도 (네모 3개)**: `[회선교환]  ↔  [패킷교환]  →  [비교축: 대역폭·지연·신뢰성]`
 - **3. 키워드 (3개)**: `전용회선 예약` · `가상회선 vs 데이터그램` · `실시간 트래픽`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/circuit-packet-switching" >}})
