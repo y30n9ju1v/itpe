@@ -325,6 +325,81 @@ def is_comparison_topic(title: str, comparison: str) -> bool:
     return bool(comparison.strip()) and (explicit or paired_korean)
 
 
+def compact_cue_phrase(text: str, max_len: int = 24) -> str:
+    s = strip_md_inline(text)
+    s = re.sub(r"\s*\([^)]*\)", "", s).strip()
+    s = re.sub(r"^[^가-힣A-Za-z0-9]+|[^가-힣A-Za-z0-9]+$", "", s).strip()
+    s = re.sub(r"^(?:을|를|이|가|은|는|의|에|로|으로|와|과)\s+", "", s).strip()
+    s = re.sub(r"(?:을|를|이|가|은|는|의|에|로|으로|와|과|하는|하기|위해|위하여|기반으로|통해|활용해|이용해)$", "", s).strip()
+    if len(s) > max_len:
+        for sep in (", ", "·", "/", " 및 ", " "):
+            if sep in s:
+                parts = [p.strip() for p in s.split(sep) if p.strip()]
+                acc = ""
+                for p in parts:
+                    cand = f"{acc}{sep}{p}" if acc else p
+                    if len(cand) <= max_len:
+                        acc = cand
+                    else:
+                        break
+                if acc and len(acc) >= 3:
+                    s = acc
+                    break
+    if len(s) > max_len:
+        # Cut cleanly at word boundary rather than mid-syllable when possible
+        cut = s[:max_len]
+        sp = cut.rfind(" ")
+        s = cut[:sp].rstrip("·/,- ") if sp >= 6 else cut.rstrip("·/,- ")
+    s = re.sub(r"^(?:을|를|이|가|은|는|의|에|로|으로|와|과)\s+", "", s).strip()
+    s = re.sub(r"(?:을|를|이|가|은|는|의|에|로|으로|와|과)$", "", s).strip()
+    return s
+
+
+def build_definition_cues(defn: str, box3: str, kws: list[str]) -> str:
+    """Build Option-A 3-cue assembly hint (목적 · 수단 · 유형) without duplicating ring-note prose."""
+    raw = strip_md_inline(defn)
+    box_parts = [p.strip(" []") for p in re.split(r"\s*(?:→|↔)\s*", box3) if p.strip()]
+    is_compare = "↔" in box3
+
+    # 1. 목적/맥락: prefer clean outcome box (non-generic), else regex goal phrase
+    purpose = ""
+    if len(box_parts) >= 3 and box_parts[-1] not in ("선택·적용 기준", "적용 기준"):
+        purpose = compact_cue_phrase(box_parts[-1], max_len=24)
+    if not purpose and len(box_parts) >= 1:
+        if is_compare:
+            purpose = f"{compact_cue_phrase(box_parts[0], 11)} vs {compact_cue_phrase(box_parts[1], 11)}"
+        else:
+            raw_clean = re.sub(r"\s*\([^)]*\)", "", raw).strip()
+            m_purpose = re.search(
+                r"(?:^|[.,]\s*|\s)([가-힣A-Za-z0-9·/]+(?:\s+[가-힣A-Za-z0-9·/]+){0,3})\s*(?:을|를)?\s*(?:위해|위하여|목적으로)",
+                raw_clean,
+            )
+            if m_purpose:
+                purpose = compact_cue_phrase(m_purpose.group(1), max_len=24)
+    if not purpose and box_parts:
+        purpose = compact_cue_phrase(box_parts[-1], max_len=24)
+
+    # 2. 핵심 수단: prefer middle box (distinct from purpose), else top keyword
+    means = ""
+    if len(box_parts) >= 2 and not is_compare:
+        cand = compact_cue_phrase(box_parts[1], max_len=24)
+        if cand and cand != purpose:
+            means = cand
+    if not means and kws:
+        for k in kws:
+            cand = compact_cue_phrase(k, max_len=24)
+            if cand and cand != purpose:
+                means = cand
+                break
+    if not means:
+        means = compact_cue_phrase(box_parts[0] if box_parts else "", max_len=24)
+
+    # 3. 유형 cue
+    kind = definition_kind(raw)
+
+    return f"`목적: {purpose}` · `수단: {means}` · `유형: {kind}`"
+
+
 def build_three_box_diagram(card: dict, keywords: list[str]) -> str:
     title = card.get("doc_title") or card.get("title", "")
     comp_text = card.get("components", "")
@@ -431,7 +506,7 @@ def main():
             f"# {cat_name} — 3줄 앵커노트 ({len(cards)}개)",
             "",
             f"> **분포**: **A급 {cat_tiers['A']}개** · B급 {cat_tiers['B']}개 · C급 {cat_tiers['C']}개  ",
-            "> **사용법**: 토픽명만 보고 빈 종이에 **① 정의 1줄 ② 구성도(네모 3개) ③ 키워드 3개**를 **2분 안에** 먼저 적은 뒤 펼쳐서 확인하세요.",
+            "> **사용법**: 토픽명만 보고 빈 종이에 **① 정의 3어절(목적·수단·유형) ② 구성도(네모 3개) ③ 키워드 3개**를 **2분 안에** 먼저 적은 뒤 펼쳐서 확인하세요. *(완성형 정의 문장과 두음은 링노트에서 반복 암기)*",
             "",
         ]
 
@@ -461,23 +536,17 @@ def main():
                     raise ValueError(f"anchor keywords must contain exactly 3 items: {c['id']}")
                 kw_disp = " · ".join(f"`{k}`" for k in kws) if kws else "-"
                 box3 = override.get("diagram") or build_three_box_diagram(c, kws)
-                if len(defn) > MAX_RECOMMENDED_DEFINITION_LEN:
-                    quality_warnings.append(
-                        f"{c['id']}: definition is {len(defn)} chars "
-                        f"(recommended <= {MAX_RECOMMENDED_DEFINITION_LEN})"
-                    )
-                mnem = first_mnemonic_line(c.get("mnemonics") or [])
+                def_source = override.get("definition") or one_line_definition(c.get("definition", ""))
+                def_cues = build_definition_cues(def_source, box3, kws)
                 relref_path = sanitize_relref_path(c.get("doc_url", ""), c.get("source_file", ""), cat_id)
 
                 lines.append("<details>")
                 lines.append(f"<summary><strong>{idx_num:02d}. [{tier}] {title_disp}</strong></summary>")
                 lines.append("")
-                lines.append(f"- **1. 정의 (1줄)**: {defn}")
+                lines.append(f"- **1. 정의 3어절**: {def_cues}")
                 lines.append(f"- **2. 구성도 (네모 3개)**: `{box3}`")
                 lines.append(f"- **3. 키워드 (3개)**: {kw_disp}")
-                if mnem:
-                    lines.append(f"- **두음 힌트**: {mnem}")
-                lines.append(f"- **상세 학습**: [서브노트 원문 보기]({{{{< relref \"{relref_path}\" >}}}})")
+                lines.append(f"- **원문**: [서브노트 보기]({{{{< relref \"{relref_path}\" >}}}})")
                 lines.append("")
                 lines.append("</details>")
                 lines.append("")
@@ -503,10 +572,11 @@ def main():
         "",
         "어떤 토픽이 나오든 생각하지 말고 아래 **3칸만** 먼저 빈 종이에 채운 뒤, 토픽을 클릭해 정답 앵커를 펼쳐 보세요.",
         "",
-        "1. **정의 (1줄)**: `[배경/목적]`을 위해 `[핵심 기술/수단]`을 활용하여 `[기대효과]`를 달성하는 `[개념/체계]`",
-        "2. **구성도 (네모 3개)**: `[입력/환경] → [핵심 처리/엔진] → [출력/활용]` *(비교형은 `↔` 관계 허용)*",
+        "1. **정의 3어절 (조립 힌트)**: `목적` · `수단` · `유형` 3어절만 보고 내 말로 1문장 조립 *(완성 문장·두음은 링노트 담당)*",
+        "2. **구성도 (네모 3개)**: `[입력/환경] → [핵심 처리/엔진] → [출력/활용]` *(비교형은 `↔` 관계 허용 — 앵커노트의 핵심!)*",
         "3. **키워드 (3개)**: 채점자가 찾을 핵심 기술 용어 3개만 던져놓기 *(문장으로 안 써도 됨)*",
         "",
+        "> **링노트와의 역할 분담**: **링노트** = 눈으로 외우는 암기장(`정의·키워드·두음`) / **앵커노트** = 2분 백지 착화 훈련장(`3어절·네모 3개 구성도·키워드 3개`).  ",
         "> **규칙**: 이 3칸을 채우고 나면 그제야 각 키워드를 한 줄씩 설명하며 본문을 늘립니다. 피곤한 날에는 **이 3칸만 채우고 덮어도 오늘의 출력 습관은 성공**입니다.",
         "",
         "## 영역별 앵커노트 목록",
