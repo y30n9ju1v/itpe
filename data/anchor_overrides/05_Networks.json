@@ -1,0 +1,58 @@
+{
+  "overrides": {
+    "05_Networks_cellular-slicing-sba": {
+      "diagram": "[eMBB·URLLC·mMTC 요구]  →  [SBA Core·Slice·MEC]  →  [서비스별 가상망]"
+    },
+    "05_Networks_ai-native-6g-tactile-internet": {
+      "diagram": "[센싱·초저지연 요구]  →  [AI-Native 6G·Digital Twin]  →  [촉각·실감 서비스]"
+    },
+    "05_Networks_hdlc-protocol": {
+      "diagram": "[상위 데이터]  →  [Flag·Address·Control·FCS]  →  [동기식 링크 전송]"
+    },
+    "05_Networks_osi-tcp-handshake": {
+      "diagram": "[응용 데이터]  →  [OSI/TCP-IP 캡슐화·Handshake]  →  [세션·신뢰 전송]"
+    },
+    "05_Networks_open-ran-architecture": {
+      "diagram": "[RU·DU·CU 분리]  →  [O-RAN Open Interface·RIC]  →  [멀티벤더·지능화 RAN]"
+    },
+    "05_Networks_routing-protocol": {
+      "diagram": "[네트워크 토폴로지]  →  [RIP·OSPF·IS-IS / BGP]  →  [최적경로·라우팅표]"
+    },
+    "05_Networks_qos-architecture": {
+      "diagram": "[트래픽·SLA 요구]  →  [분류·큐잉·IntServ·DiffServ]  →  [지연·손실·대역폭 보장]"
+    },
+    "05_Networks_wifi7-standard": {
+      "diagram": "[밀집·고속 무선 요구]  →  [320MHz·4K-QAM·MLO]  →  [고처리량·저지연·신뢰성]"
+    },
+    "05_Networks_zsm-ibn-autonomous-network": {
+      "diagram": "[비즈니스 Intent]  →  [IBN 번역·ZSM 폐루프 자동화]  →  [자율운영·최적화]"
+    },
+    "05_Networks_subnetting-vlsm": {
+      "diagram": "[주소공간·호스트 요구]  →  [Subnetting·VLSM·CIDR]  →  [주소절약·경로요약]"
+    },
+    "05_Networks_sdn-nfv-architecture": {
+      "diagram": "[서비스·정책 요구]  →  [SDN Controller·NFV MANO]  →  [프로그래머블 가상망]"
+    },
+    "05_Networks_adhoc-manet-routing": {
+      "diagram": "[인프라 없는 이동노드]  →  [AODV·DSR·OLSR 경로탐색]  →  [동적 MANET 연결]"
+    },
+    "05_Networks_network-protocol-basics": {
+      "diagram": "[송신 데이터]  →  [Syntax·Semantics·Timing·캡슐화]  →  [계층 간 통신]"
+    },
+    "05_Networks_shannon-channel-capacity": {
+      "diagram": "[대역폭 B·SNR]  →  [C=B log₂(1+S/N)]  →  [이론적 최대 전송률]"
+    },
+    "05_Networks_modbus-protocol": {
+      "diagram": "[Master 요청]  →  [MODBUS Function·Register]  →  [Slave 응답·제어]"
+    },
+    "05_Networks_matter-smart-home-standard": {
+      "diagram": "[스마트홈 기기]  →  [Matter·IPv6·공통 데이터모델]  →  [멀티벤더 상호운용]"
+    },
+    "05_Networks_transport-tcp-udp-sctp": {
+      "diagram": "[TCP: 신뢰·연결]  ↔  [UDP: 저지연·비연결]  ↔  [SCTP: 멀티스트림]"
+    },
+    "05_Networks_poe-power-over-ethernet": {
+      "diagram": "[PSE 탐지·분류]  →  [Ethernet 전력·데이터 전송]  →  [PD 수전·동작]"
+    }
+  }
+}

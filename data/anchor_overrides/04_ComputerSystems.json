@@ -1,0 +1,82 @@
+{
+  "overrides": {
+    "04_ComputerSystems_ai-datacenter-infra": {
+      "diagram": "[GPU·NPU 클러스터]  →  [고속 패브릭·DCI·냉각]  →  [대규모 AI 학습·추론]"
+    },
+    "04_ComputerSystems_cpu-addressing-mode": {
+      "diagram": "[명령어·Operand]  →  [직접·간접·인덱스 주소지정]  →  [유효주소·데이터 접근]"
+    },
+    "04_ComputerSystems_hbm-cxl-pim": {
+      "diagram": "[HBM: 대역폭]  ↔  [CXL: 메모리 공유]  ↔  [PIM: 연산 이동]"
+    },
+    "04_ComputerSystems_parallel-computing-npu": {
+      "diagram": "[병렬 워크로드]  →  [SIMD·GPU·NPU MAC Array]  →  [처리량·전력효율]"
+    },
+    "04_ComputerSystems_nonvolatile-memory-rom-fram-ssd": {
+      "diagram": "[ROM·Flash]  ↔  [FRAM·차세대 NVM]  ↔  [SSD·FTL]"
+    },
+    "04_ComputerSystems_server-network-redundancy": {
+      "diagram": "[장애 감지]  →  [L4·HA·네트워크 이중화]  →  [Failover·서비스 연속성]"
+    },
+    "04_ComputerSystems_os-scheduling": {
+      "diagram": "[CPU 스케줄링]  ↔  [디스크 스케줄링]  ↔  [실시간 스케줄링]"
+    },
+    "04_ComputerSystems_dual-mode-privilege-ring": {
+      "diagram": "[User·Kernel Mode]  →  [Protection Ring·권한검사]  →  [격리·시스템 보호]"
+    },
+    "04_ComputerSystems_dr-strategy-availability": {
+      "diagram": "[RTO·RPO·업무등급]  →  [Pilot·Warm·Active-Active]  →  [가용성·비용 최적화]"
+    },
+    "04_ComputerSystems_tree-algorithms-btree-avl": {
+      "diagram": "[탐색·정렬 요구]  →  [B-Tree·이진순회·AVL]  →  [균형·접근성능]"
+    },
+    "04_ComputerSystems_ipc-system-call": {
+      "diagram": "[사용자 프로세스]  →  [IPC·System Call·Kernel]  →  [통신·자원서비스]"
+    },
+    "04_ComputerSystems_os-synchronization": {
+      "diagram": "[공유자원·임계영역]  →  [Mutex·Semaphore·Monitor]  →  [경쟁·교착 방지]"
+    },
+    "04_ComputerSystems_deadlock-banker": {
+      "diagram": "[상호배제·점유대기·비선점·환형대기]  →  [은행가 안전성 검사]  →  [교착 예방·회피]"
+    },
+    "04_ComputerSystems_algorithm-design-paradigms": {
+      "diagram": "[문제 구조]  →  [분할정복·DP·탐욕·백트래킹]  →  [DFS·BFS·해 선택]"
+    },
+    "04_ComputerSystems_shortest-path-mst": {
+      "diagram": "[가중 그래프]  →  [Dijkstra·Bellman-Ford / Kruskal·Prim]  →  [최단경로·MST]"
+    },
+    "04_ComputerSystems_k8s-virtualization": {
+      "diagram": "[컨테이너 이미지]  →  [K8s Control Plane·Worker]  →  [배포·확장·복구]"
+    },
+    "04_ComputerSystems_pipeline-hazard": {
+      "diagram": "[명령어 파이프라인]  →  [구조·데이터·제어 Hazard]  →  [Forwarding·Stall·예측]"
+    },
+    "04_ComputerSystems_memory-areas-dynamic-allocation": {
+      "diagram": "[Code·Data·Heap·Stack]  →  [malloc/new·GC]  →  [누수·단편화 관리]"
+    },
+    "04_ComputerSystems_risc-v-isa": {
+      "diagram": "[Base ISA]  →  [모듈형 Extension]  →  [개방형 CPU 생태계]"
+    },
+    "04_ComputerSystems_raid-storage": {
+      "diagram": "[Disk·데이터]  →  [Striping·Mirroring·Parity]  →  [성능·가용성·용량]"
+    },
+    "04_ComputerSystems_hw-sizing-guideline": {
+      "diagram": "[업무량·사용자·TPS]  →  [CPU·메모리·디스크 산정]  →  [보정·최종 사양]"
+    },
+    "04_ComputerSystems_cache-coherence": {
+      "diagram": "[멀티코어 사설 Cache]  →  [Snooping·Directory·MESI]  →  [공유데이터 일관성]"
+    },
+    "04_ComputerSystems_tcam-content-addressable-memory": {
+      "diagram": "[검색 Key]  →  [TCAM 0·1·X 병렬매칭]  →  [최장일치·고속 라우팅]"
+    },
+    "04_ComputerSystems_memory-hierarchy-wall": {
+      "diagram": "[Register·Cache·DRAM·Storage]  →  [CPU-메모리 성능격차]  →  [HBM·CXL·PIM 완화]"
+    },
+    "04_ComputerSystems_sorting-algorithms": {
+      "diagram": "[정렬 대상·규모]  →  [선택·삽입·퀵 정렬]  →  [시간·공간 복잡도 비교]"
+    },
+    "04_ComputerSystems_storage-types-block-file-object": {
+      "diagram": "[Block: 볼륨]  ↔  [File: 계층경로]  ↔  [Object: 메타데이터]"
+    }
+  }
+}

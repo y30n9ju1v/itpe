@@ -1,0 +1,70 @@
+{
+  "overrides": {
+    "02_SoftwareEngineering_ai-sw-testing": {
+      "diagram": "[AI 모델·입력]  →  [메타모픽·커버리지·강건성]  →  [품질·안전 검증]"
+    },
+    "02_SoftwareEngineering_devsecops-security-quality": {
+      "diagram": "[코드·빌드]  →  [SAST·SCA·DAST 보안게이트]  →  [배포·운영 보안]"
+    },
+    "02_SoftwareEngineering_ismp-isp": {
+      "diagram": "[ISP·EA 전사전략]  →  [ISMP 요건·기능점수]  →  [RFP·사업발주]"
+    },
+    "02_SoftwareEngineering_devops-sre-platform": {
+      "diagram": "[DevOps 전달흐름]  →  [SRE 신뢰성·SLO]  →  [IDP 셀프서비스]"
+    },
+    "02_SoftwareEngineering_composition-over-inheritance": {
+      "diagram": "[상속: is-a·강결합]  ↔  [조합: has-a·위임]  →  [유연한 재사용]"
+    },
+    "02_SoftwareEngineering_agile-sw-development": {
+      "diagram": "[제품 백로그]  →  [스프린트·데일리스크럼]  →  [증분·리뷰·피드백]"
+    },
+    "02_SoftwareEngineering_mlops-devops": {
+      "diagram": "[DevOps: CI·CD]  ↔  [MLOps: CI·CD·CT]  →  [모델 운영·확장]"
+    },
+    "02_SoftwareEngineering_msa-architecture": {
+      "diagram": "[API Gateway]  →  [독립 서비스·개별 DB]  →  [개별 배포·확장]"
+    },
+    "02_SoftwareEngineering_uml-behavior-diagrams": {
+      "diagram": "[Activity: 업무흐름]  ↔  [State: 상태전이]  ↔  [Use Case: 상호작용]"
+    },
+    "02_SoftwareEngineering_information-hiding": {
+      "diagram": "[복잡한 문제]  →  [추상화·은닉·단계적분해]  →  [모듈화·유지보수성]"
+    },
+    "02_SoftwareEngineering_opensource-license-sbom": {
+      "diagram": "[라이선스 변경·취약점]  →  [SBOM 생성·추적]  →  [공급망 위험 통제]"
+    },
+    "02_SoftwareEngineering_sw-refactoring-badsmells": {
+      "diagram": "[코드 악취 탐지]  →  [동작 보존 리팩토링]  →  [가독성·유지보수성]"
+    },
+    "02_SoftwareEngineering_mcdc-coverage": {
+      "diagram": "[복합 조건·결정식]  →  [MCDC 독립영향 검증]  →  [n+1 테스트케이스]"
+    },
+    "02_SoftwareEngineering_mccabe-complexity": {
+      "diagram": "[제어흐름그래프]  →  [V(G)=E-N+2P]  →  [독립경로·최소 테스트]"
+    },
+    "02_SoftwareEngineering_uml-design-pattern": {
+      "diagram": "[UML 모델링]  →  [생성·구조·행위 패턴]  →  [유연한 설계·재사용]"
+    },
+    "02_SoftwareEngineering_solid-principles": {
+      "diagram": "[SRP·OCP]  →  [LSP·ISP]  →  [DIP·DI]"
+    },
+    "02_SoftwareEngineering_deployment-strategy": {
+      "diagram": "[신규 버전]  →  [Rolling·Blue/Green·Canary]  →  [점진 전환·롤백]"
+    },
+    "02_SoftwareEngineering_performance-testing-littlelaw": {
+      "diagram": "[목표 동시사용자·응답시간]  →  [L=λW·부하테스트]  →  [필요 TPS·병목 검증]"
+    },
+    "02_SoftwareEngineering_sw-architecture-styles": {
+      "diagram": "[품질속성·요구]  →  [계층·파이프·MVC·MSA]  →  [스타일 선택·트레이드오프]"
+    },
+    "02_SoftwareEngineering_configuration-management-baseline": {
+      "diagram": "[형상항목·변경요청]  →  [CCB·버전통제]  →  [기준선·무결성·추적성]"
+    },
+    "02_SoftwareEngineering_agile-estimation": {
+      "diagram": "[사용자 스토리]  →  [Planning Poker·Story Point]  →  [Velocity·일정 예측]"
+    },
+    "02_SoftwareEngineering_super-app-mini-app": {
+      "diagram": "[Super App 플랫폼]  →  [Mini App·공통 API]  →  [통합 생태계·확장]"
+    }
+  }
+}

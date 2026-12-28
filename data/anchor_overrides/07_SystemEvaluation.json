@@ -1,0 +1,13 @@
+{
+  "overrides": {
+    "07_SystemEvaluation_system-availability": {
+      "diagram": "[고장·복구 시간]  →  [MTTF·MTTR·MTBF·가용도]  →  [직렬·병렬 신뢰성 설계]"
+    },
+    "07_SystemEvaluation_e-government-performance-metrics": {
+      "diagram": "[정보화사업 목표·비용]  →  [효과성·효율성·운영지표]  →  [평가·개선·예산 환류]"
+    },
+    "07_SystemEvaluation_littles-amdahl-law": {
+      "diagram": "[부하·병렬화 조건]  →  [Little L=λW / Amdahl 가속비]  →  [용량·성능 한계 예측]"
+    }
+  }
+}

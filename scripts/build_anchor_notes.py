@@ -19,8 +19,11 @@ from pathlib import Path
 
 WORKSPACE_ROOT = Path(__file__).resolve().parent.parent
 DATA_JSON = WORKSPACE_ROOT / "static" / "flashcards" / "data.json"
+ANCHOR_OVERRIDES_JSON = WORKSPACE_ROOT / "data" / "anchor_overrides.json"
+ANCHOR_OVERRIDES_DIR = WORKSPACE_ROOT / "data" / "anchor_overrides"
 SUBNOTES_DIR = WORKSPACE_ROOT / "content" / "docs" / "subnotes"
 OUT_DIR = WORKSPACE_ROOT / "content" / "docs" / "anchor-notes"
+MAX_RECOMMENDED_DEFINITION_LEN = 90
 
 CAT_META = {
     "01_InfoStrategy": ("정보전략 및 관리", "1개 사업 스토리(기획→발주→수행→검증→운영→재해) 기반 전략·관리 토픽"),
@@ -51,6 +54,27 @@ def load_subnote_priority(source_file: str) -> str:
         if m:
             return m.group(1)
     return "B"
+
+
+def load_anchor_overrides() -> dict[str, dict]:
+    """Load hand-curated anchor fields for topics where extraction loses meaning."""
+    paths = []
+    if ANCHOR_OVERRIDES_JSON.exists():
+        paths.append(ANCHOR_OVERRIDES_JSON)
+    if ANCHOR_OVERRIDES_DIR.exists():
+        paths.extend(sorted(ANCHOR_OVERRIDES_DIR.glob("*.json")))
+
+    merged = {}
+    for path in paths:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        overrides = data.get("overrides", data)
+        if not isinstance(overrides, dict):
+            raise ValueError(f"Anchor overrides must be an object: {path}")
+        duplicates = sorted(set(merged) & set(overrides))
+        if duplicates:
+            raise ValueError(f"Duplicate anchor override ids in {path}: {', '.join(duplicates)}")
+        merged.update(overrides)
+    return merged
 
 
 def strip_md_inline(text: str) -> str:
@@ -86,6 +110,86 @@ def one_line_definition(defn: str, max_len: int = 165) -> str:
     if len(parts) >= 2 and len(first) + 1 + len(parts[1]) <= max_len + 20:
         return f"{first} {parts[1]}".strip()
     return first
+
+
+def korean_topic_particle(text: str) -> str:
+    """Return 은/는 from the visible final character of a topic label."""
+    cleaned = re.sub(r"[^0-9A-Za-z가-힣]", "", text)
+    if not cleaned:
+        return "는"
+    ch = cleaned[-1]
+    if "가" <= ch <= "힣":
+        return "은" if (ord(ch) - ord("가")) % 28 else "는"
+    if ch.isdigit():
+        return "은" if ch in "013678" else "는"
+    if ch.upper() in "MNLRFSX":
+        return "은"
+    return "는"
+
+
+def definition_kind(defn: str) -> str:
+    kinds = (
+        "아키텍처", "프레임워크", "방법론", "알고리즘", "메커니즘", "품질모델",
+        "관리체계", "평가체계", "보안모델", "분류체계", "프로토콜", "패러다임", "체계",
+        "프로세스", "메트릭", "가이드라인", "전략", "원칙", "표준", "제도",
+        "모델", "구조", "기법", "기술", "활동", "도구", "개념",
+    )
+    tail = strip_md_inline(defn)[-45:]
+    matches = [(tail.rfind(kind), kind) for kind in kinds if kind in tail]
+    if matches:
+        return max(matches)[1]
+    return "개념"
+
+
+def compact_definition_keyword(keyword: str, max_len: int = 24) -> str:
+    label = strip_md_inline(keyword)
+    label = re.sub(r"\s*\([^)]*\)", "", label).strip()
+    label = re.sub(r"\s+vs\.?\s+", "/", label, flags=re.I)
+    chunks = [part.strip() for part in re.split(r"\s*/\s*", label) if part.strip()]
+    if len(chunks) > 2:
+        label = "/".join(chunks[:2])
+    if len(label) > max_len and "·" in label:
+        parts = [part.strip() for part in label.split("·") if part.strip()]
+        label = "·".join(parts[:2])
+    if len(label) > max_len:
+        words = label.split()
+        if len(words) > 1:
+            label = " ".join(words[:2])
+    if len(label) > max_len:
+        return ""
+    return label
+
+
+def compact_anchor_definition(title: str, keywords: list[str], defn: str) -> str:
+    """Create a writable <=90-char definition instead of cutting prose with an ellipsis."""
+    short_title = re.sub(r"\s*\([^)]*\)", "", title).strip()
+    if len(short_title) > 38:
+        for sep in (":", "—", ",", " 및 "):
+            if sep in short_title:
+                candidate = short_title.split(sep, 1)[0].strip()
+                if len(candidate) >= 8:
+                    short_title = candidate
+                    break
+    if len(short_title) > 42:
+        short_title = short_title[:42].rstrip("·/,- ")
+
+    compact_keywords = []
+    for keyword in keywords:
+        label = compact_definition_keyword(keyword)
+        if label and label not in compact_keywords:
+            compact_keywords.append(label)
+    keyword_phrase = "·".join(compact_keywords[:2])
+    kind = definition_kind(defn)
+    particle = korean_topic_particle(short_title)
+    compact = f"{short_title}{particle} {keyword_phrase} 등을 핵심으로 하는 {kind}이다."
+    if len(compact) <= MAX_RECOMMENDED_DEFINITION_LEN:
+        return compact
+
+    keyword_phrase = compact_keywords[0]
+    compact = f"{short_title}{particle} {keyword_phrase} 중심의 {kind}이다."
+    if len(compact) <= MAX_RECOMMENDED_DEFINITION_LEN:
+        return compact
+    return f"{short_title}{particle} 핵심 요소와 적용 관계를 구조화한 {kind}이다."
 
 
 def clean_box_label(raw: str, max_len: int = 20) -> str:
@@ -193,20 +297,51 @@ def extract_comparison_sides(comp_text: str) -> list[str]:
     return sides
 
 
+def extract_concept_diagram_labels(concept_diagram: str) -> list[str]:
+    """Extract the semantic start/middle/end labels from a subnote concept diagram."""
+    if not concept_diagram:
+        return []
+    labels = []
+    for raw in re.findall(r"\[([^\[\]\n]{2,80})\]", concept_diagram):
+        lbl = clean_box_label(raw, max_len=20)
+        if not lbl or lbl in labels:
+            continue
+        if lbl.lower() in ("yes", "no", "true", "false"):
+            continue
+        labels.append(lbl)
+
+    if len(labels) <= 3:
+        return labels
+
+    # Preserve the whole story even when the source diagram has many detailed steps.
+    middle_idx = len(labels) // 2
+    selected = [labels[0], labels[middle_idx], labels[-1]]
+    return list(dict.fromkeys(selected))
+
+
+def is_comparison_topic(title: str, comparison: str) -> bool:
+    explicit = bool(re.search(r"\bvs\.?\b|비교|대비|차이|&", title, re.I))
+    paired_korean = bool(re.search(r"\S+(?:와|과)\s+\S+", title))
+    return bool(comparison.strip()) and (explicit or paired_korean)
+
+
 def build_three_box_diagram(card: dict, keywords: list[str]) -> str:
     title = card.get("doc_title") or card.get("title", "")
     comp_text = card.get("components", "")
     cmp_text = card.get("comparison", "")
-    is_compare = bool(re.search(r"\bvs\b|비교|대비", title, re.I))
+    is_compare = is_comparison_topic(title, cmp_text)
 
-    labels = extract_comp_labels(comp_text)
     if is_compare:
         sides = extract_comparison_sides(cmp_text)
         if len(sides) == 2:
-            third = labels[0] if (labels and labels[0] not in sides) else (clean_box_label(keywords[0], 16) if keywords else "적용 기준")
-            if third in sides:
-                third = "선택·적용 기준"
-            return f"[{sides[0]}]  ↔  [{sides[1]}]  →  [{third}]"
+            return f"[{sides[0]}]  ↔  [{sides[1]}]  →  [선택·적용 기준]"
+
+    labels = extract_concept_diagram_labels(card.get("concept_diagram", ""))
+    for label in extract_comp_labels(comp_text):
+        if len(labels) >= 3:
+            break
+        if label not in labels:
+            labels.append(label)
 
     # Fill up to 3 labels cleanly from keywords if components had fewer than 3
     for kw in keywords:
@@ -253,7 +388,10 @@ def sanitize_relref_path(doc_url: str, source_file: str, cat_id: str) -> str:
 
 def main():
     data = json.loads(DATA_JSON.read_text(encoding="utf-8"))
+    anchor_overrides = load_anchor_overrides()
     OUT_DIR.mkdir(parents=True, exist_ok=True)
+    used_override_ids = set()
+    quality_warnings = []
 
     by_cat: dict[str, list[dict]] = defaultdict(list)
     total_tiers = Counter()
@@ -311,13 +449,23 @@ def main():
             ])
             for c in t_cards:
                 idx_num += 1
+                override = anchor_overrides.get(c["id"], {})
+                if override:
+                    used_override_ids.add(c["id"])
                 title = (c.get("doc_title") or c.get("title", "")).strip()
                 # Escape HTML inside summary safely (keep Korean/symbols readable)
                 title_disp = title.replace("<", "&lt;").replace(">", "&gt;")
-                defn = one_line_definition(c.get("definition", ""))
-                kws = extract_keywords(c.get("keywords", ""), n=3)
+                defn = override.get("definition") or one_line_definition(c.get("definition", ""))
+                kws = override.get("keywords") or extract_keywords(c.get("keywords", ""), n=3)
+                if not isinstance(kws, list) or len(kws) != 3:
+                    raise ValueError(f"anchor keywords must contain exactly 3 items: {c['id']}")
                 kw_disp = " · ".join(f"`{k}`" for k in kws) if kws else "-"
-                box3 = build_three_box_diagram(c, kws)
+                box3 = override.get("diagram") or build_three_box_diagram(c, kws)
+                if len(defn) > MAX_RECOMMENDED_DEFINITION_LEN:
+                    quality_warnings.append(
+                        f"{c['id']}: definition is {len(defn)} chars "
+                        f"(recommended <= {MAX_RECOMMENDED_DEFINITION_LEN})"
+                    )
                 mnem = first_mnemonic_line(c.get("mnemonics") or [])
                 relref_path = sanitize_relref_path(c.get("doc_url", ""), c.get("source_file", ""), cat_id)
 
@@ -380,6 +528,15 @@ def main():
     idx_file = OUT_DIR / "_index.md"
     idx_file.write_text("\n".join(idx_lines), encoding="utf-8")
     print(f"Wrote {idx_file.relative_to(WORKSPACE_ROOT)} (total={total_count}, tiers={dict(total_tiers)})")
+
+    unused_override_ids = sorted(set(anchor_overrides) - used_override_ids)
+    if unused_override_ids:
+        raise ValueError(f"Unused anchor override ids: {', '.join(unused_override_ids)}")
+    print(f"Applied {len(used_override_ids)} hand-curated anchor overrides")
+    if quality_warnings:
+        warning_counts = Counter(warning.split(":", 1)[0].split("_", 1)[0] for warning in quality_warnings)
+        summary = ", ".join(f"{category}={count}" for category, count in sorted(warning_counts.items()))
+        print(f"Definition length review needed: {len(quality_warnings)} topic(s) ({summary})")
 
 
 if __name__ == "__main__":

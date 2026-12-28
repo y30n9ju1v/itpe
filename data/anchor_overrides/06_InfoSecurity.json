@@ -1,0 +1,83 @@
+{
+  "overrides": {
+    "06_InfoSecurity_ai-adversarial-attacks": {
+      "diagram": "[분산 원본데이터]  →  [로컬학습·Secure Aggregation]  →  [글로벌모델·프라이버시]"
+    },
+    "06_InfoSecurity_ai-privacy-biometric-threats": {
+      "diagram": "[수집·학습·추론 생애주기]  →  [재식별·생체·딥페이크 위협]  →  [PET·동의·통제]"
+    },
+    "06_InfoSecurity_mcp-security": {
+      "diagram": "[Host·Client·Server·Tool]  →  [Prompt·권한·공급망 공격]  →  [격리·승인·검증]"
+    },
+    "06_InfoSecurity_ciphertext-attack-hash-function": {
+      "diagram": "[암호문·해시 저장값]  →  [COA·KPA·CPA·Rainbow]  →  [Salt·반복·강한 해시]"
+    },
+    "06_InfoSecurity_pet-privacy-enhancing-technology": {
+      "diagram": "[개인·민감 데이터]  →  [가명·DP·동형암호·합성데이터]  →  [활용·프라이버시 균형]"
+    },
+    "06_InfoSecurity_digital-forensics-principles": {
+      "diagram": "[현장 식별·수집]  →  [무결성·연계보관·분석]  →  [재현·보고·법정 제출]"
+    },
+    "06_InfoSecurity_owasp-top10-security": {
+      "diagram": "[웹 입력·인증·권한]  →  [OWASP 취약점·공격]  →  [Secure Coding·WAF·검증]"
+    },
+    "06_InfoSecurity_digital-envelope-dual-signature": {
+      "diagram": "[원문·세션키·다이제스트]  →  [전자봉투·이중서명]  →  [기밀성·무결성·부인방지]"
+    },
+    "06_InfoSecurity_information-security-cia-goals": {
+      "diagram": "[기밀성 C]  ↔  [무결성 I]  ↔  [가용성 A]"
+    },
+    "06_InfoSecurity_zero-trust-architecture": {
+      "diagram": "[사용자·기기·요청]  →  [PE·PA·PEP 지속검증]  →  [최소권한·세션 통제]"
+    },
+    "06_InfoSecurity_pki-digital-signature": {
+      "diagram": "[원문·개인키]  →  [Hash·전자서명·인증서]  →  [공개키 검증·부인방지]"
+    },
+    "06_InfoSecurity_anti-drone-system": {
+      "diagram": "[불법·위협 드론]  →  [탐지·추적·식별·C2]  →  [재밍·포획·무력화]"
+    },
+    "06_InfoSecurity_transport-layer-security-ssl-ipsec-vpn": {
+      "diagram": "[보호 대상·계층]  →  [TLS / IPSec·VPN 터널]  →  [기밀성·무결성·인증]"
+    },
+    "06_InfoSecurity_hash-collision-resolution": {
+      "diagram": "[Key·Hash 함수]  →  [Chaining·Open Addressing]  →  [충돌·오버플로우 해결]"
+    },
+    "06_InfoSecurity_siem-soar-ctem": {
+      "diagram": "[로그·공격표면]  →  [SIEM 탐지·SOAR 대응·CTEM 검증]  →  [지속적 노출 감소]"
+    },
+    "06_InfoSecurity_ttps-attack-surface-lateral-movement": {
+      "diagram": "[공격표면·초기침투]  →  [MITRE TTP·측면이동]  →  [탐지·차단·헌팅]"
+    },
+    "06_InfoSecurity_fido-passwordless": {
+      "diagram": "[사용자 생체·PIN]  →  [Authenticator·WebAuthn 공개키]  →  [서버 검증·Passwordless]"
+    },
+    "06_InfoSecurity_ot-ics-security-purdue-62443": {
+      "diagram": "[IT·DMZ·OT 계층]  →  [Purdue Zone·Conduit / IEC 62443]  →  [격리·산업제어 보호]"
+    },
+    "06_InfoSecurity_n2sf-network-security": {
+      "definition": "N²SF는 국가·공공기관 업무와 데이터 중요도에 따라 보안등급과 접근통제를 차등 적용하는 망 보안체계이다.",
+      "diagram": "[업무·데이터 중요도]  →  [등급분류·제로트러스트 통제]  →  [망 보안·운영 모니터링]"
+    },
+    "06_InfoSecurity_ransomware-bpfdoor-zeroday": {
+      "diagram": "[제로데이·초기침투]  →  [BPFdoor 은닉·권한확대]  →  [RaaS 암호화·대응]"
+    },
+    "06_InfoSecurity_oauth-saml": {
+      "diagram": "[사용자·Client]  →  [OAuth 인가 / SAML 인증 Assertion]  →  [Resource·SSO 접근]"
+    },
+    "06_InfoSecurity_owasp-llm-top10-prompt-injection": {
+      "diagram": "[사용자·외부 Context]  →  [Prompt Injection·Model DoS]  →  [검증·격리·Rate Limit]"
+    },
+    "06_InfoSecurity_digital-forensics-artifact": {
+      "diagram": "[Disk·Memory·Registry·Log]  →  [Artifact 수집·Timeline 분석]  →  [사용자 행위·증거 재구성]"
+    },
+    "06_InfoSecurity_apec-cbpr-cross-border-privacy": {
+      "diagram": "[기업 자율신청]  →  [APEC 프라이버시 기준 검증]  →  [CBPR 인증·국경간 이전]"
+    },
+    "06_InfoSecurity_ddos-attack-defense": {
+      "diagram": "[공격자·Bot]  →  [반사·증폭·자원고갈 트래픽]  →  [Victim·탐지·차단]"
+    },
+    "06_InfoSecurity_zero-knowledge-proof-zkp": {
+      "diagram": "[증명자·비밀 Witness]  →  [상호작용·Commit/Challenge]  →  [완전성·건전성·영지식성]"
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "overrides": {
+    "03_DataProcessing_db-concurrency-control": {
+      "diagram": "[동시 트랜잭션]  →  [Lock·MVCC·격리수준]  →  [이상현상·충돌 방지]"
+    },
+    "03_DataProcessing_db-integrity-constraints": {
+      "diagram": "[삽입·수정·삭제]  →  [도메인·개체·참조 제약]  →  [정확성·일관성 보장]"
+    },
+    "03_DataProcessing_db-recovery-aries": {
+      "diagram": "[WAL·체크포인트]  →  [Analysis·Redo·Undo]  →  [장애복구·일관성]"
+    },
+    "03_DataProcessing_nosql-types-modeling": {
+      "diagram": "[비정형·대규모 데이터]  →  [Key-Value·문서·컬럼·그래프]  →  [패턴별 모델링]"
+    },
+    "03_DataProcessing_ml-basics-knn-kmeans-dbscan": {
+      "diagram": "[KNN: 지도 분류]  ↔  [K-means·DBSCAN: 군집]  →  [데이터별 선택]"
+    },
+    "03_DataProcessing_ml-performance-metrics": {
+      "diagram": "[혼동행렬 TP·FP·FN·TN]  →  [정밀도·재현율·F1]  →  [ROC·AUC 평가]"
+    },
+    "03_DataProcessing_db-cap-pacelc": {
+      "diagram": "[Partition 발생: A↔C]  →  [Else 정상: L↔C]  →  [시스템 트레이드오프]"
+    },
+    "03_DataProcessing_spatial-database-gis": {
+      "diagram": "[공간 객체·좌표]  →  [R-Tree 필터·공간연산]  →  [GIS 질의·분석]"
+    },
+    "03_DataProcessing_data-modeling-erd-relationship": {
+      "diagram": "[업무규칙]  →  [엔티티·관계·슈퍼/서브타입]  →  [ERD·식별자 모델]"
+    },
+    "03_DataProcessing_bloom-filter": {
+      "diagram": "[원소·k개 해시]  →  [비트배열 설정·조회]  →  [부재 확정·오탐 허용]"
+    },
+    "03_DataProcessing_ensemble-bagging-boosting-randomforest": {
+      "diagram": "[훈련데이터·약학습기]  →  [Bagging·Boosting]  →  [결합 예측·일반화]"
+    },
+    "03_DataProcessing_db-capacity-planning": {
+      "diagram": "[사용자·TPS·데이터량]  →  [CPU·메모리·디스크 산정]  →  [여유율·최종 사양]"
+    },
+    "03_DataProcessing_db-performance-tuning": {
+      "diagram": "[병목·슬로우쿼리 탐지]  →  [SQL·인덱스·설계·환경 튜닝]  →  [응답시간·TPS 개선]"
+    },
+    "03_DataProcessing_bigdata-visualization": {
+      "diagram": "[목적·데이터 이해]  →  [차트·공간·관계 시각화]  →  [검증·인사이트 전달]"
+    },
+    "03_DataProcessing_bigdata-platform-lambda-kappa-kafka": {
+      "diagram": "[배치·스트림 데이터]  →  [Lambda·Kappa·Kafka 처리]  →  [저장·분석·서비스]"
+    },
+    "03_DataProcessing_stack-queue-linear-structures": {
+      "diagram": "[Stack: LIFO]  ↔  [Queue: FIFO]  →  [순환큐·연결구조 구현]"
+    },
+    "03_DataProcessing_recommender-system-cf-mf": {
+      "diagram": "[사용자·아이템 행동]  →  [콘텐츠·협업·행렬분해]  →  [개인화 추천]"
+    },
+    "03_DataProcessing_data-observability-swamp": {
+      "diagram": "[데이터 파이프라인]  →  [신선도·분포·계보·품질 관측]  →  [데이터 늪 예방]"
+    },
+    "03_DataProcessing_data-valuation": {
+      "diagram": "[데이터 범위·권리 식별]  →  [비용·수익·시장가치 산정]  →  [거래·자산·투자 의사결정]"
+    },
+    "03_DataProcessing_db-partitioning-sharding": {
+      "diagram": "[대용량 테이블·DB]  →  [Partition / Shard Key 분산]  →  [확장성·병렬처리]"
+    },
+    "03_DataProcessing_db-normalization": {
+      "diagram": "[비정규·함수종속]  →  [1NF·2NF·3NF·BCNF]  ↔  [성능 위한 반정규화]"
+    },
+    "03_DataProcessing_lsm-tree": {
+      "diagram": "[순차 Write·MemTable]  →  [SSTable·Compaction]  →  [Read 병합·조회]"
+    },
+    "03_DataProcessing_data-analysis-governance-maturity": {
+      "diagram": "[CoA·조직]  ↔  [분석 Process]  ↔  [People·Data·Tech 역량]"
+    }
+  }
+}
