@@ -17,9 +17,9 @@ draft: false
 <details>
 <summary><strong>01. [A] AI 기반 디지털 전환(AX) 및 AI 디지털교과서</strong></summary>
 
-- **1. 정의 (1줄)**: 인공지능을 핵심 동력으로 비즈니스 모델과 조직을 전면 재편하는 AI 전환(AX)과, 학생 개인별 학습 수준에 맞춰 최적화된 학습 경험을 제공하는 지능형 교육 플랫폼인 AI 디지털교과서이다.
+- **1. 정의 (1줄)**: AI를 핵심 동력으로 비즈니스 모델과 조직을 재편하는 AX와, 학생별 학습 데이터를 분석해 맞춤형 콘텐츠·피드백을 제공하는 지능형 플랫폼 AI 디지털교과서다.
 - **2. 구성도 (네모 3개)**: `[업무·교육 데이터]  →  [AI 플랫폼·모델·서비스 전환]  →  [개인화·생산성·가치]`
-- **3. 키워드 (3개)**: `DX vs AX` · `Data Lake/Lakehouse` · `AutoML`
+- **3. 키워드 (3개)**: `DX vs AX` · `Data Lakehouse` · `xAPI/LRS`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/08_EmergingTech/ai-transformation-digital-textbook" >}})
 
 </details>
@@ -27,9 +27,9 @@ draft: false
 <details>
 <summary><strong>02. [A] AI 리스크·윤리·거버넌스 표준 (AI RMF·GPAI·ISO 42001·AI윤리기준·AI신뢰성)</strong></summary>
 
-- **1. 정의 (1줄)**: AI 리스크 관리를 위한 NIST AI RMF, EU GPAI 규제, ISO/IEC 42001(AIMS)과 2020 AI 윤리기준(3원칙·10요건)·2026 AI 윤리원칙(3가치·7원칙), 거버넌스 규제모형, AI 신뢰성 7대 속성을 포괄하는 체계이다.
+- **1. 정의 (1줄)**: AI 위험 관리용 NIST AI RMF, EU GPAI, ISO/IEC 42001(AIMS)과 2026 윤리원칙(3·7)·신뢰성 7속성 체계다.
 - **2. 구성도 (네모 3개)**: `[AI 생애주기·위험]  →  [NIST RMF·ISO 42001·윤리원칙]  →  [신뢰·책임·규제준수]`
-- **3. 키워드 (3개)**: `적대적 공격/데이터 포이즈닝` · `G·M·M·M` · `7대 신뢰가능 AI 특성`
+- **3. 키워드 (3개)**: `G·M·M·M` · `GPAI(10²⁵ FLOPs)` · `ISO 42001`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/08_EmergingTech/ai-risk-governance-standards" >}})
 
 </details>
@@ -37,9 +37,9 @@ draft: false
 <details>
 <summary><strong>03. [A] AI 학습 하드웨어 (GPU·TPU) 및 멀티 GPU 분산학습</strong></summary>
 
-- **1. 정의 (1줄)**: 병렬 부동소수점 연산에 특화된 범용 프로세서 GPU와 텐서 연산 전용 ASIC인 TPU의 특성을 비교하고, 단일 GPU 한계를 넘는 대형 모델을 여러 GPU에 분산 학습시키는 멀티 GPU 기술이다.
+- **1. 정의 (1줄)**: 범용 병렬 연산 GPU와 텐서 전용 ASIC TPU의 특성, 그리고 단일 GPU 한계를 넘어 초거대 모델을 학습하는 멀티 GPU 분산학습 기술이다.
 - **2. 구성도 (네모 3개)**: `[AI 학습 워크로드]  →  [GPU·TPU·멀티GPU 병렬화]  →  [처리량·확장성·전력효율]`
-- **3. 키워드 (3개)**: `CUDA Core vs Systolic Array` · `FLOPS/Watt` · `데이터/모델/파이프라인/텐서 병렬화`
+- **3. 키워드 (3개)**: `CUDA vs Systolic Array` · `3D 병렬화(DP/PP/TP)` · `Ring All-reduce`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/08_EmergingTech/ai-hardware-gpu-tpu-multigpu" >}})
 
 </details>
@@ -47,9 +47,9 @@ draft: false
 <details>
 <summary><strong>04. [A] LLM 경량화(sLLM·양자화), 추론 성능 지표(TTFT·TPOT) 및 Paged Attention</strong></summary>
 
-- **1. 정의 (1줄)**: 양자화·프루닝·증류는 모델 크기·연산량을 줄이고, LoRA/QLoRA는 미세조정 비용을 낮춘다.
+- **1. 정의 (1줄)**: 양자화·프루닝·증류·LoRA로 모델 비용을 줄이고, TTFT·TPOT 지표와 TurboQuant·Paged Attention으로 KV 캐시·서빙 효율을 높이는 기술이다.
 - **2. 구성도 (네모 3개)**: `[대형 LLM·KV Cache]  →  [양자화·증류·Paged Attention]  →  [TTFT·TPOT·비용 개선]`
-- **3. 키워드 (3개)**: `가중치 양자화` · `TurboQuant(KV 캐시)` · `LoRA/QLoRA(PEFT)`
+- **3. 키워드 (3개)**: `가중치 양자화` · `TurboQuant(KV)` · `LoRA/QLoRA`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/08_EmergingTech/llm-lightweight-inference-performance" >}})
 
 </details>
@@ -57,9 +57,9 @@ draft: false
 <details>
 <summary><strong>05. [A] LLM 정렬 학습(RLHF·RAFT), 프롬프트 엔지니어링 및 하네스 엔지니어링</strong></summary>
 
-- **1. 정의 (1줄)**: 인간 선호에 맞춰 LLM을 정렬하는 RLHF, 동명이의어인 RAFT(보상 순위 기반 정렬 vs RAG 문맥 통합 파인튜닝), 입력 설계로 출력을 유도하는 프롬프트 엔지니어링, 에이전트 실행환경을 설계하는 하네스 엔지니어링이다.
+- **1. 정의 (1줄)**: 인간 선호 정렬 RLHF, 동명이의 RAFT(RAG 파인튜닝 vs 보상순위 SFT), 입력 설계 프롬프트, 에이전트 실행환경 설계 하네스 엔지니어링이다.
 - **2. 구성도 (네모 3개)**: `[기초 LLM]  →  [SFT·RLHF·RAFT·Prompt]  →  [정렬된 모델·Agent Harness]`
-- **3. 키워드 (3개)**: `S·R·P(RLHF)` · `RAFT(2가지 정의)` · `CoT/ToT`
+- **3. 키워드 (3개)**: `S·R·P(RLHF)` · `KL 페널티` · `RAFT(2정의)`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/08_EmergingTech/llm-alignment-prompt-engineering" >}})
 
 </details>
@@ -67,9 +67,9 @@ draft: false
 <details>
 <summary><strong>06. [A] Transformer, Self-Attention, MoE</strong></summary>
 
-- **1. 정의 (1줄)**: 모든 토큰 쌍의 관계를 병렬 계산하는 Self-Attention 기반 Transformer, 입력별 일부 전문가만 활성화해 효율을 높이는 MoE, 두 어텐션 맵의 차(差)로 공통 노이즈를 상쇄하는 차등 트랜스포머이다.
+- **1. 정의 (1줄)**: 모든 토큰 관계를 병렬 계산하는 Transformer, 일부 전문가만 활성화하는 MoE, 두 어텐션 맵의 차로 노이즈를 상쇄하는 차등 트랜스포머다.
 - **2. 구성도 (네모 3개)**: `[Token·QKV]  →  [Self-Attention·MoE Router]  →  [문맥표현·효율적 추론]`
-- **3. 키워드 (3개)**: `Q·K·V` · `Attention(QKᵀ/√dk)` · `Multi-Head Attention`
+- **3. 키워드 (3개)**: `Softmax(QKᵀ/√dk)` · `Multi-Head` · `Router(Sparse)`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/08_EmergingTech/transformer-self-attention-moe" >}})
 
 </details>
@@ -77,9 +77,9 @@ draft: false
 <details>
 <summary><strong>07. [A] 멀티모달 LLM, VAE 생성모델 및 학습데이터 품질검증</strong></summary>
 
-- **1. 정의 (1줄)**: 텍스트·이미지·음성·영상을 통합 처리하는 멀티모달 LLM, 잠재공간 확률분포 샘플링으로 데이터를 생성하는 VAE, 그리고 생성형 AI 학습데이터를 검증하는 TTA 멀티모달 데이터 품질표준이다.
+- **1. 정의 (1줄)**: 텍스트·이미지·음성·영상을 통합 처리하는 멀티모달 LLM, 잠재분포 샘플링 생성모델 VAE, 생성형 AI 데이터·품질 검증 표준이다.
 - **2. 구성도 (네모 3개)**: `[텍스트·이미지·음성]  →  [멀티모달 정렬·VAE 생성]  →  [출력·데이터 품질검증]`
-- **3. 키워드 (3개)**: `Cross-Attention` · `프로젝션 레이어` · `CLIP`
+- **3. 키워드 (3개)**: `Cross-Attention` · `프로젝션 레이어` · `z=μ+εσ`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/08_EmergingTech/multimodal-llm-generative-model-quality" >}})
 
 </details>
@@ -87,9 +87,9 @@ draft: false
 <details>
 <summary><strong>08. [A] 에이전틱 AI, MCP 및 다중 에이전트 시스템(MAS)</strong></summary>
 
-- **1. 정의 (1줄)**: 스스로 계획을 세우고 도구를 활용해 자율적으로 목표를 달성하는 에이전틱 AI, AI와 외부 도구를 연결하는 표준 프로토콜 MCP, 그리고 복수 에이전트가 협업하는 다중 에이전트 시스템(MAS)이다.
+- **1. 정의 (1줄)**: 자율 계획·도구 호출로 목표를 수행하는 에이전틱 AI, AI와 외부 도구를 표준 연결하는 MCP, 복수 에이전트가 협업하는 MAS다.
 - **2. 구성도 (네모 3개)**: `[목표·Context]  →  [Agent 계획·MCP Tool·MAS 협업]  →  [실행·관찰·재계획]`
-- **3. 키워드 (3개)**: `자·도·장·계·적` · `ReAct/CoT` · `JSON-RPC 2.0`
+- **3. 키워드 (3개)**: `ReAct/CoT` · `JSON-RPC 2.0` · `M×N→M+N`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/08_EmergingTech/agentic-ai-mcp-multiagent" >}})
 
 </details>
@@ -97,9 +97,9 @@ draft: false
 <details>
 <summary><strong>09. [A] 인공지능 영향평가(AI Impact Assessment) 총론과 수행 단계</strong></summary>
 
-- **1. 정의 (1줄)**: AI 시스템의 개발·도입 전과 운영 중 발생할 수 있는 인권·안전·편향·사회적 부작용 위험을 사전 식별하고 완화 방안을 수립하는 제도로, 개인정보 영향평가(PIA)의 사전 예방 구조를 확장한 개념이다.
-- **2. 구성도 (네모 3개)**: `[개인정보 영향평가]  ↔  [AI 영향평가]  →  [비교축: 평가범위·대상]`
-- **3. 키워드 (3개)**: `고위험 AI(의료·채용·신용평가·공공행정)` · `PIA 확장` · `자동화된 의사결정`
+- **1. 정의 (1줄)**: AI 시스템의 개발·도입 전과 운영 중 발생할 수 있는 인권·안전·편향·사회적 부작용을 사전 식별하고 완화 방안을 수립하는 제도로, 개인정보 영향평가(PIA)의 예방 구조를 확장한 체계다.
+- **2. 구성도 (네모 3개)**: `[개인정보 영향평가]  ↔  [AI 영향평가]  →  [핵심 차이·적용]`
+- **3. 키워드 (3개)**: `고위험/고영향 AI` · `PIA 확장` · `자동화된 의사결정`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/08_EmergingTech/ai-impact-assessment" >}})
 
 </details>
@@ -107,9 +107,9 @@ draft: false
 <details>
 <summary><strong>10. [A] 인공지능기본법 및 생성형 AI 이용자 보호 가이드라인</strong></summary>
 
-- **1. 정의 (1줄)**: 최초 시행(2026.1.22) 후 개정 통합본(2026.7.21 시행)으로 운영되는 국내 AI 기본 법제 인공지능기본법과, 생성형 AI 서비스 이용자 피해를 예방하기 위한 이용자 보호 가이드라인이다.
+- **1. 정의 (1줄)**: 최초 시행(2026.1.22) 후 개정 통합본(2026.7.21 시행)으로 운영되는 인공지능기본법과 생성형 AI 피해를 예방하는 자율 이용자 보호 가이드라인이다.
 - **2. 구성도 (네모 3개)**: `[AI 사업자·고영향 AI]  →  [투명성·안전성·이용자 보호의무]  →  [신뢰·권리구제]`
-- **3. 키워드 (3개)**: `국가 AI 정책` · `고영향 인공지능` · `위험관리`
+- **3. 키워드 (3개)**: `고영향 AI(10대 영역)` · `위험관리` · `영향평가(노력의무)`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/08_EmergingTech/ai-basic-law-user-protection" >}})
 
 </details>
@@ -117,9 +117,9 @@ draft: false
 <details>
 <summary><strong>11. [A] 자율주행(ADAS/ADS), AI 안전표준(ISO/PAS 8800) 및 자율운항선박</strong></summary>
 
-- **1. 정의 (1줄)**: 운전자 주체의 ADAS와 시스템 주체의 ADS(SAE J3016 레벨 구분), 자율주행 AI 특유 위험을 다루는 안전표준 ISO/PAS 8800, 그리고 IMO가 정의한 해상 자율운항선박(MASS) 자율화 등급 체계이다.
+- **1. 정의 (1줄)**: 운전자 보조 ADAS와 시스템 주체 ADS(SAE J3016), 자율주행 AI 위험 규율 ISO/PAS 8800, 해상 IMO MASS 안전·보안 체계다.
 - **2. 구성도 (네모 3개)**: `[센서·운항환경]  →  [인지·판단·제어 + 안전표준]  →  [차량·선박 자율운항]`
-- **3. 키워드 (3개)**: `SAE J3016 Level0~5` · `AEB/LKAS/ACC` · `ASIL`
+- **3. 키워드 (3개)**: `SAE J3016 L0~5` · `ASIL/SOTIF/8800` · `ODD`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/08_EmergingTech/autonomous-driving-navigation-safety" >}})
 
 </details>
@@ -127,7 +127,7 @@ draft: false
 <details>
 <summary><strong>12. [A] 정서 인공지능 (Affective AI)</strong></summary>
 
-- **1. 정의 (1줄)**: MIT 미디어랩의 Affective Computing 연구에서 출발해, 표정·음성·텍스트·생체신호를 분석함으로써 인간의 감정을 인식하고 상황에 맞게 반응하는 인공지능 기술이다.
+- **1. 정의 (1줄)**: MIT 미디어랩의 Affective Computing에서 출발해 표정·음성·텍스트·생체신호를 멀티모달 분석함으로써 인간의 감정을 인식하고 상황에 맞게 반응하는 인공지능 기술이다.
 - **2. 구성도 (네모 3개)**: `[표정·음성·텍스트·생체신호]  →  [정서 인식·추론·생성]  →  [공감형 서비스·윤리통제]`
 - **3. 키워드 (3개)**: `감정인식` · `Valence-Arousal` · `Ekman 6대 감정`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/08_EmergingTech/affective-ai" >}})

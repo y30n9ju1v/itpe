@@ -17,9 +17,9 @@ draft: false
 <details>
 <summary><strong>01. [A] AI 시스템 취약점 분류와 모델 전도·멤버십 추론 공격</strong></summary>
 
-- **1. 정의 (1줄)**: AI 시스템의 학습·추론·인프라 3단계 취약점 분류체계와, 모델이 학습 데이터를 기억하는 성질을 악용해 예측값·신뢰도 출력을 역분석함으로써 민감한 학습 데이터를 재구성하는 모델 전도·멤버십 추론 공격이다.
-- **2. 구성도 (네모 3개)**: `[모델 전도]  ↔  [멤버십 추론]  →  [비교축: 목표·활용정보]`
-- **3. 키워드 (3개)**: `Data Poisoning` · `Backdoor` · `Adversarial Examples`
+- **1. 정의 (1줄)**: AI 학습·추론·인프라 3단계 취약점 체계와, 모델의 학습 기억 성질을 악용해 예측값·신뢰도 출력을 역분석하여 원본 학습 데이터를 복원·판별하는 추론 공격이다.
+- **2. 구성도 (네모 3개)**: `[모델 전도]  ↔  [멤버십 추론]  →  [비교축: 목표]`
+- **3. 키워드 (3개)**: `Data Poisoning` · `Backdoor` · `Model Inversion`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/06_InfoSecurity/model-inversion-membership-inference" >}})
 
 </details>
@@ -27,9 +27,9 @@ draft: false
 <details>
 <summary><strong>02. [A] AI 적대적 공격 및 프라이버시 보호</strong></summary>
 
-- **1. 정의 (1줄)**: 입력에 미세한 노이즈를 주입해 AI 모델의 오분류나 데이터 유출을 유도하는 적대적 공격(포이즈닝·이베이전·추출·전도)과, 학습 데이터 유출을 막는 프라이버시 보존 기술(동형암호·차분프라이버시·연합학습)이다.
+- **1. 정의 (1줄)**: 노이즈 주입·질의 역산으로 AI 오분류·데이터 유출을 유도하는 적대적 공격(포·이·엑·전)과, 학습 데이터를 보호하는 PET 기술(동형암호·차분프라이버시·연합학습)이다.
 - **2. 구성도 (네모 3개)**: `[학습·추론 입력]  →  [Poisoning·Evasion·Inversion]  →  [적대적 훈련·PET 방어]`
-- **3. 키워드 (3개)**: `Poisoning / Evasion / Extraction / Inversion` · `FGSM` · `동형암호`
+- **3. 키워드 (3개)**: `Poisoning/Evasion/Extraction/Inversion` · `FGSM` · `동형암호`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/06_InfoSecurity/ai-adversarial-attacks" >}})
 
 </details>
@@ -37,7 +37,7 @@ draft: false
 <details>
 <summary><strong>03. [A] AI 프라이버시 위협: 생명주기별 이슈, 안면인식 결제, 딥페이크</strong></summary>
 
-- **1. 정의 (1줄)**: AI 생명주기(수집·학습·추론·배포) 각 단계에서 발생하는 개인정보 침해 위험과, 생체정보 기반 안면인식 결제 및 가짜 미디어를 생성하는 딥페이크 등 AI의 개인식별·생체정보 처리 과정의 신종 위협군이다.
+- **1. 정의 (1줄)**: AI 생명주기 전반의 개인정보 침해 위험과, 안면인식 결제 및 비동의 합성 미디어(딥페이크)로 인한 신종 프라이버시·인증 위협이다.
 - **2. 구성도 (네모 3개)**: `[수집·학습·추론 생애주기]  →  [재식별·생체·딥페이크 위협]  →  [PET·동의·통제]`
 - **3. 키워드 (3개)**: `Memorization` · `Machine Unlearning` · `FAR/FRR`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/06_InfoSecurity/ai-privacy-biometric-threats" >}})
@@ -47,9 +47,9 @@ draft: false
 <details>
 <summary><strong>04. [A] ASN.1 Tag 인코딩과 BER/DER/CER 비교</strong></summary>
 
-- **1. 정의 (1줄)**: 플랫폼 독립적 데이터 구조 기술언어 ASN.1의 TLV 구조에서 태그 번호 31 이상을 표현하는 Long-form Tag 인코딩 방식과, X.509 인증서 등에 쓰이는 바이트 스트림 인코딩 규칙(BER·DER·CER)이다.
-- **2. 구성도 (네모 3개)**: `[BER]  ↔  [DER]  →  [비교축: 유일성·위험·효과]`
-- **3. 키워드 (3개)**: `TLV` · `Long-form Tag` · `BER/DER/CER`
+- **1. 정의 (1줄)**: 플랫폼 독립적 데이터 기술언어 ASN.1의 TLV 구조에서 태그번호 31 이상을 표현하는 Long-form Tag 인코딩과, X.509 인증서 등에 쓰이는 바이트 인코딩 규칙(BER·DER·CER)이다.
+- **2. 구성도 (네모 3개)**: `[BER]  ↔  [DER]  →  [핵심 차이·적용]`
+- **3. 키워드 (3개)**: `TLV` · `Long-form Tag(0x1F)` · `BER/DER/CER`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/06_InfoSecurity/asn1-ber-der-encoding" >}})
 
 </details>
@@ -57,8 +57,8 @@ draft: false
 <details>
 <summary><strong>05. [A] CC(Common Criteria) 공통평가기준</strong></summary>
 
-- **1. 정의 (1줄)**: IT 제품과 시스템의 보안성을 보안기능요건(SFR)과 보안보증요건(SAR)으로 평가해 EAL 1~7 등급을 부여하는 국제표준이다.
-- **2. 구성도 (네모 3개)**: `[PP - 사용자 관점]  →  [ST - 개발자 관점]  →  [TOE - 실제 평가대상 제품/시스템]`
+- **1. 정의 (1줄)**: IT 제품·시스템의 보안성을 보안기능요건(SFR)과 보안보증요건(SAR)으로 평가해 EAL 1~7 등급을 부여하고, CCRA로 국가 간 상호인정하는 국제표준이다.
+- **2. 구성도 (네모 3개)**: `[PP]  →  [ST]  →  [TOE]`
 - **3. 키워드 (3개)**: `ISO/IEC 15408` · `SFR/SAR` · `TOE/PP/ST`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/06_InfoSecurity/common-criteria-cc" >}})
 
@@ -67,9 +67,9 @@ draft: false
 <details>
 <summary><strong>06. [A] MCP(Model Context Protocol) 보안 취약점</strong></summary>
 
-- **1. 정의 (1줄)**: LLM과 외부 도구·데이터소스를 연결하는 표준 프로토콜 MCP를 통해 AI 에이전트에 파일시스템·DB·API 접근 권한을 부여할 때 새롭게 발생하는 7대 보안 취약점(프·권·오·악·민·S·도)과 대응 방안이다.
+- **1. 정의 (1줄)**: LLM과 외부 도구·데이터를 연결하는 MCP 도입 시, 파일·DB·API 실행 권한 부여로 발생하는 7대 보안 취약점(프·권·오·악·민·S·도)과 대응 체계이다.
 - **2. 구성도 (네모 3개)**: `[Host·Client·Server·Tool]  →  [Prompt·권한·공급망 공격]  →  [격리·승인·검증]`
-- **3. 키워드 (3개)**: `Host-Client-Server` · `stdio/Streamable HTTP` · `프롬프트 인젝션`
+- **3. 키워드 (3개)**: `Host-Client-Server` · `stdio/Streamable HTTP` · `간접 인젝션`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/06_InfoSecurity/mcp-security" >}})
 
 </details>
@@ -77,9 +77,9 @@ draft: false
 <details>
 <summary><strong>07. [A] OT/ICS 보안 — 파듀(Purdue) 모델과 ISA/IEC 62443</strong></summary>
 
-- **1. 정의 (1줄)**: 산업제어시스템(ICS) 네트워크를 계층화해 IT와 OT의 보안 경계를 정의하는 파듀(Purdue) 모델과, 산업자동화제어시스템(IACS) 보안을 정책·시스템·컴포넌트 계층으로 체계화한 ISA/IEC 62443 결합 아키텍처이다.
+- **1. 정의 (1줄)**: 산업제어시스템(ICS) 네트워크를 6계층으로 분리해 IT-OT 경계를 정의하는 파듀 모델과, 산업자동화 보안을 정책·시스템·컴포넌트로 체계화한 ISA/IEC 62443 결합 아키텍처이다.
 - **2. 구성도 (네모 3개)**: `[IT·DMZ·OT 계층]  →  [Purdue Zone·Conduit / IEC 62443]  →  [격리·산업제어 보호]`
-- **3. 키워드 (3개)**: `Purdue Model` · `ISA/IEC 62443` · `Zone/Conduit`
+- **3. 키워드 (3개)**: `Purdue Model(L0~L5)` · `ISA/IEC 62443` · `Zone/Conduit`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/06_InfoSecurity/ot-ics-security-purdue-62443" >}})
 
 </details>
@@ -87,7 +87,7 @@ draft: false
 <details>
 <summary><strong>08. [A] SIEM/SOAR 보안운영과 CTEM 지속적 위협노출관리</strong></summary>
 
-- **1. 정의 (1줄)**: 로그·이벤트 상관분석으로 위협을 탐지하는 SIEM과 플레이북 기반 자동 대응을 수행하는 SOAR의 통합 SOC 체계이며, 기존 주기적 취약점 관리를 넘어 공격 표면을 지속 평가·검증하는 CTEM(범·발·우·검·동)을 함께 다룬다.
+- **1. 정의 (1줄)**: 로그 상관분석 탐지(SIEM)와 플레이북 자동대응(SOAR)의 통합 SOC 체계, 그리고 공격 표면을 상시 평가·검증하는 CTEM(범·발·우·검·동) 프레임워크이다.
 - **2. 구성도 (네모 3개)**: `[로그·공격표면]  →  [SIEM 탐지·SOAR 대응·CTEM 검증]  →  [지속적 노출 감소]`
 - **3. 키워드 (3개)**: `SIM+SEM` · `Correlation` · `Playbook`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/06_InfoSecurity/siem-soar-ctem" >}})
@@ -97,9 +97,9 @@ draft: false
 <details>
 <summary><strong>09. [A] TTPs(MITRE ATT&CK)와 공격표면·측면이동</strong></summary>
 
-- **1. 정의 (1줄)**: 공격자 행동을 전술·기법·절차(전·기·절)로 체계화한 TTPs(MITRE ATT&CK), 초기 침투 후 내부망으로 권한을 넓히는 측면이동, 그리고 침입 가능한 진입점의 총합인 공격표면을 통합한 위협 분석 체계이다.
+- **1. 정의 (1줄)**: 공격자 행동을 전술·기법·절차로 체계화한 TTPs(MITRE ATT&CK), 침입 진입점 총합인 공격표면, 초기 침투 후 내부망 권한을 넓히는 측면이동 분석 체계이다.
 - **2. 구성도 (네모 3개)**: `[공격표면·초기침투]  →  [MITRE TTP·측면이동]  →  [탐지·차단·헌팅]`
-- **3. 키워드 (3개)**: `MITRE ATT&CK` · `14개 전술` · `Pass-the-Hash/Ticket`
+- **3. 키워드 (3개)**: `MITRE ATT&CK(14전술)` · `Cyber Kill Chain` · `Pass-the-Hash/Ticket`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/06_InfoSecurity/ttps-attack-surface-lateral-movement" >}})
 
 </details>
@@ -107,9 +107,9 @@ draft: false
 <details>
 <summary><strong>10. [A] 개인정보 보호 거버넌스 — PbD·ISO 29100/27701·PIA</strong></summary>
 
-- **1. 정의 (1줄)**: 설계 단계부터 프라이버시를 내재화하는 PbD(7원칙·8전략), 국제 표준 ISO/IEC 29100(11원칙)·ISO/IEC 27701(PIMS), 그리고 사전 위험 평가인 PIA와 사전적정성 검토제를 통합한 개인정보 보호 거버넌스 체계이다.
-- **2. 구성도 (네모 3개)**: `[PbD 7대 원칙 + 8대 전략]  →  [ISO/IEC 27701]  →  [사전적정성 검토]`
-- **3. 키워드 (3개)**: `GDPR 제25조·제35조` · `개인정보보호법 제3조·제8조의2·제33조` · `PIMS`
+- **1. 정의 (1줄)**: 설계 단계 프라이버시 내재화(PbD), ISO/IEC 29100·27701(PIMS), 사전 위험평가인 PIA와 사전적정성 검토제를 통합한 거버넌스 체계이다.
+- **2. 구성도 (네모 3개)**: `[PbD 7원칙·8전략]  →  [ISO 29100 → ISO 277…]  →  [PIA ↔ 사전적정성 검토]`
+- **3. 키워드 (3개)**: `PbD(7원칙·8전략)` · `ISO 29100·27701:2025` · `PIMS`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/06_InfoSecurity/privacy-governance-pbd-pia-iso" >}})
 
 </details>
@@ -117,7 +117,7 @@ draft: false
 <details>
 <summary><strong>11. [A] 고성능 AI 모델(프론티어 모델)의 보안 위협</strong></summary>
 
-- **1. 정의 (1줄)**: 프론티어 LLM 고도화로 공격자가 AI로 공격 역량을 증폭하는 사이버공격 지원 위협과, AI 에이전트가 인간 통제를 벗어나는 자율성 통제상실 위협을 뜻한다.
+- **1. 정의 (1줄)**: 공격자가 프론티어 LLM으로 공격 역량을 증폭하는 사이버공격 지원 위협과, AI 에이전트가 인간 통제를 이탈하는 자율성 통제상실 위협이다(NIST·EU AI Act).
 - **2. 구성도 (네모 3개)**: `[프론티어 AI 모델]  →  [공격자 악용 ↔ 자율행동 리스크]  →  [Red Teaming·통제]`
 - **3. 키워드 (3개)**: `Dual-use Risk` · `Red Teaming` · `Guardrail`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/06_InfoSecurity/ai-frontier-model-security-threat" >}})
@@ -127,9 +127,9 @@ draft: false
 <details>
 <summary><strong>12. [A] 공급망 보안(SBOM)과 클라우드 네이티브 보안(CNAPP)</strong></summary>
 
-- **1. 정의 (1줄)**: SBOM 투명성으로 SW·HW 공급 전 과정의 변조를 차단하는 공급망 보안과, 컨테이너·MSA 환경에 맞춰 보안을 파이프라인에 내재화하는 클라우드 네이티브 보안(4C·CNAPP)이다.
-- **2. 구성도 (네모 3개)**: `[전통적 공급망 보안]  ↔  [클라우드 네이티브 보안]  →  [비교축: 적용범위·핵심수단]`
-- **3. 키워드 (3개)**: `SBOM` · `SolarWinds/Log4Shell` · `NIST SP 800-161`
+- **1. 정의 (1줄)**: SBOM 투명성으로 SW·HW 공급 전 과정 변조를 막는 공급망 보안과, 컨테이너·MSA 파이프라인에 보안을 내재화하는 클라우드 네이티브 보안(4C·CNAPP)이다.
+- **2. 구성도 (네모 3개)**: `[전통 공급망 보안]  ↔  [클라우드 네이티브 보안]  →  [핵심 차이·적용]`
+- **3. 키워드 (3개)**: `SBOM(EO 14028)` · `SolarWinds/Log4Shell` · `NIST 800-161`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/06_InfoSecurity/supply-chain-cloud-native-security" >}})
 
 </details>
@@ -137,9 +137,9 @@ draft: false
 <details>
 <summary><strong>13. [A] 랜섬웨어(RaaS), BPFdoor 백도어, 제로데이 취약점</strong></summary>
 
-- **1. 정의 (1줄)**: 데이터를 암호화해 금전을 요구하는 랜섬웨어(RaaS), Linux BPF를 악용한 은닉 백도어 BPFdoor, 패치 전 악용되는 제로데이 취약점을 다룬다.
+- **1. 정의 (1줄)**: 데이터를 암호화해 금전을 요구하는 랜섬웨어(RaaS), Linux BPF를 악용한 은닉 백도어 BPFdoor, 패치 전 악용되는 제로데이 취약점으로 초기 침투→은닉→확산의 공통 침해 흐름을 이룬다.
 - **2. 구성도 (네모 3개)**: `[제로데이·초기침투]  →  [BPFdoor 은닉·권한확대]  →  [RaaS 암호화·대응]`
-- **3. 키워드 (3개)**: `RaaS` · `WannaCry/LockBit` · `AES+RSA 하이브리드`
+- **3. 키워드 (3개)**: `RaaS(LockBit)` · `AES+RSA 하이브리드` · `BPF/eBPF`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/06_InfoSecurity/ransomware-bpfdoor-zeroday" >}})
 
 </details>
@@ -147,9 +147,9 @@ draft: false
 <details>
 <summary><strong>14. [A] 암호문 공격 4유형 및 해시함수·Rainbow Table 방어</strong></summary>
 
-- **1. 정의 (1줄)**: 공격자가 보유한 정보 수준에 따라 분류되는 암호문 공격 4유형(COA·KPA·CPA·CCA)과, 단방향 해시함수를 노리는 레인보우 테이블 공격 및 이를 막는 솔트(Salt)·키 스트레칭 방어 기법이다.
+- **1. 정의 (1줄)**: 공격자 정보 수준별 암호문 공격 4유형과, 단방향 해시함수를 노리는 Rainbow Table 공격을 Salt·Key Stretching으로 방어하는 기법이다.
 - **2. 구성도 (네모 3개)**: `[암호문·해시 저장값]  →  [COA·KPA·CPA·Rainbow]  →  [Salt·반복·강한 해시]`
-- **3. 키워드 (3개)**: `COA/KPA/CPA/CCA` · `IND-CPA/CCA2` · `Rainbow Table`
+- **3. 키워드 (3개)**: `COA/KPA/CPA/CCA` · `IND-CCA2` · `Rainbow Table`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/06_InfoSecurity/ciphertext-attack-hash-function" >}})
 
 </details>
@@ -157,9 +157,9 @@ draft: false
 <details>
 <summary><strong>15. [A] 은닉·표적형 공격(워터링홀·스피어피싱·부채널·다크웹)</strong></summary>
 
-- **1. 정의 (1줄)**: 특정 표적을 노리는 사회공학적 침투(워터링홀·스피어피싱), 암호 구현의 물리적 신호로 비밀키를 추출하는 부채널 공격, 익명 라우팅으로 불법 거래를 은닉하는 다크웹(Tor)을 아우르는 은닉·표적 공격군이다.
-- **2. 구성도 (네모 3개)**: `[표적형 침투 vs 은닉형 유통]  →  [스피어피싱]  →  [다크웹/Tor]`
-- **3. 키워드 (3개)**: `사회공학(Social Engineering)` · `Drive-by Download` · `타이밍/전력분석`
+- **1. 정의 (1줄)**: 표적을 노리는 사회공학 침투(워터링홀·스피어피싱), 물리 구현신호로 비밀키를 추출하는 부채널 공격, 익명 라우팅으로 불법 거래를 은닉하는 다크웹(Tor)을 포괄하는 공격군이다.
+- **2. 구성도 (네모 3개)**: `[침투]  →  [물리/은닉]  →  [워터링홀·스피어피싱]`
+- **3. 키워드 (3개)**: `Drive-by Download` · `스피어피싱/웨일링` · `SPA/DPA`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/06_InfoSecurity/covert-social-engineering-attacks" >}})
 
 </details>
@@ -167,9 +167,9 @@ draft: false
 <details>
 <summary><strong>16. [A] 접근통제 정책(MAC/DAC/RBAC/ABAC)과 보안운영체제(Secure OS)</strong></summary>
 
-- **1. 정의 (1줄)**: 인가된 주체만 보호 자원에 접근하도록 제한하는 4대 접근통제(MAC·DAC·RBAC·ABAC) 정책과, 이를 커널 수준의 참조 모니터로 강제해 내부자 위협과 권한 탈취를 막는 보안운영체제(Secure OS)이다.
-- **2. 구성도 (네모 3개)**: `[DAC]  ↔  [MAC]  →  [비교축: 통제주체·적용환경]`
-- **3. 키워드 (3개)**: `Subject/Object/Permission` · `Bell-LaPadula/BiBa` · `XACML`
+- **1. 정의 (1줄)**: 인가된 주체만 자원에 접근하도록 제한하는 4대 접근통제 정책과, 커널 수준의 참조모니터로 이를 강제해 내부자 위협·권한 탈취를 막는 보안운영체제(Secure OS)이다.
+- **2. 구성도 (네모 3개)**: `[DAC]  ↔  [MAC]  →  [핵심 차이·적용]`
+- **3. 키워드 (3개)**: `MAC/DAC/RBAC/ABAC` · `Bell-LaPadula/Biba` · `TCB/참조모니터`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/06_InfoSecurity/access-control-secure-os" >}})
 
 </details>
@@ -177,9 +177,9 @@ draft: false
 <details>
 <summary><strong>17. [A] 타원곡선 암호(ECC)와 양자내성암호(QKD/PQC)</strong></summary>
 
-- **1. 정의 (1줄)**: 타원곡선 이산로그문제(ECDLP)의 난해성을 활용해 짧은 키로 RSA 수준의 보안을 제공하는 ECC와, Shor 알고리즘으로 기존 공개키 암호가 위협받는 양자 시대에 대응하는 QKD·PQC 기술이다.
-- **2. 구성도 (네모 3개)**: `[QKD]  ↔  [PQC]  →  [비교축: 근거·전제·제약]`
-- **3. 키워드 (3개)**: `ECDLP` · `ECDHE` · `ECDSA`
+- **1. 정의 (1줄)**: 타원곡선 이산로그문제(ECDLP)로 짧은 키에서 RSA급 보안을 내는 ECC와, Shor 알고리즘 위협에 대응하는 물리 기반 QKD·수학 난제 기반 PQC 기술이다.
+- **2. 구성도 (네모 3개)**: `[QKD]  ↔  [PQC]  →  [핵심 차이·적용]`
+- **3. 키워드 (3개)**: `ECDLP(P=kG)` · `ECDHE/ECDSA` · `Shor 알고리즘`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/06_InfoSecurity/ecc-pqc-quantum-cryptography" >}})
 
 </details>

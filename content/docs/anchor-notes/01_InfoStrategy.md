@@ -19,7 +19,7 @@ draft: false
 
 - **1. 정의 (1줄)**: CAT는 국제표준을 기반으로 AI 제품·서비스와 조직의 위험관리·신뢰성을 검증·인증하는 TTA 주관 제도이다.
 - **2. 구성도 (네모 3개)**: `[AI 제품·서비스·조직]  →  [위험·신뢰성 검증]  →  [CAT 인증·사후관리]`
-- **3. 키워드 (3개)**: `TTA CAT 2.0` · `ISO/IEC 23894/42001/38507` · `제품·조직 인증`
+- **3. 키워드 (3개)**: `TTA CAT 2.0` · `ISO/IEC 23894·42001·38507` · `안·강·공·투·프`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/01_InfoStrategy/ai-cat-certification" >}})
 
 </details>
@@ -27,9 +27,9 @@ draft: false
 <details>
 <summary><strong>02. [A] AI 윤리·거버넌스 및 법적·기술적 이슈</strong></summary>
 
-- **1. 정의 (1줄)**: AI 개발·배포·운영 전반에서 책임성·투명성·공정성·안전성을 확보하는 정책·조직·기술 거버넌스 체계이다.
+- **1. 정의 (1줄)**: AI 생애주기 전반에서 책임·공정·안전·투명성을 확보하기 위해 정책·조직·기술을 통합 통제하는 거버넌스 체계이다.
 - **2. 구성도 (네모 3개)**: `[AI 생애주기]  →  [정책·조직·기술 통제]  →  [책임·공정·안전 확보]`
-- **3. 키워드 (3개)**: `AI 거버넌스` · `2026 AI 윤리원칙(3대 가치·7대 원칙)` · `2020 윤리기준(3원칙·10요건)`
+- **3. 키워드 (3개)**: `AI 거버넌스` · `2026 AI 윤리원칙(3가치·7원칙)` · `EU AI Act`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/01_InfoStrategy/ai-ethics-governance-legal" >}})
 
 </details>
@@ -37,7 +37,7 @@ draft: false
 <details>
 <summary><strong>03. [A] BCP·BIA와 재해복구시스템(DRS) 체계</strong></summary>
 
-- **1. 정의 (1줄)**: BCP는 재해 시 핵심 업무를 무중단 또는 최소 시간 내 복구하는 통합 계획(ISO 22301)이다.
+- **1. 정의 (1줄)**: BCP는 재해 시 핵심 업무를 최소 시간 내 복구하는 계획(ISO 22301)이며, BIA로 MTPD·RTO·RPO를 도출하고 DRS로 기술적 복구를 구현한다.
 - **2. 구성도 (네모 3개)**: `[BIA: MTPD·MBCO]  →  [복구목표: RTO·RPO]  →  [DRS·훈련·개선]`
 - **3. 키워드 (3개)**: `ISO 22301` · `RTO/RPO` · `MTPD/MBCO`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/01_InfoStrategy/bcp-drs-business-continuity" >}})
@@ -47,7 +47,7 @@ draft: false
 <details>
 <summary><strong>04. [A] IT 감리 — 시스템 운영 및 유지보수 감리</strong></summary>
 
-- **1. 정의 (1줄)**: 전자정부법 제57조에 근거해 독립된 제3자(감리법인)가 정보시스템을 점검하는 제도이다.
+- **1. 정의 (1줄)**: 전자정부법 제57조에 근거해 독립 제3자(감리법인)가 운영 중 시스템의 품질·보안(운영감리)과 변경·개선 절차(유지보수감리)를 검증하는 제도이다.
 - **2. 구성도 (네모 3개)**: `[운영·유지보수 활동]  →  [독립 감리·점검]  →  [개선·SLO 확보]`
 - **3. 키워드 (3개)**: `전자정부법 제57조` · `SLO 달성` · `변경관리`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/01_InfoStrategy/it-audit-operation-maintenance" >}})
@@ -57,9 +57,9 @@ draft: false
 <details>
 <summary><strong>05. [A] IT 감리 및 PMO</strong></summary>
 
-- **1. 정의 (1줄)**: IT 감리는 전자정부법에 근거해 독립된 제3자 시각에서 정보화 사업의 효율성과 안전성을 평가하는 제도이다.
+- **1. 정의 (1줄)**: IT 감리는 전자정부법에 근거해 독립 제3자가 사업의 효율성·안전성을 평가하는 제도이며, PMO는 발주처 관점에서 사업관리를 상시 지원하는 전문 조직이다.
 - **2. 구성도 (네모 3개)**: `[PMO: 사업관리 지원]  ↔  [감리: 독립 점검]  →  [비교축: 역할·시점·독립성]`
-- **3. 키워드 (3개)**: `전자정부법` · `의무감리(예대비)` · `예·현·시`
+- **3. 키워드 (3개)**: `전자정부법 제57조·제64조의2` · `의무감리(예·대·비)` · `예·현·시`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/01_InfoStrategy/it-audit-pmo" >}})
 
 </details>
@@ -67,9 +67,9 @@ draft: false
 <details>
 <summary><strong>06. [A] IT 아웃소싱 유형과 SLA/OLA 계약관리</strong></summary>
 
-- **1. 정의 (1줄)**: IT 아웃소싱은 IT 기능의 전부 또는 일부를 외부 전문업체에 위탁하는 경영 전략이다.
+- **1. 정의 (1줄)**: IT 기능 일부·전부를 외부 위탁하는 전략으로, 고객↔수행사 간 대외 품질계약이 SLA, 수행사 내부 조직 간 대내 협약이 OLA이다.
 - **2. 구성도 (네모 3개)**: `[IT 기능 위탁]  →  [SLA·OLA 계약]  →  [성과·위험관리]`
-- **3. 키워드 (3개)**: `총괄/선택적/멀티소싱` · `SLA vs OLA` · `Penalty/Incentive`
+- **3. 키워드 (3개)**: `총·선·멀·조·비` · `SLA vs OLA` · `Penalty/Incentive`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/01_InfoStrategy/outsourcing-sla-ola" >}})
 
 </details>
@@ -87,9 +87,9 @@ draft: false
 <details>
 <summary><strong>08. [A] ITSM/ISO20000과 ITIL 서비스관리, 인시던트·문제·포트폴리오 관리</strong></summary>
 
-- **1. 정의 (1줄)**: ITSM은 IT 서비스를 비즈니스 목표에 맞춰 계획·운영·개선하는 관리 패러다임으로 ISO/IEC 20000과 ITIL이 대표적이다.
+- **1. 정의 (1줄)**: ITSM은 IT 서비스를 비즈니스 가치 중심으로 계획·운영·개선하는 관리 패러다임으로, ISO/IEC 20000(인증표준)과 ITIL(실무 프레임워크)이 대표적이다.
 - **2. 구성도 (네모 3개)**: `[수요·비즈니스 목표]  →  [ITIL·ISO 20000 운영]  →  [서비스 가치·개선]`
-- **3. 키워드 (3개)**: `ITIL V3(수명주기) vs V4(SVS)` · `ISO/IEC 20000 SMS` · `인시던트 vs 문제 관리`
+- **3. 키워드 (3개)**: `ITIL V3 vs V4(SVS)` · `ISO/IEC 20000 SMS` · `인시던트 vs 문제관리`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/01_InfoStrategy/itsm-itil-service-management" >}})
 
 </details>
@@ -97,7 +97,7 @@ draft: false
 <details>
 <summary><strong>09. [A] PMC(Project Management Consultancy)와 PMO 비교</strong></summary>
 
-- **1. 정의 (1줄)**: PMC와 PMO는 모두 발주기관의 사업관리 역량을 보완하는 외부 전문조직이다.
+- **1. 정의 (1줄)**: 발주기관의 사업관리 역량을 보완하는 외부 전문조직으로, PMC는 대형 복합사업의 EPC 총괄 위임, PMO는 정보화사업의 관리 지원에 특화된다.
 - **2. 구성도 (네모 3개)**: `[PMC: EPC 통합관리]  ↔  [PMO: 정보화 사업관리]  →  [비교축: 권한위임·책임·법적근거]`
 - **3. 키워드 (3개)**: `EPC 통합관리` · `전자정부법 시행령` · `권한위임 수준`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/01_InfoStrategy/pmc-vs-pmo" >}})
@@ -107,7 +107,7 @@ draft: false
 <details>
 <summary><strong>10. [A] 내부통제 COSO 프레임워크와 위험관리 ISO 31000</strong></summary>
 
-- **1. 정의 (1줄)**: COSO는 재무보고 신뢰성·법규 준수·운영 효율성을 확보하는 내부통제 프레임워크(1992·2013 개정)이다.
+- **1. 정의 (1줄)**: COSO는 운영효율·보고신뢰성·법규준수를 확보하는 내부통제 프레임워크이며, ISO 31000은 조직 전반의 리스크 관리 원칙·절차를 규정한 국제표준이다.
 - **2. 구성도 (네모 3개)**: `[통제환경·위험평가]  →  [통제활동·정보소통]  →  [모니터링·개선]`
 - **3. 키워드 (3개)**: `통·위·통·정·모` · `COSO ERM` · `SOX법`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/01_InfoStrategy/coso-iso31000-risk-governance" >}})
@@ -117,7 +117,7 @@ draft: false
 <details>
 <summary><strong>11. [A] 스타트업 데이터 분석기법: Funnel·Cohort·A/B Test·VDT</strong></summary>
 
-- **1. 정의 (1줄)**: 스타트업 데이터 분석기법은 제한된 자원에서 사용자 행동 데이터를 기반으로 성과를 정량 측정하고 신속히 개선하는 방법론이다.
+- **1. 정의 (1줄)**: 사용자 행동 데이터를 정량 측정해 전환율·리텐션을 신속 개선하는 방법론으로, 이탈 진단(Funnel)·리텐션 추적(Cohort)·인과 검증(A/B)·지표 분해(VDT)로 구성된다.
 - **2. 구성도 (네모 3개)**: `[사용자 행동 데이터]  →  [Funnel·Cohort·A/B]  →  [전환·리텐션 개선]`
 - **3. 키워드 (3개)**: `이탈률(Drop-off)` · `리텐션(Retention)` · `통계적 유의성`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/01_InfoStrategy/startup-data-analysis" >}})
@@ -127,9 +127,9 @@ draft: false
 <details>
 <summary><strong>12. [A] 시스템 통합 솔루션의 진화: EAI, ESB, API Gateway</strong></summary>
 
-- **1. 정의 (1줄)**: EAI는 기업 애플리케이션 통합의 목적·접근을, ESB는 SOA 기반 메시지 중개를, API Gateway는 API 단일 진입점과 정책 집행을 담당한다.
+- **1. 정의 (1줄)**: EAI는 기업 내 이기종 앱 통합을, ESB는 SOA 기반 메시지 중개를, API Gateway는 API 단일 진입점과 정책 집행을 담당하는 통합 아키텍처이다.
 - **2. 구성도 (네모 3개)**: `[EAI: 허브 통합]  →  [ESB: 서비스 버스]  →  [API GW: 정책 진입점]`
-- **3. 키워드 (3개)**: `어댑터/메시지큐` · `SOAP/WSDL/BPEL` · `REST/gRPC`
+- **3. 키워드 (3개)**: `어댑터/MQ` · `SOAP/WSDL/BPEL` · `REST/gRPC`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/01_InfoStrategy/eai-esb-api-gateway" >}})
 
 </details>
@@ -137,9 +137,9 @@ draft: false
 <details>
 <summary><strong>13. [A] 이해관계자 관리 절차와 현저성 모델(Salience Model)</strong></summary>
 
-- **1. 정의 (1줄)**: 이해관계자 관리는 프로젝트 이해관계자를 식별·분석해 참여 전략을 수립·감시하는 PMBOK 프로세스이다.
+- **1. 정의 (1줄)**: 프로젝트 이해관계자를 식별·분석해 참여 전략을 관리·감시하는 PMBOK 프로세스이며, Salience Model은 권력·정당성·긴급성(권·정·긴) 3속성으로 우선순위를 분류한다.
 - **2. 구성도 (네모 3개)**: `[식별·분석]  →  [참여전략·관리]  →  [감시·조정]`
-- **3. 키워드 (3개)**: `PMBOK 이해관계자 관리` · `Power-Interest Grid` · `권·정·긴 3속성`
+- **3. 키워드 (3개)**: `식·분·계·관·감` · `Power-Interest Grid` · `권·정·긴`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/01_InfoStrategy/stakeholder-management-salience-model" >}})
 
 </details>
@@ -147,7 +147,7 @@ draft: false
 <details>
 <summary><strong>14. [A] 자기회귀모형(AR)과 이동평균모형(MA)</strong></summary>
 
-- **1. 정의 (1줄)**: 과거 관측값의 선형결합으로 현재값을 예측하는 자기회귀모형(AR)과 과거 오차항의 선형결합을 활용하는 이동평균모형(MA)은 대표적인 시계열 예측 모형이다.
+- **1. 정의 (1줄)**: 과거 관측값의 선형결합(AR)과 과거 오차항의 선형결합(MA)으로 시계열을 예측하는 통계 모형이며, 차분을 결합해 ARIMA로 확장한다.
 - **2. 구성도 (네모 3개)**: `[AR: 과거 관측값]  ↔  [MA: 과거 오차]  →  [비교축: 입력·ACF/PACF·결합(ARMA)]`
 - **3. 키워드 (3개)**: `AR(p)` · `MA(q)` · `ACF/PACF`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/01_InfoStrategy/ar-ma-time-series" >}})
@@ -159,7 +159,7 @@ draft: false
 
 - **1. 정의 (1줄)**: EA·ITA는 비즈니스 목표에 맞춰 업무·데이터·응용·기술 아키텍처를 정렬하고 통합 관리하는 체계이다.
 - **2. 구성도 (네모 3개)**: `[비즈니스 전략]  →  [BA·DA·AA·TA 정렬]  →  [표준화·통합관리]`
-- **3. 키워드 (3개)**: `비·데·애·테` · `EA 프레임워크` · `Zachman Matrix`
+- **3. 키워드 (3개)**: `비·데·애·테` · `Zachman Matrix` · `TOGAF ADM`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/01_InfoStrategy/ea-ita" >}})
 
 </details>
@@ -167,9 +167,9 @@ draft: false
 <details>
 <summary><strong>16. [A] 프로젝트 위험관리 (PMBOK 위험관리 프로세스)</strong></summary>
 
-- **1. 정의 (1줄)**: 프로젝트 위험관리는 목표에 영향을 미치는 불확실 요인을 식별·분석·대응하는 활동이다.
+- **1. 정의 (1줄)**: 프로젝트 목표에 영향을 미치는 불확실 요인을 식별·분석·대응·감시하는 활동으로, PMBOK 6판 7프로세스(7판 불확실성·8판 위험 영역)로 관리한다.
 - **2. 구성도 (네모 3개)**: `[계획·식별]  →  [정성·정량 분석]  →  [대응·실행·감시]`
-- **3. 키워드 (3개)**: `위험관리 7프로세스` · `정성/정량 분석` · `대응 계획·실행`
+- **3. 키워드 (3개)**: `위험관리 7프로세스` · `정성/정량(EMV·몬테카를로)` · `에·회·전·완·수`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/01_InfoStrategy/project-risk-management" >}})
 
 </details>

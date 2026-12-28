@@ -17,9 +17,9 @@ draft: false
 <details>
 <summary><strong>01. [A] AI 데이터센터·슈퍼컴퓨팅 인프라 구축 기술</strong></summary>
 
-- **1. 정의 (1줄)**: GPU·NPU AI 가속기를 대규모 집적한 AI 데이터센터를 마이크로초급 저지연 인터커넥트와 사이트 간 고대역폭 DCI로 구성하며, 「AIDC 특별법」(2026.6.9 공포, 2027.3.10 시행 예정)이 국가적 구축·지원 체계를 뒷받침한다.
+- **1. 정의 (1줄)**: GPU·NPU를 대규모 집적한 AI 데이터센터를 저지연 인터커넥트·고대역 DCI·액체냉각으로 구성하며, 「AIDC 특별법」(2026.6.9 공포, 2027.3.10 시행 예정)이 국가 지원 체계를 뒷받침한다.
 - **2. 구성도 (네모 3개)**: `[GPU·NPU 클러스터]  →  [고속 패브릭·DCI·냉각]  →  [대규모 AI 학습·추론]`
-- **3. 키워드 (3개)**: `RDMA/InfiniBand/RoCE/NVLink` · `Spine-Leaf/Fat-Tree` · `액침 냉각`
+- **3. 키워드 (3개)**: `RDMA/IB/RoCE/NVLink` · `Spine-Leaf/Fat-Tree` · `DLC·액침`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/04_ComputerSystems/ai-datacenter-infra" >}})
 
 </details>
@@ -27,7 +27,7 @@ draft: false
 <details>
 <summary><strong>02. [A] CPU 주소지정방식(Addressing Mode)</strong></summary>
 
-- **1. 정의 (1줄)**: 명령어 내 피연산자(Operand) 필드를 해석해 실제 데이터가 저장된 유효주소(EA)를 결정하는 규칙 집합이다.
+- **1. 정의 (1줄)**: 명령어 피연산자(Operand) 필드를 해석해 실제 데이터의 유효주소(EA)를 결정하는 규칙으로, 선택 방식에 따라 메모리 접근 횟수와 표현 주소 범위가 달라진다.
 - **2. 구성도 (네모 3개)**: `[명령어·Operand]  →  [직접·간접·인덱스 주소지정]  →  [유효주소·데이터 접근]`
 - **3. 키워드 (3개)**: `유효주소(EA)` · `Immediate/Direct/Indirect` · `PC Relative`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/04_ComputerSystems/cpu-addressing-mode" >}})
@@ -37,9 +37,9 @@ draft: false
 <details>
 <summary><strong>03. [A] 메모리 계층구조와 메모리 벽 (Memory Hierarchy & Memory Wall)</strong></summary>
 
-- **1. 정의 (1줄)**: 저장장치를 레지스터부터 보조기억장치까지 계층 배치해 평균 접근 시간을 줄이는 메모리 계층구조와, 연산·메모리 속도 격차인 메모리 벽을 CXL 3.0 풀링·공유로 완화하는 개념이다.
+- **1. 정의 (1줄)**: 지역성을 활용해 저장장치를 계층 배치하는 메모리 계층구조와, 연산·메모리 속도 격차(메모리 벽)를 HBM 대역폭 확장·CXL 3.0 풀링으로 완화하는 구조이다.
 - **2. 구성도 (네모 3개)**: `[Register·Cache·DRAM·Storage]  →  [CPU-메모리 성능격차]  →  [HBM·CXL·PIM 완화]`
-- **3. 키워드 (3개)**: `지역성(시·공)` · `Roofline 모델/메모리바운드` · `폰노이만 병목`
+- **3. 키워드 (3개)**: `지역성(시·공)` · `Roofline/메모리바운드` · `폰노이만 병목`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/04_ComputerSystems/memory-hierarchy-wall" >}})
 
 </details>
@@ -47,9 +47,9 @@ draft: false
 <details>
 <summary><strong>04. [A] 메모리 인터리빙(Memory Interleaving)</strong></summary>
 
-- **1. 정의 (1줄)**: 주기억장치를 k개의 독립 뱅크(Bank)로 나누고 연속 주소를 분산 배치해 동시 접근하는 대역폭 향상 기법이다.
-- **2. 구성도 (네모 3개)**: `[저위 인터리빙]  →  [고위 인터리빙]  →  [파이프라인 연계접근]`
-- **3. 키워드 (3개)**: `저위/고위 인터리빙` · `뱅크(Bank)` · `대역폭 향상`
+- **1. 정의 (1줄)**: 주기억장치를 k개 독립 뱅크(Bank)로 분할하고 연속 주소를 분산 배치해 동시 접근하는 대역폭 향상 기법으로, k-way 구성 시 이론상 k배 대역폭을 얻는다.
+- **2. 구성도 (네모 3개)**: `[저위 인터리빙]  →  [고위 인터리빙]  →  [파이프라인 연계]`
+- **3. 키워드 (3개)**: `저위/고위 인터리빙` · `뱅크(Bank)` · `뱅크 충돌`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/04_ComputerSystems/memory-interleaving" >}})
 
 </details>
@@ -57,9 +57,9 @@ draft: false
 <details>
 <summary><strong>05. [A] 병렬 컴퓨팅 및 NPU AI 가속기</strong></summary>
 
-- **1. 정의 (1줄)**: 다수 코어가 문제를 동시 분할 처리하는 병렬 컴퓨팅과, 대규모 병렬 연산용 GPU(GPGPU) 및 딥러닝 행렬곱·컨볼루션에 특화되어 전력 효율(TOPS/W)이 높은 NPU를 아우르는 개념이다.
+- **1. 정의 (1줄)**: 다수 코어로 연산을 분할하는 병렬 컴퓨팅, 대규모 병렬 연산용 GPU(GPGPU), 딥러닝 행렬곱에 특화되어 전력효율(TOPS/W)이 높은 NPU를 아우르는 개념이다.
 - **2. 구성도 (네모 3개)**: `[병렬 워크로드]  →  [SIMD·GPU·NPU MAC Array]  →  [처리량·전력효율]`
-- **3. 키워드 (3개)**: `Flynn 분류` · `암달의 법칙` · `MAC 어레이`
+- **3. 키워드 (3개)**: `Flynn 분류` · `암달의 법칙` · `SIMT/Warp`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/04_ComputerSystems/parallel-computing-npu" >}})
 
 </details>
@@ -67,9 +67,9 @@ draft: false
 <details>
 <summary><strong>06. [A] 비휘발성 메모리·저장장치 기술 (ROM/FRAM/SSD)</strong></summary>
 
-- **1. 정의 (1줄)**: 전원이 꺼져도 데이터를 유지하는 비휘발성 저장 기술로, 펌웨어용 ROM 계열, 강유전체 분극을 이용한 고속·고내구 비휘발성 RAM인 FRAM(ROM 아님), NAND 플래시 기반 대용량 SSD로 구분한다.
+- **1. 정의 (1줄)**: 전원 차단 후에도 데이터를 유지하는 기술로, 펌웨어용 ROM 계열, 강유전체 분극 기반 고속·고내구 비휘발성 RAM인 FRAM, NAND 기반 대용량 SSD로 구분한다.
 - **2. 구성도 (네모 3개)**: `[ROM·Flash]  ↔  [FRAM·차세대 NVM]  ↔  [SSD·FTL]`
-- **3. 키워드 (3개)**: `Mask ROM/PROM/EPROM/EEPROM/Flash` · `NOR/NAND Flash` · `XIP`
+- **3. 키워드 (3개)**: `Mask ROM~Flash` · `NOR(XIP)/NAND` · `FRAM(PZT)`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/04_ComputerSystems/nonvolatile-memory-rom-fram-ssd" >}})
 
 </details>
@@ -77,9 +77,9 @@ draft: false
 <details>
 <summary><strong>07. [A] 서버·네트워크 이중화 실무 (L4/SW/공공망 사례)</strong></summary>
 
-- **1. 정의 (1줄)**: 단일 서버 장애를 막기 위해 L4 스위치나 소프트웨어 기반으로 구성하는 서버 이중화와, 배터리 화재 등 공공망 장애에 대비한 인프라 관리·백업 복구·이중화 3대 대응 체계이다.
+- **1. 정의 (1줄)**: 단일 서버 장애를 차단하는 L4 스위치·SW 기반 서버 이중화와, 화재·정전 등 공공망 장애에 대비한 인프라·백업복구·이중화 대응 체계이다.
 - **2. 구성도 (네모 3개)**: `[장애 감지]  →  [L4·HA·네트워크 이중화]  →  [Failover·서비스 연속성]`
-- **3. 키워드 (3개)**: `VIP/Health Check` · `HAProxy/Keepalived(VRRP)` · `로드밸런싱 알고리즘`
+- **3. 키워드 (3개)**: `VIP/Health Check` · `HAProxy/Keepalived(VRRP)` · `로드밸런싱`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/04_ComputerSystems/server-network-redundancy" >}})
 
 </details>
@@ -87,9 +87,9 @@ draft: false
 <details>
 <summary><strong>08. [A] 서버리스 컴퓨팅 (Serverless / FaaS)</strong></summary>
 
-- **1. 정의 (1줄)**: 개발자가 서버 인프라를 직접 관리하지 않고 함수(Function) 단위로 코드를 실행하는 클라우드 모델이다.
+- **1. 정의 (1줄)**: 서버 인프라를 직접 관리하지 않고 함수(Function) 단위로 코드를 실행하는 클라우드 모델로, 제공자가 프로비저닝·스케일링을 자동 처리하고 실행량만큼 과금(Pay-per-use)한다.
 - **2. 구성도 (네모 3개)**: `[이벤트 트리거]  →  [함수 실행]  →  [외부 저장소]`
-- **3. 키워드 (3개)**: `FaaS` · `IaaS/PaaS/CaaS 비교` · `콜드 스타트`
+- **3. 키워드 (3개)**: `FaaS` · `IaaS/PaaS/CaaS` · `콜드 스타트`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/04_ComputerSystems/serverless-faas" >}})
 
 </details>
@@ -97,9 +97,9 @@ draft: false
 <details>
 <summary><strong>09. [A] 운영체제 스케줄링 (CPU·디스크)</strong></summary>
 
-- **1. 정의 (1줄)**: 한정된 CPU·디스크 자원을 프로세스와 I/O 요청에 배분하는 정책이다.
+- **1. 정의 (1줄)**: 한정된 CPU·디스크 자원을 프로세스와 I/O에 배분하는 정책으로, CPU 대기·응답 최적화, 디스크 탐색·회전지연 최소화, 실시간 마감(RM·EDF) 준수를 목표로 한다.
 - **2. 구성도 (네모 3개)**: `[CPU 스케줄링]  ↔  [디스크 스케줄링]  ↔  [실시간 스케줄링]`
-- **3. 키워드 (3개)**: `SJF/SRT` · `FCFS` · `Round Robin`
+- **3. 키워드 (3개)**: `SJF/HRN/SRT` · `RR/MLFQ` · `SSTF/SLTF`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/04_ComputerSystems/os-scheduling" >}})
 
 </details>
@@ -117,9 +117,9 @@ draft: false
 <details>
 <summary><strong>11. [A] 이중 모드(Dual Mode)와 보호 링(Protection Ring)</strong></summary>
 
-- **1. 정의 (1줄)**: CPU가 PSW 1비트 Mode Bit로 사용자 모드와 커널 모드를 구분해 특권 명령어 직접 실행을 차단하는 보호 메커니즘이다.
+- **1. 정의 (1줄)**: CPU가 PSW Mode Bit로 사용자·커널 모드를 구분해 특권 명령어 직접 실행을 차단하고(위반 시 Trap), x86 보호 링(Ring 0~3·Ring -1)으로 권한을 계층화하는 보호 기법이다.
 - **2. 구성도 (네모 3개)**: `[User·Kernel Mode]  →  [Protection Ring·권한검사]  →  [격리·시스템 보호]`
-- **3. 키워드 (3개)**: `Mode Bit` · `특권 명령어` · `시스템 콜`
+- **3. 키워드 (3개)**: `Mode Bit` · `특권 명령어` · `시스템 콜(SYSCALL)`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/04_ComputerSystems/dual-mode-privilege-ring" >}})
 
 </details>
@@ -127,9 +127,9 @@ draft: false
 <details>
 <summary><strong>12. [A] 재해복구 전략과 고가용성 목표지표 (DR Strategy, RTO/RPO, Five Nines)</strong></summary>
 
-- **1. 정의 (1줄)**: 복구 시간(RTO)·손실(RPO) 기준으로 Pilot Light·Warm Standby·Active-Active를 선택하는 DR 전략, 무중단 FTS·HA, 그리고 연 5.26분 이내(99.999%) Five Nines 멀티리전 고가용성 아키텍처이다.
+- **1. 정의 (1줄)**: RTO/RPO 기준 DR 전략(Pilot·Warm·Active-Active), FTS·HA, 연 5.26분(99.999%) Five Nines 고가용성 체계이다.
 - **2. 구성도 (네모 3개)**: `[RTO·RPO·업무등급]  →  [Pilot·Warm·Active-Active]  →  [가용성·비용 최적화]`
-- **3. 키워드 (3개)**: `RTO/RPO` · `Pilot Light/Warm Standby/Active-Active` · `FTS/HA`
+- **3. 키워드 (3개)**: `RTO/RPO` · `Pilot/Warm/Active-Active` · `FTS/HA`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/04_ComputerSystems/dr-strategy-availability" >}})
 
 </details>
@@ -137,9 +137,9 @@ draft: false
 <details>
 <summary><strong>13. [A] 트리 자료구조 알고리즘 (B트리/이진트리 순회/AVL트리)</strong></summary>
 
-- **1. 정의 (1줄)**: 모든 리프 깊이를 같게 유지하는 다진 탐색 트리 B트리, 노드를 정해진 순서로 방문하는 이진트리 순회(전위·중위·후위), 균형인수(BF)를 -1~1로 유지하는 AVL 트리의 총칭이다.
+- **1. 정의 (1줄)**: 모든 리프 깊이를 같게 유지하는 다진 탐색 트리 B트리, 노드 방문 순서인 이진트리 순회(전·중·후위), 균형인수(|BF|≤1)를 유지하는 AVL 트리의 핵심 알고리즘이다.
 - **2. 구성도 (네모 3개)**: `[탐색·정렬 요구]  →  [B-Tree·이진순회·AVL]  →  [균형·접근성능]`
-- **3. 키워드 (3개)**: `균형(Balance)` · `분할/병합` · `회전(Rotation)`
+- **3. 키워드 (3개)**: `B트리(분할·병합)` · `이진트리 순회(전·중·후)` · `AVL 트리`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/04_ComputerSystems/tree-algorithms-btree-avl" >}})
 
 </details>
@@ -147,8 +147,8 @@ draft: false
 <details>
 <summary><strong>14. [A] 프로세스 생명주기와 문맥교환(Context Switch)</strong></summary>
 
-- **1. 정의 (1줄)**: 실행 중인 프로그램인 프로세스의 New·Ready·Running·Waiting·Terminated 상태 전이를 PCB로 관리하며, CPU가 현재 문맥을 저장하고 다른 프로세스를 복원하는 문맥교환 체계이다.
-- **2. 구성도 (네모 3개)**: `[프로세스 문맥교환]  ↔  [스레드 문맥교환]  →  [비교축: 주소공간전환·오버헤드·소요시간]`
+- **1. 정의 (1줄)**: 실행 중인 프로그램(프로세스)의 5대 상태 전이를 PCB로 관리하며, CPU가 현재 문맥을 저장하고 다음 문맥을 복원하는 문맥교환 체계이다.
+- **2. 구성도 (네모 3개)**: `[프로세스 문맥교환]  ↔  [스레드 문맥교환]  →  [핵심 차이·적용]`
 - **3. 키워드 (3개)**: `PCB` · `fork/exec/wait/exit` · `좀비/고아 프로세스`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/04_ComputerSystems/process-lifecycle-context-switch" >}})
 

@@ -17,9 +17,9 @@ draft: false
 <details>
 <summary><strong>01. [A] AI 학습용 데이터 품질관리</strong></summary>
 
-- **1. 정의 (1줄)**: AI 모델 성능이 학습 데이터에 직결된다는 GIGO 원칙에 따라, 훈련 데이터셋의 정확성·완전성·일관성·대표성·편향 없음을 생애주기 전반에서 체계적으로 검증·확보하는 품질관리 활동
-- **2. 구성도 (네모 3개)**: `[기획]  →  [어노테이션]  →  [폐기·재활용]`
-- **3. 키워드 (3개)**: `대규모성·다양성·대표성·레이블·균형성·시의성` · `Inter-Annotator Agreement` · `개념 드리프트`
+- **1. 정의 (1줄)**: GIGO 원칙에 따라 AI 학습 데이터셋의 정확성·완전성·일관성·대표성·편향 없음을 생애주기 전반에서 체계적으로 검증·확보하는 품질관리 활동이다.
+- **2. 구성도 (네모 3개)**: `[기획·수집]  →  [어노테이션]  →  [배포·폐기]`
+- **3. 키워드 (3개)**: `6대 특성(대·다·대·레·균·시)` · `IAA(Cohen's Kappa)` · `개념 드리프트`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/03_DataProcessing/ai-training-data-quality" >}})
 
 </details>
@@ -28,7 +28,7 @@ draft: false
 <summary><strong>02. [A] CNN과 RNN 비교</strong></summary>
 
 - **1. 정의 (1줄)**: 합성곱 연산으로 이미지 등 격자형 데이터의 공간적·지역적 특징을 계층적으로 추출하는 신경망이 CNN이다.
-- **2. 구성도 (네모 3개)**: `[CNN]  ↔  [RNN]  →  [비교축: 핵심연산·데이터특성·주요한계]`
+- **2. 구성도 (네모 3개)**: `[CNN]  ↔  [RNN]  →  [비교축: 최신대체]`
 - **3. 키워드 (3개)**: `합성곱(Convolution)` · `Pooling` · `순환(Recurrence)`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/03_DataProcessing/cnn-vs-rnn" >}})
 
@@ -37,9 +37,9 @@ draft: false
 <details>
 <summary><strong>03. [A] DB 동시성 제어 및 격리수준</strong></summary>
 
-- **1. 정의 (1줄)**: 다중 트랜잭션 환경에서 갱신 분실·현황 파악 오류·모순성·연쇄 복귀 등 이상현상을 방지하는 동시성 제어 기술이다.
+- **1. 정의 (1줄)**: 다중 트랜잭션 환경에서 갱신손실·Dirty/Non-Repeatable/Phantom Read 이상현상을 방지하는 제어 기술과, 성능·정합성 트레이드오프를 조율하는 4단계 격리수준 표준이다.
 - **2. 구성도 (네모 3개)**: `[동시 트랜잭션]  →  [Lock·MVCC·격리수준]  →  [이상현상·충돌 방지]`
-- **3. 키워드 (3개)**: `갱·현·모·이` · `격리수준(미·확·반·직)` · `2PL (Two-Phase Locking)`
+- **3. 키워드 (3개)**: `갱·현·모·이` · `격리수준(미·확·반·직)` · `2PL(확장·축소)`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/03_DataProcessing/db-concurrency-control" >}})
 
 </details>
@@ -57,9 +57,9 @@ draft: false
 <details>
 <summary><strong>05. [A] DB 인덱스: 클러스터드 vs 논클러스터드</strong></summary>
 
-- **1. 정의 (1줄)**: 컬럼값과 레코드 위치를 매핑해 데이터베이스 검색 속도를 높이는 자료구조이다.
+- **1. 정의 (1줄)**: 컬럼값과 행 위치를 매핑해 검색 속도를 높이는 자료구조로, 키 순서로 데이터 행을 보관하는 클러스터드와 별도 구조에 행 위치자(RID·PK)를 저장하는 논클러스터드 인덱스로 나뉜다.
 - **2. 구성도 (네모 3개)**: `[클러스터드 인덱스]  ↔  [논클러스터드 인덱스]  →  [핵심 차이·적용]`
-- **3. 키워드 (3개)**: `B+Tree` · `물리적 정렬` · `RID`
+- **3. 키워드 (3개)**: `B+Tree` · `RID/PK 위치자` · `선택도(Selectivity)`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/03_DataProcessing/db-index-structures" >}})
 
 </details>
@@ -77,9 +77,9 @@ draft: false
 <details>
 <summary><strong>07. [A] DB 회복 기법 및 ARIES</strong></summary>
 
-- **1. 정의 (1줄)**: 트랜잭션 수행 중 장애가 발생했을 때 비휘발성 로그와 WAL(Write-Ahead Logging) 원칙을 활용해 장애 이전의 일관된 상태(ACID 지속성)로 되돌리는 복구 기술과 표준 알고리즘(ARIES)이다.
+- **1. 정의 (1줄)**: 트랜잭션 장애 시 WAL(Write-Ahead Logging) 원칙과 비휘발성 로그를 활용해 장애 이전의 일관된 상태(ACID 지속성)로 복구하는 기술과 표준 알고리즘(ARIES)이다.
 - **2. 구성도 (네모 3개)**: `[WAL·체크포인트]  →  [Analysis·Redo·Undo]  →  [장애복구·일관성]`
-- **3. 키워드 (3개)**: `WAL(Write-Ahead Logging)` · `Steal/No-Force 정책` · `ARIES 3단계(분·리·언)`
+- **3. 키워드 (3개)**: `WAL` · `Steal/No-Force` · `ARIES(분·리·언)`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/03_DataProcessing/db-recovery-aries" >}})
 
 </details>
@@ -87,9 +87,9 @@ draft: false
 <details>
 <summary><strong>08. [A] NoSQL 유형, 모델링 패턴, 인메모리/그래프 DB</strong></summary>
 
-- **1. 정의 (1줄)**: NoSQL은 비관계형 데이터 모델과 분산 확장에 초점을 둔 DB군으로, 일관성·트랜잭션 수준은 제품별로 다르다.
+- **1. 정의 (1줄)**: 비관계형 모델·분산 확장에 초점을 둔 NoSQL 4대 유형과 Query-Driven 모델링, ACID·수평확장을 결합한 NewSQL·인메모리·그래프 DB 체계이다.
 - **2. 구성도 (네모 3개)**: `[비정형·대규모 데이터]  →  [Key-Value·문서·컬럼·그래프]  →  [패턴별 모델링]`
-- **3. 키워드 (3개)**: `ACID vs BASE` · `Document/Key-Value/Column-family/Graph` · `Query-Driven 모델링`
+- **3. 키워드 (3개)**: `도·키·컬·그` · `Query-Driven(임·레·버)` · `BASE`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/03_DataProcessing/nosql-types-modeling" >}})
 
 </details>
@@ -98,7 +98,7 @@ draft: false
 <summary><strong>09. [A] TEXT2SQL: 자연어의 SQL 변환</strong></summary>
 
 - **1. 정의 (1줄)**: 사용자의 자연어 질의를 SQL 문장으로 자동 변환해 주는 기술이다.
-- **2. 구성도 (네모 3개)**: `[자연어 질의]  →  [SQL 쿼리 생성]  →  [결과 반환]`
+- **2. 구성도 (네모 3개)**: `[자연어 질의]  →  [SQL 생성]  →  [결과 반환]`
 - **3. 키워드 (3개)**: `LLM` · `스키마 인식` · `의도 파악`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/03_DataProcessing/text2sql" >}})
 
@@ -107,9 +107,9 @@ draft: false
 <details>
 <summary><strong>10. [A] 관계대수, SQL JOIN, 옵티마이저</strong></summary>
 
-- **1. 정의 (1줄)**: 릴레이션 연산을 정의하는 절차적 질의 언어 관계대수와, 이를 구현한 SQL 논리 JOIN 및 NL·SM·Hash 물리 조인 알고리즘 체계이다.
-- **2. 구성도 (네모 3개)**: `[관계대수]  →  [SQL 파싱]  →  [실행 계획]`
-- **3. 키워드 (3개)**: `순수관계연산(σ/π/⋈/÷)` · `일반집합연산(∪/∩/-/×)` · `논리적 JOIN`
+- **1. 정의 (1줄)**: 릴레이션 연산을 정의하는 절차적 언어 관계대수와 SQL 논리·물리 JOIN 알고리즘, 그리고 선언형 SQL을 최소 비용 실행계획으로 변환하는 옵티마이저 체계이다.
+- **2. 구성도 (네모 3개)**: `[관계대수]  →  [SQL 파싱]  →  [옵티마이저]`
+- **3. 키워드 (3개)**: `순수관계연산(σ/π/⋈/÷)` · `NL/Sort-Merge/Hash Join` · `RBO/CBO`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/03_DataProcessing/sql-join-optimizer" >}})
 
 </details>
@@ -117,9 +117,9 @@ draft: false
 <details>
 <summary><strong>11. [A] 기계학습 기초와 KNN·K-means·DBSCAN 비교</strong></summary>
 
-- **1. 정의 (1줄)**: 데이터에서 스스로 패턴을 학습해 예측·분류·군집화를 수행하는 기계학습의 대표 알고리즘 체계이다.
+- **1. 정의 (1줄)**: 데이터에서 패턴을 학습해 예측·군집화하는 기계학습 체계로, K개 이웃 다수결 지도학습 K-NN과 중심 기반 K-means·밀도 기반 DBSCAN 비지도 군집화를 비교한다.
 - **2. 구성도 (네모 3개)**: `[KNN: 지도 분류]  ↔  [K-means·DBSCAN: 군집]  →  [데이터별 선택]`
-- **3. 키워드 (3개)**: `지도/비지도/강화학습` · `K-NN` · `K-means`
+- **3. 키워드 (3개)**: `지도/비지도/강화학습` · `K-NN(Lazy)` · `K-means(K-means++)`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/03_DataProcessing/ml-basics-knn-kmeans-dbscan" >}})
 
 </details>
@@ -127,9 +127,9 @@ draft: false
 <details>
 <summary><strong>12. [A] 기계학습 성능평가 지표</strong></summary>
 
-- **1. 정의 (1줄)**: 분류 모델의 예측 성능을 객관적으로 평가하기 위해 실제값과 예측값을 교차 집계한 혼동행렬을 정의한다.
+- **1. 정의 (1줄)**: 분류 모델의 실제·예측값을 TP·FP·FN·TN으로 집계한 혼동행렬을 기반으로 정밀도·재현율·F1-Score와 ROC·PR 곡선을 산출해 평가·튜닝하는 기법이다.
 - **2. 구성도 (네모 3개)**: `[혼동행렬 TP·FP·FN·TN]  →  [정밀도·재현율·F1]  →  [ROC·AUC 평가]`
-- **3. 키워드 (3개)**: `Confusion Matrix` · `정확도` · `정밀도`
+- **3. 키워드 (3개)**: `혼동행렬(TP/FP/FN/TN)` · `정밀도·재현율·F1` · `ROC-AUC`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/03_DataProcessing/ml-performance-metrics" >}})
 
 </details>
@@ -137,9 +137,9 @@ draft: false
 <details>
 <summary><strong>13. [A] 데이터 품질관리 및 ISO 8000</strong></summary>
 
-- **1. 정의 (1줄)**: 기업의 데이터 자산이 신뢰성과 정합성을 유지하도록 관리하는 품질관리 활동과 비즈니스 거버넌스 체계이다.
-- **2. 구성도 (네모 3개)**: `[비즈니스 데이터 요건]  →  [데이터 프로파일링]  →  [데이터 가치 증대 및 신뢰성 확보]`
-- **3. 키워드 (3개)**: `품질 차원(유·일·정·유·일·접)` · `ISO 8000 (구·의·적)` · `데이터 프로파일링`
+- **1. 정의 (1줄)**: 데이터 자산의 신뢰성과 정합성을 유지하는 품질관리·거버넌스 체계로, 데이터 자체와 관리 프로세스를 평가하는 국제표준 ISO 8000을 기반으로 수행한다.
+- **2. 구성도 (네모 3개)**: `[데이터 표준]  →  [옵저버빌리티]  →  [정제·거버넌스]`
+- **3. 키워드 (3개)**: `ISO 8000(구·의·적)` · `품질 6차원` · `데이터 프로파일링`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/03_DataProcessing/data-quality-iso8000" >}})
 
 </details>
@@ -157,9 +157,9 @@ draft: false
 <details>
 <summary><strong>15. [A] 분산 데이터베이스의 CAP 및 PACELC 이론</strong></summary>
 
-- **1. 정의 (1줄)**: 분산 데이터베이스에서 네트워크 분할 시 일관성과 가용성 중 하나를 선택해야 한다는 이론이 CAP 정리이다.
+- **1. 정의 (1줄)**: CAP 정리는 네트워크 분할(P) 시 일관성(C)과 가용성(A) 중 하나를 택해야 한다는 이론이며, PACELC 정리는 평상시(E) 지연시간(L)과 일관성(C)의 트레이드오프까지 확장 명시한다.
 - **2. 구성도 (네모 3개)**: `[Partition 발생: A↔C]  →  [Else 정상: L↔C]  →  [시스템 트레이드오프]`
-- **3. 키워드 (3개)**: `일·가·분` · `PC/EC vs PA/EL` · `Eventual Consistency`
+- **3. 키워드 (3개)**: `일·가·분` · `PA/EL vs PC/EC` · `결과적 일관성(Eventual)`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/03_DataProcessing/db-cap-pacelc" >}})
 
 </details>
@@ -168,7 +168,7 @@ draft: false
 <summary><strong>16. [A] 비지도 군집분석: SOM과 실루엣 계수</strong></summary>
 
 - **1. 정의 (1줄)**: 경쟁 학습으로 고차원 데이터의 위상을 보존하며 2D 격자에 투영하는 비지도 신경망인 SOM과, 군집 내 응집도와 군집 간 분리도를 정량화해 클러스터링 품질을 평가하는 실루엣 계수를 다룬다.
-- **2. 구성도 (네모 3개)**: `[SOM]  ↔  [MLP/BP 신경망]  →  [비교축: 목적]`
+- **2. 구성도 (네모 3개)**: `[SOM]  ↔  [MLP/BP 신경망]  →  [핵심 차이·적용]`
 - **3. 키워드 (3개)**: `BMU(Best Matching Unit)` · `경쟁 학습` · `위상 보존`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/03_DataProcessing/clustering-som-silhouette" >}})
 
@@ -178,7 +178,7 @@ draft: false
 <summary><strong>17. [A] 시계열 데이터 이상치 탐지</strong></summary>
 
 - **1. 정의 (1줄)**: 시간 순서대로 수집되는 데이터에서 정상 패턴을 벗어난 비정상 관측값을 실시간으로 식별하는 분석 기법이다.
-- **2. 구성도 (네모 3개)**: `[정상패턴 학습]  →  [실측값 vs 예측·복원값 잔차비교]  →  [스트리밍 온라인학습/슬라이딩윈도우]`
+- **2. 구성도 (네모 3개)**: `[정상패턴 학습]  →  [스트리밍·슬라이딩윈도우·온라인학습]  →  [실시간 알림·재학습]`
 - **3. 키워드 (3개)**: `점/문맥적/집단적 이상치` · `개념드리프트` · `STL분해`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/03_DataProcessing/time-series-anomaly-detection" >}})
 
@@ -208,7 +208,7 @@ draft: false
 <summary><strong>20. [A] 합성데이터 (Synthetic Data)</strong></summary>
 
 - **1. 정의 (1줄)**: 실제 데이터를 직접 사용하지 않고 생성 모델로 원본의 통계적 분포와 상관관계를 모사해 인공적으로 생성한 데이터이다.
-- **2. 구성도 (네모 3개)**: `[실데이터 분포·상관관계 학습]  →  [합성데이터 생성]  →  [AI학습데이터 활용]`
+- **2. 구성도 (네모 3개)**: `[실데이터 분포 학습]  →  [합성데이터 생성]  →  [AI 학습 활용]`
 - **3. 키워드 (3개)**: `GAN` · `VAE` · `확산모델(Diffusion)`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/03_DataProcessing/synthetic-data" >}})
 

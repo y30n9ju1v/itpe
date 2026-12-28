@@ -17,8 +17,8 @@ draft: false
 <details>
 <summary><strong>01. [A] AI 생성 코드·오픈웨이트 모델의 오픈소스 라이선스 리스크</strong></summary>
 
-- **1. 정의 (1줄)**: 생성형 AI가 학습한 코드베이스 기반 코드 생성이나 오픈웨이트 모델 활용 시, 원본 오픈소스 라이선스 의무(고지·소스 공개·동일조건 배포)의 승계 여부가 불분명해 발생하는 컴플라이언스 리스크이다.
-- **2. 구성도 (네모 3개)**: `[정책 수립]  →  [커밋단계 스캔]  →  [정기 감사]`
+- **1. 정의 (1줄)**: 생성형 AI 학습 코드 기반 생성이나 오픈웨이트 모델 활용 시, 원본 오픈소스 라이선스 의무(고지·소스 공개)의 승계 불명확으로 발생하는 컴플라이언스 리스크다.
+- **2. 구성도 (네모 3개)**: `[정책 수립]  →  [커밋 스캔]  →  [감사]`
 - **3. 키워드 (3개)**: `License Contamination` · `Provenance` · `Copyleft`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/02_SoftwareEngineering/ai-generated-code-license-risk" >}})
 
@@ -27,7 +27,7 @@ draft: false
 <details>
 <summary><strong>02. [A] AI 소프트웨어 품질 보증 테스트 기법</strong></summary>
 
-- **1. 정의 (1줄)**: 확률적 특성으로 기존 오라클 적용이 어려운 AI 소프트웨어를 위해 메타모픽 테스트, 뉴런 커버리지(DeepGauge), 적대적 강건성 검증(안전반경 최대화·형식검증)을 적용하는 특화 테스트 기법이다.
+- **1. 정의 (1줄)**: 확률적 특성으로 기존 오라클 적용이 어려운 AI SW를 위해 메타모픽 테스트, 뉴런 커버리지(DeepGauge), 적대적 강건성 검증(안전반경·형식검증)을 적용하는 특화 테스트 기법이다.
 - **2. 구성도 (네모 3개)**: `[AI 모델·입력]  →  [메타모픽·커버리지·강건성]  →  [품질·안전 검증]`
 - **3. 키워드 (3개)**: `테스트 오라클 문제` · `메타모픽 관계(MR)` · `KMNC/NBC/SNAC/TKNC`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/02_SoftwareEngineering/ai-sw-testing" >}})
@@ -37,9 +37,9 @@ draft: false
 <details>
 <summary><strong>03. [A] CI/CD (지속적 통합/지속적 배포)</strong></summary>
 
-- **1. 정의 (1줄)**: 코드 변경사항을 짧은 주기로 통합·검증하는 CI(지속적 통합)와 운영 환경까지 신속·안전하게 전달·배포하는 CD(지속적 전달·배포)로 구성된 DevOps 핵심 자동화 방법론이다.
+- **1. 정의 (1줄)**: 코드 변경을 짧은 주기로 통합·검증하는 CI(지속적 통합)와 운영 환경까지 신속·안전하게 전달·배포하는 CD(지속적 전달·배포)로 구성된 DevOps 자동화 파이프라인이다.
 - **2. 구성도 (네모 3개)**: `[코드 커밋·빌드(CI)]  →  [자동 테스트·패키징]  →  [자동 배포·모니터링(CD)]`
-- **3. 키워드 (3개)**: `Jenkins/GitHub Actions/GitLab CI` · `Continuous Delivery vs Deployment` · `카나리·블루그린`
+- **3. 키워드 (3개)**: `Jenkins/GitHub Actions/ArgoCD` · `Continuous Delivery vs Deployment` · `카나리·블루그린`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/02_SoftwareEngineering/ci-cd" >}})
 
 </details>
@@ -47,9 +47,9 @@ draft: false
 <details>
 <summary><strong>04. [A] DevSecOps와 소프트웨어 보안 품질</strong></summary>
 
-- **1. 정의 (1줄)**: DevSecOps는 "Shift Left" 원칙에 따라 파이프라인 초기부터 보안 검사를 자동화하는 방법론이다.
+- **1. 정의 (1줄)**: Shift Left 원칙으로 파이프라인 초기부터 보안 검사를 자동화하는 DevSecOps를 통해 ISO/IEC 25010 보안성(기·무·부·책·인)을 내재화하는 체계다.
 - **2. 구성도 (네모 3개)**: `[코드·빌드]  →  [SAST·SCA·DAST 보안게이트]  →  [배포·운영 보안]`
-- **3. 키워드 (3개)**: `Shift Left` · `SAST/DAST/SCA/IAST` · `보안 게이트(Security Gate)`
+- **3. 키워드 (3개)**: `Shift Left` · `SAST/DAST/SCA/IAST` · `Security Gate`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/02_SoftwareEngineering/devsecops-security-quality" >}})
 
 </details>
@@ -57,7 +57,7 @@ draft: false
 <details>
 <summary><strong>05. [A] ISMP와 ISP, EA/ITA 비교</strong></summary>
 
-- **1. 정의 (1줄)**: 특정 소프트웨어 사업의 RFP 마련을 위해 기능점수(FP) 도출 가능 수준까지 요건을 상세화하고 구축 전략을 수립하는 활동이다.
+- **1. 정의 (1줄)**: 특정 SW 사업의 RFP 마련을 위해 기능점수(FP) 도출 가능 수준까지 요건을 상세화하는 활동으로, 전사 로드맵인 ISP의 추상 전략을 SI 발주 직전 정밀 요건으로 잇는 징검다리다.
 - **2. 구성도 (네모 3개)**: `[ISP·EA 전사전략]  →  [ISMP 요건·기능점수]  →  [RFP·사업발주]`
 - **3. 키워드 (3개)**: `ISMP` · `ISP(정보전략계획)` · `EA/ITA(전사아키텍처)`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/02_SoftwareEngineering/ismp-isp" >}})
@@ -67,9 +67,9 @@ draft: false
 <details>
 <summary><strong>06. [A] ISO/IEC 25010 소프트웨어 품질모델</strong></summary>
 
-- **1. 정의 (1줄)**: SQuaRE 시리즈의 핵심 국제표준으로, ISO/IEC 25010:2023은 기존 2011년판 8대 특성을 안전성(Safety) 추가 등 9대 제품품질 특성으로 재편했고, 사용품질 모델은 ISO/IEC 25019:2023으로 분리되었다.
-- **2. 구성도 (네모 3개)**: `[ISO/IEC 25010]  →  [ISO/IEC 25019]  →  [SQuaRE 시리즈]`
-- **3. 키워드 (3개)**: `SQuaRE` · `ISO/IEC 25010:2023(9대 특성)` · `ISO/IEC 25019:2023(사용품질)`
+- **1. 정의 (1줄)**: SQuaRE 핵심 국제표준으로, 25010:2023은 기존 8대 특성을 안전성(Safety) 추가 등 9대 제품품질로 재편했고 사용품질은 25019:2023으로 분리했다.
+- **2. 구성도 (네모 3개)**: `[25010]  →  [25019]  →  [2023 제품품질 9특성]`
+- **3. 키워드 (3개)**: `SQuaRE(2501n~2504n)` · `25010:2023(9대 특성)` · `25019:2023(3대 특성)`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/02_SoftwareEngineering/iso-25010" >}})
 
 </details>
@@ -77,9 +77,9 @@ draft: false
 <details>
 <summary><strong>07. [A] ITA 기반 H/W 용량산정</strong></summary>
 
-- **1. 정의 (1줄)**: 목표 시스템의 업무 처리 요구를 충족하는 CPU·Memory·Storage·Network의 최소 규모를 정량 산출하는 프로세스이다.
-- **2. 구성도 (네모 3개)**: `[업무 요구사항 분석]  →  [자원별 용량 계산]  →  [최종 H/W 사양 결정]`
-- **3. 키워드 (3개)**: `TPS` · `피크 배율` · `목표 CPU 활용률`
+- **1. 정의 (1줄)**: 목표 시스템의 업무 처리 요구를 충족하는 CPU·Memory·Storage·Network의 최소 규모를 정량 산출하는 절차이며, 공공사업 예산 편성의 공식 근거로 활용된다.
+- **2. 구성도 (네모 3개)**: `[업무요구]  →  [CPU·MEM·Disk 산출]  →  [여유율·이중화]`
+- **3. 키워드 (3개)**: `TPS` · `피크 배율` · `목표 CPU 활용률(60~70%)`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/02_SoftwareEngineering/hw-capacity-planning" >}})
 
 </details>
@@ -87,9 +87,9 @@ draft: false
 <details>
 <summary><strong>08. [A] SW 유지보수 및 3R</strong></summary>
 
-- **1. 정의 (1줄)**: 소프트웨어 자산 수명 연장을 위해 Lehman 진화 법칙과 표준 유지보수 유형(수정·적응·완전·예방)을 적용하고, 레거시를 분석·개선하는 3R(역공학·재공학·재개발) 기술이다.
-- **2. 구성도 (네모 3개)**: `[레거시 소스코드]  →  [개량된 고품질 SW]  →  [신규 플랫폼 / 신 시스템]`
-- **3. 키워드 (3개)**: `Lehman 8대 진화 법칙` · `ISO/IEC/IEEE 14764` · `역공학`
+- **1. 정의 (1줄)**: SW 자산 수명 연장을 위해 Lehman 진화 법칙과 표준 유지보수 4유형(수·적·완·예)을 적용하고, 레거시를 분석·개선·전환하는 3R(역공학·재공학·재개발) 기술 체계다.
+- **2. 구성도 (네모 3개)**: `[레거시 코드]  →  [개량 SW]  →  [신규 플랫폼]`
+- **3. 키워드 (3개)**: `Lehman 8대 법칙` · `ISO/IEC/IEEE 14764` · `역공학·재공학·재개발(3R)`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/02_SoftwareEngineering/sw-maintenance-3r" >}})
 
 </details>
@@ -97,9 +97,9 @@ draft: false
 <details>
 <summary><strong>09. [A] 기능안전성 및 ISO 26262</strong></summary>
 
-- **1. 정의 (1줄)**: 전기·전자(E/E) 시스템의 오작동이나 고장으로 인한 위험을 방지해 안전을 확보하는 기능안전성 원칙과, 이를 차량 E/E 시스템에 적용한 자동차 국제표준 ISO 26262이다.
-- **2. 구성도 (네모 3개)**: `[아이템 정의]  →  [시스템 / HW / SW 안전 설계]  →  [안전 인증 검증]`
-- **3. 키워드 (3개)**: `ASIL (S·E·C)` · `HARA(위해성평가)` · `FMEA (상향식)`
+- **1. 정의 (1줄)**: 전기·전자(E/E) 시스템의 오작동·고장으로 인한 위험을 방지하는 기능안전성 원칙과, 이를 양산 차량 E/E 시스템에 적용한 자동차 국제표준 ISO 26262다.
+- **2. 구성도 (네모 3개)**: `[아이템 정의]  →  [ASIL]  →  [FMEA·FTA·FMEDA 검증]`
+- **3. 키워드 (3개)**: `ASIL(QM·A~D)` · `HARA(S·E·C)` · `FMEA(상향)`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/02_SoftwareEngineering/functional-safety-iso26262" >}})
 
 </details>
@@ -107,9 +107,9 @@ draft: false
 <details>
 <summary><strong>10. [A] 데브옵스, SRE, 플랫폼 엔지니어링</strong></summary>
 
-- **1. 정의 (1줄)**: 개발과 운영의 단절을 극복하는 DevOps 사상을 소프트웨어 공학 방식으로 실현한 SRE(사이트 신뢰성 공학)와, 개발팀 인지 부하를 줄이기 위해 내부 개발자 플랫폼(IDP)을 구축하는 플랫폼 엔지니어링이다.
+- **1. 정의 (1줄)**: 개발·운영 단절을 해소하는 DevOps 사상을 SW 공학으로 구현한 SRE와, 내부 개발자 플랫폼(IDP)으로 개발팀 인지부하를 줄이는 플랫폼 엔지니어링 체계다.
 - **2. 구성도 (네모 3개)**: `[DevOps 전달흐름]  →  [SRE 신뢰성·SLO]  →  [IDP 셀프서비스]`
-- **3. 키워드 (3개)**: `CALMS(문·자·린·측·공)` · `SLI/SLO/Error Budget` · `4대 황금 신호(지·트·에·포)`
+- **3. 키워드 (3개)**: `CALMS(문·자·린·측·공)` · `SLI/SLO/Error Budget` · `4대 황금신호(지·트·에·포)`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/02_SoftwareEngineering/devops-sre-platform" >}})
 
 </details>
@@ -117,9 +117,9 @@ draft: false
 <details>
 <summary><strong>11. [A] 로우코드/노코드와 제품계열 방법론</strong></summary>
 
-- **1. 정의 (1줄)**: 시각적 개발로 앱을 신속히 만드는 로우코드·노코드와 공통 핵심자산(Core Assets)으로 제품군을 체계 생산하는 SPL(제품계열)은, 재사용 기반 위에서 변형 제품을 빠르게 생산하는 소프트웨어 생산성 향상 기법이다.
-- **2. 구성도 (네모 3개)**: `[로우코드/노코드]  ↔  [SPL]  →  [비교축: 재사용단위·대상]`
-- **3. 키워드 (3개)**: `시민개발자` · `WYSIWYG` · `벤더 종속(Vendor Lock-in)`
+- **1. 정의 (1줄)**: 시각적 조립으로 앱을 신속 구축하는 로우코드·노코드와 공통 핵심자산(Core Assets)으로 제품군을 체계 생산하는 SPL(제품계열)은 재사용 기반 생산성 향상 기법이다.
+- **2. 구성도 (네모 3개)**: `[로우코드/노코드]  ↔  [SPL]  →  [핵심 차이·적용]`
+- **3. 키워드 (3개)**: `시민개발자` · `WYSIWYG` · `Vendor Lock-in`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/02_SoftwareEngineering/lowcode-productline" >}})
 
 </details>
@@ -127,7 +127,7 @@ draft: false
 <details>
 <summary><strong>12. [A] 상속보다 조합 (Composition over Inheritance)</strong></summary>
 
-- **1. 정의 (1줄)**: 객체지향 설계에서 코드 재사용 시 상속의 경직성과 높은 결합도 문제를 피하기 위해, 클래스 상속(Inheritance)보다 객체 조합(Composition)을 우선 고려해야 한다는 GoF의 핵심 설계 원칙이다.
+- **1. 정의 (1줄)**: 객체지향 설계에서 상속의 경직성과 강결합을 피하기 위해, 클래스 상속(Inheritance)보다 객체 조합(Composition)과 위임(Delegation)을 우선 고려하는 GoF 핵심 설계 원칙이다.
 - **2. 구성도 (네모 3개)**: `[상속: is-a·강결합]  ↔  [조합: has-a·위임]  →  [유연한 재사용]`
 - **3. 키워드 (3개)**: `is-a vs has-a` · `Delegation(위임)` · `Strategy Pattern`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/02_SoftwareEngineering/composition-over-inheritance" >}})
@@ -137,8 +137,8 @@ draft: false
 <details>
 <summary><strong>13. [A] 실험적 검증 기법 (A/B 테스트, Benchmark·PoC·Pilot)</strong></summary>
 
-- **1. 정의 (1줄)**: 두 버전을 무작위 노출해 통계적 우열을 검증하는 A/B 테스팅과 기술·성능·적합성을 단계적으로 검증하는 Benchmark·PoC·Pilot은, 도입 전 데이터 기반으로 리스크를 줄이는 실험적 검증 기법이다.
-- **2. 구성도 (네모 3개)**: `[Benchmark Test]  →  [기술 실현 가능성 확인]  →  [전사 확대 결정]`
+- **1. 정의 (1줄)**: 두 대안을 무작위 노출해 통계적 우열을 검증하는 A/B 테스팅과 기술·성능·적합성을 단계 검증하는 Benchmark·PoC·Pilot으로 도입 리스크를 줄이는 실험적 검증 기법이다.
+- **2. 구성도 (네모 3개)**: `[Benchmark]  →  [Pilot + A/B]  →  [전사 확대]`
 - **3. 키워드 (3개)**: `p-value` · `검정력(Power)` · `피킹(Peeking) 문제`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/02_SoftwareEngineering/experimental-validation-testing" >}})
 
@@ -147,7 +147,7 @@ draft: false
 <details>
 <summary><strong>14. [A] 애자일 개발방법론</strong></summary>
 
-- **1. 정의 (1줄)**: 불확실성이 높은 환경에서 짧은 개발 주기(Sprint)를 반복하며 작동하는 소프트웨어를 신속히 인도하고, 고객 피드백을 상시 반영하는 고객·인간 중심 개발방법론이다.
+- **1. 정의 (1줄)**: 불확실성이 높은 환경에서 짧은 주기(Sprint)를 반복하며 동작하는 SW를 신속 인도하고 고객 피드백을 상시 반영하는 인간·고객 중심 개발방법론이다.
 - **2. 구성도 (네모 3개)**: `[제품 백로그]  →  [스프린트·데일리스크럼]  →  [증분·리뷰·피드백]`
 - **3. 키워드 (3개)**: `애자일 4대 선언` · `스크럼(계·스·일·데·회)` · `XP(용·단·의·피·존)`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/02_SoftwareEngineering/agile-sw-development" >}})
@@ -157,8 +157,8 @@ draft: false
 <details>
 <summary><strong>15. [A] 카오스 엔지니어링 (Chaos Engineering)</strong></summary>
 
-- **1. 정의 (1줄)**: "장애는 필연적으로 발생한다"는 전제로 Netflix Chaos Monkey에서 유래했으며, 운영 중인 분산 시스템에 의도적으로 장애를 주입해 복원력(Resilience)을 사전 검증하는 실천 방법론이다.
-- **2. 구성도 (네모 3개)**: `[정상상태 정의]  →  [실제 장애주입]  →  [결과관찰·학습]`
+- **1. 정의 (1줄)**: "장애는 필연적"이라는 전제로 운영 중인 분산 시스템에 의도적 장애를 주입(Fault Injection)하여 시스템 복원력(Resilience)을 사전 검증하는 실천 방법론이다.
+- **2. 구성도 (네모 3개)**: `[정상상태 정의]  →  [장애 주입]  →  [관찰·학습 및 개선]`
 - **3. 키워드 (3개)**: `Fault Injection` · `Steady State` · `Blast Radius`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/02_SoftwareEngineering/chaos-engineering" >}})
 
