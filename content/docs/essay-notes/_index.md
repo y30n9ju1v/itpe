@@ -1,6 +1,7 @@
 ---
 bookCollapseSection: true
 title: "2~4교시 논술노트"
+weight: 4
 ---
 
 # 2~4교시 논술노트

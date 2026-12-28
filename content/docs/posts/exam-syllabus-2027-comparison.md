@@ -1,5 +1,6 @@
 ---
 title: "2027~2030 출제기준 개정 비교 — PECS·PEIM 신·구 출제기준 차이 정리"
+weight: 5
 date: 2026-12-13T21:40:00+09:00
 tags: ["기술사", "출제기준", "PECS", "PEIM", "수험전략"]
 draft: false
