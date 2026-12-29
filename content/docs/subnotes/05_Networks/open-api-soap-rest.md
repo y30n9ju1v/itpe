@@ -8,9 +8,10 @@ core_topic_refs: ["security/topic25-2", "security/topic25-1"]
 source_status: "기출+핵토 통합"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# 개방형 API 및 SOAP/REST 서브노트
+# [A] 개방형 API 및 SOAP/REST 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **클·무·캐·계·균·코** (REST 6제약: **클**라이언트-서버, **무**상태, **캐**시, **계**층화, **균**일 인터페이스, **코**드 온 디맨드)

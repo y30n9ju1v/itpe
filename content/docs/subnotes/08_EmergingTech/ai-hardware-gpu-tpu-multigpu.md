@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# AI 학습 하드웨어 (GPU·TPU) 및 멀티 GPU 분산학습 서브노트
+# [A] AI 학습 하드웨어 (GPU·TPU) 및 멀티 GPU 분산학습 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **CUDA·시스톨릭** (연산: GPU=**CUDA** Core(범용) vs TPU=**시스톨릭** Array(텐서 전용))

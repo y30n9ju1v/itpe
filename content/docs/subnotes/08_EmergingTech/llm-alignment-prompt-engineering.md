@@ -8,9 +8,10 @@ core_topic_refs: ["security/topic12-5"]
 source_status: "기출+핵토 통합"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# LLM 정렬 학습(RLHF·RAFT), 프롬프트 엔지니어링 및 하네스 엔지니어링 서브노트
+# [A] LLM 정렬 학습(RLHF·RAFT), 프롬프트 엔지니어링 및 하네스 엔지니어링 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **S·R·P** (RLHF: **S**FT 지도조정 → **R**M 보상모델 → **P**PO 강화학습 + KL 페널티)

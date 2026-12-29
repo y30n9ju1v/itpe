@@ -8,9 +8,10 @@ core_topic_refs: ["se/topic3-2", "se/topic3-1", "se/topic3-3"]
 source_status: "핵토 기반"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# 객체지향 5대 설계 원칙과 다형성, 의존성 주입 서브노트
+# [C] 객체지향 5대 설계 원칙과 다형성, 의존성 주입 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **단·개·리·인·의**: SRP·OCP·LSP·ISP·DIP

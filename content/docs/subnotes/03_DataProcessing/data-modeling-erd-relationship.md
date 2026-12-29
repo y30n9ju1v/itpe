@@ -8,9 +8,10 @@ core_topic_refs: ["db/topic6-1", "db/topic7-1", "db/topic1-1", "db/topic20-3"]
 source_status: "핵토 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# 데이터 모델링: ERD, 슈퍼/서브타입, 식별자 관계 서브노트
+# [B] 데이터 모델링: ERD, 슈퍼/서브타입, 식별자 관계 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **개·속·관** (ERD 3대 구성요소: **개**체 Entity, **속**성 Attribute, **관**계 Relationship)

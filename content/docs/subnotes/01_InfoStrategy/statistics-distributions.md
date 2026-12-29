@@ -8,9 +8,10 @@ core_topic_refs: ["stat/topic3-5", "stat/topic3-6"]
 source_status: "기출+핵토 통합"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# 통계 분석용 확률 분포 모델 서브노트
+# [B] 통계 분석용 확률 분포 모델 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **베·이·포·기** (대표적 이산 확률 분포 4종: **베**르누이 Bernoulli, **이**항 Binomial, **포**아송 Poisson, **기**하 Geometric)

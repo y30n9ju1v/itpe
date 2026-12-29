@@ -8,9 +8,10 @@ core_topic_refs: ["nw/topic10-1"]
 source_status: "기출+핵토 통합"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# 다중 접근 프로토콜 서브노트
+# [A] 다중 접근 프로토콜 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **임·제·채** (3대 분류: **임**의 접근 Random, **제**어 접근 Controlled, **채**널화 Channelization)

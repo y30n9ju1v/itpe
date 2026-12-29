@@ -8,9 +8,10 @@ core_topic_refs: ["stat/topic12-2", "stat/topic12-1", "stat/topic14-1"]
 source_status: "핵토 기반"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# LDW와 DW 다차원 모델링: Star/Snowflake Schema 서브노트
+# [C] LDW와 DW 다차원 모델링: Star/Snowflake Schema 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **저·기·운** (LDW 3대 구성요소 그룹: **저**장/처리, **기**준 데이터, **운**영)

@@ -8,9 +8,10 @@ core_topic_refs: ["se/topic7-1", "se/topic7-2", "se/topic7-4", "se/topic7-5"]
 source_status: "기출+핵토 통합"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# 소프트웨어 아키텍처 스타일 서브노트
+# [C] 소프트웨어 아키텍처 스타일 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **논·구·프·배·유**: 4+1 뷰 — 논리·구현·프로세스·배포 뷰 + 유스케이스

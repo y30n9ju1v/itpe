@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# 터크만 팀 발달 모델과 갈등관리 서브노트
+# [C] 터크만 팀 발달 모델과 갈등관리 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **형·격·규·성·해** (터크만 5단계: **형**성 Forming, **격**동 Storming, **규**범화 Norming, **성**과 Performing, **해**산 Adjourning)

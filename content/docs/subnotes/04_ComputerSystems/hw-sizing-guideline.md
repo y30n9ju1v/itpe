@@ -8,9 +8,10 @@ core_topic_refs: ["mgmt/topic4-1"]
 source_status: "기출+핵토 통합"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# 정보시스템 하드웨어 규모산정 방법 서브노트
+# [C] 정보시스템 하드웨어 규모산정 방법 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **기·유·용** (HW 규모산정 3대 방법: **기**준 성능법 Benchmark, **유**사 시스템 기준법 Reference, **용**량 계획법 Capacity Planning)

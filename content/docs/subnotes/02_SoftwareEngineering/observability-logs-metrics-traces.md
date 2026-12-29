@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# 관찰 가능성과 Logs·Metrics·Traces 서브노트
+# [B] 관찰 가능성과 Logs·Metrics·Traces 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **로·메·트** (Observability 3대 신호: **로**그, **메**트릭, **트**레이스)

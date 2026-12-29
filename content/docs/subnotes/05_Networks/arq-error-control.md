@@ -8,9 +8,10 @@ core_topic_refs: ["nw/topic4-1"]
 source_status: "기출+핵토 통합"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# 오류 제어 및 ARQ 서브노트
+# [A] 오류 제어 및 ARQ 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **전·후 / 정·고·셀** (복구 분류: **전**FEC·**후**BEC(ARQ) / ARQ 3종: **정**지대기·**고**백엔·**셀**렉티브 리피트)

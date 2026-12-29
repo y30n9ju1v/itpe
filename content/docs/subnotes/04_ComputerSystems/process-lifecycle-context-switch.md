@@ -8,9 +8,10 @@ core_topic_refs: ["caos/topic12-1", "caos/topic10-1"]
 source_status: "핵토 기반"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# 프로세스 생명주기와 문맥교환(Context Switch) 서브노트
+# [A] 프로세스 생명주기와 문맥교환(Context Switch) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **뉴·레·런·웨·터 / 포·엑·웨·엑** (5상태: **New**·**Re**ady·**Run**ning·**Wa**iting·**Ter**minated / 콜: **fo**rk·**ex**ec·**w**ait·**ex**it)

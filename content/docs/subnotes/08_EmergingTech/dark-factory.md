@@ -8,9 +8,10 @@ core_topic_refs: ["stat/topic1-5"]
 source_status: "기출+핵토 통합"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# 다크 팩토리 (Dark Factory) 서브노트
+# [C] 다크 팩토리 (Dark Factory) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **완·24·자·자** (다크 팩토리 4대 특성: **완**전무인화, **24**/7 무중단가동, **자**율 의사결정, **자**가치유(예지보전))

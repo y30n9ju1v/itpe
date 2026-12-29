@@ -8,9 +8,10 @@ core_topic_refs: ["caos/topic22-3"]
 source_status: "기출+핵토 통합"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# 엣지 컴퓨팅과 클라우드 컴퓨팅 비교 서브노트
+# [B] 엣지 컴퓨팅과 클라우드 컴퓨팅 비교 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **디·로·리** (Cloud-Edge Continuum 3계층: **디**바이스 엣지(온디바이스), **로**컬 엣지(공장게이트웨이·기지국 MEC), **리**전 엣지(AWS Outposts))

@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# 서브네팅 및 VLSM/CIDR 서브노트
+# [B] 서브네팅 및 VLSM/CIDR 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **넷·호** (IP 주소의 구조적 분할: **넷**워크 ID 영역 + **호**스트 ID 영역)

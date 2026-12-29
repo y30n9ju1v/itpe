@@ -8,9 +8,10 @@ core_topic_refs: ["nw/topic6-1"]
 source_status: "핵토 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# IPv6 헤더구조와 IPv4 전환 방안 서브노트
+# [B] IPv6 헤더구조와 IPv4 전환 방안 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **이·터·주** (IPv4→IPv6 전환 방안 3가지: **이**중스택 Dual Stack, **터**널링 Tunneling, **주**소변환 NAT64+DNS64)

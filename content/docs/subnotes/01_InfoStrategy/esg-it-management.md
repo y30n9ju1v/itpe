@@ -8,9 +8,10 @@ core_topic_refs: ["mgmt/topic19-1"]
 source_status: "기출+핵토 통합"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# ESG 경영과 정보기술 서브노트
+# [B] ESG 경영과 정보기술 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **E·S·G** (환경 Environment, 사회 Social, 지배구조 Governance 3대 축)

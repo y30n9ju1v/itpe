@@ -8,9 +8,10 @@ core_topic_refs: ["caos/topic20-1"]
 source_status: "핵토 기반"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# DRAM과 SRAM 비교 서브노트
+# [C] DRAM과 SRAM 비교 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **1T1C·6T** (셀 구조: DRAM은 트랜지스터1개+커패시터1개(**1T1C**), SRAM은 트랜지스터6개 교차결합 인버터(**6T**))

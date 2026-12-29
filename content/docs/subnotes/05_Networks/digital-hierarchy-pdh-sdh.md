@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# 디지털 계위 (PDH·SDH·SONET) 서브노트
+# [C] 디지털 계위 (PDH·SDH·SONET) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **피·에스·에스** (디지털 계위 발전 순서: 준동기 **P**DH → 유럽/국제 동기 **S**DH → 북미 동기 **S**ONET)

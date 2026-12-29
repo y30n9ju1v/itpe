@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# PoE (Power over Ethernet) 서브노트
+# [C] PoE (Power over Ethernet) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **피에스·피디** (PoE 2대 구성요소: 전력 공급 장치 **PSE**(Power Sourcing Equipment), 전력 수신 장치 **PD**(Powered Device))

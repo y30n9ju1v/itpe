@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# ASIC (주문형 반도체) 서브노트
+# [B] ASIC (주문형 반도체) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **C·G·F·A** (유연성↓·성능/전력효율↑ 스펙트럼: **C**PU, **G**PU, **F**PGA, **A**SIC)

@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# 5G/6G 이동통신 아키텍처 서브노트
+# [A] 5G/6G 이동통신 아키텍처 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **광·저·다 / A·S·U·N** (5G 3대 요건: 초**광**대역 eMBB·초**저**지연 URLLC·**다**연결 mMTC / SBA 핵심 NF: **A**MF·**S**MF·**U**PF·**N**RF)

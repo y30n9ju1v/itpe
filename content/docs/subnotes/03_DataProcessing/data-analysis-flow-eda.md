@@ -8,9 +8,10 @@ core_topic_refs: ["stat/topic11-3", "stat/topic1-2", "stat/topic12-2"]
 source_status: "핵토 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# 데이터 분석 Flow: EDA-전처리-모델링-평가 서브노트
+# [B] 데이터 분석 Flow: EDA-전처리-모델링-평가 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **E·전·모·평** (데이터 분석 Flow 4단계: **E**DA, **전**처리, **모**델링, **평**가)

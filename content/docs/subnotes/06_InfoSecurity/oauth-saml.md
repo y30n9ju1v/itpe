@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "표준·기본서 보강"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# OAuth 2.0 및 SAML 싱글사인온 서브노트
+# [B] OAuth 2.0 및 SAML 싱글사인온 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **자·클·인·리** (OAuth 2.0 4대 역할자: 자원소유자 **자**Resource Owner, 앱 서비스 **클**Client, 토큰발급 **인**Authorization Server, 실제데이터 **리**Resource Server)

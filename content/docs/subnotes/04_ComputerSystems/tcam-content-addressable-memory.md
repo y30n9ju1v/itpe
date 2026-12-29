@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "표준·기본서 보강"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# TCAM (Ternary Content Addressable Memory) 서브노트
+# [C] TCAM (Ternary Content Addressable Memory) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **0·1·X** (TCAM 3가지 상태: **0**, **1**, Don't Care(**X**) → 마스크 기반 최장접두사일치 LPM)

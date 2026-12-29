@@ -8,9 +8,10 @@ core_topic_refs: ["security/topic24-3"]
 source_status: "기출+핵토 통합"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# SIEM/SOAR 보안운영과 CTEM 지속적 위협노출관리 서브노트
+# [A] SIEM/SOAR 보안운영과 CTEM 지속적 위협노출관리 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **탐·대 / O·A·R** (SIEM=**탐**지, SOAR=**대**응 / SOAR 3요소: **O**rchestration·**A**utomation·**R**esponse)

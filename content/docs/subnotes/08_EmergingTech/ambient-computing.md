@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "표준·기본서 보강"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# 앰비언트 컴퓨팅 (Ambient Computing) 서브노트
+# [B] 앰비언트 컴퓨팅 (Ambient Computing) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **무·상·자·초** (앰비언트 4대 특징: 사용자 **무**의식, **상**황인지 Context-Aware, **자**율동작, **초**연결)

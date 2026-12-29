@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# 샌드박스(Sandbox)와 화이트박스(Whitebox) 서브노트
+# [C] 샌드박스(Sandbox)와 화이트박스(Whitebox) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **오·하·애** (샌드박스 격리 계층: **오**S 컨테이너, **하**이퍼바이저 VM, **애**플리케이션 프로세스)

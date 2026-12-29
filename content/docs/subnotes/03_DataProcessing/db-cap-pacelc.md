@@ -8,9 +8,10 @@ core_topic_refs: ["db/topic20-2", "db/topic21-1"]
 source_status: "기출+핵토 통합"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# 분산 데이터베이스의 CAP 및 PACELC 이론 서브노트
+# [A] 분산 데이터베이스의 CAP 및 PACELC 이론 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **일·가·분 / PA·EL vs PC·EC** (CAP: **일**관성·**가**용성·**분**할허용 / PACELC: 분할(P) 시 A vs C, 평상시(E) 시 L vs C)

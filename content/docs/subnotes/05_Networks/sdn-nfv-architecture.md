@@ -8,9 +8,10 @@ core_topic_refs: ["nw/topic17-1"]
 source_status: "기출+핵토 통합"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# 소프트웨어 정의 네트워크 SDN/NFV 서브노트
+# [B] 소프트웨어 정의 네트워크 SDN/NFV 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **컨·데·앱** (SDN의 3대 계층 구조: 중앙 제어 **컨**트롤러 Control Layer, 물리 스위치 **데**이터 Data Layer, 정책 관리 **앱** Application Layer)

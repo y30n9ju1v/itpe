@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# 서버·네트워크 이중화 실무 (L4/SW/공공망 사례) 서브노트
+# [A] 서버·네트워크 이중화 실무 (L4/SW/공공망 사례) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **RR·LC·IP·WRR** (L4 알고리즘: **R**ound **R**obin·**L**east **C**onnection·**IP** Hash·**W**eighted RR)

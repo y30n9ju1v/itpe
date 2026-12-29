@@ -8,9 +8,10 @@ core_topic_refs: ["mgmt/topic6-1"]
 source_status: "핵토 기반"
 priority: "A"
 verified_at: "2026-12-19"
+weight: 1
 ---
 
-# 시스템 통합 솔루션의 진화: EAI, ESB, API Gateway 서브노트
+# [A] 시스템 통합 솔루션의 진화: EAI, ESB, API Gateway 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **EAI(허브) · ESB(버스) · API GW(진입점)** (통합 범위·역할 3축 — 대체가 아닌 공존 가능)

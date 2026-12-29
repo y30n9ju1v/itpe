@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# ASN.1 Tag 인코딩과 BER/DER/CER 비교 서브노트
+# [A] ASN.1 Tag 인코딩과 BER/DER/CER 비교 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **T·L·V / B·D·C** (기본단위: **T**ag-**L**ength-**V**alue / 인코딩 규칙: **B**ER·**D**ER·**C**ER)

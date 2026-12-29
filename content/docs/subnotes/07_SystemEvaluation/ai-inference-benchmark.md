@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "A"
 verified_at: "2026-12-19"
+weight: 1
 ---
 
-# AI 추론 인프라 벤치마크 평가지표 서브노트
+# [A] AI 추론 인프라 벤치마크 평가지표 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **처·지·정·전** (4대 평가지표: **처**리량 Throughput · **지**연시간 Latency · **정**확도 Accuracy · **전**력효율성)

@@ -8,9 +8,10 @@ core_topic_refs: ["algo/topic13-1", "algo/topic14-1"]
 source_status: "기출+핵토 통합"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# CNN과 RNN 비교 서브노트
+# [A] CNN과 RNN 비교 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **공·시** (CNN·RNN 특화 축: CNN은 **공**간(Spatial), RNN은 **시**간(Temporal))

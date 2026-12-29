@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# TAM-SAM-SOM 시장 규모 추정 서브노트
+# [B] TAM-SAM-SOM 시장 규모 추정 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **TAM⊃SAM⊃SOM** (Total → Serviceable Addressable → Serviceable Obtainable, 동심원 축소 구조)

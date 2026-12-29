@@ -8,9 +8,10 @@ core_topic_refs: ["security/topic9-1"]
 source_status: "기출+핵토 통합"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# 접근통제 정책(MAC/DAC/RBAC/ABAC)과 보안운영체제(Secure OS) 서브노트
+# [A] 접근통제 정책(MAC/DAC/RBAC/ABAC)과 보안운영체제(Secure OS) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **M·D·R·A / 식·인·인** (4대 정책: **M**AC·**D**AC·**R**BAC·**A**BAC / 절차: **식**별→**인**증→**인**가)

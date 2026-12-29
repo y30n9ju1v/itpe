@@ -8,9 +8,10 @@ core_topic_refs: ["security/topic10-2", "security/topic10-1"]
 source_status: "핵토 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# DDoS 공격 유형 및 방어 솔루션 서브노트
+# [B] DDoS 공격 유형 및 방어 솔루션 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **유·아·디** (L3/L4 대역폭 마비 반사 공격 DRDoS: **U**DP/NTP 반사, **A**nycast 분산방어, **D**NS 증폭)

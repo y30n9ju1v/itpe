@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# 영상압축기법 (무손실·손실·혼합) 서브노트
+# [C] 영상압축기법 (무손실·손실·혼합) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **무·손·혼** (영상압축 3대 분류: **무**손실 Lossless, **손**실 Lossy, **혼**합 Hybrid)

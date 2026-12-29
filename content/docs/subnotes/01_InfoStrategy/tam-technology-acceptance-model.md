@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "표준·기본서 보강"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# 기술수용모델 (TAM, Technology Acceptance Model) 서브노트
+# [B] 기술수용모델 (TAM, Technology Acceptance Model) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **유·용·태·의·사** (TAM 5단계 인과흐름: 지각된 **유**용성·**용**이성 ➔ 사용 **태**도 ➔ 행동 **의**도 ➔ 실제 **사**용)

@@ -8,9 +8,10 @@ core_topic_refs: ["db/topic25-1", "db/topic25-3", "db/topic25-2", "db/topic16-1"
 source_status: "기출+핵토 통합"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# 공간 데이터베이스: 공간 연산자와 R-Tree 인덱스 서브노트
+# [B] 공간 데이터베이스: 공간 연산자와 R-Tree 인덱스 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **점·선·면** (OGC Simple Features 공간 객체 계층: **점**(Point), **선**(LineString), **면**(Polygon))

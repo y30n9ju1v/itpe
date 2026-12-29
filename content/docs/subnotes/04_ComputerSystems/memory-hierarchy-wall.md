@@ -8,9 +8,10 @@ core_topic_refs: ["caos/topic14-1"]
 source_status: "기출+핵토 통합"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# 메모리 계층구조와 메모리 벽 (Memory Hierarchy & Memory Wall) 서브노트
+# [A] 메모리 계층구조와 메모리 벽 (Memory Hierarchy & Memory Wall) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **레·캐·주·보 / 시·공** (계층: **레**지스터·**캐**시·**주**기억·**보**조기억 / 지역성: **시**간·**공**간)

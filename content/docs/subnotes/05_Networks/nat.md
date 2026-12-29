@@ -8,9 +8,10 @@ core_topic_refs: ["nw/topic2-1"]
 source_status: "핵토 기반"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# NAT(Network Address Translation) 핵심 기능 서브노트
+# [A] NAT(Network Address Translation) 핵심 기능 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **스·다·팻** (NAT 3유형: **스**태틱 1:1, **다**이나믹 풀 할당, **팻** PAT/NAPT 포트 다중화)

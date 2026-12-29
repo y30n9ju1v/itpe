@@ -8,9 +8,10 @@ core_topic_refs: ["nw/topic8-3"]
 source_status: "기출+핵토 통합"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# 슬라이딩 윈도우 및 혼잡 제어 서브노트
+# [B] 슬라이딩 윈도우 및 혼잡 제어 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **정·슬** (TCP 흐름 제어 기법: **정**지대기 Stop-and-Wait, **슬**라이딩 윈도우 Sliding Window)

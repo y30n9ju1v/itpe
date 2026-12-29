@@ -8,9 +8,10 @@ core_topic_refs: ["db/topic14-1", "db/topic14-2"]
 source_status: "기출+핵토 통합"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# DB 동시성 제어 및 격리수준 서브노트
+# [A] DB 동시성 제어 및 격리수준 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **갱·현·모·이** (4대 이상현상: **갱**신손실·**현**황파악(Dirty)·**모**순성(Non-Repeatable)·**이**중분석(Phantom))

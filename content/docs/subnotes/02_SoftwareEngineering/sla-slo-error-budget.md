@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# SLA, SLO, Error Budget 서브노트
+# [B] SLA, SLO, Error Budget 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **지·목·합** (품질 관리 3단계 체계: **지**표 SLI, **목**표 SLO, **합**의/계약 SLA)

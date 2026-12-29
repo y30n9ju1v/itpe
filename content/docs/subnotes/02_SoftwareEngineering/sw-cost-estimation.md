@@ -8,9 +8,10 @@ core_topic_refs: ["se/topic17-2", "se/topic17-1"]
 source_status: "기출+핵토 통합"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# 기능점수(FP) 및 소프트웨어 비용 산정방법 서브노트
+# [C] 기능점수(FP) 및 소프트웨어 비용 산정방법 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **EI·EO·EQ·ILF·EIF** (기능점수 5대 요소: 외부입력 **EI**, 외부출력 **EO**, 외부조회 **EQ**, 내부논리파일 **ILF**, 외부인터페이스파일 **EIF**)

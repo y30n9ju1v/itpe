@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# 파이프라인 및 해저드 서브노트
+# [B] 파이프라인 및 해저드 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **구·데·제** (파이프라인 3대 해저드: **구**조적 해저드 Structural, **데**이터 해저드 Data, **제**어 해저드 Control)

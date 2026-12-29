@@ -8,9 +8,10 @@ core_topic_refs: ["caos/topic16-1"]
 source_status: "기출+핵토 통합"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# 병렬 컴퓨팅 및 GPU·NPU AI 가속기 서브노트
+# [A] 병렬 컴퓨팅 및 GPU·NPU AI 가속기 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **SISD·SIMD·MISD·MIMD** (Flynn 4분류: 명령어·데이터 스트림 단일/다중 조합)

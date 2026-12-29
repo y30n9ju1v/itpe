@@ -8,9 +8,10 @@ core_topic_refs: ["security/topic12-5", "security/topic25-1"]
 source_status: "기출+핵토 통합"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# OWASP LLM Top 10 2023 아카이브, 프롬프트 인젝션 및 Model DoS 서브노트
+# [B] OWASP LLM Top 10 2023 아카이브, 프롬프트 인젝션 및 Model DoS 서브노트
 
 > **버전 안내**: 아래 본문은 기출 대비용 **OWASP LLM Top 10:2023 아카이브**이며, **2025판** 주요 개편 내역은 비교 행에 병기했다([OWASP GenAI Security Project](https://genai.owasp.org/initiatives/top-10-for-llm-and-genai/)).
 

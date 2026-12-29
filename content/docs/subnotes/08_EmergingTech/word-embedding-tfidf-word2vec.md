@@ -8,9 +8,10 @@ core_topic_refs: ["algo/topic23-1"]
 source_status: "핵토 기반"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# 워드 임베딩 (TF-IDF, Word2Vec) 서브노트
+# [C] 워드 임베딩 (TF-IDF, Word2Vec) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **T·I** (TF-IDF 2대 구성요소: **T**erm Frequency 문서 내 등장빈도, **I**nverse Document Frequency 문서군 내 희소성)

@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# 블룸 필터 서브노트
+# [B] 블룸 필터 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **무·오·불** (표준 블룸 필터 3대 특성: **무** False Negative 없음, **오**탐(False Positive) 가능, **불**가(표준형 삭제 불가; Counting 변형 시 가능))

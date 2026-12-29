@@ -8,9 +8,10 @@ core_topic_refs: ["security/topic24-7"]
 source_status: "기출+핵토 통합"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# TTPs(MITRE ATT&CK)와 공격표면·측면이동 서브노트
+# [A] TTPs(MITRE ATT&CK)와 공격표면·측면이동 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **전·기·절 / 네·소·물·인·클** (TTPs: **전**술·**기**법·**절**차 / 공격표면: **네**트워크·**소**프트웨어·**물**리·**인**적·**클**라우드)

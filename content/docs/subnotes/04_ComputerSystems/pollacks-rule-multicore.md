@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "표준·기본서 보강"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# 폴락의 법칙 (Pollack's Rule) 서브노트
+# [C] 폴락의 법칙 (Pollack's Rule) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **면·제·멀** (폴락의 법칙 핵심: 코어 **면**적 2배 ➔ 성능 **제**곱근(√2≈1.4배) 증가 ➔ **멀**티코어 전환 근거)

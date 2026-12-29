@@ -8,9 +8,10 @@ core_topic_refs: ["algo/topic10-5", "algo/topic10-2", "stat/topic11-3"]
 source_status: "기출+핵토 통합"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# 기계학습 기초와 KNN·K-means·DBSCAN 비교 서브노트
+# [A] 기계학습 기초와 KNN·K-means·DBSCAN 비교 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **지·비·강 / 거·할·중** (학습 3분류: **지**도·**비**지도·**강**화 / K-means: 초기중심→**거**리·**할**당→**중**심 갱신)

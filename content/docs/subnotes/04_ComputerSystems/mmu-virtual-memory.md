@@ -8,9 +8,10 @@ core_topic_refs: ["caos/topic3-1", "caos/topic3-3"]
 source_status: "기출+핵토 통합"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# MMU 및 가상메모리 서브노트
+# [B] MMU 및 가상메모리 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **페·세·티** (가상 메모리 변환 축: **페**이징 Paging, **세**그멘테이션 Segmentation, 고속 변환 캐시 **T**LB)

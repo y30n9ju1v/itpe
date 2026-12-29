@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# 하드웨어 벤치마크 테스트(BMT) 및 도입검증 절차 서브노트
+# [C] 하드웨어 벤치마크 테스트(BMT) 및 도입검증 절차 서브노트
 
 > **참고**: HW 용량 산정(Sizing) 방법론 3대 기법(기준 성능법·유사 시스템 기준법·용량 계획법)은 [`hw-sizing-guideline.md`](../04_ComputerSystems/hw-sizing-guideline.md) 참고. 본 노트는 산정된 규모를 실제 도입 전 **정량 검증**하는 BMT/PoC 절차에 집중.
 

@@ -8,9 +8,10 @@ core_topic_refs: ["nw/topic12-1"]
 source_status: "기출+핵토 통합"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# DNS 및 DNSSEC 보안 서브노트
+# [B] DNS 및 DNSSEC 보안 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **키·알·디·엔** (DNSSEC 핵심 리소스 레코드 4종: 공개키 레코드 **D**NS**K**EY, 전자서명 레코드 **R**RSIG, 상위 위임 해시 레코드 **D**S, 도메인 부재 증명 레코드 **N**SEC / NSEC3)

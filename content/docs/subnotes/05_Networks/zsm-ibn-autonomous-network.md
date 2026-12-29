@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# ZSM 및 IBN 기반 자율 네트워크 서브노트
+# [B] ZSM 및 IBN 기반 자율 네트워크 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **설·최·치·보** (ZSM 4자가(Self-X) 기능: 자가**설**정 Self-Configuration, 자가**최**적화 Self-Optimization, 자가**치**유 Self-Healing, 자가**보**호 Self-Protection)

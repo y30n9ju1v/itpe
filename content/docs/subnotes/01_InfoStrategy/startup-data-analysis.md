@@ -8,9 +8,10 @@ core_topic_refs: ["mgmt/topic18-1"]
 source_status: "핵토 기반"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# 스타트업 데이터 분석기법: Funnel·Cohort·A/B Test·VDT 서브노트
+# [A] 스타트업 데이터 분석기법: Funnel·Cohort·A/B Test·VDT 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **퍼·코·A·V** (4대 기법: **퍼**널·**코**호트·**A**/B 테스트·**V**DT 가치동인트리)

@@ -8,9 +8,10 @@ core_topic_refs: ["security/topic18-1", "security/topic18-4", "security/topic18-
 source_status: "기출+핵토 통합"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# APEC CBPR (국경 간 프라이버시 규칙) 서브노트
+# [C] APEC CBPR (국경 간 프라이버시 규칙) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **피·통·수·이·선·무·보·접·책** (APEC 프라이버시 9원칙: **피**해방지, **통**지, **수**집제한, **이**용, **선**택, **무**결성, **보**호조치, **접**근·정정, **책**임)

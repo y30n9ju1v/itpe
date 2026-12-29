@@ -8,9 +8,10 @@ core_topic_refs: ["stat/topic3-3"]
 source_status: "기출+핵토 통합"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# 불편추정량 서브노트
+# [C] 불편추정량 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **E(T̂) = θ** (불편추정량의 정의식: 추정량의 기댓값이 모수와 일치)

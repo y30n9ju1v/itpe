@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "표준·기본서 보강"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# 슈퍼앱(Super App)과 미니앱(Mini App) 아키텍처 서브노트
+# [B] 슈퍼앱(Super App)과 미니앱(Mini App) 아키텍처 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **단·미·통·생** (슈퍼앱 4대 요소: **단**일 진입점/SSO, **미**니앱 런타임, **통**합 결제·인증, 개방형 **생**태계)

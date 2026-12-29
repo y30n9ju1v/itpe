@@ -8,9 +8,10 @@ core_topic_refs: ["algo/topic12-2", "algo/topic12-1"]
 source_status: "기출+핵토 통합"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# 피지컬 AI(Physical AI) 기술요소·동향과 VLA(Vision-Language-Action) 모델 서브노트
+# [B] 피지컬 AI(Physical AI) 기술요소·동향과 VLA(Vision-Language-Action) 모델 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **인·판·행** (피지컬 AI 인지-판단-행동 3대 축: **인**지 Perception ➔ **판**단 Reasoning/Planning ➔ **행**동 Action, 실시간 폐루프)

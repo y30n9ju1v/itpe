@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# WiFi 7 및 차세대 무선 표준 서브노트
+# [B] WiFi 7 및 차세대 무선 표준 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **삼·사·엠·엠** (WiFi 7 핵심 4대 물리 사양: **320**MHz 대역폭, **4096**-QAM 변조, **M**LO 다중링크결합, **M**ulti-RU 간섭펑처링)

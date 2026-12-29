@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# 인터미턴트 컴퓨팅 서브노트
+# [B] 인터미턴트 컴퓨팅 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **상·체·예** (인터미턴트 컴퓨팅 3대 기술 과제: **상**태 일관성 State Consistency, **체**크포인팅 Checkpointing, **예**측 어려움 에너지 Prediction)

@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# 자율주행(ADAS/ADS), AI 안전표준(ISO/PAS 8800) 및 자율운항선박 서브노트
+# [A] 자율주행(ADAS/ADS), AI 안전표준(ISO/PAS 8800) 및 자율운항선박 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **인·판·제 / 26262·SOTIF·8800** (ADS: **인**지·**판**단·**제**어 / 표준: **26262**(결함)→**SOTIF**(한계)→**8800**(AI))

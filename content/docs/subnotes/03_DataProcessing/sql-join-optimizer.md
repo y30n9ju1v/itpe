@@ -8,9 +8,10 @@ core_topic_refs: ["db/topic10-1", "db/topic10-2", "db/topic10-3", "db/topic17-1"
 source_status: "핵토 기반"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# 관계대수, SQL JOIN, 옵티마이저 서브노트
+# [A] 관계대수, SQL JOIN, 옵티마이저 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **셀·프·조·디 / NL·SM·해** (순수관계연산: **셀**렉션 σ·**프**로젝션 π·**조**인 ⋈·**디**비전 ÷ / 물리조인: **NL**·**SM**·**해**시)

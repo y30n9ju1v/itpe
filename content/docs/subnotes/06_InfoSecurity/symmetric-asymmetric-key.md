@@ -8,9 +8,10 @@ core_topic_refs: ["security/topic2-1", "security/topic2-3", "security/topic2-4"]
 source_status: "핵토 기반"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# 대칭키 및 비대칭키 암호화 알고리즘 서브노트
+# [C] 대칭키 및 비대칭키 암호화 알고리즘 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **데·에·시·아** (대칭키 블록 암호화 대표 표준: **D**ES, **A**ES, **S**EED, **A**RIA)

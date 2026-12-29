@@ -8,9 +8,10 @@ core_topic_refs: ["db/topic20-6"]
 source_status: "기출+핵토 통합"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# 벡터 데이터베이스와 HNSW/IVF 검색 알고리즘 서브노트
+# [A] 벡터 데이터베이스와 HNSW/IVF 검색 알고리즘 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **코·유·내** (유사도 메트릭: **코**사인 유사도, **유**클리드 거리, **내**적)

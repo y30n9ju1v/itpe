@@ -8,9 +8,10 @@ core_topic_refs: ["stat/topic9-6"]
 source_status: "기출+핵토 통합"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# 자기회귀모형(AR)과 이동평균모형(MA) 서브노트
+# [A] 자기회귀모형(AR)과 이동평균모형(MA) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **AR = 과거값(PACF 절단) / MA = 과거오차(ACF 절단)**

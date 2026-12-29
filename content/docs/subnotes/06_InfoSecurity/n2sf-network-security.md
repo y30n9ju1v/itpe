@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# 국가 망 보안체계 N²SF 서브노트
+# [B] 국가 망 보안체계 N²SF 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **C·S·O** (N²SF 3대 정보 중요도 등급: **C**lassified 기밀, **S**ensitive 민감, **O**pen 공개)

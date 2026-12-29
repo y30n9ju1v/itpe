@@ -8,9 +8,10 @@ core_topic_refs: ["nw/topic8-6"]
 source_status: "기출+핵토 통합"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# OSI 7계층 및 TCP Handshake 서브노트
+# [A] OSI 7계층 및 TCP Handshake 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **물·데·네·전·세·표·응** (OSI 7계층 하위→상위: **물**리·**데**이터링크·**네**트워크·**전**송·**세**션·**표**현·**응**용)

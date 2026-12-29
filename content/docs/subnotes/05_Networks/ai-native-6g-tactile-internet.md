@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# AI-Native 6G 및 촉각 인터넷 서브노트
+# [A] AI-Native 6G 및 촉각 인터넷 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **자·에이·디** (AI-Native 6G 3대 기술: **자**율 최적화, **AI**-RAN, **디**지털트윈)

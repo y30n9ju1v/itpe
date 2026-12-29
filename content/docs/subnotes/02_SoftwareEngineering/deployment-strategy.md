@@ -8,9 +8,10 @@ core_topic_refs: ["se/topic5-3"]
 source_status: "기출+핵토 통합"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# 무중단 배포 전략 서브노트
+# [C] 무중단 배포 전략 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **롤·블·카** (대표적인 무중단 배포 전략 3종: **롤**링 Rolling, **블**루-그린 Blue-Green, **카**나리 Canary)

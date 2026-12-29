@@ -8,9 +8,10 @@ core_topic_refs: ["algo/topic23-5"]
 source_status: "핵토 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# PLM 특성 및 LLM 훈련 과정 서브노트
+# [B] PLM 특성 및 LLM 훈련 과정 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **M·C** (PLM 학습 목표 2대 방식: **M**LM(BERT, 양방향 마스킹), **C**LM(GPT, 단방향 자기회귀))

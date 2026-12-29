@@ -8,9 +8,10 @@ core_topic_refs: ["security/topic25-1", "security/topic13-1"]
 source_status: "기출+핵토 통합"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# 웹 취약점 표준 가이드라인 OWASP Top 10 서브노트
+# [B] 웹 취약점 표준 가이드라인 OWASP Top 10 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **통·설·공·암·인** (OWASP Top 10:2025 주요 취약점 축: 접근 **통**제 손실(SSRF 통합), 보안 **설**정오류, **공**급망 실패, **암**호화 실패, **인**젝션)

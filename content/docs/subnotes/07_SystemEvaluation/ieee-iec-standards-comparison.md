@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# IEEE 표준과 IEC 국제표준 비교 서브노트
+# [A] IEEE 표준과 IEC 국제표준 비교 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **통·컴 vs 전·안** (표준 범위: IEEE=**통**신·**컴**퓨팅·SW공학 / IEC=**전**기·**안**전·에너지)

@@ -8,9 +8,10 @@ core_topic_refs: ["mgmt/topic10-1", "mgmt/topic10-4", "mgmt/topic10-2", "mgmt/to
 source_status: "기출+핵토 통합"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# BCP·BIA와 재해복구시스템(DRS) 체계 서브노트
+# [A] BCP·BIA와 재해복구시스템(DRS) 체계 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **미·핫·웜·콜** (DRS 4유형: **미**러 → **핫** → **웜** → **콜**드, RTO/비용 순 감소)

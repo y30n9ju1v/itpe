@@ -8,9 +8,10 @@ core_topic_refs: ["algo/topic14-1"]
 source_status: "기출+핵토 통합"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# LSTM과 GRU 서브노트
+# [C] LSTM과 GRU 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **F·I·O** (LSTM 3-Gate 구조: **F**orget Gate 망각, **I**nput Gate 입력, **O**utput Gate 출력)

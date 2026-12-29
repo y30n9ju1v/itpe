@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# 비인간 신원(NHI, Non-Human Identities) 보안 취약점 서브노트
+# [C] 비인간 신원(NHI, Non-Human Identities) 보안 취약점 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **가·과·하·순·오·공** (NHI 6대 취약점: **가**시성부족(Shadow NHI), **과**도한권한, **하**드코딩(자격증명), **순**환미흡, **오**케스트레이션부재(생명주기관리부재), **공**급망전파)

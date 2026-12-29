@@ -8,9 +8,10 @@ core_topic_refs: ["algo/topic12-3"]
 source_status: "기출+핵토 통합"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# 에이전틱 AI, MCP 및 다중 에이전트 시스템(MAS) 서브노트
+# [A] 에이전틱 AI, MCP 및 다중 에이전트 시스템(MAS) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **자·도·장·계·적 / T·R·P** (에이전틱: **자**율·**도**구·**장**기기억·**계**획·**적**응 / MCP: **T**ools·**R**esources·**P**rompts)

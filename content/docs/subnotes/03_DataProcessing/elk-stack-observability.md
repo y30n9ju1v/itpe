@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "표준·기본서 보강"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# ELK 스택 (Elasticsearch, Logstash, Kibana) 서브노트
+# [C] ELK 스택 (Elasticsearch, Logstash, Kibana) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **비·로·엘·키** (Elastic Stack 4단계 흐름: **비**츠 경량수집 ➔ **로**그스태시 정제 ➔ **엘**라스틱서치 색인 ➔ **키**바나 시각화)

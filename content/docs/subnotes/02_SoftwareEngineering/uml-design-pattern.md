@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# 객체지향 설계(SOLID), UML 및 디자인 패턴 서브노트
+# [C] 객체지향 설계(SOLID), UML 및 디자인 패턴 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **S·O·L·I·D** (객체지향 5대 원칙: **S**RP 단일 책임, **O**CP 개방 폐쇄, **L**SP 리스코프 치환, **I**SP 인터페이스 분리, **D**IP 의존 역전)

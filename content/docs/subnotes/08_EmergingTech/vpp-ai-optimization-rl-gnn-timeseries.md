@@ -8,9 +8,10 @@ core_topic_refs: ["algo/topic11-1", "algo/topic11-2", "algo/topic15-2", "algo/to
 source_status: "기출+핵토 통합"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# VPP향 AI 최적화 기술 (강화학습·GNN·시계열 딥러닝) 서브노트
+# [B] VPP향 AI 최적화 기술 (강화학습·GNN·시계열 딥러닝) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **에·환·상·행·보·정** (강화학습 6대 구성요소: **에**이전트, **환**경, **상**태, **행**동, **보**상, **정**책)

@@ -8,9 +8,10 @@ core_topic_refs: ["caos/topic22-1"]
 source_status: "기출+핵토 통합"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# 컨테이너 가상화 및 쿠버네티스 서브노트
+# [B] 컨테이너 가상화 및 쿠버네티스 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **에·이·컨·스** (K8s 마스터 노드(Control Plane) 4대 구성요소: **e**tcd, **A**PI Server, **C**ontroller Manager, **S**cheduler)

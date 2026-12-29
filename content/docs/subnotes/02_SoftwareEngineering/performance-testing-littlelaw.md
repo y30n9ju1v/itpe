@@ -8,9 +8,10 @@ core_topic_refs: ["se/topic9-5"]
 source_status: "핵토 기반"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# 성능 테스트와 리틀의 법칙(Little's Law) 서브노트
+# [C] 성능 테스트와 리틀의 법칙(Little's Law) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **부·스·내·스** (성능 테스트 4종: **부**하(Load), **스**트레스(Stress), **내**구성(Endurance/Soak), **스**파이크(Spike))

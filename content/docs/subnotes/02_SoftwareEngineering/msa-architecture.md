@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# MSA 아키텍처 서브노트
+# [B] MSA 아키텍처 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **게·메·서·사** (MSA 도입 필수 패턴: API **게**이트웨이, 서비스 **메**쉬, **서**킷 브레이커, **S**aga(사) 패턴)

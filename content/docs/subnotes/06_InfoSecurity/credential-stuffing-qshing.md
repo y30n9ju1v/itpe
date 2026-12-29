@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "표준·기본서 보강"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# 크리덴셜 스터핑(Credential Stuffing)과 큐싱(Qshing) 서브노트
+# [C] 크리덴셜 스터핑(Credential Stuffing)과 큐싱(Qshing) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **유·재·자** (크리덴셜 스터핑 3요소: 타 사이트 **유**출 계정, 비밀번호 **재**사용 습관, **자**동화 봇 대입)

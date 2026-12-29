@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# 오픈소스 라이선스 정책 변경과 SBOM 공급망 관리 서브노트
+# [B] 오픈소스 라이선스 정책 변경과 SBOM 공급망 관리 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **M·A·G·S·B** (오픈소스 라이선스 스펙트럼: **M**IT/**A**pache(개방형) → **G**PL계열(카피레프트) → **S**SPL·**B**SL(준폐쇄형))

@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "표준·기본서 보강"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# VXLAN (Virtual eXtensible LAN) 서브노트
+# [B] VXLAN (Virtual eXtensible LAN) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **VNI·VTEP·UDP** (VXLAN 3대 핵심: 24비트 **VNI**(1,600만), 캡슐화 종단 **VTEP**, L3 터널링 **UDP** 4789)

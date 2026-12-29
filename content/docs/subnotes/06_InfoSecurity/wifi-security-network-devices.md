@@ -8,9 +8,10 @@ core_topic_refs: ["security/topic16-1", "security/topic16-2"]
 source_status: "기출+핵토 통합"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# 네트워크 보안 장비(방화벽/IDS/IPS/VPN)와 무선랜 보안(WEP/WPA) 서브노트
+# [B] 네트워크 보안 장비(방화벽/IDS/IPS/VPN)와 무선랜 보안(WEP/WPA) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **차·탐·방·암** (4대 네트워크 보안 장비 핵심 역할: 방화벽 **차**단, IDS **탐**지, IPS 탐지+**방**지, VPN **암**호화 터널)

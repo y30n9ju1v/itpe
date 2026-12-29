@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "A"
 verified_at: "2026-12-19"
+weight: 1
 ---
 
-# LLM 경량화(sLLM·양자화), 추론 성능 지표(TTFT·TPOT) 및 Paged Attention 서브노트
+# [A] LLM 경량화(sLLM·양자화), 추론 성능 지표(TTFT·TPOT) 및 Paged Attention 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **양·프·증 / 로** (압축: **양**자화·**프**루닝·**증**류 / PEFT: **로**라 LoRA·QLoRA)

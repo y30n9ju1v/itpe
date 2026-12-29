@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "표준·기본서 보강"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# 애자일 규모/일정 산정 기법 서브노트
+# [C] 애자일 규모/일정 산정 기법 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **인·베·스·트** (사용자 스토리 품질 요건 INVEST 원칙: 독립적 **I**ndependent, 타협가능 **N**egotiable, 가치있는 **V**aluable, 추정가능 **E**stimatable, 작은 크기 **S**mall, 테스트가능 **T**estable)

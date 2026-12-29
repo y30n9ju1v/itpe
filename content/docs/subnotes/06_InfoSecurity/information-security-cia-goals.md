@@ -8,9 +8,10 @@ core_topic_refs: ["security/topic1-1"]
 source_status: "핵토 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# 정보보안 3대 목적과 위협 공격 (CIA 트라이어드) 서브노트
+# [B] 정보보안 3대 목적과 위협 공격 (CIA 트라이어드) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **기·무·가** (정보보안 3대 목적: **기**밀성 Confidentiality, **무**결성 Integrity, **가**용성 Availability)

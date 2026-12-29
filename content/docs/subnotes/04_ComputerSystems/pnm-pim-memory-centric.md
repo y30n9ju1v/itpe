@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# PNM(Processing Near Memory)과 PIM(Processing In Memory) 서브노트
+# [B] PNM(Processing Near Memory)과 PIM(Processing In Memory) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **근·내** (연산 위치 대비: PNM=메모리 **근**처(컨트롤러·인터포저), PIM=메모리 **내**부(셀·뱅크))

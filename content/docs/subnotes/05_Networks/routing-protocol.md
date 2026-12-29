@@ -8,9 +8,10 @@ core_topic_refs: ["nw/topic13-1", "nw/topic7-2"]
 source_status: "기출+핵토 통합"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# 라우팅 프로토콜 분류 및 알고리즘 서브노트
+# [A] 라우팅 프로토콜 분류 및 알고리즘 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **디·벨 / 링·다 / 아·오·비** (거리벡터 **D**V-**Bel**lman-Ford / 링크상태 **L**S-**Di**jkstra / 대표: **R**IP·**O**SPF·**B**GP)

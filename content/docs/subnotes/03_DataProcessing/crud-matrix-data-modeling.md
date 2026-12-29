@@ -8,9 +8,10 @@ core_topic_refs: ["db/topic1-1", "db/topic20-3", "stat/topic6-1"]
 source_status: "핵토 기반"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# CRUD 매트릭스 (데이터 모델링 상관 분석) 서브노트
+# [C] CRUD 매트릭스 (데이터 모델링 상관 분석) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **생·읽·갱·삭** (4대 데이터 조작: **C**reate 생성, **R**ead 조회, **U**pdate 수정, **D**elete 삭제)

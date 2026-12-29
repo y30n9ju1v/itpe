@@ -8,9 +8,10 @@ core_topic_refs: ["algo/topic10-3"]
 source_status: "핵토 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# SVM: 마진 분류와 커널 트릭 서브노트
+# [B] SVM: 마진 분류와 커널 트릭 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **하·소** (선형 SVM 마진 분류 2가지: **하**드 마진, **소**프트 마진)

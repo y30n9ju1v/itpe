@@ -8,9 +8,10 @@ core_topic_refs: ["db/topic4-4", "db/topic4-2", "db/topic4-3", "db/topic4-5"]
 source_status: "기출+핵토 통합"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# 데이터 모델링 및 정규화 서브노트
+# [B] 데이터 모델링 및 정규화 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **삽·삭·수** (데이터베이스 3대 이상현상: **삽**입 이상, **삭**제 이상, **수**정 이상)

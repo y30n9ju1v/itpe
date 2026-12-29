@@ -8,9 +8,10 @@ core_topic_refs: ["nw/topic5-1"]
 source_status: "핵토 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# ARP와 보안 취약점 서브노트
+# [B] ARP와 보안 취약점 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **요·응·캐** (ARP 동작 흐름: ARP **요**청(브로드캐스트) → ARP **응**답(유니캐스트) → ARP **캐**시 저장)

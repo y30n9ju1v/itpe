@@ -8,9 +8,10 @@ core_topic_refs: ["security/topic12-2", "security/topic12-1", "security/topic12-
 source_status: "핵토 기반"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# 은닉·표적형 공격(워터링홀·스피어피싱·부채널·다크웹) 서브노트
+# [A] 은닉·표적형 공격(워터링홀·스피어피싱·부채널·다크웹) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **워·스·부·다** (4대 은닉·표적 공격: **워**터링홀 · **스**피어피싱 · **부**채널공격 · **다**크웹/Tor)

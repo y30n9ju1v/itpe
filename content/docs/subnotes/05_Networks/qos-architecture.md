@@ -8,9 +8,10 @@ core_topic_refs: ["nw/topic14-1", "nw/topic14-2"]
 source_status: "핵토 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# QoS 스케줄링, 모델, 측정요소 서브노트
+# [B] QoS 스케줄링, 모델, 측정요소 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **분·마·큐·회·쉐** (QoS 파이프라인 5단계: **분**류Classification → **마**킹Marking → **큐**잉Queuing → **회**피(혼잡회피 WRED) → **쉐**이핑/폴리싱)

@@ -8,9 +8,10 @@ core_topic_refs: ["caos/topic3-2", "caos/topic6-1", "caos/topic7-1"]
 source_status: "기출+핵토 통합"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# 교착상태 및 은행가 알고리즘 서브노트
+# [B] 교착상태 및 은행가 알고리즘 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **상·점·비·환** (교착상태 발생 4대 필요조건: **상**호배제 Mutual Exclusion, **점**유와 대기 Hold & Wait, **비**선점 No Preemption, **환**형대기 Circular Wait)

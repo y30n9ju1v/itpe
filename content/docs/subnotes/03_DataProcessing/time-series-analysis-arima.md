@@ -8,9 +8,10 @@ core_topic_refs: ["stat/topic9-6"]
 source_status: "기출+핵토 통합"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# 시계열 분석: 정상성과 AR·MA·ARIMA 서브노트
+# [A] 시계열 분석: 정상성과 AR·MA·ARIMA 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **A·M·A** (시계열 3대 모형: **A**R(자기회귀), **M**A(이동평균), **A**RIMA(자기회귀누적이동평균))

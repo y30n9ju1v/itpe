@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# 암호문 공격 4유형 및 해시함수·Rainbow Table 방어 서브노트
+# [A] 암호문 공격 4유형 및 해시함수·Rainbow Table 방어 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **COA·KPA·CPA·CCA** (암호문 공격 강도순: 암호문단독 → 기지평문 → 선택평문 → 선택암호문)

@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# 좀비 프로세스와 고아 프로세스 서브노트
+# [C] 좀비 프로세스와 고아 프로세스 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **W·S·부·더** (좀비 해소 4기법: **W**ait()/waitpid() 호출, **S**IGCHLD 핸들러, **부**모 프로세스 재시작, **더**블 fork)

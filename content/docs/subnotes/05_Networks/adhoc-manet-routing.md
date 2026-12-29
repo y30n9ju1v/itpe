@@ -8,9 +8,10 @@ core_topic_refs: ["nw/topic13-1"]
 source_status: "핵토 기반"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# Ad-hoc 네트워킹 라우팅 프로토콜 서브노트
+# [C] Ad-hoc 네트워킹 라우팅 프로토콜 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **선·반·하** (Ad-hoc 라우팅 3대 분류: **선**제적 Proactive, **반**응형 Reactive, **하**이브리드 Hybrid)

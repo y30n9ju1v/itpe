@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# TA와 AA 서브노트
+# [B] TA와 AA 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **인·플·네·보** (TA 관심 범위: **인**프라, **플**랫폼, **네**트워크, **보**안)

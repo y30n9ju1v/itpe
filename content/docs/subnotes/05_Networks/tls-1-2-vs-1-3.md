@@ -8,9 +8,10 @@ core_topic_refs: ["security/topic8-1"]
 source_status: "기출+핵토 통합"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# TLS 1.2 취약점과 TLS 1.3 개선사항 서브노트
+# [B] TLS 1.2 취약점과 TLS 1.3 개선사항 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **레·핸·얼** (TLS 3대 프로토콜 구성: 데이터 분할·암호화 **레**코드 Record, 키 협상 **핸**드셰이크 Handshake, 오류전송 **얼**러트 Alert)

@@ -8,9 +8,10 @@ core_topic_refs: ["mgmt/topic9-1"]
 source_status: "핵토 기반"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# Lean UX의 개념과 원칙, 적용 프로세스 서브노트
+# [C] Lean UX의 개념과 원칙, 적용 프로세스 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **디·애·린** (Lean UX 3대 원칙: **디**자인 씽킹, **애**자일 결합, **린** 스타트업 사고)

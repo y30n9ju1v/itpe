@@ -8,9 +8,10 @@ core_topic_refs: ["algo/topic24-3", "algo/topic24-4"]
 source_status: "기출+핵토 통합"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# AI 리스크 및 거버넌스 표준 (AI RMF·GPAI·ISO 42001) 서브노트
+# [A] AI 리스크 및 거버넌스 표준 (AI RMF·GPAI·ISO 42001) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **보·프·사 / G·M·M·M** (리스크: **보**안·**프**라이버시·**사**회 / RMF: **G**OVERN→**M**AP·**M**EASURE·**M**ANAGE)

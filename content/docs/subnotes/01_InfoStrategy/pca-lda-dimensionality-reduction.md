@@ -8,9 +8,10 @@ core_topic_refs: ["stat/topic5-1"]
 source_status: "핵토 기반"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# PCA와 LDA 차원축소 서브노트
+# [C] PCA와 LDA 차원축소 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **PCA=비·분 / LDA=지·클** (**PCA**는 **비**지도학습으로 **분**산 최대화 축 탐색, **LDA**는 **지**도학습으로 **클**래스 분리 최대화)

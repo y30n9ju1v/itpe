@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# ISMS·ISMS-P 관리체계와 간편인증 제도 서브노트
+# [B] ISMS·ISMS-P 관리체계와 간편인증 제도 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **80·101** (통제항목 개수: ISMS **80**개(관리체계 16 + 보호대책 64) vs ISMS-P **101**개(관리체계 16 + 보호대책 64 + 개인정보 처리 21))

@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# MODBUS 산업용 통신 프로토콜 서브노트
+# [A] MODBUS 산업용 통신 프로토콜 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **R·A·T** (MODBUS 전송 변형: 직렬 바이너리 **R**TU, 텍스트 **A**SCII, 이더넷 502포트 **T**CP/IP)

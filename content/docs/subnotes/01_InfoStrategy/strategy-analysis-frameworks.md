@@ -8,9 +8,10 @@ core_topic_refs: ["mgmt/topic7-3", "mgmt/topic7-1", "mgmt/topic7-2"]
 source_status: "핵토 기반"
 priority: "C"
 verified_at: "2026-12-19"
+weight: 3
 ---
 
-# 경영전략 분석 프레임워크: SWOT/STP/3C/PEST/MECE/LISS 서브노트
+# [C] 경영전략 분석 프레임워크: SWOT/STP/3C/PEST/MECE/LISS 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **강·약·기·위** (SWOT 4요소: **강**점 Strengths, **약**점 Weaknesses, **기**회 Opportunities, **위**협 Threats)

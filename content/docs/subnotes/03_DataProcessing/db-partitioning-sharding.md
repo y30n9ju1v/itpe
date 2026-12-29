@@ -8,9 +8,10 @@ core_topic_refs: ["db/topic18-1", "db/topic18-2"]
 source_status: "기출+핵토 통합"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# DB 파티셔닝 및 샤딩 서브노트
+# [A] DB 파티셔닝 및 샤딩 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **범·해·리·컴** (수평 파티셔닝 분할 기준 4종: **범**위 Range, **해**시 Hash, **리**스트 List, **컴**포지트 Composite)

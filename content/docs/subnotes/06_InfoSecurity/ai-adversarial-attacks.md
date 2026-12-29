@@ -8,9 +8,10 @@ core_topic_refs: ["algo/topic24-1", "security/topic18-4", "security/topic18-6"]
 source_status: "기출+핵토 통합"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# AI 적대적 공격 및 프라이버시 보호 서브노트
+# [A] AI 적대적 공격 및 프라이버시 보호 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **포·이·엑·전** (4대 적대적 공격: **포**이즈닝·**이**베이전·**엑**스트랙션·**전**도)

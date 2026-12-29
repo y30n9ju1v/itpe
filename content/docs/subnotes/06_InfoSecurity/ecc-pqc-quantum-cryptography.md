@@ -8,9 +8,10 @@ core_topic_refs: ["security/topic7-2", "security/topic7-3"]
 source_status: "기출+핵토 통합"
 priority: "A"
 verified_at: "2026-12-19"
+weight: 1
 ---
 
-# 타원곡선 암호(ECC)와 양자내성암호(QKD/PQC) 서브노트
+# [A] 타원곡선 암호(ECC)와 양자내성암호(QKD/PQC) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **P·G·k / DH·DHE·DSA** (ECDLP: `P=kG`에서 `k` 산출 불가 / ECC 활용: EC**DH**·EC**DHE**·EC**DSA**)

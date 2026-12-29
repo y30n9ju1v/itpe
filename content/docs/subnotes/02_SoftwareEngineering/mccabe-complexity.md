@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# McCabe 순환 복잡도 서브노트
+# [C] McCabe 순환 복잡도 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **E − V + 2** (순환 복잡도 기본 공식: 간선 수 **E** − 노드 수 **V** + 2)

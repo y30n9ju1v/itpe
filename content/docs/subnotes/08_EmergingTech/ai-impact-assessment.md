@@ -8,9 +8,10 @@ core_topic_refs: ["algo/topic24-7", "security/topic21-1"]
 source_status: "핵토 기반"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# 인공지능 영향평가(AI Impact Assessment) 총론과 수행 단계 서브노트
+# [A] 인공지능 영향평가(AI Impact Assessment) 총론과 수행 단계 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **예·신·순·책** (4대 목적: 위험 사전**예**방 · **신**뢰성 확보 · 규제 **순**응 · **책**임성 강화)

@@ -8,9 +8,10 @@ core_topic_refs: ["security/topic12-5", "security/topic25-3"]
 source_status: "기출+핵토 통합"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# MCP(Model Context Protocol) 보안 취약점 서브노트
+# [A] MCP(Model Context Protocol) 보안 취약점 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **프·권·오·악·민·S·도** (MCP 7대 취약점: **프**롬프트인젝션·**권**한상승·**오**남용·**악**성서버·**민**감정보유출·**S**SRF·**도**구혼란)

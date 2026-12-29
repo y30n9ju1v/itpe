@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# LSM-Tree 서브노트
+# [C] LSM-Tree 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **M·W·S·C** (LSM-Tree 4대 구성요소: **M**emTable, **W**AL, **S**STable, **C**ompaction)

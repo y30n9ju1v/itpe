@@ -8,9 +8,10 @@ core_topic_refs: ["mgmt/topic14-1"]
 source_status: "핵토 기반"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# IT 아웃소싱 유형과 SLA/OLA 계약관리 서브노트
+# [A] IT 아웃소싱 유형과 SLA/OLA 계약관리 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **총·선·멀·조·비** (5대 유형: **총**괄·**선**택적·**멀**티소싱·**조**인트벤처·**비**핵심BPO)

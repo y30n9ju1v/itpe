@@ -8,9 +8,10 @@ core_topic_refs: ["security/topic4-2"]
 source_status: "핵토 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# 전자봉투(Digital Envelope) 및 이중서명(Dual Signature) 서브노트
+# [B] 전자봉투(Digital Envelope) 및 이중서명(Dual Signature) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **세·대·봉** (전자봉투 생성 3단계: **세**션키 랜덤 생성, **대**칭키로 평문 암호화, 수신자 공개키로 세션키 암호화해 **봉**투 완성)

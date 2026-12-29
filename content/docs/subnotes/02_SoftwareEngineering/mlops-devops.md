@@ -8,9 +8,10 @@ core_topic_refs: ["algo/topic16-2", "algo/topic16-1"]
 source_status: "기출+핵토 통합"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# MLOps와 DevOps 비교 서브노트
+# [B] MLOps와 DevOps 비교 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **CI·CD·CT** (MLOps 3대 파이프라인: **CI** 지속적 통합, **CD** 지속적 배포, **CT** 지속적 학습 — DevOps 대비 CT 추가)

@@ -8,9 +8,10 @@ core_topic_refs: ["se/topic11-2"]
 source_status: "핵토 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# 코드 리팩토링 및 코드 악취 서브노트
+# [B] 코드 리팩토링 및 코드 악취 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **중·대·발·산** (대표적 리팩토링 대상 코드 악취 4종: **중**복 코드 Duplicated, **대**형 클래스 Large Class, **발**산적 변경 Divergent Change, **산**탄총 수술 Shotgun Surgery)

@@ -8,9 +8,10 @@ core_topic_refs: ["algo/topic5-1"]
 source_status: "핵토 기반"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# 스택과 큐: 입출력 원리와 순환큐 구현 서브노트
+# [C] 스택과 큐: 입출력 원리와 순환큐 구현 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **LIFO·FIFO** (스택은 **L**ast **I**n **F**irst **O**ut, 큐는 **F**irst **I**n **F**irst **O**ut)

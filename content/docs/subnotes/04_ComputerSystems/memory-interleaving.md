@@ -8,9 +8,10 @@ core_topic_refs: ["caos/topic14-1"]
 source_status: "기출+핵토 통합"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# 메모리 인터리빙(Memory Interleaving) 서브노트
+# [A] 메모리 인터리빙(Memory Interleaving) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **저·고** (인터리빙 2유형: **저**위(하위 비트=뱅크, 연속접근 최적) vs **고**위(상위 비트=뱅크, 독립접근 최적))

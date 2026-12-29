@@ -8,9 +8,10 @@ core_topic_refs: ["security/topic3-1"]
 source_status: "핵토+표준 보강"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# PKI 및 전자서명 메커니즘 서브노트
+# [C] PKI 및 전자서명 메커니즘 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **인·등·저·사** (PKI 4대 논리 구성요소: 인증기관 **인**CA, 등록기관 **등**RA, 디렉토리 저장소 **저**Repository, 가입자 및 **사**용자 End Entity)

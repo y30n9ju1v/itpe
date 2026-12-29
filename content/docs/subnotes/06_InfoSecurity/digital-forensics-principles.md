@@ -8,9 +8,10 @@ core_topic_refs: ["security/topic22-1", "security/topic22-2"]
 source_status: "기출+핵토 통합"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# 디지털 포렌식 5대 원칙 서브노트
+# [B] 디지털 포렌식 5대 원칙 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **정·재·신·연·무** (디지털 포렌식 증거 효력 5대 기본 원칙: **정**당성, **재**현성, **신**속성, **연**계보관사슬 Chain of Custody, **무**결성)

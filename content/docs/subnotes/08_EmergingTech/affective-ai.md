@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# 정서 인공지능 (Affective AI) 서브노트
+# [A] 정서 인공지능 (Affective AI) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **수·추·인·반** (4대 처리단계: 표정·음성·텍스트·생체신호 **수**집 → 랜드마크·피치 **추**출 → CNN/RNN 감정 **인**식 → UI/응답 **반**응)

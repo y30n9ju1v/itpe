@@ -8,9 +8,10 @@ core_topic_refs: ["db/topic13-1", "db/topic13-2"]
 source_status: "기출+핵토 통합"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# DB 회복 기법 및 ARIES 서브노트
+# [A] DB 회복 기법 및 ARIES 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **분·리·언** (ARIES 3단계: **분**석 Analysis → **리**도 Redo → **언**도 Undo)

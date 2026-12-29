@@ -8,9 +8,10 @@ core_topic_refs: ["algo/topic12-5"]
 source_status: "기출+핵토 통합"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# 양자 머신러닝(QML) 및 뉴로모픽 컴퓨팅 서브노트
+# [C] 양자 머신러닝(QML) 및 뉴로모픽 컴퓨팅 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **중·얽·간** (양자컴퓨팅 3대 특성: **중**첩 Superposition, **얽**힘 Entanglement, **간**섭 Interference)

@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# 차세대 초고속 메모리 기술 HBM/CXL/PIM 서브노트
+# [C] 차세대 초고속 메모리 기술 HBM/CXL/PIM 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **에이치·씨·피** (AI 가속용 3대 차세대 메모리 기술: 수직적층 **H**BM, 메모리풀링 **C**XL, 메모리내부연산 **P**IM)

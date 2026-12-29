@@ -8,9 +8,10 @@ core_topic_refs: ["mgmt/topic3-3", "mgmt/topic3-2"]
 source_status: "핵토 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# IT 투자관리, BSC 전략맵, IT 생산성 패러독스와 운영성과관리 서브노트
+# [B] IT 투자관리, BSC 전략맵, IT 생산성 패러독스와 운영성과관리 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **선·통·평** (IT투자관리 3단계: **선**정 ➔ **통**제 ➔ **평**가)

@@ -8,9 +8,10 @@ core_topic_refs: ["stat/topic9-2"]
 source_status: "기출+핵토 통합"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# 연관 규칙 분석: 지지도·신뢰도·향상도 서브노트
+# [B] 연관 규칙 분석: 지지도·신뢰도·향상도 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **지·신·향** (연관 규칙 3대 지표: **지**지도 Support, **신**뢰도 Confidence, **향**상도 Lift)

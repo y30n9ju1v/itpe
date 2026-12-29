@@ -8,9 +8,10 @@ core_topic_refs: ["algo/topic17-1"]
 source_status: "핵토 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# k-fold 교차검증과 머신러닝 모델 평가 절차 서브노트
+# [B] k-fold 교차검증과 머신러닝 모델 평가 절차 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **S·L·T** (k-fold 변형 기법 3종: **S**tratified k-fold, **L**eave-One-Out, **T**ime Series Split)

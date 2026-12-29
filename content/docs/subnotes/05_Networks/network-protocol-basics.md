@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# 네트워크 프로토콜 기본 개념 서브노트
+# [C] 네트워크 프로토콜 기본 개념 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **신·시·타** (프로토콜 3요소: 형식·구조 **신**택스 Syntax, 의미 **시**맨틱스 Semantics, 순서·속도 **타**이밍 Timing)

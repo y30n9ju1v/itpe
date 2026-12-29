@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# 클라우드 서비스 유형(IaaS/PaaS/SaaS/FaaS) 및 멀티클라우드 전략 서브노트
+# [B] 클라우드 서비스 유형(IaaS/PaaS/SaaS/FaaS) 및 멀티클라우드 전략 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **I·P·S·F** (클라우드 서비스 4대 유형, 추상화 증가 순: **I**aaS(인프라) → **P**aaS(플랫폼) → **S**aaS(소프트웨어) → **F**aaS(함수/서버리스))

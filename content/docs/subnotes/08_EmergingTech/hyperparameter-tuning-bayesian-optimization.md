@@ -8,9 +8,10 @@ core_topic_refs: ["algo/topic15-2", "algo/topic15-1", "algo/topic20-1"]
 source_status: "핵토 기반"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# 파라미터 vs 하이퍼파라미터 및 베이지안 최적화 서브노트
+# [C] 파라미터 vs 하이퍼파라미터 및 베이지안 최적화 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **G·R·B·H** (하이퍼파라미터 튜닝 4대 기법: **G**rid Search 전수탐색, **R**andom Search 무작위샘플링, **B**ayesian Optimization 대리모델기반, **H**yperband 조기종료)

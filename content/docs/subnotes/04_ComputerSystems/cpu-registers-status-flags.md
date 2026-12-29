@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# CPU 내부 레지스터 및 상태 플래그 서브노트
+# [B] CPU 내부 레지스터 및 상태 플래그 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **PC·IR·MAR·MBR·AC** (명령어 사이클 5대 핵심 레지스터: **P**rogram **C**ounter, **I**nstruction **R**egister, **M**emory **A**ddress **R**egister, **M**emory **B**uffer **R**egister, **A**ccumulator)

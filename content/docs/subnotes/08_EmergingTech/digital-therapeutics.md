@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# 디지털 치료기기 (DTx, Digital Therapeutics) 서브노트
+# [B] 디지털 치료기기 (DTx, Digital Therapeutics) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **예·관·치** (DTx 3대 분류: **예**방형(금연·절주앱), **관**리형(만성질환 자가관리), **치**료형(CBT-i·ADHD 치료게임))

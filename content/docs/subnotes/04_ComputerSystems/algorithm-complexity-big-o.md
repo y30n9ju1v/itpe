@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# 알고리즘 복잡도와 O-Notation 서브노트
+# [B] 알고리즘 복잡도와 O-Notation 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **오·오메가·세타** (점근 표기법 3종: **O**(Big-O, 점근 상한), **Ω**(Big-Omega, 점근 하한), **Θ**(Big-Theta, 엄밀한 점근 한계 — 상한·하한 일치, '평균 시간복잡도'와는 별개 개념))

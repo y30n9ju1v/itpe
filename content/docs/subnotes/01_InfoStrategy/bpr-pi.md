@@ -8,9 +8,10 @@ core_topic_refs: ["mgmt/topic5-1"]
 source_status: "기출+핵토 통합"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# 프로세스 혁신 BPR과 PI의 비교 서브노트
+# [B] 프로세스 혁신 BPR과 PI의 비교 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **급·전·핵** (BPR 3대 특징: **급**진적 재설계, **전**사적 범위, IT는 **핵**심 전제조건)

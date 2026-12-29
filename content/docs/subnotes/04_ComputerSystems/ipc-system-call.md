@@ -8,9 +8,10 @@ core_topic_refs: ["caos/topic8-1"]
 source_status: "기출+핵토 통합"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# IPC(프로세스 간 통신) 및 시스템 콜 서브노트
+# [B] IPC(프로세스 간 통신) 및 시스템 콜 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **공·메·파** (IPC 3대 주요 기법: **공**유 메모리 Shared Memory, **메**시지 패싱 Message Passing, **파**이프 Pipe)

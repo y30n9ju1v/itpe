@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "표준·기본서 보강"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# TPM (Trusted Platform Module) 서브노트
+# [C] TPM (Trusted Platform Module) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **EK·SRK·PCR** (TPM 3대 핵심요소: 고유 보증키 **EK**, 저장루트키 **SRK**, 무결성 측정 **PCR**)

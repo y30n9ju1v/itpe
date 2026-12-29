@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# 기계학습 성능평가 지표 서브노트
+# [A] 기계학습 성능평가 지표 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **정·재·에프·특** (분류 4대 지표: **정**밀도 Precision, **재**현율 Recall, **F**1-Score, **특**이도 Specificity)

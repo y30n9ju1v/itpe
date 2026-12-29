@@ -8,9 +8,10 @@ core_topic_refs: ["security/topic24-4", "security/topic24-5"]
 source_status: "핵토 기반"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# OT/ICS 보안 — 파듀(Purdue) 모델과 ISA/IEC 62443 서브노트
+# [A] OT/ICS 보안 — 파듀(Purdue) 모델과 ISA/IEC 62443 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **기·사·운·감·기·물** (파듀 L5~L0: **기**업망·**사**업계획·**운**영제어·**감**시제어·**기**본제어·**물**리공정)

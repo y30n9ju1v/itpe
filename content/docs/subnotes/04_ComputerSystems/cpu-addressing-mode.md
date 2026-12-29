@@ -8,9 +8,10 @@ core_topic_refs: ["caos/topic2-1"]
 source_status: "핵토 기반"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# CPU 주소지정방식(Addressing Mode) 서브노트
+# [A] CPU 주소지정방식(Addressing Mode) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **즉·레·직·간·상·베·인** (7대 주소지정방식: **즉**시, **레**지스터, **직**접, **간**접/레지스터간접, **상**대(PC Relative), **베**이스, **인**덱스)

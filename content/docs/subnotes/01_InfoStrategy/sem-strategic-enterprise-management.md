@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "표준·기본서 보강"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# 전략적 기업경영 (SEM, Strategic Enterprise Management) 서브노트
+# [C] 전략적 기업경영 (SEM, Strategic Enterprise Management) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **V·A·B** (SEM 3대 핵심 구성요소: 가치기반경영 **V**BM, 활동기준관리 **A**BM, 균형성과표 **B**SC)

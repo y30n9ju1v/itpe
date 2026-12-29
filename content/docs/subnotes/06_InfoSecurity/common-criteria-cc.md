@@ -8,9 +8,10 @@ core_topic_refs: ["security/topic20-1"]
 source_status: "기출+핵토 통합"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# CC(Common Criteria) 공통평가기준 서브노트
+# [A] CC(Common Criteria) 공통평가기준 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **TOE·PP·ST·EAL** (4대 개념: 평가대상 **TOE** · 사용자요건 **PP** · 개발자요건 **ST** · 보증등급 **EAL**)

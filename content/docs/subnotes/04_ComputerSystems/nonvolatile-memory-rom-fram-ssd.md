@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# 비휘발성 메모리·저장장치 기술 (ROM/FRAM/SSD) 서브노트
+# [A] 비휘발성 메모리·저장장치 기술 (ROM/FRAM/SSD) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **마·프·이·이·플** (ROM 5단계: **마**스크·**P**ROM·**E**PROM·**E**EPROM·**플**래시; FRAM은 비휘발성 **RAM**)

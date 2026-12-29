@@ -8,9 +8,10 @@ core_topic_refs: ["algo/topic8-3", "algo/topic8-1", "algo/topic8-2"]
 source_status: "핵토 기반"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# 트리 자료구조 알고리즘 서브노트
+# [A] 트리 자료구조 알고리즘 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **전·중·후 / LL·RR·LR·RL** (순회: **전**위 N-L-R·**중**위 L-N-R·**후**위 L-R-N / AVL 회전: LL우·RR좌·LR좌우·RL우좌)

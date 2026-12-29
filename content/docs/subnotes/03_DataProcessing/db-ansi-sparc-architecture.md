@@ -8,9 +8,10 @@ core_topic_refs: ["db/topic12-1"]
 source_status: "핵토 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# 데이터베이스 ANSI/SPARC 3단계 아키텍처 서브노트
+# [B] 데이터베이스 ANSI/SPARC 3단계 아키텍처 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **외·개·내** (ANSI/SPARC 3단계 스키마: **외**부 스키마 External, **개**념 스키마 Conceptual, **내**부 스키마 Internal)

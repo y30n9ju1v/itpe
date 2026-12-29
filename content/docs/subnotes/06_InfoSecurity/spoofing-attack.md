@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# 스푸핑(Spoofing) 공격: ARP/IP/DNS 서브노트
+# [B] 스푸핑(Spoofing) 공격: ARP/IP/DNS 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **A·I·D** (3대 스푸핑 대상: **A**RP(MAC주소), **I**P(출발지주소), **D**NS(도메인-IP매핑))

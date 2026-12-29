@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "표준·기본서 보강"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# 영지식 증명 (ZKP, Zero-Knowledge Proof) 서브노트
+# [C] 영지식 증명 (ZKP, Zero-Knowledge Proof) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **완·건·영** (ZKP 3대 필수 성질: **완**전성 Completeness, **건**전성 Soundness, **영**지식성 Zero-Knowledge)

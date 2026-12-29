@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# 인공지능 및 거대언어모델, RAG 서브노트
+# [B] 인공지능 및 거대언어모델, RAG 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **인·검·증·생** (RAG 구축 4단계 라이프사이클: 문서 가공 및 **인**덱싱 Indexing ➔ 쿼리 벡터 유사도 **검**색 Retrieval ➔ 프롬프트 컨텍스트 **증**강 Augmentation ➔ LLM 답변 **생**성 Generation)

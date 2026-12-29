@@ -8,9 +8,10 @@ core_topic_refs: ["stat/topic9-1"]
 source_status: "핵토 기반"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# 데이터마이닝 방법론: CRISP-DM과 SEMMA 서브노트
+# [C] 데이터마이닝 방법론: CRISP-DM과 SEMMA 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **S·E·M·M·A** (SEMMA 5단계: **S**ample, **E**xplore, **M**odify, **M**odel, **A**ssess)

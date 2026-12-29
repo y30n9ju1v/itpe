@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# DevSecOps와 소프트웨어 보안 품질 서브노트
+# [A] DevSecOps와 소프트웨어 보안 품질 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **기·무·부·책·인** (ISO/IEC 25010 보안성: **기**밀·**무**결·**부**인방지·**책**임추적·**인**증)

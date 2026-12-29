@@ -8,9 +8,10 @@ core_topic_refs: ["security/topic17-1"]
 source_status: "핵토 기반"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# 생체인증 표준 FIDO 2.0 및 패스워드리스 서브노트
+# [C] 생체인증 표준 FIDO 2.0 및 패스워드리스 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **웹·씨** (FIDO 2.0을 구성하는 2대 핵심 표준 아키텍처: 웹 브라우저용 표준 API **Web**Authn, 외부 인증 단말 연동 규격 **C**TAP Client-to-Authenticator Protocol)

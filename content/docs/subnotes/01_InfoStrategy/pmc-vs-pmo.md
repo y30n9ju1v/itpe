@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# PMC(Project Management Consultancy)와 PMO 비교 서브노트
+# [A] PMC(Project Management Consultancy)와 PMO 비교 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **건·EPC / 정·일·품·위** (PMC: **건**설·**EPC** 통합관리 / PMO: **정**보화·**일**정·**품**질·**위**험 지원)

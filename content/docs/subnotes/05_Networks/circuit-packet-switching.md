@@ -8,9 +8,10 @@ core_topic_refs: ["nw/topic1-1"]
 source_status: "핵토 기반"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# 회선교환과 패킷교환 서브노트
+# [C] 회선교환과 패킷교환 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **회·패** (교환 방식 2대 분류: **회**선교환 Circuit Switching, **패**킷교환 Packet Switching)

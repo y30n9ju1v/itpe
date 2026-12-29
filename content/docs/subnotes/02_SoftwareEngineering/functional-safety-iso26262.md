@@ -8,9 +8,10 @@ core_topic_refs: ["se/topic14-4", "se/topic14-2"]
 source_status: "기출+핵토 통합"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# 기능안전성 및 ISO 26262 서브노트
+# [A] 기능안전성 및 ISO 26262 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **S·E·C** (ASIL 3요소: **S**everity 심각도(S0~S3), **E**xposure 노출(E0~E4), **C**ontrollability 통제성(C0~C3))

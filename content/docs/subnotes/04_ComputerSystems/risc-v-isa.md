@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# RISC-V 오픈소스 명령어 집합 구조 서브노트
+# [C] RISC-V 오픈소스 명령어 집합 구조 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **I·M·A·F·D** (RISC-V 기본/확장 모듈 5종: **I** 기본 정수 연산, **M** 곱셈/나눗셈, **A** Atomic, **F** 단정도 부동소수점, **D** 배정도 부동소수점)

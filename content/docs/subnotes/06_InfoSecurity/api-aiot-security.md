@@ -8,9 +8,10 @@ core_topic_refs: ["security/topic25-1", "security/topic25-3", "security/topic25-
 source_status: "기출+핵토 통합"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# API 보안과 AIoT 보안 서브노트
+# [C] API 보안과 AIoT 보안 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **BOLA·BFLA·BOPLA·SSRF** (OWASP API Top 10:2023 핵심 위협: 객체수준인가 취약 **BOLA**(API1), 기능수준인가 취약 **BFLA**(API5), 객체속성수준인가 취약 **BOPLA**(API3), 서버측요청위조 **SSRF**(API7))

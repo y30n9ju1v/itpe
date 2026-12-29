@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# AIaaS 및 공공부문 SaaS 이용 가이드라인 서브노트
+# [B] AIaaS 및 공공부문 SaaS 이용 가이드라인 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **API·ML·에** (AIaaS 3대 계층: AI **API** 호출, **ML**aaS(학습·배포 플랫폼), **에**이전트 서비스 호스팅)

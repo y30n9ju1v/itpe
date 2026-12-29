@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# DevRel (개발자 관계, Developer Relations) 서브노트
+# [B] DevRel (개발자 관계, Developer Relations) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **마·D·커** (DevRel 3대 축: 개발자 **마**케팅, **D**X, **커**뮤니티 운영)

@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# TEXT2SQL: 자연어의 SQL 변환 서브노트
+# [A] TEXT2SQL: 자연어의 SQL 변환 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **스·의·생·검** (TEXT2SQL 4대 구성요소: **스**키마 인식, **의**도 파악, **생**성, **검**증·실행)

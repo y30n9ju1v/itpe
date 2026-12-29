@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# AI 데이터센터·슈퍼컴퓨팅 인프라 구축 기술 서브노트
+# [A] AI 데이터센터·슈퍼컴퓨팅 인프라 구축 기술 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **알·인·로·엔·스** (저지연 5대 기술: **R**DMA·**I**nfiniBand·**Ro**CE·**N**VLink·**S**martNIC/DPU)

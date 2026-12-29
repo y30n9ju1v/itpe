@@ -8,9 +8,10 @@ core_topic_refs: ["nw/topic3-3"]
 source_status: "기출+핵토 통합"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# 네트워크 스위치 유형과 L4/L7 스위치 서브노트
+# [A] 네트워크 스위치 유형과 L4/L7 스위치 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **학·포·필·플** (스위치 4대 동작: MAC **학**습 Learning, **포**워딩 Forwarding, **필**터링 Filtering, **플**러딩 Flooding)

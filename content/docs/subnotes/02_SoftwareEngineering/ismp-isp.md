@@ -8,9 +8,10 @@ core_topic_refs: ["se/topic2-1", "se/topic2-2"]
 source_status: "기출+핵토 통합"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# ISMP와 ISP, EA/ITA 비교 서브노트
+# [A] ISMP와 ISP, EA/ITA 비교 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **착·방·요·구·이 / 환·현·미·이** (ISMP 5단계: **착**수·**방**향성·**요**건분석·**구**조정의·**이**행방안 / ISP 4단계: **환**경·**현**행·**미**래·**이**행)

@@ -8,9 +8,10 @@ core_topic_refs: ["security/topic24-1", "security/topic24-2"]
 source_status: "기출+핵토 통합"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# 제로 트러스트 보안 모델 및 ZTNA 서브노트
+# [B] 제로 트러스트 보안 모델 및 ZTNA 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **PE·PA·PEP** (NIST SP 800-207 컴포넌트: 정책결정 **PE**, 연결통제 **PA**, 실행게이트웨이 **PEP**)

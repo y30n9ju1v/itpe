@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# EVM 프로젝트 관리 서브노트
+# [B] EVM 프로젝트 관리 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **P·E·A** (EVM 3대 기본 지표: **P**V 계획가치, **E**V 획득가치, **A**C 실제원가)

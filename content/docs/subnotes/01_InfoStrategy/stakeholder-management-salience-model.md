@@ -8,9 +8,10 @@ core_topic_refs: ["mgmt/topic24-1"]
 source_status: "핵토 기반"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# 이해관계자 관리 절차와 현저성 모델(Salience Model) 서브노트
+# [A] 이해관계자 관리 절차와 현저성 모델(Salience Model) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **식·분·계·관·감** (관리 절차: **식**별→**분**석→참여**계**획→참여**관**리→**감**시)

@@ -8,9 +8,10 @@ core_topic_refs: ["se/topic5-1", "se/topic5-2"]
 source_status: "기출+핵토 통합"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# 데브옵스, SRE, 플랫폼 엔지니어링 서브노트
+# [A] 데브옵스, SRE, 플랫폼 엔지니어링 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **문·자·린·측·공** (DevOps CALMS: **문**화·**자**동화·**린**·**측**정·**공**유)

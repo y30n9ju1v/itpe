@@ -8,9 +8,10 @@ core_topic_refs: ["stat/topic11-4"]
 source_status: "기출+핵토 통합"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# 스마트시티 데이터 거버넌스 및 지속가능성 서브노트
+# [C] 스마트시티 데이터 거버넌스 및 지속가능성 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **F·A·I·R** (스마트시티 데이터 거버넌스 원칙: **F**indable 발견가능, **A**ccessible 접근가능, **I**nteroperable 상호운용, **R**eusable 재사용가능)

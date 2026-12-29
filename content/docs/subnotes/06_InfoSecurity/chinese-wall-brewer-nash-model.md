@@ -8,9 +8,10 @@ core_topic_refs: ["security/topic9-1"]
 source_status: "핵토 기반"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# 만리장성 모델 (Chinese Wall / Brewer-Nash Model) 서브노트
+# [C] 만리장성 모델 (Chinese Wall / Brewer-Nash Model) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **이·동·혼** (만리장성 모델 3대 특징: **이**해상충 방지, 접근이력 기반 **동**적 변화, MAC+DAC **혼**합)

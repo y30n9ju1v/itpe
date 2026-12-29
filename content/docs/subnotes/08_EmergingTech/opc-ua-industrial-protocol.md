@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# OPC UA 산업용 통신 표준 서브노트
+# [B] OPC UA 산업용 통신 표준 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **디·티** (OPC 진화 2단계: 기존 OPC=**디**COM 기반(Windows전용) → OPC UA=**티**CP/IP 기반(크로스플랫폼))

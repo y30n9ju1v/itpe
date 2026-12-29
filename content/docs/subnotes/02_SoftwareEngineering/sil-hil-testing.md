@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# SIL과 HIL 테스팅 서브노트
+# [C] SIL과 HIL 테스팅 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **M·S·P·H** (임베디드 검증 4단계 순서: **M**IL(모델) → **S**IL(소프트웨어) → **P**IL(프로세서) → **H**IL(하드웨어), 점진적으로 실물에 근접)

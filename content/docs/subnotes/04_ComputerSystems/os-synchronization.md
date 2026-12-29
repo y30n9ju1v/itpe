@@ -8,9 +8,10 @@ core_topic_refs: ["caos/topic9-1"]
 source_status: "기출+핵토 통합"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# OS 동기화 기법 서브노트
+# [B] OS 동기화 기법 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **상·진·한** (임계 영역 해결 3대 충족 조건: **상**호 배제 Mutual Exclusion, **진**행 Progress, **한**계 대기 Bounded Waiting)

@@ -8,9 +8,10 @@ core_topic_refs: ["caos/topic14-1"]
 source_status: "기출+핵토 통합"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# 프로그램 메모리 영역 및 동적 메모리 관리 서브노트
+# [B] 프로그램 메모리 영역 및 동적 메모리 관리 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **코·데·힙·스** (프로그램 메모리 4대 영역: **코**드(Text), **데**이터(Data/BSS), **힙**(Heap), **스**택(Stack))

@@ -8,9 +8,10 @@ core_topic_refs: ["caos/topic11-1"]
 source_status: "핵토 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# DMA 및 인터럽트 서브노트
+# [B] DMA 및 인터럽트 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **폴·데·벡** (인터럽트 식별 3방식: SW 순차 **폴**링, HW 직렬 **데**이지체인, 직접분기 **벡**터 인터럽트)

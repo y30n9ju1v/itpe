@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# 서버리스 컴퓨팅 (Serverless / FaaS) 서브노트
+# [A] 서버리스 컴퓨팅 (Serverless / FaaS) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **I·P·C·F / 인·이·자·사** (클라우드 모델: **I**aaS·**P**aaS·**C**aaS·**F**aaS / 서버리스 4특성: **인**프라추상화·**이**벤트·**자**동확장·**사**용량과금)

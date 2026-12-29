@@ -8,9 +8,10 @@ core_topic_refs: ["nw/topic8-1", "nw/topic8-6"]
 source_status: "핵토 기반"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# TCP/UDP/SCTP 전송계층 프로토콜 비교 서브노트
+# [A] TCP/UDP/SCTP 전송계층 프로토콜 비교 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **스·호·보·메** (SCTP 4대 특징: 멀티**스**트리밍, 멀티**호**밍, **보**안 4-Way+Cookie, **메**시지 경계 Chunk)

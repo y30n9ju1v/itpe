@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# IOPS와 Throughput 서브노트
+# [B] IOPS와 Throughput 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **블·큐·랜·매** (IOPS/Throughput 영향요소: **블**록크기 Block Size, **큐**깊이 Queue Depth, **랜**덤vs순차 접근, **매**체종류 HDD/SSD/NVMe)

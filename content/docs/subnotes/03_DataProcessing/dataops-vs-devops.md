@@ -8,9 +8,10 @@ core_topic_refs: ["se/topic5-1"]
 source_status: "핵토 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# 데이터옵스(DataOps)와 데브옵스(DevOps) 비교 서브노트
+# [B] 데이터옵스(DataOps)와 데브옵스(DevOps) 비교 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **애·데·통** (DataOps 3대 방법론 결합: **애**자일 개발, **데**브옵스 자동화, **통**계적 공정관리 SPC)

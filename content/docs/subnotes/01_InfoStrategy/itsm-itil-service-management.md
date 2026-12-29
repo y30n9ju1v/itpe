@@ -8,9 +8,10 @@ core_topic_refs: ["mgmt/topic12-2", "mgmt/topic12-1"]
 source_status: "핵토 기반"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# ITSM/ISO20000과 ITIL 서비스관리, 인시던트·문제·포트폴리오 관리 서브노트
+# [A] ITSM/ISO20000과 ITIL 서비스관리, 인시던트·문제·포트폴리오 관리 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **전·설·전·운·개 / P·I·E·D·O·D** (ITIL V3 5단계: **전**략·**설**계·**전**환·**운**영·**개**선 / V4 SVC: **P**lan·**I**mprove·**E**ngage·**D**&T·**O**/B·**D**&S)

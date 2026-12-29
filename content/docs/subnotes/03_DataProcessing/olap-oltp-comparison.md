@@ -8,9 +8,10 @@ core_topic_refs: ["stat/topic13-1"]
 source_status: "핵토 기반"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# OLAP vs OLTP: 비교와 분리운영 서브노트
+# [C] OLAP vs OLTP: 비교와 분리운영 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **D·P·S·D** (OLAP 4대 조작: **D**rill Down/Up, **P**ivot, **S**lice, **D**ice)

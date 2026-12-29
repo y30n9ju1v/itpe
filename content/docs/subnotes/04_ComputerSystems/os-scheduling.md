@@ -8,9 +8,10 @@ core_topic_refs: ["caos/topic6-2", "caos/topic6-1"]
 source_status: "기출+핵토 통합"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# 운영체제 스케줄링 (CPU·디스크·실시간) 서브노트
+# [A] 운영체제 스케줄링 (CPU·디스크·실시간) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **F·S·H·R·M** (CPU: **F**CFS·**S**JF/SRT·**H**RN(`(대기+서비스)/서비스`)·**R**R·**M**LFQ)

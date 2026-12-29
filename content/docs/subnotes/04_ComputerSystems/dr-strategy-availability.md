@@ -8,9 +8,10 @@ core_topic_refs: ["mgmt/topic10-1"]
 source_status: "기출+핵토 통합"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# 재해복구 전략과 고가용성 목표지표 (DR Strategy, RTO/RPO, Five Nines) 서브노트
+# [A] 재해복구 전략과 고가용성 목표지표 (DR Strategy, RTO/RPO, Five Nines) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **P·W·A / 글·분·충** (DR: **P**ilot Light·**W**arm Standby·**A**ctive-Active / 멀티리전: **글**로벌LB·**분**산DB·**충**돌해결)

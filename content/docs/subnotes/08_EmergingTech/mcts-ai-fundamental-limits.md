@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# 몬테카를로 트리탐색(MCTS) 및 AI의 근본적 한계 서브노트
+# [B] 몬테카를로 트리탐색(MCTS) 및 AI의 근본적 한계 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **선·확·시·역** (MCTS 4단계 반복 구조: **선**택(Selection, UCT최대) → **확**장(Expansion) → **시**뮬레이션(Rollout) → **역**전파(Backpropagation))

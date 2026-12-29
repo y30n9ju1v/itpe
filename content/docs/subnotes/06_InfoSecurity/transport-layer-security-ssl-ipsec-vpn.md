@@ -8,9 +8,10 @@ core_topic_refs: ["security/topic8-3", "security/topic8-1", "security/topic8-2"]
 source_status: "핵토 기반"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# 전송계층 보안 프로토콜: SSL/TLS·IPSec·VPN 서브노트
+# [C] 전송계층 보안 프로토콜: SSL/TLS·IPSec·VPN 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **IKE·AH·ESP** (IPSec 3대 구성 프로토콜: 키교환 **IKE** Internet Key Exchange, 인증 **AH** Authentication Header, 암호화+인증 **ESP** Encapsulating Security Payload)

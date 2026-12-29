@@ -8,9 +8,10 @@ core_topic_refs: ["caos/topic4-2"]
 source_status: "기출+핵토 통합"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# 캐시메모리 및 일관성 서브노트
+# [C] 캐시메모리 및 일관성 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **직·완·세** (캐시 주소 매핑 3대 기법: **직**접 매핑 Direct, **완**전 연관 Fully, **세**트 연관 Set)

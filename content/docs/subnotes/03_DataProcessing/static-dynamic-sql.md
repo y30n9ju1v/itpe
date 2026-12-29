@@ -8,9 +8,10 @@ core_topic_refs: ["db/topic9-1"]
 source_status: "기출+핵토 통합"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# 정적 SQL과 동적 SQL 서브노트
+# [A] 정적 SQL과 동적 SQL 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **컴·런** (SQL 확정 시점: 정적 SQL은 **컴**파일 시, 동적 SQL은 **런**타임 시)

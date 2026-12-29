@@ -8,9 +8,10 @@ core_topic_refs: ["mgmt/topic1-1"]
 source_status: "기출+핵토 통합"
 priority: "B"
 verified_at: "2026-12-13"
+weight: 2
 ---
 
-# IT 거버넌스 및 COBIT 서브노트
+# [B] IT 거버넌스 및 COBIT 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **이·디·엠** (ISO 38500 거버넌스 3대 프로세스: 평가 **E**valuate ➔ 지시 **D**irect ➔ 모니터링 **M**onitor)

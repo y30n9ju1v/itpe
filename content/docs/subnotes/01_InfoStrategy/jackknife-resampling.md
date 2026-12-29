@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "기출 기반"
 priority: "C"
 verified_at: "2026-12-13"
+weight: 3
 ---
 
-# 잭나이프 기법 (Jackknife Resampling) 서브노트
+# [C] 잭나이프 기법 (Jackknife Resampling) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **Q·T** (잭나이프 제안·발전: **Q**uenouille(1949) 제안 → **T**ukey(1958) 발전, 부트스트랩의 전신)

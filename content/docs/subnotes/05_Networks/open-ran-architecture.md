@@ -8,9 +8,10 @@ core_topic_refs: []
 source_status: "표준·기본서 보강"
 priority: "A"
 verified_at: "2026-12-13"
+weight: 1
 ---
 
-# Open RAN (개방형 무선 접속망) 서브노트
+# [A] Open RAN (개방형 무선 접속망) 서브노트
 
 > **두음 머리에 박기 🧠**
 > - **개·분·가·지** (4대 핵심: **개**방형 인터페이스, 기능 **분**리 RU-DU-CU, **가**상화 vRAN, AI **지**능화 RIC)
