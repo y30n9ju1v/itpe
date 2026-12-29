@@ -140,6 +140,7 @@ draft: false
 ### ① 휴대용 암기 링노트 PDF 운용 & 인쇄 설정
 링노트는 **431장을 전부 들고 다니는 것이 아니라 등급별로 덱을 나눠** 쓰는 것이 핵심입니다.
 - **A급 (139장, A4 7장)**: 매일 회독하는 필수 덱 → [00_Essential_TierA.pdf](/itpe/resources/ring-notes/00_Essential_TierA.pdf)
+- **수기 작성 빈 양식 (A4 2장 양면)**: 직접 손으로 채워 넣는 공백 카드 → [00_Blank_Template.pdf](/itpe/resources/ring-notes/00_Blank_Template.pdf) *(1~2쪽 줄노트형: 빈 줄 7줄 · 3~4쪽 자유 모눈형)*
 - **B급 (161장)**: 주 2~3회 확장 회독 (과목별 PDF 내 `B` 배지)
 - **C급 (131장)**: 시험 직전·약점 보완용 (과목별 PDF 내 `C` 배지)
 
