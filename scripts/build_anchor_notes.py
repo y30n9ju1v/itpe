@@ -19,6 +19,8 @@ from pathlib import Path
 
 WORKSPACE_ROOT = Path(__file__).resolve().parent.parent
 DATA_JSON = WORKSPACE_ROOT / "static" / "flashcards" / "data.json"
+SPLITS_JSON = WORKSPACE_ROOT / "scripts" / "ring_note_splits.json"
+PRIORITIES_JSON = WORKSPACE_ROOT / "scripts" / "ring_note_priorities.json"
 ANCHOR_OVERRIDES_JSON = WORKSPACE_ROOT / "data" / "anchor_overrides.json"
 ANCHOR_OVERRIDES_DIR = WORKSPACE_ROOT / "data" / "anchor_overrides"
 SUBNOTES_DIR = WORKSPACE_ROOT / "content" / "docs" / "subnotes"
@@ -616,20 +618,51 @@ def sanitize_relref_path(doc_url: str, source_file: str, cat_id: str) -> str:
 
 def main():
     data = json.loads(DATA_JSON.read_text(encoding="utf-8"))
+    splits = json.loads(SPLITS_JSON.read_text(encoding="utf-8")) if SPLITS_JSON.exists() else {}
+    ring_priorities = (
+        json.loads(PRIORITIES_JSON.read_text(encoding="utf-8"))
+        if PRIORITIES_JSON.exists()
+        else {}
+    )
     anchor_overrides = load_anchor_overrides()
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     used_override_ids = set()
+    split_parent_ids = set(splits.keys())
     quality_warnings = []
 
     by_cat: dict[str, list[dict]] = defaultdict(list)
     total_tiers = Counter()
     for card in data["cards"]:
         cid = card["category_id"]
-        prio = load_subnote_priority(card.get("source_file", ""))
-        total_tiers[prio] += 1
-        entry = dict(card)
-        entry["_priority"] = prio
-        by_cat[cid].append(entry)
+        card_id = card["id"]
+        if card_id in splits:
+            for s_idx, sub in enumerate(splits[card_id], start=1):
+                split_id = f"{card_id}__{s_idx}"
+                prio = ring_priorities.get(split_id) or load_subnote_priority(card.get("source_file", ""))
+                total_tiers[prio] += 1
+                entry = {
+                    "id": split_id,
+                    "_parent_id": card_id,
+                    "category_id": cid,
+                    "doc_title": sub["title"],
+                    "title": sub["title"],
+                    "definition": sub["definition"],
+                    "keywords": sub.get("keywords", ""),
+                    "mnemonics": sub.get("mnemonics", []),
+                    "components": "",
+                    "comparison": "",
+                    "concept_diagram": "",
+                    "source_file": card.get("source_file", ""),
+                    "doc_url": card.get("doc_url", ""),
+                    "_priority": prio,
+                }
+                by_cat[cid].append(entry)
+        else:
+            prio = ring_priorities.get(card_id) or load_subnote_priority(card.get("source_file", ""))
+            total_tiers[prio] += 1
+            entry = dict(card)
+            entry["_priority"] = prio
+            by_cat[cid].append(entry)
 
     index_rows = []
     tier_order = {"A": 0, "B": 1, "C": 2}
@@ -716,10 +749,10 @@ def main():
         "weight: 2",
         "---",
         "",
-        "# 3줄 앵커노트 (전 토픽 343개)",
+        f"# 3줄 앵커노트 (전 토픽 {total_count}개 · 링노트 1:1 매칭)",
         "",
         "백지 답안지 앞에서 멈추는 가장 큰 이유는 **“처음부터 완벽한 1페이지를 쓰려 하기 때문”**입니다.  ",
-        "이 섹션은 책으로 도망치지 않고 **2분 안에 펜을 굴리게 만드는 착화 장치(Output 훈련용)**입니다.",
+        "이 섹션은 책으로 도망치지 않고 **2분 안에 펜을 굴리게 만드는 착화 장치(Output 훈련용)**입니다. 링노트와 동일하게 복합 서브노트 62개를 단일 개념으로 분리해 **총 431개 1:1 매칭**으로 구성했습니다.",
         "",
         "## 2분 ‘3줄 시작 틀’ 규칙",
         "",
@@ -734,7 +767,7 @@ def main():
         "",
         "## 영역별 앵커노트 목록",
         "",
-        f"총 **{total_count}개** 서브노트 전 토픽 수록 (**A급 {total_tiers['A']} · B급 {total_tiers['B']} · C급 {total_tiers['C']}**)",
+        f"총 **{total_count}개** 단일 토픽 수록 (서브노트 343개 기반, 복합 62개 분리 · **A급 {total_tiers['A']} · B급 {total_tiers['B']} · C급 {total_tiers['C']}**)",
         "",
         "| 영역 | 합계 | A급 | B급 | C급 | 학습 범위 |",
         "| :--- | ---: | ---: | ---: | ---: | :--- |",
@@ -752,10 +785,10 @@ def main():
     idx_file.write_text("\n".join(idx_lines), encoding="utf-8")
     print(f"Wrote {idx_file.relative_to(WORKSPACE_ROOT)} (total={total_count}, tiers={dict(total_tiers)})")
 
-    unused_override_ids = sorted(set(anchor_overrides) - used_override_ids)
+    unused_override_ids = sorted(set(anchor_overrides) - used_override_ids - split_parent_ids)
     if unused_override_ids:
         raise ValueError(f"Unused anchor override ids: {', '.join(unused_override_ids)}")
-    print(f"Applied {len(used_override_ids)} hand-curated anchor overrides")
+    print(f"Applied {len(used_override_ids)} hand-curated anchor overrides (split parents={len(split_parent_ids)})")
     if quality_warnings:
         warning_counts = Counter(warning.split(":", 1)[0].split("_", 1)[0] for warning in quality_warnings)
         summary = ", ".join(f"{category}={count}" for category, count in sorted(warning_counts.items()))

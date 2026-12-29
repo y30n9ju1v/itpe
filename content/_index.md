@@ -22,7 +22,7 @@ title: "IT Professional Engineer's Notes"
 | :---: | :--- | :---: | :--- |
 | **1. 개념 이해** | [기출문제 노트]({{< relref "/docs/past-exams" >}}) *(필요 시)* | 306개 | 개념·배경·출제 포인트 이해 |
 | **2. 핵심 암기** | [휴대용 암기 링노트 PDF](/itpe/resources/ring-notes/00_Essential_TierA.pdf) · [🧠 Flashcards](/itpe/flashcards/) | 431장 (A급 139장) / 343장 | 정의·핵심 키워드·대표 두음 장기기억 고정 |
-| **3. 백지 착화** | [3줄 앵커노트]({{< relref "/docs/anchor-notes" >}}) | 343개 (A급 109개) | 2분 안에 1줄 정의·네모 3개 구성도·키워드 3개 인출 |
+| **3. 백지 착화** | [3줄 앵커노트]({{< relref "/docs/anchor-notes" >}}) | 431개 (A급 139개) | 2분 안에 1줄 정의·네모 3개 구성도·키워드 3개 인출 |
 | **4. 1교시 구조화** | [1교시 서브노트]({{< relref "/docs/subnotes" >}}) | 343개 | 1페이지 답안 구조(정의·도식·비교·차별화) 재현 |
 | **5. 2~4교시 확장** | [2~4교시 논술노트]({{< relref "/docs/essay-notes" >}}) · [핵심토픽 200제]({{< relref "/docs/core-200" >}}) | 84개 · 371개 | 3페이지 목차 설계·요구사항 분해·쟁점 전개 |
 | **6. 실전 쓰기** | [실전 답안 템플릿과 자가 채점표]({{< relref "/docs/posts/practice-answer-template" >}}) | 22줄 답안지 기준 | 시간 제한 실전 작성 및 자가 채점 |

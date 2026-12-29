@@ -1,0 +1,259 @@
+{
+  "overrides": {
+    "05_Networks_osi-tcp-handshake__1": {
+      "diagram": "[물·데·네·전·세·표·응]  →  [계층별 캡슐화·역캡슐화]  →  [이기종 상호운용성]"
+    },
+    "05_Networks_osi-tcp-handshake__2": {
+      "diagram": "[SYN→SYN+ACK→ACK]  →  [전이중 연결·FIN 종료]  →  [TIME_WAIT·SYN방어]"
+    },
+    "05_Networks_subnetting-vlsm__1": {
+      "diagram": "[호스트 상위비트 차용]  →  [서브넷마스크 AND 연산]  →  [서브넷 분할·2^H-2]"
+    },
+    "05_Networks_subnetting-vlsm__2": {
+      "diagram": "[가변길이 마스크(VLSM)]  →  [CIDR Prefix(/n) 집계]  →  [주소절약·경로요약]"
+    },
+    "05_Networks_transport-tcp-udp-sctp__1": {
+      "diagram": "[TCP: 연결·흐름/혼잡]  ↔  [UDP: 비연결·저지연]  →  [비교축: 신뢰·속도·순서]"
+    },
+    "05_Networks_transport-tcp-udp-sctp__2": {
+      "diagram": "[4-Way+Cookie 연결]  →  [멀티스트리밍·멀티호밍]  →  [HOL방지·고신뢰전송]"
+    },
+    "06_InfoSecurity_access-control-secure-os__1": {
+      "diagram": "[식별·인증·인가 요청]  →  [MAC·DAC·RBAC·ABAC]  →  [등급·역할·속성 통제]"
+    },
+    "06_InfoSecurity_access-control-secure-os__2": {
+      "diagram": "[커널 TCB·참조모니터]  →  [BLP(기밀)·Biba(무결)]  →  [권한탈취·내부자 차단]"
+    },
+    "06_InfoSecurity_ai-adversarial-attacks__1": {
+      "diagram": "[오염·섭동 노이즈 주입]  →  [포이즌·이베이전·추출·전복]  →  [오분류·모델/데이터유출]"
+    },
+    "06_InfoSecurity_ai-adversarial-attacks__2": {
+      "diagram": "[민감 학습·추론 데이터]  →  [동형암호·차분프라이버시·연합]  →  [데이터 비노출 AI활용]"
+    },
+    "06_InfoSecurity_ciphertext-attack-hash-function__1": {
+      "diagram": "[COA(암호문)→KPA(평문)]  →  [CPA(선택평문)→CCA(암호)]  →  [오라클 강도·IND-CCA2]"
+    },
+    "06_InfoSecurity_ciphertext-attack-hash-function__2": {
+      "diagram": "[비밀번호+고유 Salt]  →  [Key Stretching·Argon2]  →  [레인보우테이블 무력화]"
+    },
+    "06_InfoSecurity_covert-social-engineering-attacks__1": {
+      "diagram": "[워터링홀: 사이트감염]  ↔  [스피어피싱: 표적메일]  →  [비교축: 유포·접근·APT]"
+    },
+    "06_InfoSecurity_covert-social-engineering-attacks__2": {
+      "diagram": "[시간·전력·전자기파]  →  [SPA/DPA·타이밍 분석]  →  [비밀키 추출·상수시간방어]"
+    },
+    "06_InfoSecurity_covert-social-engineering-attacks__3": {
+      "diagram": "[트래픽 다중암호화]  →  [Tor 양파라우팅·.onion]  →  [익명통신·CTI모니터링]"
+    },
+    "06_InfoSecurity_digital-envelope-dual-signature__1": {
+      "diagram": "[평문→세션키 암호화]  →  [세션키→수신자공개키]  →  [고속암호·안전키배송]"
+    },
+    "06_InfoSecurity_digital-envelope-dual-signature__2": {
+      "diagram": "[OI·PI 해시 결합(POMD)]  →  [고객 개인키 단일서명]  →  [상점/은행 정보분리검증]"
+    },
+    "06_InfoSecurity_ecc-pqc-quantum-cryptography__1": {
+      "diagram": "[유한체 타원곡선(ECDLP)]  →  [ECDH·ECDSA 연산]  →  [짧은키(256b)·저전력]"
+    },
+    "06_InfoSecurity_ecc-pqc-quantum-cryptography__2": {
+      "diagram": "[BB84 양자상태 전송]  →  [기저대조·오류율 검증]  →  [도청탐지·비밀키 합의]"
+    },
+    "06_InfoSecurity_ecc-pqc-quantum-cryptography__3": {
+      "diagram": "[격자·해시·코드 난제]  →  [ML-KEM·ML-DSA·SLH-DSA]  →  [양자안전·암호민첩성]"
+    },
+    "06_InfoSecurity_hash-collision-resolution__1": {
+      "diagram": "[탐색키 입력]  →  [제산·제곱중간·폴딩법]  →  [버킷인덱스 O(1)조회]"
+    },
+    "06_InfoSecurity_hash-collision-resolution__2": {
+      "diagram": "[Chaining: 연결리스트]  ↔  [Open Addressing: 조사]  →  [비교축: 메모리·클러스터링]"
+    },
+    "06_InfoSecurity_isms-isms-p-simplified__1": {
+      "diagram": "[관리체계16+보호대책64]  →  [개인정보21 통합(PDCA)]  →  [ISMS(80)·ISMS-P(101)]"
+    },
+    "06_InfoSecurity_isms-isms-p-simplified__2": {
+      "diagram": "[중소·소규모 사업자]  →  [자가진단·항목/현장간소화]  →  [비용·기간단축(3년유효)]"
+    },
+    "06_InfoSecurity_oauth-saml__1": {
+      "diagram": "[Auth Code + PKCE]  →  [인가서버 Access Token]  →  [패스워드 비노출 인가]"
+    },
+    "06_InfoSecurity_oauth-saml__2": {
+      "diagram": "[OAuth 2.0 인가 기반]  →  [ID Token(JWT)·UserInfo]  →  [경량 신원인증(AuthN)]"
+    },
+    "06_InfoSecurity_oauth-saml__3": {
+      "diagram": "[IdP 인증·XML 서명]  →  [SAML Assertion 교환]  →  [SP 연동 엔터프라이즈SSO]"
+    },
+    "06_InfoSecurity_privacy-governance-pbd-pia-iso__1": {
+      "diagram": "[기획·설계 초기단계]  →  [7대원칙·기본값 내재화]  →  [사전예방 프라이버시]"
+    },
+    "06_InfoSecurity_privacy-governance-pbd-pia-iso__2": {
+      "diagram": "[ISO 29100: 11원칙]  ↔  [ISO 27701: PIMS인증]  →  [비교축: 지침·인증·역할]"
+    },
+    "06_InfoSecurity_privacy-governance-pbd-pia-iso__3": {
+      "diagram": "[구축·변경 사전단계]  →  [침해위험 분석·개선계획]  →  [법정예방·사전적정성]"
+    },
+    "06_InfoSecurity_pseudonymization-data-safe-zone__1": {
+      "diagram": "[목적설정·위험성검토]  →  [삭제·대체·총계·범주화]  →  [추가정보 분리·결합활용]"
+    },
+    "06_InfoSecurity_pseudonymization-data-safe-zone__2": {
+      "diagram": "[미개방·가명 데이터]  →  [폐쇄·격리 분석환경]  →  [제로반출·안전데이터활용]"
+    },
+    "06_InfoSecurity_ransomware-bpfdoor-zeroday__1": {
+      "diagram": "[RaaS 유포·침투]  →  [AES+RSA 암호·이중갈취]  →  [3-2-1 불변백업·EDR방어]"
+    },
+    "06_InfoSecurity_ransomware-bpfdoor-zeroday__2": {
+      "diagram": "[Linux BPF 소켓 악용]  →  [무포트 매직패킷 수신]  →  [방화벽우회·은닉원격제어]"
+    },
+    "06_InfoSecurity_ransomware-bpfdoor-zeroday__3": {
+      "diagram": "[공식패치 부재 취약점]  →  [CVE 공개 전 악용]  →  [가상패칭·행위기반 EDR]"
+    },
+    "06_InfoSecurity_siem-soar-ctem__1": {
+      "diagram": "[전사 로그 중앙수집]  →  [SIEM 상관분석·SOAR 플레이북]  →  [위협탐지·MTTR 단축]"
+    },
+    "06_InfoSecurity_siem-soar-ctem__2": {
+      "diagram": "[범위·발견·우선순위화]  →  [ASM·BAS 지속적 검증]  →  [동원·공격표면 선제축소]"
+    },
+    "06_InfoSecurity_supply-chain-cloud-native-security__1": {
+      "diagram": "[개발·오픈소스·유통]  →  [SBOM(SPDX)·Shift-Left]  →  [서드파티 변조·침해차단]"
+    },
+    "06_InfoSecurity_supply-chain-cloud-native-security__2": {
+      "diagram": "[4C(코드·컨테이너·클러·클라)]  →  [CNAPP(CSPM+CWPP)·mTLS]  →  [MSA·K8s 전계층 보호]"
+    },
+    "06_InfoSecurity_transport-layer-security-ssl-ipsec-vpn__1": {
+      "diagram": "[공개키 인증·키교환]  →  [TLS 1.3 1-RTT·AEAD]  →  [PFS·L4/L7 구간암호화]"
+    },
+    "06_InfoSecurity_transport-layer-security-ssl-ipsec-vpn__2": {
+      "diagram": "[IKEv2 SA(SPI) 협상]  →  [AH/ESP 전송·터널모드]  →  [L3 IP패킷·VPN 터널]"
+    },
+    "06_InfoSecurity_ttps-attack-surface-lateral-movement__1": {
+      "diagram": "[전술(왜)·기법(어떻게)]  →  [MITRE ATT&CK 14전술]  →  [위협헌팅·IoC 고도화]"
+    },
+    "06_InfoSecurity_ttps-attack-surface-lateral-movement__2": {
+      "diagram": "[5대 노출 진입점 식별]  →  [ASM 지속탐지·평가]  →  [제로트러스트 표면최소화]"
+    },
+    "06_InfoSecurity_ttps-attack-surface-lateral-movement__3": {
+      "diagram": "[초기침투·자격증명탈취]  →  [PtH·권한상승 수평확산]  →  [마이크로세그·PAM 차단]"
+    },
+    "06_InfoSecurity_wifi-security-network-devices__1": {
+      "diagram": "[FW(차단)·IDS(탐지)]  →  [IPS(방지)·VPN(암호화)]  →  [경계·내부 다계층 방어]"
+    },
+    "06_InfoSecurity_wifi-security-network-devices__2": {
+      "diagram": "[WEP(RC4)→WPA(TKIP)]  →  [WPA2(AES-CCMP)→WPA3]  →  [SAE·802.1X 무선보안]"
+    },
+    "08_EmergingTech_agentic-ai-mcp-multiagent__1": {
+      "diagram": "[목표 분해·ReAct 계획]  →  [도구호출·장기기억 루프]  →  [자율과업·PoLP/HITL]"
+    },
+    "08_EmergingTech_agentic-ai-mcp-multiagent__2": {
+      "diagram": "[Host·Client 요청]  →  [JSON-RPC·HTTP 전송]  →  [Server(T·R·P) M+N표준]"
+    },
+    "08_EmergingTech_agentic-ai-mcp-multiagent__3": {
+      "diagram": "[오케스트레이터 분배]  →  [전문·검증(Critic)·실행]  →  [A2A 협업·신뢰경계관리]"
+    },
+    "08_EmergingTech_ai-basic-law-user-protection__1": {
+      "diagram": "[고영향AI 10대영역]  →  [생성물표시·영향평가]  →  [산업진흥·신뢰규제 균형]"
+    },
+    "08_EmergingTech_ai-basic-law-user-protection__2": {
+      "diagram": "[생성물표시·워터마크]  →  [설명제공·이의제기절차]  →  [오정보·취약이용자 보호]"
+    },
+    "08_EmergingTech_ai-hardware-gpu-tpu-multigpu__1": {
+      "diagram": "[GPU: 범용·CUDA/Tensor]  ↔  [TPU: ASIC·Systolic]  →  [비교축: 유연성·전성비]"
+    },
+    "08_EmergingTech_ai-hardware-gpu-tpu-multigpu__2": {
+      "diagram": "[초거대 모델·데이터]  →  [DP·MP·PP·TP·ZeRO]  →  [NVLink·All-reduce 확장]"
+    },
+    "08_EmergingTech_ai-risk-governance-standards__1": {
+      "diagram": "[GOVERN 기반·MAP 식별]  →  [MEASURE 측정·MANAGE]  →  [자발적 AI 위험관리]"
+    },
+    "08_EmergingTech_ai-risk-governance-standards__2": {
+      "diagram": "[AI 전생애주기 HLS]  →  [PDCA·AI영향평가 운영]  →  [AIMS 제3자 국제인증]"
+    },
+    "08_EmergingTech_ai-risk-governance-standards__3": {
+      "diagram": "[3대가치(존엄·공동·지속)]  →  [7대원칙·신뢰성 7속성]  →  [인간중심 책임 AI구현]"
+    },
+    "08_EmergingTech_ai-risk-governance-standards__4": {
+      "diagram": "[자율→공동→정부규제]  →  [EU AI Act·10²⁵ FLOPs]  →  [위험기반 GPAI 차등규율]"
+    },
+    "08_EmergingTech_autonomous-driving-navigation-safety__1": {
+      "diagram": "[ADAS(Lv0~2) 운전자보조]  ↔  [ADS(Lv3~5) 시스템주도]  →  [비교축: 주체·ODD·제어]"
+    },
+    "08_EmergingTech_autonomous-driving-navigation-safety__2": {
+      "diagram": "[ISO 21448 성능한계]  →  [ISO/PAS 8800 AI안전]  →  [편향·분포변화 ODD검증]"
+    },
+    "08_EmergingTech_autonomous-driving-navigation-safety__3": {
+      "diagram": "[IMO MASS Lv1~4]  →  [SAN/INS·망분리/성숙도]  →  [Fail-safe 안전자율운항]"
+    },
+    "08_EmergingTech_cloud-service-model-multicloud__1": {
+      "diagram": "[IaaS(인프라)→PaaS]  →  [SaaS(앱)→FaaS(서버리스)]  →  [추상화·공유책임 스펙트럼]"
+    },
+    "08_EmergingTech_cloud-service-model-multicloud__2": {
+      "diagram": "[복수 CSP 분산배치]  →  [K8s·Terraform·IAM통합]  →  [Lock-in완화·가용성/주권]"
+    },
+    "08_EmergingTech_intelligent-edge-ondevice-ai__1": {
+      "diagram": "[데이터 발생 인접노드]  →  [MEC·게이트웨이·연합학습]  →  [초저지연·대역폭절감]"
+    },
+    "08_EmergingTech_intelligent-edge-ondevice-ai__2": {
+      "diagram": "[온디바이스: NPU·경량화]  ↔  [클라우드: 초거대·고연산]  →  [비교축: 지연·보안·전력]"
+    },
+    "08_EmergingTech_llm-alignment-prompt-engineering__1": {
+      "diagram": "[SFT→RM→PPO(KL제약)]  →  [DPO·RAFT(순위/RAG학습)]  →  [인간선호·도메인 정렬]"
+    },
+    "08_EmergingTech_llm-alignment-prompt-engineering__2": {
+      "diagram": "[가중치 비변경 지시문]  →  [Few-shot·CoT·ToT·역할]  →  [정확·구조화 출력유도]"
+    },
+    "08_EmergingTech_llm-alignment-prompt-engineering__3": {
+      "diagram": "[도구·컨텍스트 인터페이스]  →  [Plan-Act-Observe·가드레일]  →  [오류복구·안정 에이전트]"
+    },
+    "08_EmergingTech_llm-lightweight-inference-performance__1": {
+      "diagram": "[양자화·프루닝·증류]  →  [LoRA/QLoRA·KV캐시압축]  →  [모델경량·학습/추론절감]"
+    },
+    "08_EmergingTech_llm-lightweight-inference-performance__2": {
+      "diagram": "[Prefill: 첫토큰(TTFT)]  ↔  [Decode: 토큰당(TPOT)]  →  [비교축: 병렬·메모리·배칭]"
+    },
+    "08_EmergingTech_llm-lightweight-inference-performance__3": {
+      "diagram": "[KV캐시 단편화 문제]  →  [블록테이블·비연속페이징]  →  [Prefix공유·서빙처리량↑]"
+    },
+    "08_EmergingTech_mcts-ai-fundamental-limits__1": {
+      "diagram": "[선택(UCT)·확장]  →  [시뮬레이션(Rollout)]  →  [역전파·최적경로 도출]"
+    },
+    "08_EmergingTech_mcts-ai-fundamental-limits__2": {
+      "diagram": "[차원의저주: 공간희소화]  ↔  [모라벡: 감각운동 난이도]  →  [비교축: PCA·체화AI해법]"
+    },
+    "08_EmergingTech_mcts-ai-fundamental-limits__3": {
+      "diagram": "[ANI(특정과업 특화)]  →  [AGI(인간수준 범용지능)]  →  [ASI(인간초월 초지능)]"
+    },
+    "08_EmergingTech_multimodal-llm-generative-model-quality__1": {
+      "diagram": "[텍스트·이미지·음성 입력]  →  [전용인코더·프로젝션·CLIP]  →  [통합표현·Cross-Attention]"
+    },
+    "08_EmergingTech_multimodal-llm-generative-model-quality__2": {
+      "diagram": "[인코더 잠재분포(μ·σ)]  →  [재매개변수화(z=μ+εσ)]  →  [ELBO(복원+KL) 생성]"
+    },
+    "08_EmergingTech_neural-network-training-fundamentals__1": {
+      "diagram": "[예측값·실제정답 비교]  →  [MSE(회귀)·Cross-Entropy]  →  [스칼라오차·역전파기준]"
+    },
+    "08_EmergingTech_neural-network-training-fundamentals__2": {
+      "diagram": "[손실함수 기울기 계산]  →  [SGD·Momentum·Adam]  →  [가중치갱신·최적점수렴]"
+    },
+    "08_EmergingTech_neural-network-training-fundamentals__3": {
+      "diagram": "[뉴런 가중합 입력]  →  [Sigmoid·ReLU·GELU]  →  [비선형성·기울기소실완화]"
+    },
+    "08_EmergingTech_quantum-ml-neuromorphic-computing__1": {
+      "diagram": "[큐비트 중첩·얽힘·간섭]  →  [NISQ·VQC/QSVM/QAOA]  →  [고차원 최적화·선형가속]"
+    },
+    "08_EmergingTech_quantum-ml-neuromorphic-computing__2": {
+      "diagram": "[뇌 뉴런·시냅스 모방]  →  [SNN 비동기스파이크·STDP]  →  [연산메모리통합·초저전력]"
+    },
+    "08_EmergingTech_transformer-self-attention-moe__1": {
+      "diagram": "[토큰임베딩+위치인코딩]  →  [Q·K·V Multi-Head 병렬]  →  [장거리의존성·병렬학습]"
+    },
+    "08_EmergingTech_transformer-self-attention-moe__2": {
+      "diagram": "[입력토큰→Router(게이팅)]  →  [Top-K Expert 희소활성]  →  [연산절감·로드밸런싱]"
+    },
+    "08_EmergingTech_transformer-self-attention-moe__3": {
+      "diagram": "[두 어텐션맵 차(A1-λA2)]  →  [어텐션 노이즈 캔슬링]  →  [장문맥집중·환각억제]"
+    },
+    "08_EmergingTech_vpp-ai-optimization-rl-gnn-timeseries__1": {
+      "diagram": "[상태(S)·행동(A) 상호작용]  →  [MDP·Q-Learning/DQN/PPO]  →  [누적보상(R) 최적정책]"
+    },
+    "08_EmergingTech_vpp-ai-optimization-rl-gnn-timeseries__2": {
+      "diagram": "[분산에너지 전력망·시계열]  →  [GNN 메시지패싱·TFT/LSTM]  →  [수요/발전예측·VPP최적화]"
+    }
+  }
+}
