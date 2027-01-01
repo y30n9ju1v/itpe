@@ -9,7 +9,8 @@
 :toclevels: 2
 :sectnums!:
 :imagesdir: figures
-:icons: font
+:icons!:
+:table-caption: 표
 :source-highlighter: highlight.js
 :tip-caption: 헷갈리기 쉬운 포인트
 :important-caption: 핵심 확인
