@@ -1,0 +1,43 @@
+= 1개의 공공 데이터 플랫폼으로 꿰는 자료처리 및 데이터베이스
+:subtitle: 개발자 언어로 번역해 자료구조·DB 설계·튜닝·분산 DB·레이크·품질·ML·벡터 DB까지 한 번에 이해하는 기술사 해설서
+:author: ITPE Notes
+:revdate: 2027-01-01
+:lang: ko
+:doctype: book
+:toc: macro
+:toc-title: 목차
+:toclevels: 2
+:sectnums!:
+:icons!:
+:table-caption: 표
+:source-highlighter: highlight.js
+:tip-caption: 헷갈리기 쉬운 포인트
+:important-caption: 핵심 확인
+:note-caption: 참고
+:warning-caption: 주의
+
+toc::[]
+
+include::chapters/00_prologue.adoc[]
+
+include::chapters/01_ds_and_modeling.adoc[]
+
+include::chapters/02_index_storage_tuning.adoc[]
+
+include::chapters/03_tx_concurrency_recovery.adoc[]
+
+include::chapters/04_distributed_nosql_migration.adoc[]
+
+include::chapters/05_dw_olap_bigdata_stream.adoc[]
+
+include::chapters/06_lake_fabric_dataops.adoc[]
+
+include::chapters/07_eda_prep_time_series.adoc[]
+
+include::chapters/08_ml_core_validation.adoc[]
+
+include::chapters/09_dl_nlp_recsys_ai_data.adoc[]
+
+include::chapters/10_vector_db_text2sql.adoc[]
+
+include::chapters/11_appendix.adoc[]
