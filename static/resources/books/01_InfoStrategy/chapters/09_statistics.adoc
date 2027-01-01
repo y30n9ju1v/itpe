@@ -132,6 +132,8 @@ VIF_i = 1 / (1 - R_i²)     (통상 VIF ≥ 10이면 다중공선성 심각으�
 |분류 전처리 (최대 ``클래스 수 - 1`` 차원까지 축소)
 |===
 
+image::fig_correlation_regression_pca_lda.jpg[상관 vs 인과 · 다중공선성(VIF) · PCA vs LDA,width=100%,align="center"]
+
 === 9.3 시계열(AR·MA·ARIMA)과 스타트업 그로스 분석
 
 마지막으로 시간의 흐름을 따라 움직이는 데이터(트래픽, 매출, 주문량)와, 서비스 성장 지표를 쪼개 보는 실전 그로스 분석 기법을 살펴보겠습니다.
