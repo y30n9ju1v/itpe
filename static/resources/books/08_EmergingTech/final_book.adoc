@@ -1,0 +1,35 @@
+= 1개의 차세대 공공 AI 플랫폼으로 꿰는 최신 기술
+:subtitle: 개발자 언어로 번역해 Transformer·RAG·Agentic AI·피지컬 AI·클라우드·양자·AI 법제까지 한 번에 이해하는 기술사 해설서
+:author: ITPE Notes
+:revdate: 2027-01-01
+:lang: ko
+:doctype: book
+:toc: macro
+:toc-title: 목차
+:toclevels: 2
+:sectnums!:
+:icons!:
+:table-caption: 표
+:source-highlighter: highlight.js
+:tip-caption: 헷갈리기 쉬운 포인트
+:important-caption: 핵심 확인
+:note-caption: 참고
+:warning-caption: 주의
+
+toc::[]
+
+include::chapters/00_prologue.adoc[]
+
+include::chapters/01_cloud_automation_web3.adoc[]
+
+include::chapters/02_dl_llm_foundations.adoc[]
+
+include::chapters/03_rag_agent_multimodal.adoc[]
+
+include::chapters/04_physical_edge_industry.adoc[]
+
+include::chapters/05_ai_infra_quantum_energy.adoc[]
+
+include::chapters/06_ai_law_public_ax.adoc[]
+
+include::chapters/07_appendix.adoc[]

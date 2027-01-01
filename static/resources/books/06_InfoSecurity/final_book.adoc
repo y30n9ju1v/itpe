@@ -1,0 +1,37 @@
+= 1개의 공공 IT 서비스 보안 체계로 꿰는 정보보안
+:subtitle: 개발자 언어로 번역해 암호·인증·공격방어·제로트러스트·N2SF·AI 보안·포렌식·ISMS-P까지 한 번에 이해하는 기술사 해설서
+:author: ITPE Notes
+:revdate: 2027-01-01
+:lang: ko
+:doctype: book
+:toc: macro
+:toc-title: 목차
+:toclevels: 2
+:sectnums!:
+:icons!:
+:table-caption: 표
+:source-highlighter: highlight.js
+:tip-caption: 헷갈리기 쉬운 포인트
+:important-caption: 핵심 확인
+:note-caption: 참고
+:warning-caption: 주의
+
+toc::[]
+
+include::chapters/00_prologue.adoc[]
+
+include::chapters/01_foundations_crypto.adoc[]
+
+include::chapters/02_pki_auth_identity.adoc[]
+
+include::chapters/03_network_web_attacks.adoc[]
+
+include::chapters/04_architecture_zt_cloud.adoc[]
+
+include::chapters/05_ai_llm_api_security.adoc[]
+
+include::chapters/06_ops_forensics_dlp.adoc[]
+
+include::chapters/07_governance_privacy.adoc[]
+
+include::chapters/08_appendix.adoc[]

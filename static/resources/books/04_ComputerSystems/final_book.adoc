@@ -1,0 +1,37 @@
+= 1개의 공공 IT 인프라로 꿰는 컴퓨터시스템 및 구조
+:subtitle: 개발자 언어로 번역해 CPU·메모리·OS·스토리지·알고리즘·클라우드·AI 데이터센터까지 한 번에 이해하는 기술사 해설서
+:author: ITPE Notes
+:revdate: 2027-01-01
+:lang: ko
+:doctype: book
+:toc: macro
+:toc-title: 목차
+:toclevels: 2
+:sectnums!:
+:icons!:
+:table-caption: 표
+:source-highlighter: highlight.js
+:tip-caption: 헷갈리기 쉬운 포인트
+:important-caption: 핵심 확인
+:note-caption: 참고
+:warning-caption: 주의
+
+toc::[]
+
+include::chapters/00_prologue.adoc[]
+
+include::chapters/01_cpu_isa_pipeline.adoc[]
+
+include::chapters/02_memory_hierarchy.adoc[]
+
+include::chapters/03_os_process_sync.adoc[]
+
+include::chapters/04_storage_ha_sizing.adoc[]
+
+include::chapters/05_algorithms_cs_core.adoc[]
+
+include::chapters/06_cloud_edge_distributed.adoc[]
+
+include::chapters/07_ai_semiconductor_dc.adoc[]
+
+include::chapters/08_appendix.adoc[]

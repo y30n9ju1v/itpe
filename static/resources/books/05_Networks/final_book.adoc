@@ -1,0 +1,33 @@
+= 1개의 공공 IT 서비스 통신망으로 꿰는 컴퓨터 네트워크
+:subtitle: 개발자 언어로 번역해 물리·계층·라우팅·TCP/QUIC·TLS·SDN·5G·6G까지 한 번에 이해하는 기술사 해설서
+:author: ITPE Notes
+:revdate: 2027-01-01
+:lang: ko
+:doctype: book
+:toc: macro
+:toc-title: 목차
+:toclevels: 2
+:sectnums!:
+:icons!:
+:table-caption: 표
+:source-highlighter: highlight.js
+:tip-caption: 헷갈리기 쉬운 포인트
+:important-caption: 핵심 확인
+:note-caption: 참고
+:warning-caption: 주의
+
+toc::[]
+
+include::chapters/00_prologue.adoc[]
+
+include::chapters/01_physical_datalink.adoc[]
+
+include::chapters/02_ip_routing_subnet.adoc[]
+
+include::chapters/03_transport_app_tls.adoc[]
+
+include::chapters/04_qos_sdn_virtualization.adoc[]
+
+include::chapters/05_wireless_iot_5g_6g.adoc[]
+
+include::chapters/06_appendix.adoc[]
