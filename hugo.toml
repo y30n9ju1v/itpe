@@ -47,4 +47,8 @@ theme = "hugo-book"
     files = [
       "! /resources/references/**",
       "! /resources/exam-archive/**",
+      "! /resources/books/**/chapters/**",
+      "! /resources/books/**/figures/**",
+      "! /resources/books/**/*.adoc",
+      "! /resources/books/**/*.css",
     ]
