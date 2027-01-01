@@ -25,12 +25,15 @@ TITLE_OVERRIDES: dict[str, str] = {
     "01_InfoStrategy_ar-ma-time-series": "자기회귀(AR) · 이동평균(MA)",
     "01_InfoStrategy_coso-iso31000-risk-governance": "내부통제 COSO · ISO 31000",
     "01_InfoStrategy_it-audit-operation-maintenance": "IT 감리 (운영 · 유지보수)",
+    "01_InfoStrategy_itsm-itil-service-management__3": "ITIL 인시던트·문제·포트폴리오",
     "01_InfoStrategy_outsourcing-sla-ola": "IT 아웃소싱 · SLA/OLA 관리",
     "01_InfoStrategy_project-program-portfolio-pmbok__1": "IT 프로젝트 관리 (PMBOK)",
     "01_InfoStrategy_project-program-portfolio-pmbok__2": "프로젝트·프로그램·포트폴리오",
     "01_InfoStrategy_project-risk-management": "프로젝트 위험관리 (PMBOK)",
+    "01_InfoStrategy_reshoring-ict": "리쇼어링·제조 혁신 ICT",
     "01_InfoStrategy_rfp-proposal": "제안요청서(RFP) 목차·요구사항",
     "01_InfoStrategy_stakeholder-management-salience-model": "이해관계자 관리 · Salience 모델",
+    "01_InfoStrategy_scm-white-label": "SCM·화이트 레이블 마케팅",
     "01_InfoStrategy_startup-data-analysis": "스타트업 분석 (Funnel·Cohort·VDT)",
     "01_InfoStrategy_strategy-analysis-frameworks__1": "경영환경 분석 (SWOT·STP·3C·PEST)",
     "01_InfoStrategy_task-change-management": "공공SW 과업변경 기준·절차",
@@ -39,16 +42,30 @@ TITLE_OVERRIDES: dict[str, str] = {
     "02_SoftwareEngineering_iso-25010": "ISO/IEC 25010:2023 품질모델",
     "02_SoftwareEngineering_opensource-license-sbom": "오픈소스 라이선스 · SBOM 관리",
     "02_SoftwareEngineering_performance-testing-littlelaw": "성능 테스트 · 리틀의 법칙",
+    "02_SoftwareEngineering_qa-qc-7tools": "QA·QC와 품질관리 7도구",
+    "02_SoftwareEngineering_solid-principles": "SOLID·다형성·의존성 주입",
     "02_SoftwareEngineering_super-app-mini-app": "슈퍼앱과 미니앱 아키텍처",
+    "02_SoftwareEngineering_sw-architecture-styles__1": "SW 아키텍처 스타일·ATAM",
+    "02_SoftwareEngineering_sw-cost-estimation": "기능점수(FP)·SW 비용산정",
     "02_SoftwareEngineering_sw-maintenance-3r__1": "Lehman 진화 법칙 · ISO 14764",
     "02_SoftwareEngineering_sw-maintenance-3r__2": "SW 유지보수 3R (역·재·재)",
+    "02_SoftwareEngineering_sw-procurement-process": "SW 단계별 발주·직접구매",
+    "02_SoftwareEngineering_sw-quality-performance-test": "SW 품질성능 시험·GS인증",
+    "02_SoftwareEngineering_sw-testing-fundamentals__1": "테스트 7원칙·테스트 용이성",
+    "02_SoftwareEngineering_uml-design-pattern__2": "GoF 패턴 (생성·구조·행위)",
+    "03_DataProcessing_basic-data-structures": "연결 리스트·이진 탐색 트리",
     "03_DataProcessing_bigdata-platform-lambda-kappa-kafka": "빅데이터 플랫폼 (람다·카파·카프카)",
     "03_DataProcessing_crisp-dm-semma": "데이터마이닝 (CRISP-DM·SEMMA)",
+    "03_DataProcessing_crud-matrix-data-modeling": "데이터 모델링·CRUD 매트릭스",
     "03_DataProcessing_data-analysis-flow-eda": "데이터 분석 Flow (EDA·모델링)",
+    "03_DataProcessing_data-analysis-governance-maturity": "분석 거버넌스·CoA·성숙도",
     "03_DataProcessing_dataops-vs-devops": "DataOps와 DevOps 비교",
+    "03_DataProcessing_db-ansi-sparc-architecture": "ANSI/SPARC DB 3단계 구조",
     "03_DataProcessing_db-cap-pacelc": "분산 DB CAP · PACELC 이론",
     "03_DataProcessing_db-index-structures": "DB 인덱스 (클러스터드·논클러스터드)",
+    "03_DataProcessing_decision-tree-gini-entropy": "의사결정나무·지니·엔트로피",
     "03_DataProcessing_dw-ldw-dimensional-modeling": "LDW·DW 다차원 (Star/Snowflake)",
+    "03_DataProcessing_kfold-cross-validation": "k-fold 교차검증·모델 평가",
     "03_DataProcessing_nosql-types-modeling__1": "NoSQL 4대 유형 · Query-Driven",
     "03_DataProcessing_recommender-system-cf-mf": "추천 시스템 (CBF·CF·행렬분해)",
     "03_DataProcessing_sna-social-network-analysis": "소셜 네트워크 분석 (SNA·중심성)",
@@ -59,27 +76,35 @@ TITLE_OVERRIDES: dict[str, str] = {
     "04_ComputerSystems_algorithm-design-paradigms": "알고리즘 설계기법 · 그래프 순회",
     "04_ComputerSystems_blockchain-network-types": "블록체인 유형 (퍼블릭·프라이빗)",
     "04_ComputerSystems_chiplet-advanced-packaging": "칩렛 · 어드밴스드 패키징",
+    "04_ComputerSystems_computer-architecture-von-neumann-harvard": "폰노이만·하버드 구조",
     "04_ComputerSystems_dr-strategy-availability": "DR 전략 · RTO/RPO · Five Nines",
     "04_ComputerSystems_hbm-cxl-pim": "차세대 메모리 (HBM·CXL·PIM)",
+    "04_ComputerSystems_memory-areas-dynamic-allocation": "프로세스 메모리·동적 할당",
     "04_ComputerSystems_os-synchronization__1": "프로세스 동기화 · 임계영역",
     "04_ComputerSystems_parallel-computing-npu__1": "병렬 컴퓨팅 · Flynn 분류",
+    "04_ComputerSystems_segmentation-fault-memory-protection": "세그멘테이션 오류·메모리 보호",
     "04_ComputerSystems_server-network-redundancy": "서버·네트워크 이중화 (L4/공공망)",
+    "04_ComputerSystems_shortest-path-mst": "최단경로·최소신장트리(MST)",
+    "04_ComputerSystems_sorting-algorithms": "선택·삽입·퀵정렬",
     "05_Networks_subnetting-vlsm__2": "VLSM · CIDR 주소 체계",
     "06_InfoSecurity_access-control-secure-os__1": "접근통제 (MAC·DAC·RBAC·ABAC)",
     "06_InfoSecurity_access-control-secure-os__2": "Secure OS · Bell-LaPadula",
     "06_InfoSecurity_ai-frontier-model-security-threat": "프론티어 AI 모델 보안 위협",
     "06_InfoSecurity_ai-privacy-biometric-threats": "AI 프라이버시 · 안면인식 · 딥페이크",
+    "06_InfoSecurity_apec-cbpr-cross-border-privacy": "APEC CBPR·국경 간 개인정보",
     "06_InfoSecurity_asn1-ber-der-encoding": "ASN.1 인코딩 · BER/DER/CER",
     "06_InfoSecurity_ciphertext-attack-hash-function": "암호문 공격 4유형 · Rainbow Table",
+    "06_InfoSecurity_ciphertext-attack-hash-function__2": "해시 취약점·레인보우 테이블 방어",
     "06_InfoSecurity_covert-social-engineering-attacks__1": "워터링홀 · 스피어피싱 공격",
     "06_InfoSecurity_covert-social-engineering-attacks__3": "다크웹 (Dark Web) · Tor",
     "06_InfoSecurity_digital-forensics-artifact": "디지털 포렌식 아티팩트 (Windows)",
     "06_InfoSecurity_drm-dlp-content-protection": "DRM(저작권) · DLP(유출방지)",
+    "06_InfoSecurity_fido-passwordless": "FIDO 2.0·패스워드리스",
     "06_InfoSecurity_hash-collision-resolution": "해시함수 · 충돌·오버플로우 해결",
     "06_InfoSecurity_information-security-cia-goals": "정보보안 3대 목적 (CIA 트라이어드)",
     "06_InfoSecurity_model-inversion-membership-inference": "AI 모델 전도 · 멤버십 추론 공격",
     "06_InfoSecurity_ot-ics-security-purdue-62443": "OT/ICS 보안 (Purdue·62443)",
-    "06_InfoSecurity_owasp-llm-top10-prompt-injection": "OWASP LLM Top 10 · 프롬프트 인젝션",
+    "06_InfoSecurity_owasp-llm-top10-prompt-injection": "OWASP LLM·프롬프트 인젝션",
     "06_InfoSecurity_owasp-top10-security": "OWASP Top 10:2025 웹 취약점",
     "06_InfoSecurity_privacy-governance-pbd-pia-iso__2": "ISO 29100 · 27701 (개인정보)",
     "06_InfoSecurity_pseudonymization-data-safe-zone": "가명처리 · 데이터안심구역",
@@ -88,11 +113,13 @@ TITLE_OVERRIDES: dict[str, str] = {
     "06_InfoSecurity_transport-layer-security-ssl-ipsec-vpn": "전송계층 보안 (SSL/TLS·IPSec·VPN)",
     "06_InfoSecurity_ttps-attack-surface-lateral-movement__1": "TTPs · MITRE ATT&CK",
     "06_InfoSecurity_wifi-security-network-devices": "네트워크 보안장비 · 무선랜 보안",
+    "06_InfoSecurity_wifi-security-network-devices__1": "네트워크 장비·FW/IDS/IPS/VPN",
     "07_SystemEvaluation_hw-sizing-benchmark": "HW 벤치마크 테스트 (BMT·PoC)",
     "07_SystemEvaluation_iops-throughput": "IOPS와 Throughput 성능지표",
     "08_EmergingTech_ai-basic-law-user-protection": "인공지능기본법 · 이용자 보호",
     "08_EmergingTech_ai-datacenter-special-act": "AI 데이터센터 산업 진흥 특별법",
     "08_EmergingTech_ai-hardware-gpu-tpu-multigpu": "AI 학습 하드웨어 (GPU·TPU·분산)",
+    "08_EmergingTech_ip-rights-sw-impact-assessment": "지식재산권·SW 영향평가",
     "08_EmergingTech_ai-risk-governance-standards__1": "NIST AI RMF (위험관리)",
     "08_EmergingTech_ai-risk-governance-standards__2": "ISO/IEC 42001 (AIMS)",
     "08_EmergingTech_ai-risk-governance-standards__3": "AI 윤리원칙 (2020·2026) · 신뢰성",
@@ -115,7 +142,17 @@ TITLE_OVERRIDES: dict[str, str] = {
     "08_EmergingTech_physical-ai-vla": "피지컬 AI와 VLA 모델",
     "08_EmergingTech_public-cloud-procurement-safety-review": "공공 클라우드 조달 · CSAP 검토",
     "08_EmergingTech_rpa-hyperautomation": "RPA와 하이퍼오토메이션",
+    "08_EmergingTech_smart-city-data-sustainability": "스마트시티 데이터·지속가능성",
     "08_EmergingTech_vpp-ai-optimization-rl-gnn-timeseries": "VPP향 AI 최적화 (RL·GNN·시계열)",
+}
+
+MNEMONIC_OVERRIDES: dict[str, str] = {
+    "02_SoftwareEngineering_agile-estimation": "**INVEST** (독립·협상 가능·가치·추정 가능·작은 크기·테스트 가능)",
+    "04_ComputerSystems_cpu-registers-status-flags": "**PC·IR·MAR·MBR·AC** (다음 명령 주소·현재 명령·메모리 주소·전송 데이터·누산값)",
+    "05_Networks_multimedia-streaming-protocols": "**RTMP·HLS·DASH·RTSP·WebRTC·SRT** (인제스트·분할 전송·적응형 전송·재생 제어·실시간 통신·저지연 전송)",
+    "06_InfoSecurity_api-aiot-security": "**BOLA·BFLA·BOPLA·SSRF** (객체 인가·기능 인가·객체 속성 인가·서버 측 요청 위조)",
+    "06_InfoSecurity_fds-fraud-detection-system": "**정·분·거·대·모** (정보 수집·분석 엔진·거래 점수·대응 모듈·모니터링)",
+    "06_InfoSecurity_owasp-llm-top10-prompt-injection": "**출·권·검** (프롬프트 인젝션 대응: 입력 출처 구분·도구 최소 권한·출력 검증)",
 }
 
 
@@ -305,11 +342,13 @@ def render_study_card(card: dict, card_num: str = "", priority: str = "") -> str
         </div>"""
 
     raw_title = card.get("doc_title") or card.get("title", "")
-    title = html.escape(compact_title(card.get("ring_id", ""), raw_title))
+    card_id = card.get("ring_id", "")
+    title = html.escape(compact_title(card_id, raw_title))
     kw_raw = card.get("keywords", "")
     def_html = short_definition(card.get("definition", ""), kw_text=kw_raw, max_len=185)
     pills = parse_keyword_pills(kw_raw, max_pills=5)
-    mnemonic_items = parse_mnemonics(card.get("mnemonics") or [], max_items=1)
+    mnemonic = MNEMONIC_OVERRIDES.get(card_id)
+    mnemonic_items = parse_mnemonics([mnemonic] if mnemonic else card.get("mnemonics") or [], max_items=1)
 
     num_badge = f'<span class="card-num">{card_num}</span>' if card_num else ""
     tier_badge = (
