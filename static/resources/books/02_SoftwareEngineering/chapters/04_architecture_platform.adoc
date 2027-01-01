@@ -167,20 +167,7 @@
 | **분산 트랜잭션(최종 일관성)**과 운영·추적 복잡성이 증가합니다.
 |===
 
-----
-[ Client ] ──▶ [ API Gateway (인증·Rate Limit·Strangler Fig 라우팅) ]
-                     │
-     ┌───────────────┴───────────────┐
-     ▼                               ▼
-[ 발급 서비스 (CB·Outbox) ] ──(Sidecar/mTLS)──▶ [ 결제 서비스 (Bulkhead) ]
-     │                               │
-     ▼ DB-per-Service                ▼ DB-per-Service
-[ 발급 DB ]                     [ 결제 DB ]
-     │
-     ▼ CDC / Debezium
-[ Kafka Event Bus (Saga) ] ──▶ [ 알림 서비스 (Retry+Jitter) ]
-                           └──▶ [ CQRS 읽기 전용 DB (조회 최적화) ]
-----
+image::fig_book2_msa_superapp_arch.jpg[MSA · 클라우드 네이티브 아키텍처 (온라인 민원 증명서 발급),width=100%,align="center"]
 
 ==== MSA 도입 필수 패턴 (``게·메·서·사``)과 회복탄력성 4대 패턴
 
