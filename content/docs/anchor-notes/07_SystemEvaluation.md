@@ -17,7 +17,7 @@ draft: false
 <details>
 <summary><strong>01. [A] AI 추론 인프라 벤치마크 평가지표</strong></summary>
 
-- **1. 정의 (1줄)**: AI 가속기와 서버가 실제 추론 워크로드에서 달성하는 처리량·지연시간·정확도·전력효율을 표준화된 방식으로 측정하는 지표 체계로, 벤더 간 객관적 비교와 인프라 투자 판단의 근거다.
+- **1. 정의 (1줄)**: AI 추론 벤치마크는 지정된 워크로드에서 처리량·지연·정확도·시스템 전력을 측정해 시스템을 비교한다.
 - **2. 구성도 (네모 3개)**: `[GPU/NPU/ASIC + 서버]  →  [처리량·지연·정확도·시스템 전력]  →  [E2E 플랫폼]`
 - **3. 키워드 (3개)**: `MLPerf Inference` · `Server/Offline` · `TTFT/TPOT`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/07_SystemEvaluation/ai-inference-benchmark" >}})
@@ -27,7 +27,7 @@ draft: false
 <details>
 <summary><strong>02. [A] IEEE 표준과 IEC 국제표준 비교</strong></summary>
 
-- **1. 정의 (1줄)**: IEEE와 IEC는 정보통신·전기전자 분야 양대 국제표준 기구로, IEEE는 네트워크·컴퓨팅·SW공학 표준을, IEC는 전기·전자기기 안전성과 산업제어·에너지 상호운용성 표준을 주도한다.
+- **1. 정의 (1줄)**: IEEE는 네트워크·컴퓨팅 등의 표준을, IEC는 전기·전자·관련 기술의 국제표준을 개발한다.
 - **2. 구성도 (네모 3개)**: `[IEEE]  ↔  [IEC]  →  [비교축: 범위]`
 - **3. 키워드 (3개)**: `IEEE 802.x/1588/730` · `IEC 62443/61508/61850` · `ISO/IEC JTC1`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/07_SystemEvaluation/ieee-iec-standards-comparison" >}})

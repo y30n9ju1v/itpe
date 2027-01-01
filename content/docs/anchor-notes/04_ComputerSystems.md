@@ -17,7 +17,7 @@ draft: false
 <details>
 <summary><strong>01. [A] AI 데이터센터·슈퍼컴퓨팅 인프라 구축 기술</strong></summary>
 
-- **1. 정의 (1줄)**: GPU·NPU를 대규모 집적한 AI 데이터센터를 저지연 인터커넥트·고대역 DCI·액체냉각으로 구성하며, 「AIDC 특별법」(2026.6.9 공포, 2027.3.10 시행 예정)이 국가 지원 체계를 뒷받침한다.
+- **1. 정의 (1줄)**: AI 데이터센터는 가속기 클러스터와 고속 네트워크·전력·냉각을 결합해 대규모 AI 학습·추론을 지원한다.
 - **2. 구성도 (네모 3개)**: `[GPU·NPU 클러스터]  →  [고속 패브릭·DCI·냉각]  →  [대규모 AI 학습·추론]`
 - **3. 키워드 (3개)**: `RDMA/IB/RoCE/NVLink` · `Spine-Leaf/Fat-Tree` · `DLC·액침`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/04_ComputerSystems/ai-datacenter-infra" >}})
@@ -57,7 +57,7 @@ draft: false
 <details>
 <summary><strong>05. [A] CPU 주소지정방식(Addressing Mode)</strong></summary>
 
-- **1. 정의 (1줄)**: 명령어 피연산자(Operand) 필드를 해석해 실제 데이터의 유효주소(EA)를 결정하는 규칙으로, 선택 방식에 따라 메모리 접근 횟수와 표현 주소 범위가 달라진다.
+- **1. 정의 (1줄)**: 주소지정방식은 명령어의 피연산자 필드로 실제값이나 피연산자의 유효주소를 결정하는 규칙이다.
 - **2. 구성도 (네모 3개)**: `[명령어·Operand]  →  [직접·간접·인덱스 주소지정]  →  [유효주소·데이터 접근]`
 - **3. 키워드 (3개)**: `유효주소(EA)` · `Immediate/Direct/Indirect` · `PC Relative`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/04_ComputerSystems/cpu-addressing-mode" >}})
@@ -107,7 +107,7 @@ draft: false
 <details>
 <summary><strong>10. [A] 문맥교환 (Context Switch)</strong></summary>
 
-- **1. 정의 (1줄)**: 멀티태스킹 환경에서 CPU 제어권을 다른 프로세스로 넘길 때, 실행 중이던 프로세스의 레지스터·PC·PSW 등 문맥을 PCB에 저장하고 다음 프로세스의 문맥을 복원하는 과정이다.
+- **1. 정의 (1줄)**: 문맥교환은 CPU 실행 대상을 바꿀 때 현재 레지스터·PC를 저장하고 다음 실행 대상의 상태를 복원하는 과정이다.
 - **2. 구성도 (네모 3개)**: `[인터럽트·타임슬라이스]  →  [PCB 문맥 저장·복원]  →  [TLB플러시 오버헤드·ASID]`
 - **3. 키워드 (3개)**: `PCB 저장/복원` · `타임슬라이스 만료/인터럽트` · `TLB 플러시`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/04_ComputerSystems/process-lifecycle-context-switch" >}})
@@ -127,7 +127,7 @@ draft: false
 <details>
 <summary><strong>12. [A] 서버리스 컴퓨팅 (Serverless / FaaS)</strong></summary>
 
-- **1. 정의 (1줄)**: 서버 인프라를 직접 관리하지 않고 함수(Function) 단위로 코드를 실행하는 클라우드 모델로, 제공자가 프로비저닝·스케일링을 자동 처리하고 실행량만큼 과금(Pay-per-use)한다.
+- **1. 정의 (1줄)**: FaaS는 제공자가 서버와 확장을 관리하며 이벤트가 발생할 때 사용자 함수를 실행하는 서버리스 모델이다.
 - **2. 구성도 (네모 3개)**: `[이벤트 트리거]  →  [함수 실행]  →  [외부 저장소]`
 - **3. 키워드 (3개)**: `FaaS` · `IaaS/PaaS/CaaS` · `콜드 스타트`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/04_ComputerSystems/serverless-faas" >}})
@@ -137,7 +137,7 @@ draft: false
 <details>
 <summary><strong>13. [A] 신경망 처리장치 (NPU, Neural Processing Unit)</strong></summary>
 
-- **1. 정의 (1줄)**: 딥러닝의 핵심인 행렬 곱셈·누적(MAC)과 컨볼루션 연산에 하드웨어 회로를 특화해 GPU 대비 전력 효율(TOPS/W)과 추론 지연 성능을 극대화한 AI 전용 프로세서이다.
+- **1. 정의 (1줄)**: NPU는 행렬 곱셈·누적 등 신경망 연산에 특화해 AI 워크로드를 효율적으로 처리하는 가속기다.
 - **2. 구성도 (네모 3개)**: `[딥러닝 MAC·컨볼루션]  →  [온칩SRAM·INT8/4 양자화]  →  [고전력효율(TOPS/W)·저지연]`
 - **3. 키워드 (3개)**: `MAC 어레이` · `온칩 SRAM` · `TOPS/W 전력효율`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/04_ComputerSystems/parallel-computing-npu" >}})
@@ -148,7 +148,7 @@ draft: false
 <summary><strong>14. [A] 유전 알고리즘</strong></summary>
 
 - **1. 정의 (1줄)**: 다윈 진화론의 자연선택·유전·돌연변이를 모방한 메타휴리스틱 최적화 알고리즘이다.
-- **2. 구성도 (네모 3개)**: `[초기 개체군 생성]  →  [교차]  →  [새 개체군 생성]`
+- **2. 구성도 (네모 3개)**: `[초기 개체군·적합도 평가] → [선택·교차·돌연변이] → [세대 교체·재평가 ↺]`
 - **3. 키워드 (3개)**: `염색체/유전자/적합도/개체군` · `선택/교차/돌연변이` · `엘리트주의`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/04_ComputerSystems/genetic-algorithm" >}})
 
@@ -157,7 +157,7 @@ draft: false
 <details>
 <summary><strong>15. [A] 이중 모드(Dual Mode)와 보호 링(Protection Ring)</strong></summary>
 
-- **1. 정의 (1줄)**: CPU가 PSW Mode Bit로 사용자·커널 모드를 구분해 특권 명령어 직접 실행을 차단하고(위반 시 Trap), x86 보호 링(Ring 0~3·Ring -1)으로 권한을 계층화하는 보호 기법이다.
+- **1. 정의 (1줄)**: 이중 모드와 보호 링은 실행 권한을 구분해 특권 명령과 보호 자원 접근을 제한하는 CPU 보호 기법이다.
 - **2. 구성도 (네모 3개)**: `[User·Kernel Mode]  →  [Protection Ring·권한검사]  →  [격리·시스템 보호]`
 - **3. 키워드 (3개)**: `Mode Bit` · `특권 명령어` · `시스템 콜(SYSCALL)`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/04_ComputerSystems/dual-mode-privilege-ring" >}})
@@ -167,7 +167,7 @@ draft: false
 <details>
 <summary><strong>16. [A] 이진트리 순회 (전위·중위·후위)</strong></summary>
 
-- **1. 정의 (1줄)**: 이진트리의 모든 노드를 중복 없이 방문하는 체계적 탐색 방법으로, 루트(N) 방문 시점에 따라 전위(N→L→R)·중위(L→N→R)·후위(L→R→N) 순회로 나뉜다.
+- **1. 정의 (1줄)**: 이진트리 순회는 루트 방문 순서에 따라 전위(NLR)·중위(LNR)·후위(LRN)로 나뉜다.
 - **2. 구성도 (네모 3개)**: `[전위(NLR)·중위(LNR)]  →  [후위(LRN)·DFS 스택/재귀]  →  [BST정렬·수식트리 계산]`
 - **3. 키워드 (3개)**: `전위(NLR)` · `중위(LNR/정렬)` · `후위(LRN/수식트리)`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/04_ComputerSystems/tree-algorithms-btree-avl" >}})
@@ -187,8 +187,8 @@ draft: false
 <details>
 <summary><strong>18. [A] 프로세스 상태 전이 및 PCB (Process Control Block)</strong></summary>
 
-- **1. 정의 (1줄)**: 실행 중인 프로그램인 프로세스는 New → Ready → Running → Waiting → Terminated 5대 상태를 거치며, OS는 각 프로세스의 PID·상태·PC·레지스터·메모리 정보를 커널 자료구조인 PCB에 저장·관리한다.
-- **2. 구성도 (네모 3개)**: `[New→Ready→Run→Wait]  →  [PCB(PID·PC·레지스터)]  →  [커널 프로세스 수명관리]`
+- **1. 정의 (1줄)**: OS는 프로세스 상태를 전이시키고, PID·상태·프로그램 카운터·레지스터 등 관리 정보를 PCB에 보관한다.
+- **2. 구성도 (네모 3개)**: `[생성: New → Ready] → [Ready ↔ Running · Running → Waiting → Ready] → [Running → Terminated · PCB 정리]`
 - **3. 키워드 (3개)**: `5대 상태 전이` · `PCB` · `fork/exec/wait/exit`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/04_ComputerSystems/process-lifecycle-context-switch" >}})
 
@@ -321,9 +321,9 @@ draft: false
 <details>
 <summary><strong>31. [B] 알고리즘 복잡도와 O-Notation</strong></summary>
 
-- **1. 정의 (1줄)**: 입력 크기 n에 따른 연산 횟수(시간복잡도)와 메모리 사용량(공간복잡도)을 수학적으로 표현하고, 최악 성능의 상한을 O-Notation(Big-O)으로 표기하는 분석 기법이다.
-- **2. 구성도 (네모 3개)**: `[퀵 정렬]  ↔  [병합 정렬]  →  [핵심 차이·적용]`
-- **3. 키워드 (3개)**: `O/Ω/Θ` · `시간복잡도/공간복잡도` · `정렬 알고리즘 복잡도`
+- **1. 정의 (1줄)**: 알고리즘 복잡도는 입력 크기에 따른 시간·공간 비용의 증가율이며, Big-O는 점근적 상한을 나타낸다.
+- **2. 구성도 (네모 3개)**: `[입력 크기 n] → [연산·메모리 비용 함수] → [점근적 상한 O(g(n))]`
+- **3. 키워드 (3개)**: `시간·공간 복잡도` · `입력 크기 n` · `점근적 상한`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/04_ComputerSystems/algorithm-complexity-big-o" >}})
 
 </details>
@@ -342,7 +342,7 @@ draft: false
 <summary><strong>33. [B] 엣지 컴퓨팅과 클라우드 컴퓨팅 비교</strong></summary>
 
 - **1. 정의 (1줄)**: 데이터가 생성되는 말단 디바이스(엣지) 근처에서 연산을 수행해 지연 시간과 대역폭 소비를 줄이는 분산 컴퓨팅 패러다임이다.
-- **2. 구성도 (네모 3개)**: `[클라우드 컴퓨팅]  ↔  [엣지 컴퓨팅]  →  [핵심 차이·적용]`
+- **2. 구성도 (네모 3개)**: `[엣지: 데이터 발생지 근처 처리] ↔ [클라우드: 중앙 자원 처리] / [비교축: 지연·대역폭·확장성]`
 - **3. 키워드 (3개)**: `Cloud-Edge Continuum` · `MEC` · `레이턴시`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/04_ComputerSystems/edge-computing" >}})
 
@@ -435,8 +435,8 @@ draft: false
 <details>
 <summary><strong>42. [C] DRAM과 SRAM 비교</strong></summary>
 
-- **1. 정의 (1줄)**: 임의 주소에 동일 속도로 읽고 쓰는 휘발성 RAM으로, 커패시터 전하를 저장해 주기적 리프레시가 필요한 DRAM(1T1C)과 플립플롭 래치로 리프레시가 불필요한 SRAM(6T)으로 나뉜다.
-- **2. 구성도 (네모 3개)**: `[DRAM]  ↔  [SRAM]  →  [핵심 차이·적용]`
+- **1. 정의 (1줄)**: DRAM은 커패시터에 전하를 저장해 리프레시가 필요하고, SRAM은 래치로 값을 유지한다.
+- **2. 구성도 (네모 3개)**: `[DRAM: 1T1C·리프레시] ↔ [SRAM: 래치·6T] / [비교축: 속도·밀도·용도]`
 - **3. 키워드 (3개)**: `1T1C/6T 셀 구조` · `리프레시(Refresh)` · `접근시간`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/04_ComputerSystems/dram-sram-comparison" >}})
 
@@ -496,7 +496,7 @@ draft: false
 <summary><strong>48. [C] 시스템 버스와 버스 중재</strong></summary>
 
 - **1. 정의 (1줄)**: CPU·메모리·I/O 장치 간 주소·데이터·제어 신호를 전달하는 공유 통신 경로가 시스템 버스이며, 여러 장치가 동시에 버스를 점유하려 할 때 충돌을 방지하는 절차가 버스 중재이다.
-- **2. 구성도 (네모 3개)**: `[데이지 체인]  ↔  [독립 요청]  →  [핵심 차이·적용]`
+- **2. 구성도 (네모 3개)**: `[여러 장치의 버스 요청] → [중재: 데이지 체인·독립 요청·분산] → [한 장치에 점유권 부여]`
 - **3. 키워드 (3개)**: `주소/데이터/제어 버스` · `집중식/분산식 중재` · `데이지 체인`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/04_ComputerSystems/system-bus-arbitration" >}})
 
@@ -565,8 +565,8 @@ draft: false
 <details>
 <summary><strong>55. [C] 칩렛(Chiplet) 아키텍처와 어드밴스드 패키징</strong></summary>
 
-- **1. 정의 (1줄)**: 단일 대형 반도체(모놀리식 다이)를 기능별 소형 칩(칩렛)으로 분할 제조한 뒤, 어드밴스드 패키징과 고속 인터커넥트로 결합해 수율·비용·성능 한계를 돌파하는 반도체 아키텍처이다.
-- **2. 구성도 (네모 3개)**: `[모놀리식 SoC]  ↔  [칩렛]  →  [핵심 차이·적용]`
+- **1. 정의 (1줄)**: 칩렛은 기능별 소형 다이를 제작하고 고속 인터커넥트와 어드밴스드 패키징으로 통합하는 구조다.
+- **2. 구성도 (네모 3개)**: `[모놀리식: 단일 다이] ↔ [칩렛: 복수 다이·패키징] / [비교축: 수율·재사용·연결 비용]`
 - **3. 키워드 (3개)**: `칩렛(Chiplet)` · `모놀리식(Monolithic)` · `2.5D 실리콘 인터포저`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/04_ComputerSystems/chiplet-advanced-packaging" >}})
 
@@ -586,7 +586,7 @@ draft: false
 <summary><strong>57. [C] 컴퓨터 기본구조와 폰노이만·하버드 아키텍처</strong></summary>
 
 - **1. 정의 (1줄)**: 5대 장치를 버스로 연결해 명령어·데이터를 메모리에 함께 저장·실행하는 폰노이만(Stored-program)과, 메모리·버스를 물리 분리해 동시 접근하는 하버드 아키텍처이다.
-- **2. 구성도 (네모 3개)**: `[폰노이만 아키텍처]  ↔  [하버드 아키텍처]  →  [핵심 차이·적용]`
+- **2. 구성도 (네모 3개)**: `[폰노이만: 명령·데이터 경로 공유] ↔ [하버드: 저장소·경로 분리] / [비교축: 동시 접근·병목]`
 - **3. 키워드 (3개)**: `5대 구성요소` · `Stored-program` · `Fetch-Decode-Execute`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/04_ComputerSystems/computer-architecture-von-neumann-harvard" >}})
 

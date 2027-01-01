@@ -1,13 +1,16 @@
 {
   "overrides": {
     "05_Networks_cellular-slicing-sba": {
-      "diagram": "[eMBB·URLLC·mMTC 요구]  →  [SBA Core·Slice·MEC]  →  [서비스별 가상망]"
+      "diagram": "[eMBB·URLLC·mMTC 요구]  →  [SBA Core·Slice·MEC]  →  [서비스별 가상망]",
+      "definition": "5G SBA는 코어망 기능을 서비스로 연결하고, 슬라이싱은 공유 인프라에서 서비스별 논리망을 제공한다."
     },
     "05_Networks_ai-native-6g-tactile-internet": {
-      "diagram": "[센싱·초저지연 요구]  →  [AI-Native 6G·Digital Twin]  →  [촉각·실감 서비스]"
+      "diagram": "[센싱·초저지연 요구]  →  [AI-Native 6G·Digital Twin]  →  [촉각·실감 서비스]",
+      "definition": "AI-Native 6G는 망 설계에 AI를 내재화하며, 촉각 인터넷은 낮은 지연과 높은 신뢰성의 촉각 교환을 지향한다."
     },
     "05_Networks_hdlc-protocol": {
-      "diagram": "[상위 데이터]  →  [Flag·Address·Control·FCS]  →  [동기식 링크 전송]"
+      "diagram": "[상위 데이터]  →  [Flag·Address·Control·FCS]  →  [동기식 링크 전송]",
+      "definition": "HDLC는 비트 지향 프레임으로 동기식 링크에서 데이터와 오류·흐름 제어 정보를 전달하는 프로토콜이다."
     },
     "05_Networks_osi-tcp-handshake": {
       "diagram": "[응용 데이터]  →  [OSI/TCP-IP 캡슐화·Handshake]  →  [세션·신뢰 전송]"
@@ -16,7 +19,8 @@
       "diagram": "[RU·DU·CU 분리]  →  [O-RAN Open Interface·RIC]  →  [멀티벤더·지능화 RAN]"
     },
     "05_Networks_routing-protocol": {
-      "diagram": "[네트워크 토폴로지]  →  [RIP·OSPF·IS-IS / BGP]  →  [최적경로·라우팅표]"
+      "diagram": "[네트워크 토폴로지]  →  [RIP·OSPF·IS-IS / BGP]  →  [최적경로·라우팅표]",
+      "definition": "라우팅 프로토콜은 라우터 간 경로 정보를 교환하며, IGP는 AS 내부에서, BGP는 AS 간 경로 선택에 쓰인다."
     },
     "05_Networks_qos-architecture": {
       "diagram": "[트래픽·SLA 요구]  →  [분류·큐잉·IntServ·DiffServ]  →  [지연·손실·대역폭 보장]"
@@ -43,7 +47,8 @@
       "diagram": "[대역폭 B·SNR]  →  [C=B log₂(1+S/N)]  →  [이론적 최대 전송률]"
     },
     "05_Networks_modbus-protocol": {
-      "diagram": "[Master 요청]  →  [MODBUS Function·Register]  →  [Slave 응답·제어]"
+      "diagram": "[Master 요청]  →  [MODBUS Function·Register]  →  [Slave 응답·제어]",
+      "definition": "Modbus는 산업 장치 간 레지스터와 코일 데이터를 요청·응답으로 읽고 쓰는 통신 프로토콜이다."
     },
     "05_Networks_matter-smart-home-standard": {
       "diagram": "[스마트홈 기기]  →  [Matter·IPv6·공통 데이터모델]  →  [멀티벤더 상호운용]"
@@ -53,6 +58,21 @@
     },
     "05_Networks_poe-power-over-ethernet": {
       "diagram": "[PSE 탐지·분류]  →  [Ethernet 전력·데이터 전송]  →  [PD 수전·동작]"
+    },
+    "05_Networks_network-switch": {
+      "definition": "네트워크 스위치는 계층별 헤더나 메시지 정보를 기준으로 전달 포트나 백엔드 서버를 선택한다.",
+      "diagram": "[L4: IP·TCP/UDP 포트] ↔ [L7: HTTP 경로·헤더] / [비교축: 전달 기준·부하분산]",
+      "keywords": [
+        "L2: MAC 학습",
+        "L4: IP·포트 기반 분산",
+        "L7: 콘텐츠 기반 라우팅"
+      ]
+    },
+    "05_Networks_nat": {
+      "definition": "NAT는 네트워크 경계에서 패킷의 IP 주소를 변환하며, NAPT는 포트도 변환해 공인 주소를 공유한다."
+    },
+    "05_Networks_arq-error-control": {
+      "definition": "ARQ는 피드백과 재전송으로 오류·손실을 복구하고, FEC는 부호의 중복 정보로 수신단에서 오류를 정정한다."
     }
   }
 }

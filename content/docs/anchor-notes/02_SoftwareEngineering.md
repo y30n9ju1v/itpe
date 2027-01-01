@@ -27,7 +27,7 @@ draft: false
 <details>
 <summary><strong>02. [A] AI 소프트웨어 품질 보증 테스트 기법</strong></summary>
 
-- **1. 정의 (1줄)**: 확률적 특성으로 기존 오라클 적용이 어려운 AI SW를 위해 메타모픽 테스트, 뉴런 커버리지(DeepGauge), 적대적 강건성 검증(안전반경·형식검증)을 적용하는 특화 테스트 기법이다.
+- **1. 정의 (1줄)**: AI 테스트는 정답 판정이 어려운 모델의 품질을 메타모픽 관계·커버리지·강건성 등으로 검증한다.
 - **2. 구성도 (네모 3개)**: `[AI 모델·입력]  →  [메타모픽·커버리지·강건성]  →  [품질·안전 검증]`
 - **3. 키워드 (3개)**: `테스트 오라클 문제` · `메타모픽 관계(MR)` · `KMNC/NBC/SNAC/TKNC`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/02_SoftwareEngineering/ai-sw-testing" >}})
@@ -37,7 +37,7 @@ draft: false
 <details>
 <summary><strong>03. [A] CI/CD (지속적 통합/지속적 배포)</strong></summary>
 
-- **1. 정의 (1줄)**: 코드 변경을 짧은 주기로 통합·검증하는 CI(지속적 통합)와 운영 환경까지 신속·안전하게 전달·배포하는 CD(지속적 전달·배포)로 구성된 DevOps 자동화 파이프라인이다.
+- **1. 정의 (1줄)**: CI는 코드 변경을 자주 통합·검증하고, CD는 검증된 변경의 배포 준비 또는 운영 배포를 자동화한다.
 - **2. 구성도 (네모 3개)**: `[코드 커밋·빌드(CI)]  →  [자동 테스트·패키징]  →  [자동 배포·모니터링(CD)]`
 - **3. 키워드 (3개)**: `Jenkins/GitHub Actions/ArgoCD` · `Continuous Delivery vs Deployment` · `카나리·블루그린`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/02_SoftwareEngineering/ci-cd" >}})
@@ -47,7 +47,7 @@ draft: false
 <details>
 <summary><strong>04. [A] DevOps (데브옵스)</strong></summary>
 
-- **1. 정의 (1줄)**: 개발(Dev)과 운영(Ops) 조직의 단절을 해소하고 CI/CD 자동화·협업 문화(CALMS)를 통해 소프트웨어를 빠르고 안정적으로 지속 배포하는 개발·운영 통합 사상이다.
+- **1. 정의 (1줄)**: DevOps는 개발·운영 팀이 협업과 자동화를 통해 소프트웨어를 빠르고 안정적으로 제공하는 접근이다.
 - **2. 구성도 (네모 3개)**: `[Dev·Ops 단절 해소]  →  [CALMS 문화·CI/CD·IaC]  →  [신속·안정 지속 배포]`
 - **3. 키워드 (3개)**: `CALMS(문·자·린·측·공)` · `CI/CD` · `IaC`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/02_SoftwareEngineering/devops-sre-platform" >}})
@@ -57,7 +57,7 @@ draft: false
 <details>
 <summary><strong>05. [A] DevSecOps와 소프트웨어 보안 품질</strong></summary>
 
-- **1. 정의 (1줄)**: Shift Left 원칙으로 파이프라인 초기부터 보안 검사를 자동화하는 DevSecOps를 통해 ISO/IEC 25010 보안성(기·무·부·책·인)을 내재화하는 체계다.
+- **1. 정의 (1줄)**: DevSecOps는 보안 검사와 대응을 개발·배포·운영 과정에 통합하는 개발·운영 방식이다.
 - **2. 구성도 (네모 3개)**: `[코드·빌드]  →  [SAST·SCA·DAST 보안게이트]  →  [배포·운영 보안]`
 - **3. 키워드 (3개)**: `Shift Left` · `SAST/DAST/SCA/IAST` · `Security Gate`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/02_SoftwareEngineering/devsecops-security-quality" >}})
@@ -67,7 +67,7 @@ draft: false
 <details>
 <summary><strong>06. [A] ISMP와 ISP, EA/ITA 비교</strong></summary>
 
-- **1. 정의 (1줄)**: 특정 SW 사업의 RFP 마련을 위해 기능점수(FP) 도출 가능 수준까지 요건을 상세화하는 활동으로, 전사 로드맵인 ISP의 추상 전략을 SI 발주 직전 정밀 요건으로 잇는 징검다리다.
+- **1. 정의 (1줄)**: ISMP는 ISP·EA의 전사 방향을 반영해 개별 정보화 사업의 요구사항과 규모를 발주 수준으로 구체화한다.
 - **2. 구성도 (네모 3개)**: `[ISP·EA 전사전략]  →  [ISMP 요건·기능점수]  →  [RFP·사업발주]`
 - **3. 키워드 (3개)**: `ISMP` · `ISP(정보전략계획)` · `EA/ITA(전사아키텍처)`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/02_SoftwareEngineering/ismp-isp" >}})
@@ -77,9 +77,9 @@ draft: false
 <details>
 <summary><strong>07. [A] ISO/IEC 25010 소프트웨어 품질모델</strong></summary>
 
-- **1. 정의 (1줄)**: SQuaRE 핵심 국제표준으로, 25010:2023은 기존 8대 특성을 안전성(Safety) 추가 등 9대 제품품질로 재편했고 사용품질은 25019:2023으로 분리했다.
-- **2. 구성도 (네모 3개)**: `[25010]  →  [25019]  →  [2023 제품품질 9특성]`
-- **3. 키워드 (3개)**: `SQuaRE(2501n~2504n)` · `25010:2023(9대 특성)` · `25019:2023(3대 특성)`
+- **1. 정의 (1줄)**: ISO/IEC 25010:2023은 소프트웨어와 ICT 제품의 품질을 명세·측정·평가하는 9특성 모델이다.
+- **2. 구성도 (네모 3개)**: `[SQuaRE 품질모델] → { [25010: 제품품질 9특성] ｜ [25019: 사용품질 3특성] }`
+- **3. 키워드 (3개)**: `제품품질(25010)` · `안전성(Safety)` · `사용품질(25019)`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/02_SoftwareEngineering/iso-25010" >}})
 
 </details>
@@ -87,7 +87,7 @@ draft: false
 <details>
 <summary><strong>08. [A] ITA 기반 H/W 용량산정</strong></summary>
 
-- **1. 정의 (1줄)**: 목표 시스템의 업무 처리 요구를 충족하는 CPU·Memory·Storage·Network의 최소 규모를 정량 산출하는 절차이며, 공공사업 예산 편성의 공식 근거로 활용된다.
+- **1. 정의 (1줄)**: HW 용량산정은 예상 업무량과 목표 성능을 바탕으로 CPU·메모리·저장장치·네트워크 규모를 정하는 절차다.
 - **2. 구성도 (네모 3개)**: `[업무요구]  →  [CPU·MEM·Disk 산출]  →  [여유율·이중화]`
 - **3. 키워드 (3개)**: `TPS` · `피크 배율` · `목표 CPU 활용률(60~70%)`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/02_SoftwareEngineering/hw-capacity-planning" >}})
@@ -107,7 +107,7 @@ draft: false
 <details>
 <summary><strong>10. [A] SRE (사이트 신뢰성 공학, Site Reliability Engineering)</strong></summary>
 
-- **1. 정의 (1줄)**: 구글이 정립한 DevOps의 소프트웨어 공학적 실천법으로, SLI/SLO·오류 예산(Error Budget)과 4대 황금 신호(지·트·에·포) 기반으로 반복 운영 작업(Toil)을 자동화해 시스템 신뢰성을 정량 관리한다.
+- **1. 정의 (1줄)**: SRE는 SLO와 오류예산으로 서비스 신뢰성을 관리하고 반복 운영 작업을 자동화하는 공학적 접근이다.
 - **2. 구성도 (네모 3개)**: `[SLI·SLO·오류예산]  →  [4대 황금신호·Toil 자동화]  →  [정량적 신뢰성 확보]`
 - **3. 키워드 (3개)**: `SLI/SLO` · `Error Budget` · `Toil 자동화`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/02_SoftwareEngineering/devops-sre-platform" >}})
@@ -137,7 +137,7 @@ draft: false
 <details>
 <summary><strong>13. [A] 상속보다 조합 (Composition over Inheritance)</strong></summary>
 
-- **1. 정의 (1줄)**: 객체지향 설계에서 상속의 경직성과 강결합을 피하기 위해, 클래스 상속(Inheritance)보다 객체 조합(Composition)과 위임(Delegation)을 우선 고려하는 GoF 핵심 설계 원칙이다.
+- **1. 정의 (1줄)**: 상속보다 조합은 객체의 기능을 상속 계층보다 협력 객체의 조합과 위임으로 재사용하는 설계 원칙이다.
 - **2. 구성도 (네모 3개)**: `[상속: is-a·강결합]  ↔  [조합: has-a·위임]  →  [유연한 재사용]`
 - **3. 키워드 (3개)**: `is-a vs has-a` · `Delegation(위임)` · `Strategy Pattern`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/02_SoftwareEngineering/composition-over-inheritance" >}})
@@ -147,7 +147,7 @@ draft: false
 <details>
 <summary><strong>14. [A] 소프트웨어 제품계열 방법론 (SPL, Software Product Line)</strong></summary>
 
-- **1. 정의 (1줄)**: 특정 도메인의 공통 기능과 가변 기능을 피처 모델(Feature Model)로 분석해 핵심자산(Core Assets)을 구축하고(도메인 공학), 이를 조합해 변형 제품군을 체계적으로 생산(응용 공학)하는 재사용 방법론이다.
+- **1. 정의 (1줄)**: SPL은 공통 핵심자산과 제품별 가변 기능을 조합해 제품군을 체계적으로 생산하는 재사용 방법론이다.
 - **2. 구성도 (네모 3개)**: `[도메인공학(Core Assets)]  →  [피처모델·가변성 관리]  →  [응용공학(변형제품군)]`
 - **3. 키워드 (3개)**: `Core Assets` · `Feature Model` · `도메인 공학/응용 공학`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/02_SoftwareEngineering/lowcode-productline" >}})
@@ -157,7 +157,7 @@ draft: false
 <details>
 <summary><strong>15. [A] 실험적 검증 기법 (A/B 테스트, Benchmark·PoC·Pilot)</strong></summary>
 
-- **1. 정의 (1줄)**: 두 대안을 무작위 노출해 통계적 우열을 검증하는 A/B 테스팅과 기술·성능·적합성을 단계 검증하는 Benchmark·PoC·Pilot으로 도입 리스크를 줄이는 실험적 검증 기법이다.
+- **1. 정의 (1줄)**: 실험적 검증은 A/B 테스트로 대안 효과를 비교하고 벤치마크·PoC·파일럿으로 도입 위험을 줄이는 활동이다.
 - **2. 구성도 (네모 3개)**: `[Benchmark]  →  [Pilot + A/B]  →  [전사 확대]`
 - **3. 키워드 (3개)**: `p-value` · `검정력(Power)` · `피킹(Peeking) 문제`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/02_SoftwareEngineering/experimental-validation-testing" >}})
@@ -177,7 +177,7 @@ draft: false
 <details>
 <summary><strong>17. [A] 카오스 엔지니어링 (Chaos Engineering)</strong></summary>
 
-- **1. 정의 (1줄)**: "장애는 필연적"이라는 전제로 운영 중인 분산 시스템에 의도적 장애를 주입(Fault Injection)하여 시스템 복원력(Resilience)을 사전 검증하는 실천 방법론이다.
+- **1. 정의 (1줄)**: 카오스 엔지니어링은 통제된 장애 실험에서 정상 상태 변화를 관찰해 분산 시스템의 복원력을 검증한다.
 - **2. 구성도 (네모 3개)**: `[정상상태 정의]  →  [장애 주입]  →  [관찰·학습 및 개선]`
 - **3. 키워드 (3개)**: `Fault Injection` · `Steady State` · `Blast Radius`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/02_SoftwareEngineering/chaos-engineering" >}})
@@ -187,7 +187,7 @@ draft: false
 <details>
 <summary><strong>18. [A] 플랫폼 엔지니어링 (Platform Engineering)</strong></summary>
 
-- **1. 정의 (1줄)**: 클라우드·MSA 복잡도로 커진 개발팀의 인지 부하(Cognitive Load)를 줄이기 위해, 표준화된 내부 개발자 플랫폼(IDP)과 골든 패스(Golden Path)를 셀프서비스 형태로 구축·제공하는 공학 분야이다.
+- **1. 정의 (1줄)**: 플랫폼 엔지니어링은 내부 개발자 플랫폼과 표준 작업 경로를 셀프서비스로 제공하는 개발 지원 방식이다.
 - **2. 구성도 (네모 3개)**: `[개발팀 인지부하 증가]  →  [IDP·Golden Path 구축]  →  [셀프서비스·DevEx 향상]`
 - **3. 키워드 (3개)**: `IDP(내부 개발자 플랫폼)` · `Golden Path` · `셀프서비스`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/02_SoftwareEngineering/devops-sre-platform" >}})
@@ -231,8 +231,8 @@ draft: false
 <details>
 <summary><strong>22. [B] SW사업 단계별 발주제도와 상용 SW 직접구매</strong></summary>
 
-- **1. 정의 (1줄)**: 기획·분석과 설계·구현을 분리 계약해 불확실성을 관리하는 단계별 발주제도(행안부 지침)와 상용 SW를 SW사와 직접 계약하는 상용SW 직접구매는, SI 종속과 불공정 하도급을 개선하는 공공 SW 발주 혁신 제도이다.
-- **2. 구성도 (네모 3개)**: `[단계별 발주]  ↔  [분리발주]  →  [핵심 차이·적용]`
+- **1. 정의 (1줄)**: 단계별 발주는 사업 단계를, 상용 SW 직접구매는 상용 제품의 구매 계약을 분리하는 발주 방식이다.
+- **2. 구성도 (네모 3개)**: `[단계별: 기획·분석과 설계·구현] ↔ [직접구매: 상용 SW 계약] / [비교축: 분리 단위·계약 대상]`
 - **3. 키워드 (3개)**: `단계별 발주(행안부 지침)` · `분리발주` · `나라장터(G2B)`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/02_SoftwareEngineering/sw-procurement-process" >}})
 

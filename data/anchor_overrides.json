@@ -104,7 +104,8 @@
         "means": "권력·정당성·긴급성(현저성) 분류·참여전략",
         "kind": "프로세스"
       },
-      "diagram": "[식별·분석]  →  [참여전략·관리]  →  [감시·조정]"
+      "diagram": "[식별·분석]  →  [참여전략·관리]  →  [감시·조정]",
+      "definition": "이해관계자 관리는 참여를 계획·관리하며, 현저성 모델은 권력·정당성·긴급성으로 우선순위를 판단한다."
     },
     "01_InfoStrategy_ar-ma-time-series": {
       "cues": {
@@ -188,7 +189,11 @@
         "kind": "추정프레임워크"
       },
       "diagram": "[TAM ⊃ SAM ⊃ SOM]  →  [Top-Down·Bottom-Up]  →  [시장기회 검증]",
-      "keywords": ["TAM⊃SAM⊃SOM", "Top-Down/Bottom-Up", "시장 세그멘테이션"]
+      "keywords": [
+        "TAM⊃SAM⊃SOM",
+        "Top-Down/Bottom-Up",
+        "시장 세그멘테이션"
+      ]
     },
     "01_InfoStrategy_wbs-schedule-compression": {
       "cues": {
@@ -205,7 +210,11 @@
         "kind": "통계기법"
       },
       "diagram": "[표본·중심극한정리]  →  [가설·유의수준 설정]  →  [검정·1/2종 오류]",
-      "keywords": ["CLT·표본분포", "귀무·대립가설", "α·β 오류"]
+      "keywords": [
+        "CLT·표본분포",
+        "귀무·대립가설",
+        "α·β 오류"
+      ]
     },
     "01_InfoStrategy_tam-technology-acceptance-model": {
       "definition": "TAM은 지각된 용이성과 유용성이 사용 태도·의도를 거쳐 실제 기술 사용에 미치는 영향을 설명하는 수용 모델이다.",
@@ -255,7 +264,11 @@
         "kind": "확률분포"
       },
       "diagram": "[이산: 이항·포아송]  ↔  [연속: 정규 등]  →  [비교축: 변수유형·함수·적용현상]",
-      "keywords": ["PMF/PDF", "이산/연속 분포", "기댓값·분산"]
+      "keywords": [
+        "PMF/PDF",
+        "이산/연속 분포",
+        "기댓값·분산"
+      ]
     },
     "01_InfoStrategy_bpr-pi": {
       "cues": {
@@ -364,7 +377,11 @@
         "kind": "경영관리체계"
       },
       "diagram": "[ERP·DW 데이터]  →  [VBM·ABM·BSC 통합]  →  [전략 실행·성과환류]",
-      "keywords": ["VBM·ABM·BSC", "ERP·DW", "전략-성과 환류"]
+      "keywords": [
+        "VBM·ABM·BSC",
+        "ERP·DW",
+        "전략-성과 환류"
+      ]
     },
     "01_InfoStrategy_tuckman-team-development": {
       "cues": {

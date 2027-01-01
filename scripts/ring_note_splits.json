@@ -121,10 +121,10 @@
   "01_InfoStrategy_project-program-portfolio-pmbok": [
     {
       "title": "IT 프로젝트 관리 (PMBOK 6판·7·8판)",
-      "definition": "고유 산출물을 만드는 한시적 프로젝트를 **6판(5프로세스·10지식영역)**, **7판(12원칙·8성과영역)**, **8판(6핵심원칙·7성과영역)** 프레임으로 관리해 가치·범위·일정·비용·품질을 달성하는 PMI 표준 체계이다.",
+      "definition": "고유 산출물을 만드는 한시적 프로젝트를 **6판(5개 프로세스 그룹·10개 지식영역)**, **7판(12원칙·8성과영역)**, **8판(6핵심원칙·7성과영역)** 프레임으로 관리해 가치·범위·일정·비용·품질을 달성하는 PMI 표준 체계이다.",
       "keywords": "PMBOK 6판(5·10), 7판(12·8), 8판(6·7), WBS, EVM",
       "mnemonics": [
-        "**착·기·실·감·종** (PMBOK 6판 5대 프로세스: **착**수·**기**획·**실**행·**감**시통제·**종**료)"
+        "**착·기·실·감·종** (PMBOK 6판의 5개 프로세스 그룹: **착**수·**기**획·**실**행·**감**시통제·**종**료)"
       ]
     },
     {
@@ -643,7 +643,7 @@
     },
     {
       "title": "SCTP (Stream Control Transmission Protocol)",
-      "definition": "TCP의 신뢰성과 UDP의 메시지 경계 보존을 결합한 전송계층 프로토콜(**RFC 9260**, 구 RFC 4960 대체)이다. **멀티스트리밍**으로 HOL Blocking을 해소하고 **멀티호밍**으로 다중 경로 장애 복구를 지원해 **5G 코어망 시그널링(N2)**에 사용된다.",
+      "definition": "TCP의 신뢰성과 UDP의 메시지 경계 보존을 결합한 전송계층 프로토콜(**RFC 9260**, 구 RFC 4960 대체)이다. **멀티스트리밍**으로 스트림 간 HOL Blocking을 완화하고 **멀티호밍**으로 다중 경로 장애 복구를 지원해 **5G 코어망 시그널링(N2)**에 사용된다.",
       "keywords": "RFC 9260, 멀티스트리밍, 멀티호밍(HEARTBEAT), 4-Way+Cookie, Chunk, 5G N2",
       "mnemonics": [
         "**스·호·보·메** (SCTP 4대 특징: 멀티**스**트리밍·멀티**호**밍·**보**안4-WayCookie·**메**시지경계청크)",
@@ -977,8 +977,8 @@
   "06_InfoSecurity_ttps-attack-surface-lateral-movement": [
     {
       "title": "TTPs 및 MITRE ATT&CK 프레임워크",
-      "definition": "공격자의 행동 패턴을 **전술(왜)·기법(어떻게)·절차(무엇을)** 3계층으로 체계화한 것이 **TTPs**이며, 이를 실제 사이버 공격 사례 기반의 **14개 전술 매트릭스**로 정립한 글로벌 표준 지식베이스가 **MITRE ATT&CK**이다.",
-      "keywords": "Tactics/Techniques/Procedures, 14개 전술, 위협 헌팅, 침해지표(IoC) 고도화",
+      "definition": "공격자의 행동 패턴을 **전술(왜)·기법(어떻게)·절차(무엇을)** 3계층으로 체계화한 것이 **TTPs**이며, 이를 실제 사이버 공격 사례 기반의 **Enterprise v20의 15개 전술**로 정립한 글로벌 표준 지식베이스가 **MITRE ATT&CK**이다.",
+      "keywords": "Tactics/Techniques/Procedures, Enterprise v20의 15개 전술, 위협 헌팅, 침해지표(IoC) 고도화",
       "mnemonics": [
         "**전·기·절** (TTPs 3계층: **전**술 Tactics-왜 → **기**법 Techniques-어떻게 → **절**차 Procedures-무엇을)"
       ]

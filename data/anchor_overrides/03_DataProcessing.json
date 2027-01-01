@@ -1,13 +1,15 @@
 {
   "overrides": {
     "03_DataProcessing_db-concurrency-control": {
-      "diagram": "[동시 트랜잭션]  →  [Lock·MVCC·격리수준]  →  [이상현상·충돌 방지]"
+      "diagram": "[동시 트랜잭션]  →  [Lock·MVCC·격리수준]  →  [이상현상·충돌 방지]",
+      "definition": "동시성 제어는 트랜잭션 충돌을 관리하고, 격리수준은 동시 실행 중 허용되는 관찰과 이상 현상의 범위를 정한다."
     },
     "03_DataProcessing_db-integrity-constraints": {
       "diagram": "[삽입·수정·삭제]  →  [도메인·개체·참조 제약]  →  [정확성·일관성 보장]"
     },
     "03_DataProcessing_db-recovery-aries": {
-      "diagram": "[WAL·체크포인트]  →  [Analysis·Redo·Undo]  →  [장애복구·일관성]"
+      "diagram": "[WAL·체크포인트]  →  [Analysis·Redo·Undo]  →  [장애복구·일관성]",
+      "definition": "ARIES는 WAL과 체크포인트를 바탕으로 분석·재실행·취소를 수행하는 트랜잭션 회복 알고리즘이다."
     },
     "03_DataProcessing_nosql-types-modeling": {
       "diagram": "[비정형·대규모 데이터]  →  [Key-Value·문서·컬럼·그래프]  →  [패턴별 모델링]"
@@ -19,7 +21,8 @@
       "diagram": "[혼동행렬 TP·FP·FN·TN]  →  [정밀도·재현율·F1]  →  [ROC·AUC 평가]"
     },
     "03_DataProcessing_db-cap-pacelc": {
-      "diagram": "[Partition 발생: A↔C]  →  [Else 정상: L↔C]  →  [시스템 트레이드오프]"
+      "diagram": "[Partition 발생: A↔C]  →  [Else 정상: L↔C]  →  [시스템 트레이드오프]",
+      "definition": "CAP는 네트워크 분할 시 일관성과 가용성의 절충을, PACELC는 정상 시 지연과 일관성의 절충까지 설명한다."
     },
     "03_DataProcessing_spatial-database-gis": {
       "diagram": "[공간 객체·좌표]  →  [R-Tree 필터·공간연산]  →  [GIS 질의·분석]"
@@ -68,6 +71,86 @@
     },
     "03_DataProcessing_data-analysis-governance-maturity": {
       "diagram": "[CoA·조직]  ↔  [분석 Process]  ↔  [People·Data·Tech 역량]"
+    },
+    "03_DataProcessing_db-index-structures": {
+      "definition": "클러스터드 인덱스의 리프에는 데이터 행이, 논클러스터드 인덱스의 리프에는 별도 행 위치자가 저장된다.",
+      "diagram": "[클러스터드: 리프=데이터 행] ↔ [논클러스터드: 리프=행 위치자] / [비교축: 리프 구성·추가 조회]"
+    },
+    "03_DataProcessing_vector-database-hnsw-ivf": {
+      "definition": "벡터 DB는 임베딩을 저장하고 HNSW·IVF 등으로 유사한 벡터를 근사 검색한다.",
+      "diagram": "[HNSW: 계층 그래프 탐색] ↔ [IVF: 가까운 버킷 탐색] / [비교축: 인덱스 구조·탐색 범위]"
+    },
+    "03_DataProcessing_clustering-som-silhouette": {
+      "definition": "SOM은 입력의 위상을 보존해 격자에 투영하고, 실루엣 계수는 군집 내 응집도와 군집 간 분리도를 평가한다.",
+      "diagram": "[입력 벡터] → [SOM: BMU 선정·이웃 갱신] → [군집 평가: 실루엣 계수]",
+      "keywords": [
+        "BMU",
+        "이웃 가중치 갱신",
+        "실루엣: 군집 내 a / 최근접 타 군집 b"
+      ]
+    },
+    "03_DataProcessing_time-series-analysis-arima": {
+      "definition": "ARIMA는 차분으로 정상성을 확보한 시계열에서 과거 관측값과 오차를 이용해 미래 값을 예측하는 모형이다.",
+      "diagram": "[비정상 시계열] → [I(d): 차분·정상성 확인] → [AR(p): 과거값 / MA(q): 과거오차]",
+      "keywords": [
+        "정상성·차분",
+        "AR(p)·PACF",
+        "MA(q)·ACF"
+      ]
+    },
+    "03_DataProcessing_static-dynamic-sql": {
+      "definition": "정적 SQL은 문장 구조가 미리 정해지고, 동적 SQL은 실행 시점에 문장 구조를 결정한다.",
+      "diagram": "[정적: 사전에 문장 확정] ↔ [동적: 실행 중 문장 결정] / [비교축: 결정 시점·유연성]"
+    },
+    "03_DataProcessing_svm-classification": {
+      "diagram": "[학습 데이터] → [서포트 벡터·최대 마진] → [커널로 비선형 분류]"
+    },
+    "03_DataProcessing_kfold-cross-validation": {
+      "diagram": "[데이터를 k개 폴드로 분할] → [k−1개 학습·1개 검증 교대] → [k회 검증 지표 평균]"
+    },
+    "03_DataProcessing_data-lake-data-fabric": {
+      "definition": "데이터 레이크는 원천 데이터를 모아 저장하고, 데이터 패브릭은 메타데이터로 분산 데이터를 연결·관리한다.",
+      "diagram": "[레이크: 원천 데이터 저장] ↔ [패브릭: 메타데이터 기반 연결] / [비교축: 저장·통합 관리]"
+    },
+    "03_DataProcessing_sampling-filtering-techniques": {
+      "definition": "샘플링은 모집단의 일부를 표본으로 뽑고, 필터링은 조건에 맞는 데이터를 선별한다.",
+      "diagram": "[대량 데이터] → { [샘플링: 무작위·층화] ｜ [필터링: 규칙·모델] }",
+      "keywords": [
+        "단순무작위 추출",
+        "층화 추출",
+        "규칙·모델 필터링"
+      ]
+    },
+    "03_DataProcessing_hashing-multidimensional-index": {
+      "definition": "확장성 해싱은 디렉터리·버킷을 확장하고, 다차원 색인은 여러 좌표로 범위·근접 질의를 지원한다.",
+      "diagram": "[질의 유형] → { [동등 검색: 해시 버킷 분할] ｜ [공간 범위 검색: R-Tree·MBR] }",
+      "keywords": [
+        "전역·지역 깊이",
+        "버킷 분할",
+        "R-Tree·MBR"
+      ]
+    },
+    "03_DataProcessing_dw-ldw-dimensional-modeling": {
+      "definition": "LDW는 분산 데이터를 논리적으로 통합하고, 다차원 DW는 사실과 차원을 별·눈송이 스키마로 구성한다.",
+      "diagram": "[LDW: 논리 통합] ｜ [Star: 차원 직접 연결] ↔ [Snowflake: 차원 정규화]"
+    },
+    "03_DataProcessing_olap-oltp-comparison": {
+      "diagram": "[OLTP: 짧은 거래·갱신] ↔ [OLAP: 다차원 집계] / [비교축: 작업 유형·지연·일관성]"
+    },
+    "03_DataProcessing_overfitting-underfitting": {
+      "diagram": "[과적합: 학습 오차↓·검증 오차↑] ↔ [과소적합: 둘 다↑] / [비교축: 분산·편향]"
+    },
+    "03_DataProcessing_crisp-dm-semma": {
+      "definition": "CRISP-DM은 업무 이해부터 전개까지, SEMMA는 표본 추출부터 모델 평가까지 안내하는 데이터마이닝 절차다.",
+      "diagram": "[CRISP-DM: 업무 이해~전개] ↔ [SEMMA: 표본 추출~평가] / [비교축: 시작점·전개 범위]"
+    },
+    "03_DataProcessing_sna-social-network-analysis": {
+      "diagram": "[노드·엣지 관계망] → [밀도: 연결 정도 / 중심성: 노드 중요도] → [구조·영향력 해석]",
+      "keywords": [
+        "밀도(Density)",
+        "연결 중심성(Degree)",
+        "근접·매개 중심성"
+      ]
     }
   }
 }

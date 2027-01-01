@@ -37,7 +37,7 @@ draft: false
 <details>
 <summary><strong>03. [A] DB 동시성 제어 및 격리수준</strong></summary>
 
-- **1. 정의 (1줄)**: 다중 트랜잭션 환경에서 갱신손실·Dirty/Non-Repeatable/Phantom Read 이상현상을 방지하는 제어 기술과, 성능·정합성 트레이드오프를 조율하는 4단계 격리수준 표준이다.
+- **1. 정의 (1줄)**: 동시성 제어는 트랜잭션 충돌을 관리하고, 격리수준은 동시 실행 중 허용되는 관찰과 이상 현상의 범위를 정한다.
 - **2. 구성도 (네모 3개)**: `[동시 트랜잭션]  →  [Lock·MVCC·격리수준]  →  [이상현상·충돌 방지]`
 - **3. 키워드 (3개)**: `갱·현·모·이` · `격리수준(미·확·반·직)` · `2PL(확장·축소)`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/03_DataProcessing/db-concurrency-control" >}})
@@ -57,8 +57,8 @@ draft: false
 <details>
 <summary><strong>05. [A] DB 인덱스: 클러스터드 vs 논클러스터드</strong></summary>
 
-- **1. 정의 (1줄)**: 컬럼값과 행 위치를 매핑해 검색 속도를 높이는 자료구조로, 키 순서로 데이터 행을 보관하는 클러스터드와 별도 구조에 행 위치자(RID·PK)를 저장하는 논클러스터드 인덱스로 나뉜다.
-- **2. 구성도 (네모 3개)**: `[클러스터드 인덱스]  ↔  [논클러스터드 인덱스]  →  [핵심 차이·적용]`
+- **1. 정의 (1줄)**: 클러스터드 인덱스의 리프에는 데이터 행이, 논클러스터드 인덱스의 리프에는 별도 행 위치자가 저장된다.
+- **2. 구성도 (네모 3개)**: `[클러스터드: 리프=데이터 행] ↔ [논클러스터드: 리프=행 위치자] / [비교축: 리프 구성·추가 조회]`
 - **3. 키워드 (3개)**: `B+Tree` · `RID/PK 위치자` · `선택도(Selectivity)`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/03_DataProcessing/db-index-structures" >}})
 
@@ -77,7 +77,7 @@ draft: false
 <details>
 <summary><strong>07. [A] DB 회복 기법 및 ARIES</strong></summary>
 
-- **1. 정의 (1줄)**: 트랜잭션 장애 시 WAL(Write-Ahead Logging) 원칙과 비휘발성 로그를 활용해 장애 이전의 일관된 상태(ACID 지속성)로 복구하는 기술과 표준 알고리즘(ARIES)이다.
+- **1. 정의 (1줄)**: ARIES는 WAL과 체크포인트를 바탕으로 분석·재실행·취소를 수행하는 트랜잭션 회복 알고리즘이다.
 - **2. 구성도 (네모 3개)**: `[WAL·체크포인트]  →  [Analysis·Redo·Undo]  →  [장애복구·일관성]`
 - **3. 키워드 (3개)**: `WAL` · `Steal/No-Force` · `ARIES(분·리·언)`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/03_DataProcessing/db-recovery-aries" >}})
@@ -97,9 +97,9 @@ draft: false
 <details>
 <summary><strong>09. [A] Graph DB (그래프 데이터베이스)</strong></summary>
 
-- **1. 정의 (1줄)**: 데이터를 노드(Node)·엣지(Edge)·속성(Property)의 그래프 구조로 저장하고 인덱스 프리 인접성(Index-Free Adjacency)으로 다단계 관계 탐색을 조인 없이 고속 처리하는 DB(Neo4j 등)이다.
-- **2. 구성도 (네모 3개)**: `[노드·엣지·속성 저장]  →  [인덱스프리 인접성 탐색]  →  [무조인 다단계 관계분석]`
-- **3. 키워드 (3개)**: `Node/Edge/Property` · `Index-Free Adjacency` · `Cypher 쿼리`
+- **1. 정의 (1줄)**: 그래프 DB는 노드와 관계를 직접 모델링해 여러 단계로 연결된 데이터를 탐색하는 데이터베이스다.
+- **2. 구성도 (네모 3개)**: `[노드·관계·속성] → [관계 따라 탐색] → [다단계 관계 분석]`
+- **3. 키워드 (3개)**: `노드·관계` · `속성 그래프` · `그래프 순회`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/03_DataProcessing/nosql-types-modeling" >}})
 
 </details>
@@ -107,7 +107,7 @@ draft: false
 <details>
 <summary><strong>10. [A] K-means (K-평균 군집화)</strong></summary>
 
-- **1. 정의 (1줄)**: 사전에 군집 수 K를 지정한 뒤 각 데이터와 중심점 간 거리를 계산해 가장 가까운 군집에 할당하고 중심점(Centroid)을 반복 갱신해 오차제곱합(SSE)을 최소화하는 중심 기반 비지도 군집 알고리즘이다.
+- **1. 정의 (1줄)**: K-means는 K개 중심에 데이터를 할당하고 중심을 반복 갱신해 군집 내 제곱오차를 줄이는 군집 알고리즘이다.
 - **2. 구성도 (네모 3개)**: `[군집 수 K·초기중심점]  →  [할당·Centroid 반복갱신]  →  [SSE 최소화·Elbow 선정]`
 - **3. 키워드 (3개)**: `중심점(Centroid)` · `SSE 최소화` · `엘보우(Elbow) 기법`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/03_DataProcessing/ml-basics-knn-kmeans-dbscan" >}})
@@ -117,7 +117,7 @@ draft: false
 <details>
 <summary><strong>11. [A] KNN (K-최근접 이웃 알고리즘)</strong></summary>
 
-- **1. 정의 (1줄)**: 별도 모델 학습 없이 데이터를 저장해 두었다가(Lazy Learning) 새 입력이 들어오면 거리가 가장 가까운 K개 이웃의 다수결(분류) 또는 평균(회귀)으로 예측하는 비모수 지도학습 알고리즘이다.
+- **1. 정의 (1줄)**: KNN은 가장 가까운 K개 학습 데이터의 다수결이나 평균으로 분류·회귀하는 지도학습 기법이다.
 - **2. 구성도 (네모 3개)**: `[Lazy Learning·스케일링]  →  [거리기반 K개 이웃탐색]  →  [다수결(분류)·평균(회귀)]`
 - **3. 키워드 (3개)**: `Lazy Learning` · `유클리드/맨해튼 거리` · `하이퍼파라미터 K`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/03_DataProcessing/ml-basics-knn-kmeans-dbscan" >}})
@@ -127,9 +127,9 @@ draft: false
 <details>
 <summary><strong>12. [A] SQL 물리 조인 알고리즘 (NL·Sort-Merge·Hash Join)</strong></summary>
 
-- **1. 정의 (1줄)**: 두 테이블을 결합하는 물리적 실행 방식으로, 인덱스 기반 소량 처리에 유리한 Nested Loops, 정렬 후 병합하는 Sort-Merge, 해시 테이블을 메모리에서 매칭해 대용량 비인덱스 조인에 강한 Hash Join으로 구분된다.
-- **2. 구성도 (네모 3개)**: `[NL(인덱스·OLTP)]  →  [Sort-Merge(정렬·부등호)]  →  [Hash(대용량·동등조인)]`
-- **3. 키워드 (3개)**: `Nested Loops(인덱스/OLTP)` · `Sort-Merge(정렬/부등호)` · `Hash Join(대용량/동등조인)`
+- **1. 정의 (1줄)**: 물리 조인은 NL의 반복 조회, Sort-Merge의 정렬·병합, Hash의 해시 구축·탐색으로 행을 결합한다.
+- **2. 구성도 (네모 3개)**: `[NL: 외부 행마다 내부 조회] / [Sort-Merge: 정렬 후 병합] / [Hash: 해시 구축·탐색]`
+- **3. 키워드 (3개)**: `입력 행 수·인덱스` · `정렬·병합` · `동등 조건·해시`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/03_DataProcessing/sql-join-optimizer" >}})
 
 </details>
@@ -177,8 +177,8 @@ draft: false
 <details>
 <summary><strong>17. [A] 벡터 데이터베이스와 HNSW/IVF 검색 알고리즘</strong></summary>
 
-- **1. 정의 (1줄)**: 고차원 실수 벡터(임베딩)를 저장하고 의미적 유사도 기준으로 ANN(근사 최근접 이웃) 검색을 수행하는 LLM 및 RAG 기반 AI 특화 데이터베이스 기술
-- **2. 구성도 (네모 3개)**: `[HNSW]  ↔  [IVF]  →  [핵심 차이·적용]`
+- **1. 정의 (1줄)**: 벡터 DB는 임베딩을 저장하고 HNSW·IVF 등으로 유사한 벡터를 근사 검색한다.
+- **2. 구성도 (네모 3개)**: `[HNSW: 계층 그래프 탐색] ↔ [IVF: 가까운 버킷 탐색] / [비교축: 인덱스 구조·탐색 범위]`
 - **3. 키워드 (3개)**: `ANN` · `HNSW` · `IVF`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/03_DataProcessing/vector-database-hnsw-ivf" >}})
 
@@ -187,7 +187,7 @@ draft: false
 <details>
 <summary><strong>18. [A] 분산 데이터베이스의 CAP 및 PACELC 이론</strong></summary>
 
-- **1. 정의 (1줄)**: CAP 정리는 네트워크 분할(P) 시 일관성(C)과 가용성(A) 중 하나를 택해야 한다는 이론이며, PACELC 정리는 평상시(E) 지연시간(L)과 일관성(C)의 트레이드오프까지 확장 명시한다.
+- **1. 정의 (1줄)**: CAP는 네트워크 분할 시 일관성과 가용성의 절충을, PACELC는 정상 시 지연과 일관성의 절충까지 설명한다.
 - **2. 구성도 (네모 3개)**: `[Partition 발생: A↔C]  →  [Else 정상: L↔C]  →  [시스템 트레이드오프]`
 - **3. 키워드 (3개)**: `일·가·분` · `PA/EL vs PC/EC` · `결과적 일관성(Eventual)`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/03_DataProcessing/db-cap-pacelc" >}})
@@ -197,9 +197,9 @@ draft: false
 <details>
 <summary><strong>19. [A] 비지도 군집분석: SOM과 실루엣 계수</strong></summary>
 
-- **1. 정의 (1줄)**: 경쟁 학습으로 고차원 데이터의 위상을 보존하며 2D 격자에 투영하는 비지도 신경망인 SOM과, 군집 내 응집도와 군집 간 분리도를 정량화해 클러스터링 품질을 평가하는 실루엣 계수를 다룬다.
-- **2. 구성도 (네모 3개)**: `[SOM]  ↔  [MLP/BP 신경망]  →  [핵심 차이·적용]`
-- **3. 키워드 (3개)**: `BMU(Best Matching Unit)` · `경쟁 학습` · `위상 보존`
+- **1. 정의 (1줄)**: SOM은 입력의 위상을 보존해 격자에 투영하고, 실루엣 계수는 군집 내 응집도와 군집 간 분리도를 평가한다.
+- **2. 구성도 (네모 3개)**: `[입력 벡터] → [SOM: BMU 선정·이웃 갱신] → [군집 평가: 실루엣 계수]`
+- **3. 키워드 (3개)**: `BMU` · `이웃 가중치 갱신` · `실루엣: 군집 내 a / 최근접 타 군집 b`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/03_DataProcessing/clustering-som-silhouette" >}})
 
 </details>
@@ -217,9 +217,9 @@ draft: false
 <details>
 <summary><strong>21. [A] 시계열 분석: 정상성과 AR·MA·ARIMA</strong></summary>
 
-- **1. 정의 (1줄)**: 연도·분기·월별 등 시간 순서로 관측된 자료를 정상성(Stationary) 가정 하에 분석해 미래를 예측하는 통계 기법이다.
-- **2. 구성도 (네모 3개)**: `[AR 모형]  ↔  [MA 모형]  →  [핵심 차이·적용]`
-- **3. 키워드 (3개)**: `정상성(Stationary)` · `AR(자기회귀)` · `MA(이동평균)`
+- **1. 정의 (1줄)**: ARIMA는 차분으로 정상성을 확보한 시계열에서 과거 관측값과 오차를 이용해 미래 값을 예측하는 모형이다.
+- **2. 구성도 (네모 3개)**: `[비정상 시계열] → [I(d): 차분·정상성 확인] → [AR(p): 과거값 / MA(q): 과거오차]`
+- **3. 키워드 (3개)**: `정상성·차분` · `AR(p)·PACF` · `MA(q)·ACF`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/03_DataProcessing/time-series-analysis-arima" >}})
 
 </details>
@@ -227,8 +227,8 @@ draft: false
 <details>
 <summary><strong>22. [A] 정적 SQL과 동적 SQL</strong></summary>
 
-- **1. 정의 (1줄)**: 컴파일 시점에 SQL문이 확정되어 실행계획을 캐시·재사용하는 정적 SQL과, 런타임에 SQL 문자열을 조립·파싱해 실행하는 동적 SQL을 비교한다.
-- **2. 구성도 (네모 3개)**: `[정적 SQL]  ↔  [동적 SQL]  →  [핵심 차이·적용]`
+- **1. 정의 (1줄)**: 정적 SQL은 문장 구조가 미리 정해지고, 동적 SQL은 실행 시점에 문장 구조를 결정한다.
+- **2. 구성도 (네모 3개)**: `[정적: 사전에 문장 확정] ↔ [동적: 실행 중 문장 결정] / [비교축: 결정 시점·유연성]`
 - **3. 키워드 (3개)**: `PreparedStatement` · `EXECUTE IMMEDIATE` · `실행 계획 재사용`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/03_DataProcessing/static-dynamic-sql" >}})
 
@@ -272,7 +272,7 @@ draft: false
 <summary><strong>26. [B] SVM: 마진 분류와 커널 트릭</strong></summary>
 
 - **1. 정의 (1줄)**: 클래스 간 마진(결정경계와 서포트 벡터의 거리)을 최대화하는 최적 초평면을 탐색하는 지도학습 이진 분류 알고리즘이다.
-- **2. 구성도 (네모 3개)**: `[하드 마진]  ↔  [소프트 마진]  →  [핵심 차이·적용]`
+- **2. 구성도 (네모 3개)**: `[학습 데이터] → [서포트 벡터·최대 마진] → [커널로 비선형 분류]`
 - **3. 키워드 (3개)**: `마진(Margin)` · `서포트 벡터` · `하드/소프트 마진`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/03_DataProcessing/svm-classification" >}})
 
@@ -282,7 +282,7 @@ draft: false
 <summary><strong>27. [B] k-fold 교차검증과 머신러닝 모델 평가 절차</strong></summary>
 
 - **1. 정의 (1줄)**: 전체 데이터를 k개 폴드로 나누어 각 폴드를 1회씩 검증셋, 나머지를 학습셋으로 k번 반복 평가해 일반화 성능을 안정적으로 추정하는 기법이다.
-- **2. 구성도 (네모 3개)**: `[일반 k-fold]  ↔  [Stratified k-fold]  →  [핵심 차이·적용]`
+- **2. 구성도 (네모 3개)**: `[데이터를 k개 폴드로 분할] → [k−1개 학습·1개 검증 교대] → [k회 검증 지표 평균]`
 - **3. 키워드 (3개)**: `k-fold` · `Stratified k-fold` · `Leave-One-Out`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/03_DataProcessing/kfold-cross-validation" >}})
 
@@ -331,8 +331,8 @@ draft: false
 <details>
 <summary><strong>32. [B] 데이터 레이크와 데이터 패브릭</strong></summary>
 
-- **1. 정의 (1줄)**: 스키마 없이 원천 데이터를 대용량 저장하는 데이터 레이크와, 온프레미스·클라우드·하이브리드 등 이기종 환경의 데이터를 능동적 메타데이터와 AI·ML로 통합 관리·분석하는 데이터 패브릭 아키텍처이다.
-- **2. 구성도 (네모 3개)**: `[데이터 레이크]  ↔  [데이터 패브릭]  →  [핵심 차이·적용]`
+- **1. 정의 (1줄)**: 데이터 레이크는 원천 데이터를 모아 저장하고, 데이터 패브릭은 메타데이터로 분산 데이터를 연결·관리한다.
+- **2. 구성도 (네모 3개)**: `[레이크: 원천 데이터 저장] ↔ [패브릭: 메타데이터 기반 연결] / [비교축: 저장·통합 관리]`
 - **3. 키워드 (3개)**: `Schema on Read` · `Data Swamp` · `데이터 카탈로그`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/03_DataProcessing/data-lake-data-fabric" >}})
 
@@ -391,9 +391,9 @@ draft: false
 <details>
 <summary><strong>38. [B] 랜덤 샘플링과 필터링 기법</strong></summary>
 
-- **1. 정의 (1줄)**: 빅데이터 스트림 급증으로 전체 처리가 어려운 환경에서 모집단 대표성을 확보하도록 동일 확률로 표본을 추출하는 랜덤 샘플링 기법이다.
-- **2. 구성도 (네모 3개)**: `[층별 샘플링]  ↔  [집락 샘플링]  →  [핵심 차이·적용]`
-- **3. 키워드 (3개)**: `단순랜덤샘플링` · `계통샘플링` · `층별샘플링`
+- **1. 정의 (1줄)**: 샘플링은 모집단의 일부를 표본으로 뽑고, 필터링은 조건에 맞는 데이터를 선별한다.
+- **2. 구성도 (네모 3개)**: `[대량 데이터] → { [샘플링: 무작위·층화] ｜ [필터링: 규칙·모델] }`
+- **3. 키워드 (3개)**: `단순무작위 추출` · `층화 추출` · `규칙·모델 필터링`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/03_DataProcessing/sampling-filtering-techniques" >}})
 
 </details>
@@ -501,9 +501,9 @@ draft: false
 <details>
 <summary><strong>49. [B] 확장성 해싱과 다차원 색인구조</strong></summary>
 
-- **1. 정의 (1줄)**: 전체 재해싱 없이 디렉토리와 버킷 분할만으로 해시 테이블을 동적 확장하는 기법이 확장성 해싱이다.
-- **2. 구성도 (네모 3개)**: `[정적 해싱]  ↔  [확장성 해싱]  →  [핵심 차이·적용]`
-- **3. 키워드 (3개)**: `전역/지역 깊이` · `버킷 분할` · `디렉토리 확장`
+- **1. 정의 (1줄)**: 확장성 해싱은 디렉터리·버킷을 확장하고, 다차원 색인은 여러 좌표로 범위·근접 질의를 지원한다.
+- **2. 구성도 (네모 3개)**: `[질의 유형] → { [동등 검색: 해시 버킷 분할] ｜ [공간 범위 검색: R-Tree·MBR] }`
+- **3. 키워드 (3개)**: `전역·지역 깊이` · `버킷 분할` · `R-Tree·MBR`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/03_DataProcessing/hashing-multidimensional-index" >}})
 
 </details>
@@ -545,8 +545,8 @@ draft: false
 <details>
 <summary><strong>53. [C] LDW와 DW 다차원 모델링: Star/Snowflake Schema</strong></summary>
 
-- **1. 정의 (1줄)**: 기존 EDW와 하둡을 통합해 정형·비정형 데이터를 물리적 재배치 없이 조회하는 아키텍처가 LDW이다.
-- **2. 구성도 (네모 3개)**: `[Star Schema]  ↔  [Snowflake Schema]  →  [핵심 차이·적용]`
+- **1. 정의 (1줄)**: LDW는 분산 데이터를 논리적으로 통합하고, 다차원 DW는 사실과 차원을 별·눈송이 스키마로 구성한다.
+- **2. 구성도 (네모 3개)**: `[LDW: 논리 통합] ｜ [Star: 차원 직접 연결] ↔ [Snowflake: 차원 정규화]`
 - **3. 키워드 (3개)**: `LDW` · `Data Virtualization` · `Star Schema`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/03_DataProcessing/dw-ldw-dimensional-modeling" >}})
 
@@ -576,7 +576,7 @@ draft: false
 <summary><strong>56. [C] OLAP vs OLTP: 비교와 분리운영</strong></summary>
 
 - **1. 정의 (1줄)**: 대량 데이터의 다차원 분석 뷰를 제공하는 OLAP과 실시간 거래 데이터를 정확히 처리하는 OLTP의 특성을 비교하는 체계이다.
-- **2. 구성도 (네모 3개)**: `[OLTP]  ↔  [OLAP]  →  [핵심 차이·적용]`
+- **2. 구성도 (네모 3개)**: `[OLTP: 짧은 거래·갱신] ↔ [OLAP: 다차원 집계] / [비교축: 작업 유형·지연·일관성]`
 - **3. 키워드 (3개)**: `Drill Down/Up` · `Slice/Dice` · `ACID`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/03_DataProcessing/olap-oltp-comparison" >}})
 
@@ -586,7 +586,7 @@ draft: false
 <summary><strong>57. [C] 과적합과 과소적합</strong></summary>
 
 - **1. 정의 (1줄)**: 훈련 데이터의 노이즈까지 암기해 새 데이터 일반화에 실패하는 과적합과, 모델이 너무 단순해 핵심 패턴조차 배우지 못하는 과소적합을 다룬다.
-- **2. 구성도 (네모 3개)**: `[과적합]  ↔  [과소적합]  →  [핵심 차이·적용]`
+- **2. 구성도 (네모 3개)**: `[과적합: 학습 오차↓·검증 오차↑] ↔ [과소적합: 둘 다↑] / [비교축: 분산·편향]`
 - **3. 키워드 (3개)**: `편향(Bias)` · `분산(Variance)` · `규제(L1/L2)`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/03_DataProcessing/overfitting-underfitting" >}})
 
@@ -615,8 +615,8 @@ draft: false
 <details>
 <summary><strong>60. [C] 데이터마이닝 방법론: CRISP-DM과 SEMMA</strong></summary>
 
-- **1. 정의 (1줄)**: 데이터마이닝 수행 과정을 표준화한 절차 모델로, SAS가 개발한 5단계 기술 중심의 SEMMA와 유럽 컨소시엄(SPSS, NCR)의 4레벨·6단계 비즈니스 중심 CRISP-DM이 대표적이다.
-- **2. 구성도 (네모 3개)**: `[SEMMA]  ↔  [CRISP-DM]  →  [핵심 차이·적용]`
+- **1. 정의 (1줄)**: CRISP-DM은 업무 이해부터 전개까지, SEMMA는 표본 추출부터 모델 평가까지 안내하는 데이터마이닝 절차다.
+- **2. 구성도 (네모 3개)**: `[CRISP-DM: 업무 이해~전개] ↔ [SEMMA: 표본 추출~평가] / [비교축: 시작점·전개 범위]`
 - **3. 키워드 (3개)**: `SEMMA` · `CRISP-DM` · `계층적 프로세스 모델`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/03_DataProcessing/crisp-dm-semma" >}})
 
@@ -656,8 +656,8 @@ draft: false
 <summary><strong>64. [C] 소셜 네트워크 분석(SNA): 속성과 Centrality</strong></summary>
 
 - **1. 정의 (1줄)**: 사회연결망 이론을 바탕으로 소셜 네트워크의 형태·연결 구조·연결 강도를 계량화해 분석하는 비정형 데이터마이닝 기법이다.
-- **2. 구성도 (네모 3개)**: `[Density 분석]  ↔  [Centrality 분석]  →  [핵심 차이·적용]`
-- **3. 키워드 (3개)**: `Density` · `Neighbor` · `Centrality`
+- **2. 구성도 (네모 3개)**: `[노드·엣지 관계망] → [밀도: 연결 정도 / 중심성: 노드 중요도] → [구조·영향력 해석]`
+- **3. 키워드 (3개)**: `밀도(Density)` · `연결 중심성(Degree)` · `근접·매개 중심성`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/03_DataProcessing/sna-social-network-analysis" >}})
 
 </details>

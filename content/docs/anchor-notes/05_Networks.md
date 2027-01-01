@@ -17,7 +17,7 @@ draft: false
 <details>
 <summary><strong>01. [A] 5G/6G 이동통신 아키텍처</strong></summary>
 
-- **1. 정의 (1줄)**: 코어망 제어평면을 마이크로서비스화해 HTTP/2 REST API로 연동하는 SBA와, 단일 물리망을 SDN/NFV로 가상 분할해 광·저·다 SLA를 보장하는 네트워크 슬라이싱이다.
+- **1. 정의 (1줄)**: 5G SBA는 코어망 기능을 서비스로 연결하고, 슬라이싱은 공유 인프라에서 서비스별 논리망을 제공한다.
 - **2. 구성도 (네모 3개)**: `[eMBB·URLLC·mMTC 요구]  →  [SBA Core·Slice·MEC]  →  [서비스별 가상망]`
 - **3. 키워드 (3개)**: `eMBB/URLLC/mMTC` · `SBA(AMF/SMF/UPF/NRF)` · `Network Slicing`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/cellular-slicing-sba" >}})
@@ -27,7 +27,7 @@ draft: false
 <details>
 <summary><strong>02. [A] AI-Native 6G 및 촉각 인터넷</strong></summary>
 
-- **1. 정의 (1줄)**: 설계 단계부터 AI를 내재화해 자율 최적화하는 6G 핵심 개념 AI-Native Network와, 1ms 이하 초저지연·초고신뢰 실시간 촉각 상호작용을 구현하는 ITU-T 촉각 인터넷이다.
+- **1. 정의 (1줄)**: AI-Native 6G는 망 설계에 AI를 내재화하며, 촉각 인터넷은 낮은 지연과 높은 신뢰성의 촉각 교환을 지향한다.
 - **2. 구성도 (네모 3개)**: `[센싱·초저지연 요구]  →  [AI-Native 6G·Digital Twin]  →  [촉각·실감 서비스]`
 - **3. 키워드 (3개)**: `AI-RAN` · `디지털트윈` · `Near-RT RIC`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/ai-native-6g-tactile-internet" >}})
@@ -37,7 +37,7 @@ draft: false
 <details>
 <summary><strong>03. [A] HDLC 데이터링크 프로토콜</strong></summary>
 
-- **1. 정의 (1줄)**: ISO 13239 비트 지향 동기식 데이터링크 프로토콜로, 전·반이중 링크에서 오류·흐름·순서 제어를 제공하며 PPP·X.25·Frame Relay의 기반이 된다.
+- **1. 정의 (1줄)**: HDLC는 비트 지향 프레임으로 동기식 링크에서 데이터와 오류·흐름 제어 정보를 전달하는 프로토콜이다.
 - **2. 구성도 (네모 3개)**: `[상위 데이터]  →  [Flag·Address·Control·FCS]  →  [동기식 링크 전송]`
 - **3. 키워드 (3개)**: `Flag(0x7E)` · `비트 스터핑` · `I/S/U-Frame`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/hdlc-protocol" >}})
@@ -47,7 +47,7 @@ draft: false
 <details>
 <summary><strong>04. [A] MODBUS 산업용 통신 프로토콜</strong></summary>
 
-- **1. 정의 (1줄)**: 1979년 Modicon이 개발한 산업용 오픈 표준 통신 프로토콜로, PLC·센서·액추에이터 등 ICS·SCADA 장치 간 데이터를 마스터-슬레이브 폴링 방식으로 교환한다.
+- **1. 정의 (1줄)**: Modbus는 산업 장치 간 레지스터와 코일 데이터를 요청·응답으로 읽고 쓰는 통신 프로토콜이다.
 - **2. 구성도 (네모 3개)**: `[Master 요청]  →  [MODBUS Function·Register]  →  [Slave 응답·제어]`
 - **3. 키워드 (3개)**: `마스터-슬레이브` · `RTU/ASCII/TCP(502)` · `4대 레지스터`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/modbus-protocol" >}})
@@ -57,7 +57,7 @@ draft: false
 <details>
 <summary><strong>05. [A] NAT(Network Address Translation) 핵심 기능</strong></summary>
 
-- **1. 정의 (1줄)**: RFC 1918 사설 IP(10.x·172.16.x·192.168.x)와 공인 IP를 상호 변환해 IPv4 주소 부족을 해소하고 외부 인터넷 접속을 제공하는 기술이다.
+- **1. 정의 (1줄)**: NAT는 네트워크 경계에서 패킷의 IP 주소를 변환하며, NAPT는 포트도 변환해 공인 주소를 공유한다.
 - **2. 구성도 (네모 3개)**: `[사설망 192.168.1.10]  →  [NAT 라우터]  →  [공인 인터넷]`
 - **3. 키워드 (3개)**: `Static/Dynamic NAT` · `PAT(NAPT)` · `SNAT/DNAT`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/nat" >}})
@@ -77,9 +77,9 @@ draft: false
 <details>
 <summary><strong>07. [A] SCTP (Stream Control Transmission Protocol)</strong></summary>
 
-- **1. 정의 (1줄)**: TCP의 신뢰성과 UDP의 메시지 경계 보존을 결합한 전송계층 프로토콜(RFC 9260, 구 RFC 4960 대체)이다.
-- **2. 구성도 (네모 3개)**: `[4-Way+Cookie 연결]  →  [멀티스트리밍·멀티호밍]  →  [HOL방지·고신뢰전송]`
-- **3. 키워드 (3개)**: `RFC 9260` · `멀티스트리밍` · `멀티호밍(HEARTBEAT)`
+- **1. 정의 (1줄)**: SCTP는 메시지 경계를 보존하면서 멀티스트리밍과 멀티호밍을 지원하는 신뢰성 전송 프로토콜이다.
+- **2. 구성도 (네모 3개)**: `[4단계 연결·쿠키] → [멀티스트리밍·멀티호밍] → [스트림 간 HOL 완화·경로 장애 대응]`
+- **3. 키워드 (3개)**: `RFC 9260` · `멀티스트리밍·HOL 완화` · `멀티호밍·경로 장애 대응`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/transport-tcp-udp-sctp" >}})
 
 </details>
@@ -87,8 +87,8 @@ draft: false
 <details>
 <summary><strong>08. [A] TCP 3-Way / 4-Way Handshake</strong></summary>
 
-- **1. 정의 (1줄)**: TCP 신뢰성 전송을 위해 SYN → SYN+ACK → ACK로 양방향 논리 연결을 수립하는 3-Way Handshake와, FIN → ACK → FIN → ACK로 잔여 패킷 유실 없이 연결을 종료(TIME_WAIT)하는 4-Way Handshake이다.
-- **2. 구성도 (네모 3개)**: `[SYN→SYN+ACK→ACK]  →  [전이중 연결·FIN 종료]  →  [TIME_WAIT·SYN방어]`
+- **1. 정의 (1줄)**: TCP는 SYN·ACK로 연결을 수립하고, 정상 종료 시 양방향의 송신을 FIN·ACK로 닫는다.
+- **2. 구성도 (네모 3개)**: `[수립: SYN → SYN+ACK → ACK] → [정상 종료: 양방향 FIN·ACK] → [TIME_WAIT: 지연 세그먼트 처리]`
 - **3. 키워드 (3개)**: `SYN/ACK/FIN` · `TIME_WAIT(2MSL)` · `SYN Flooding`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/osi-tcp-handshake" >}})
 
@@ -97,8 +97,8 @@ draft: false
 <details>
 <summary><strong>09. [A] TCP vs UDP 전송계층 프로토콜</strong></summary>
 
-- **1. 정의 (1줄)**: TCP는 연결지향(3-Way)·순서보장·오류/흐름/혼잡제어로 신뢰성을 보장하는 바이트 스트림 프로토콜이고, UDP는 비연결·무제어로 오버헤드를 최소화해 실시간·저지연(스트리밍·DNS·QUIC) 전송에 특화된 프로토콜이다.
-- **2. 구성도 (네모 3개)**: `[TCP: 연결·흐름/혼잡]  ↔  [UDP: 비연결·저지연]  →  [비교축: 신뢰·속도·순서]`
+- **1. 정의 (1줄)**: TCP는 연결형 신뢰성 바이트 스트림을, UDP는 비연결형 데이터그램 전송을 제공한다.
+- **2. 구성도 (네모 3개)**: `[TCP: 연결·순서·재전송] ↔ [UDP: 비연결·데이터그램] / [비교축: 신뢰성·순서·메시지 경계]`
 - **3. 키워드 (3개)**: `연결지향(TCP) vs 비연결(UDP)` · `흐름/혼잡제어` · `HOL Blocking`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/transport-tcp-udp-sctp" >}})
 
@@ -117,9 +117,9 @@ draft: false
 <details>
 <summary><strong>11. [A] 네트워크 스위치 유형과 L4/L7 스위치</strong></summary>
 
-- **1. 정의 (1줄)**: 수신 패킷의 목적지 주소를 분석해 해당 포트로만 선택 전달하고 포트별 충돌 도메인을 분리하는 중계 장비로, 분석 계층에 따라 L2~L7로 구분한다.
-- **2. 구성도 (네모 3개)**: `[L4 스위치]  ↔  [L7 스위치]  →  [핵심 차이·적용]`
-- **3. 키워드 (3개)**: `MAC Learning` · `VLAN` · `STP/RSTP`
+- **1. 정의 (1줄)**: 네트워크 스위치는 계층별 헤더나 메시지 정보를 기준으로 전달 포트나 백엔드 서버를 선택한다.
+- **2. 구성도 (네모 3개)**: `[L4: IP·TCP/UDP 포트] ↔ [L7: HTTP 경로·헤더] / [비교축: 전달 기준·부하분산]`
+- **3. 키워드 (3개)**: `L2: MAC 학습` · `L4: IP·포트 기반 분산` · `L7: 콘텐츠 기반 라우팅`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/network-switch" >}})
 
 </details>
@@ -137,7 +137,7 @@ draft: false
 <details>
 <summary><strong>13. [A] 라우팅 프로토콜 분류 및 알고리즘</strong></summary>
 
-- **1. 정의 (1줄)**: L3 라우터 간 경로 정보를 동적 교환해 최적 경로를 계산하는 체계로, AS 내부 IGP(RIP·OSPF)와 AS 간 EGP(BGP) 및 멀티캐스트(PIM·IGMP)로 구성된다.
+- **1. 정의 (1줄)**: 라우팅 프로토콜은 라우터 간 경로 정보를 교환하며, IGP는 AS 내부에서, BGP는 AS 간 경로 선택에 쓰인다.
 - **2. 구성도 (네모 3개)**: `[네트워크 토폴로지]  →  [RIP·OSPF·IS-IS / BGP]  →  [최적경로·라우팅표]`
 - **3. 키워드 (3개)**: `IGP vs EGP` · `RIP/OSPF/BGP` · `Bellman-Ford vs Dijkstra`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/routing-protocol" >}})
@@ -147,7 +147,7 @@ draft: false
 <details>
 <summary><strong>14. [A] 오류 제어 및 ARQ</strong></summary>
 
-- **1. 정의 (1줄)**: 전송 중 비트 오류·패킷 유실 발생 시 수신측이 역방향 피드백으로 재전송을 요청해 복구하는 후방향 오류 제어(BEC) 기반 ARQ와, 추가 부호로 자체 복구하는 FEC 체계이다.
+- **1. 정의 (1줄)**: ARQ는 피드백과 재전송으로 오류·손실을 복구하고, FEC는 부호의 중복 정보로 수신단에서 오류를 정정한다.
 - **2. 구성도 (네모 3개)**: `[GBN]  →  [SR]  →  [FEC vs BEC]`
 - **3. 키워드 (3개)**: `FEC vs BEC` · `Stop-and-Wait/GBN/SR ARQ` · `CRC`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/05_Networks/arq-error-control" >}})

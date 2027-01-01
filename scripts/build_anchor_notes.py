@@ -722,6 +722,8 @@ def main():
                     raise ValueError(f"anchor keywords must contain exactly 3 items: {c['id']}")
                 if "…" in defn:
                     defn = compact_anchor_definition(title, kws, c.get("definition", ""))
+                if len(defn) > MAX_RECOMMENDED_DEFINITION_LEN:
+                    quality_warnings.append(c["id"])
                 kw_disp = " · ".join(f"`{k}`" for k in kws) if kws else "-"
                 box3 = override.get("diagram") or build_three_box_diagram(c, kws)
                 relref_path = sanitize_relref_path(c.get("doc_url", ""), c.get("source_file", ""), cat_id)
@@ -751,19 +753,17 @@ def main():
         "",
         f"# 3줄 앵커노트 (전 토픽 {total_count}개 · 링노트 1:1 매칭)",
         "",
-        "백지 답안지 앞에서 멈추는 가장 큰 이유는 **“처음부터 완벽한 1페이지를 쓰려 하기 때문”**입니다.  ",
-        "이 섹션은 책으로 도망치지 않고 **2분 안에 펜을 굴리게 만드는 착화 장치(Output 훈련용)**입니다. 링노트와 동일하게 복합 서브노트 62개를 단일 개념으로 분리해 **총 431개 1:1 매칭**으로 구성했습니다.",
+        "토픽명만 보고 **2분 안에 1교시 답안의 첫 뼈대**를 쓰는 훈련입니다. 복합 서브노트 62개를 나눠 링노트와 같은 주제로 구성했습니다.",
         "",
         "## 2분 ‘3줄 시작 틀’ 규칙",
         "",
-        "어떤 토픽이 나오든 생각하지 말고 아래 **3칸만** 먼저 빈 종이에 채운 뒤, 토픽을 클릭해 정답 앵커를 펼쳐 보세요.",
+        "토픽명에서 설명할 대상을 확인하고, 아래 **3칸**을 빈 종이에 채운 뒤 카드를 펼쳐 보세요.",
         "",
-        "1. **정의 (1줄)**: `[목적]을 위해 [수단]을 활용해 … 하는 [유형]이다` 구조로 내 말로 1문장 쓰기",
-        "2. **구성도 (네모 3개)**: `[입력/환경] → [핵심 처리/엔진] → [출력/활용]` *(비교형은 `↔` + `[비교축: ...]`)*",
-        "3. **키워드 (3개)**: 채점자가 찾을 핵심 기술 용어 3개만 던져놓기 *(문장으로 안 써도 됨)*",
+        "1. **정의 (1줄)** — 개념의 유형과 구별되는 기능·원리를 내 말로 한 문장에 적습니다.",
+        "2. **구성도 (네모 3개)** — 절차는 화살표, 구성·대안은 분기나 병렬, 비교는 두 대상과 실제 비교 기준으로 표현합니다.",
+        "3. **키워드 (3개)** — 토픽명에 나온 범위를 빠짐없이 덮고, 각각 본문 한 줄로 풀어 쓸 수 있는 용어를 고릅니다.",
         "",
-        "> **링노트와의 역할 분담**: **링노트** = 눈으로 외우는 암기장(`두음·정의·키워드`) / **앵커노트** = 2분 백지 착화 훈련장(`1줄 정의·네모 3개 구성도·키워드 3개`).  ",
-        "> **규칙**: 이 3칸을 채우고 나면 그제야 각 키워드를 한 줄씩 설명하며 본문을 늘립니다. 피곤한 날에는 **이 3칸만 채우고 덮어도 오늘의 출력 습관은 성공**입니다.",
+        "3칸을 다 채운 뒤에는 키워드마다 설명 한 줄을 붙여 1교시 답안 본문으로 확장합니다.",
         "",
         "## 영역별 앵커노트 목록",
         "",
@@ -775,9 +775,9 @@ def main():
         "",
         "## 추천 활용 순서",
         "",
-        "1. 매일 **A급 2~3토픽**만 골라 토픽명만 보고 빈 종이에 3줄을 적습니다. *(소요시간: 5분)*",
-        "2. 접이식 정답을 펼쳐 **빠진 박스·키워드**에만 빨간펜으로 체크합니다.",
-        "3. 3줄 틀이 완전히 막히는 토픽만 하단의 **`서브노트 원문 보기`** 링크로 돌아가 개념도를 복습합니다.",
+        "1. 매일 **A급 2~3토픽**을 골라 토픽당 2분 동안 토픽명만 보고 3줄을 적습니다.",
+        "2. 카드를 펼쳐 **정의의 핵심 원리, 도식의 화살표·비교 기준, 키워드의 범위**를 확인합니다.",
+        "3. 빠졌거나 틀린 부분은 **서브노트 보기**에서 확인한 뒤, 카드를 다시 접고 그 부분을 써 봅니다.",
         "4. 전체 학습 흐름은 [기술사 단계별 학습 가이드]({{< relref \"/docs/posts/study-guide\" >}})를 참고하세요.",
         "",
     ]
@@ -790,7 +790,7 @@ def main():
         raise ValueError(f"Unused anchor override ids: {', '.join(unused_override_ids)}")
     print(f"Applied {len(used_override_ids)} hand-curated anchor overrides (split parents={len(split_parent_ids)})")
     if quality_warnings:
-        warning_counts = Counter(warning.split(":", 1)[0].split("_", 1)[0] for warning in quality_warnings)
+        warning_counts = Counter(card_id.split("_", 1)[0] for card_id in quality_warnings)
         summary = ", ".join(f"{category}={count}" for category, count in sorted(warning_counts.items()))
         print(f"Definition length review needed: {len(quality_warnings)} topic(s) ({summary})")
 

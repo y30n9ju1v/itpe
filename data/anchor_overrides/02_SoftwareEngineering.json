@@ -1,19 +1,23 @@
 {
   "overrides": {
     "02_SoftwareEngineering_ai-sw-testing": {
-      "diagram": "[AI 모델·입력]  →  [메타모픽·커버리지·강건성]  →  [품질·안전 검증]"
+      "diagram": "[AI 모델·입력]  →  [메타모픽·커버리지·강건성]  →  [품질·안전 검증]",
+      "definition": "AI 테스트는 정답 판정이 어려운 모델의 품질을 메타모픽 관계·커버리지·강건성 등으로 검증한다."
     },
     "02_SoftwareEngineering_devsecops-security-quality": {
-      "diagram": "[코드·빌드]  →  [SAST·SCA·DAST 보안게이트]  →  [배포·운영 보안]"
+      "diagram": "[코드·빌드]  →  [SAST·SCA·DAST 보안게이트]  →  [배포·운영 보안]",
+      "definition": "DevSecOps는 보안 검사와 대응을 개발·배포·운영 과정에 통합하는 개발·운영 방식이다."
     },
     "02_SoftwareEngineering_ismp-isp": {
-      "diagram": "[ISP·EA 전사전략]  →  [ISMP 요건·기능점수]  →  [RFP·사업발주]"
+      "diagram": "[ISP·EA 전사전략]  →  [ISMP 요건·기능점수]  →  [RFP·사업발주]",
+      "definition": "ISMP는 ISP·EA의 전사 방향을 반영해 개별 정보화 사업의 요구사항과 규모를 발주 수준으로 구체화한다."
     },
     "02_SoftwareEngineering_devops-sre-platform": {
       "diagram": "[DevOps 전달흐름]  →  [SRE 신뢰성·SLO]  →  [IDP 셀프서비스]"
     },
     "02_SoftwareEngineering_composition-over-inheritance": {
-      "diagram": "[상속: is-a·강결합]  ↔  [조합: has-a·위임]  →  [유연한 재사용]"
+      "diagram": "[상속: is-a·강결합]  ↔  [조합: has-a·위임]  →  [유연한 재사용]",
+      "definition": "상속보다 조합은 객체의 기능을 상속 계층보다 협력 객체의 조합과 위임으로 재사용하는 설계 원칙이다."
     },
     "02_SoftwareEngineering_agile-sw-development": {
       "diagram": "[제품 백로그]  →  [스프린트·데일리스크럼]  →  [증분·리뷰·피드백]"
@@ -79,14 +83,22 @@
         "means": "CI 파이프라인·자동화 테스트·무중단 배포(카나리/블루그린)",
         "kind": "개발방법론"
       },
-      "diagram": "[코드 커밋·빌드(CI)]  →  [자동 테스트·패키징]  →  [자동 배포·모니터링(CD)]"
+      "diagram": "[코드 커밋·빌드(CI)]  →  [자동 테스트·패키징]  →  [자동 배포·모니터링(CD)]",
+      "definition": "CI는 코드 변경을 자주 통합·검증하고, CD는 검증된 변경의 배포 준비 또는 운영 배포를 자동화한다."
     },
     "02_SoftwareEngineering_iso-25010": {
       "cues": {
         "purpose": "SW 제품·사용 품질을 국제표준 특성으로 정량 평가·보증",
         "means": "SQuaRE 시리즈·25010:2023(9대 제품품질)·25019(사용품질)",
         "kind": "품질표준모델"
-      }
+      },
+      "definition": "ISO/IEC 25010:2023은 소프트웨어와 ICT 제품의 품질을 명세·측정·평가하는 9특성 모델이다.",
+      "diagram": "[SQuaRE 품질모델] → { [25010: 제품품질 9특성] ｜ [25019: 사용품질 3특성] }",
+      "keywords": [
+        "제품품질(25010)",
+        "안전성(Safety)",
+        "사용품질(25019)"
+      ]
     },
     "02_SoftwareEngineering_lowcode-productline": {
       "cues": {
@@ -94,6 +106,19 @@
         "means": "로우코드/노코드(시각적 조합) vs SPL(핵심자산·가변성 관리)",
         "kind": "개발기법"
       }
+    },
+    "02_SoftwareEngineering_sw-procurement-process": {
+      "definition": "단계별 발주는 사업 단계를, 상용 SW 직접구매는 상용 제품의 구매 계약을 분리하는 발주 방식이다.",
+      "diagram": "[단계별: 기획·분석과 설계·구현] ↔ [직접구매: 상용 SW 계약] / [비교축: 분리 단위·계약 대상]"
+    },
+    "02_SoftwareEngineering_hw-capacity-planning": {
+      "definition": "HW 용량산정은 예상 업무량과 목표 성능을 바탕으로 CPU·메모리·저장장치·네트워크 규모를 정하는 절차다."
+    },
+    "02_SoftwareEngineering_experimental-validation-testing": {
+      "definition": "실험적 검증은 A/B 테스트로 대안 효과를 비교하고 벤치마크·PoC·파일럿으로 도입 위험을 줄이는 활동이다."
+    },
+    "02_SoftwareEngineering_chaos-engineering": {
+      "definition": "카오스 엔지니어링은 통제된 장애 실험에서 정상 상태 변화를 관찰해 분산 시스템의 복원력을 검증한다."
     }
   }
 }

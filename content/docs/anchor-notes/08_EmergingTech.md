@@ -67,9 +67,9 @@ draft: false
 <details>
 <summary><strong>06. [A] LLM 추론 성능 지표 (TTFT · TPOT)</strong></summary>
 
-- **1. 정의 (1줄)**: LLM 서빙 응답성을 측정하는 2대 핵심 지표로, 입력 프롬프트를 병렬 처리하는 프리필(Prefill) 단계의 첫 토큰 지연(TTFT)과 자기회귀 생성인 디코드(Decode) 단계의 토큰당 생성 시간(TPOT)으로 구분된다.
-- **2. 구성도 (네모 3개)**: `[Prefill: 첫토큰(TTFT)]  ↔  [Decode: 토큰당(TPOT)]  →  [비교축: 병렬·메모리·배칭]`
-- **3. 키워드 (3개)**: `Prefill(TTFT)` · `Decode(TPOT)` · `연속 배칭`
+- **1. 정의 (1줄)**: TTFT는 요청부터 첫 토큰까지의 지연이고, TPOT는 첫 토큰 이후 출력 토큰당 평균 생성 시간이다.
+- **2. 구성도 (네모 3개)**: `[요청 수신] → [첫 토큰: TTFT] → [나머지 토큰: TPOT]`
+- **3. 키워드 (3개)**: `첫 토큰 지연(TTFT)` · `토큰당 시간(TPOT)` · `대기열·Prefill·Decode`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/08_EmergingTech/llm-lightweight-inference-performance" >}})
 
 </details>
@@ -77,7 +77,7 @@ draft: false
 <details>
 <summary><strong>07. [A] MCP (Model Context Protocol)</strong></summary>
 
-- **1. 정의 (1줄)**: AI 모델(Host/Client)과 외부 데이터·도구(Server)를 JSON-RPC 2.0(stdio/Streamable HTTP)으로 연결해 M×N 연동 문제를 M+N으로 해결하는 개방형 표준 프로토콜이다.
+- **1. 정의 (1줄)**: MCP는 AI 애플리케이션이 외부 도구·리소스·프롬프트에 접근하는 방식을 표준화한 프로토콜이다.
 - **2. 구성도 (네모 3개)**: `[Host·Client 요청]  →  [JSON-RPC·HTTP 전송]  →  [Server(T·R·P) M+N표준]`
 - **3. 키워드 (3개)**: `Host-Client-Server` · `Streamable HTTP` · `M×N→M+N`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/08_EmergingTech/agentic-ai-mcp-multiagent" >}})
@@ -87,8 +87,8 @@ draft: false
 <details>
 <summary><strong>08. [A] NIST AI RMF (AI 위험관리 프레임워크)</strong></summary>
 
-- **1. 정의 (1줄)**: 미국 NIST가 제시한 자발적·비인증 AI 위험관리 프레임워크로, GOVERN(기반) → MAP(식별) → MEASURE(측정) → MANAGE(관리) 4대 기능을 순환 적용해 보안·프라이버시·사회적 AI 리스크를 체계적으로 통제한다.
-- **2. 구성도 (네모 3개)**: `[GOVERN 기반·MAP 식별]  →  [MEASURE 측정·MANAGE]  →  [자발적 AI 위험관리]`
+- **1. 정의 (1줄)**: NIST AI RMF는 거버넌스를 바탕으로 AI 생애주기의 위험을 식별·측정·관리하는 자발적 프레임워크다.
+- **2. 구성도 (네모 3개)**: `[GOVERN: 전 과정 공통] ｜ [MAP: 맥락·위험 파악] ↔ [MEASURE·MANAGE: 측정·대응]`
 - **3. 키워드 (3개)**: `GOVERN/MAP/MEASURE/MANAGE` · `자발적 프레임워크` · `AI 리스크 3범주(보·프·사)`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/08_EmergingTech/ai-risk-governance-standards" >}})
 
@@ -117,7 +117,7 @@ draft: false
 <details>
 <summary><strong>11. [A] 다중 에이전트 시스템 (MAS, Multi-Agent System)</strong></summary>
 
-- **1. 정의 (1줄)**: 복잡한 단일 대형 모델 대신 오케스트레이터·전문·검증(Critic)·실행 등 특화 역할을 맡은 복수 AI 에이전트가 상호 협업·토론·검증하여 고난도 과업을 해결하는 분산 협업 아키텍처이다.
+- **1. 정의 (1줄)**: 다중 에이전트 시스템은 독립된 여러 에이전트가 상호작용하며 공동 또는 개별 목표를 수행하는 시스템이다.
 - **2. 구성도 (네모 3개)**: `[오케스트레이터 분배]  →  [전문·검증(Critic)·실행]  →  [A2A 협업·신뢰경계관리]`
 - **3. 키워드 (3개)**: `오케스트레이터` · `전문/검증(Critic)/실행 에이전트` · `역할 분담`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/08_EmergingTech/agentic-ai-mcp-multiagent" >}})
@@ -137,7 +137,7 @@ draft: false
 <details>
 <summary><strong>13. [A] 멀티모달 LLM (Multimodal LLM)</strong></summary>
 
-- **1. 정의 (1줄)**: 텍스트뿐 아니라 이미지·음성·영상 등 이기종 모달리티를 각 전용 인코더로 임베딩하고 프로젝션 레이어·Cross-Attention으로 공통 표현 공간에 정렬(CLIP 등)해 통합 이해·생성하는 초거대 AI 모델이다.
+- **1. 정의 (1줄)**: 멀티모달 LLM은 텍스트·이미지·음성 등 여러 양식의 입력을 통합해 이해하거나 결과를 생성하는 모델이다.
 - **2. 구성도 (네모 3개)**: `[텍스트·이미지·음성 입력]  →  [전용인코더·프로젝션·CLIP]  →  [통합표현·Cross-Attention]`
 - **3. 키워드 (3개)**: `모달리티 인코더` · `프로젝션 레이어` · `Cross-Attention`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/08_EmergingTech/multimodal-llm-generative-model-quality" >}})
@@ -147,7 +147,7 @@ draft: false
 <details>
 <summary><strong>14. [A] 에이전틱 AI (Agentic AI)</strong></summary>
 
-- **1. 정의 (1줄)**: 단순 질의응답을 넘어 스스로 목표를 분해·계획(ReAct/CoT)하고 외부 도구 호출·장기기억·피드백 루프를 통해 자율적으로 과업을 완수하는 지능형 AI 시스템이다.
+- **1. 정의 (1줄)**: 에이전틱 AI는 목표를 바탕으로 계획을 세우고 도구를 실행하며 피드백에 따라 행동을 조정하는 AI다.
 - **2. 구성도 (네모 3개)**: `[목표 분해·ReAct 계획]  →  [도구호출·장기기억 루프]  →  [자율과업·PoLP/HITL]`
 - **3. 키워드 (3개)**: `자율성` · `도구사용` · `ReAct/CoT`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/08_EmergingTech/agentic-ai-mcp-multiagent" >}})
@@ -157,9 +157,9 @@ draft: false
 <details>
 <summary><strong>15. [A] 인공지능 영향평가(AI Impact Assessment) 총론과 수행 단계</strong></summary>
 
-- **1. 정의 (1줄)**: AI 시스템의 개발·도입 전과 운영 중 발생할 수 있는 인권·안전·편향·사회적 부작용을 사전 식별하고 완화 방안을 수립하는 제도로, 개인정보 영향평가(PIA)의 예방 구조를 확장한 체계다.
-- **2. 구성도 (네모 3개)**: `[개인정보 영향평가]  ↔  [AI 영향평가]  →  [핵심 차이·적용]`
-- **3. 키워드 (3개)**: `고위험/고영향 AI` · `PIA 확장` · `자동화된 의사결정`
+- **1. 정의 (1줄)**: AI 영향평가는 도입과 운영 과정에서 기본권·안전·편향 위험을 식별하고 완화하는 평가 절차다.
+- **2. 구성도 (네모 3개)**: `[대상 판별·준비] → [위험 식별·분석·완화] → [보고·모니터링·재평가]`
+- **3. 키워드 (3개)**: `대상 판별` · `위험 분석·완화` · `보고·재평가`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/08_EmergingTech/ai-impact-assessment" >}})
 
 </details>
@@ -167,9 +167,9 @@ draft: false
 <details>
 <summary><strong>16. [A] 인공지능기본법 (2026 시행)</strong></summary>
 
-- **1. 정의 (1줄)**: AI 산업 진흥과 신뢰 기반 조성을 동시에 규율하는 국내 기본 법제이다.
-- **2. 구성도 (네모 3개)**: `[고영향AI 10대영역]  →  [생성물표시·영향평가]  →  [산업진흥·신뢰규제 균형]`
-- **3. 키워드 (3개)**: `인공지능기본법` · `고영향 AI(10대 영역)` · `AI 생성물 표시`
+- **1. 정의 (1줄)**: 인공지능기본법은 국내 AI 산업 진흥과 신뢰 확보를 위해 사업자의 투명성·안전성 기준을 정한 법률이다.
+- **2. 구성도 (네모 3개)**: `[인공지능기본법] → { [제31조: 사전 고지·생성물 표시] ｜ [제34·35조: 고영향 AI 조치·평가 노력] }`
+- **3. 키워드 (3개)**: `제31조: 고지·표시 의무` · `제34조: 고영향 AI 사업자 조치` · `제35조: 사전 기본권 영향평가 노력`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/08_EmergingTech/ai-basic-law-user-protection" >}})
 
 </details>
@@ -177,8 +177,8 @@ draft: false
 <details>
 <summary><strong>17. [A] 자율주행 AI 안전표준 (SOTIF · ISO/PAS 8800)</strong></summary>
 
-- **1. 정의 (1줄)**: 결함 없는 상태의 센서·알고리즘 성능한계 위험을 다루는 ISO 21448(SOTIF)에서 확장되어, 자율주행 AI 모델 특유의 불확실성·데이터 편향·분포변화를 전 생애주기에 걸쳐 검증하는 ISO/PAS 8800 안전표준이다.
-- **2. 구성도 (네모 3개)**: `[ISO 21448 성능한계]  →  [ISO/PAS 8800 AI안전]  →  [편향·분포변화 ODD검증]`
+- **1. 정의 (1줄)**: SOTIF는 의도된 기능의 한계로 생기는 위험을, ISO/PAS 8800은 차량 AI의 안전 위험을 다룬다.
+- **2. 구성도 (네모 3개)**: `[ISO 26262: 오작동] / [ISO 21448: 의도된 기능 한계] / [ISO/PAS 8800: 차량 AI 안전]`
 - **3. 키워드 (3개)**: `ISO 21448(SOTIF)` · `ISO/PAS 8800(AI 안전)` · `성능한계`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/08_EmergingTech/autonomous-driving-navigation-safety" >}})
 
@@ -187,7 +187,7 @@ draft: false
 <details>
 <summary><strong>18. [A] 정서 인공지능 (Affective AI)</strong></summary>
 
-- **1. 정의 (1줄)**: MIT 미디어랩의 Affective Computing에서 출발해 표정·음성·텍스트·생체신호를 멀티모달 분석함으로써 인간의 감정을 인식하고 상황에 맞게 반응하는 인공지능 기술이다.
+- **1. 정의 (1줄)**: 정서 AI는 표정·음성·텍스트·생체신호 등으로 사람의 정서 상태를 추정하고 상호작용을 조정하는 기술이다.
 - **2. 구성도 (네모 3개)**: `[표정·음성·텍스트·생체신호]  →  [정서 인식·추론·생성]  →  [공감형 서비스·윤리통제]`
 - **3. 키워드 (3개)**: `감정인식` · `Valence-Arousal` · `Ekman 6대 감정`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/08_EmergingTech/affective-ai" >}})
@@ -207,7 +207,7 @@ draft: false
 <details>
 <summary><strong>20. [A] 하네스 엔지니어링 (Harness Engineering)</strong></summary>
 
-- **1. 정의 (1줄)**: 단일 LLM 모델의 한계를 넘어 실무 에이전트가 안정적으로 동작하도록 도구 인터페이스·컨텍스트 관리·루프 제어(Plan-Act-Observe-Reflect)·오류 복구·가드레일·평가 등 실행 환경 전반을 설계하는 공학 기법이다.
+- **1. 정의 (1줄)**: 하네스 엔지니어링은 에이전트의 도구 연결·실행 루프·검증·복구를 포함한 실행 환경을 설계하는 기법이다.
 - **2. 구성도 (네모 3개)**: `[도구·컨텍스트 인터페이스]  →  [Plan-Act-Observe·가드레일]  →  [오류복구·안정 에이전트]`
 - **3. 키워드 (3개)**: `도구 인터페이스` · `컨텍스트 관리` · `에이전트 루프`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/08_EmergingTech/llm-alignment-prompt-engineering" >}})
@@ -392,7 +392,7 @@ draft: false
 <summary><strong>38. [B] 생성형 AI 이용자 보호 가이드라인</strong></summary>
 
 - **1. 정의 (1줄)**: 생성형 AI 서비스 이용 중 발생하는 오정보·편향·권리침해·과도한 의존 피해를 예방하기 위한 자율·행정 지침이다.
-- **2. 구성도 (네모 3개)**: `[생성물표시·워터마크]  →  [설명제공·이의제기절차]  →  [오정보·취약이용자 보호]`
+- **2. 구성도 (네모 3개)**: `[제31조: 고지·생성물 표시] ｜ [서비스 안내·이의제기] → [이용자 피해 예방·구제]`
 - **3. 키워드 (3개)**: `AI 생성물 표시` · `워터마크` · `설명 제공`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/08_EmergingTech/ai-basic-law-user-protection" >}})
 

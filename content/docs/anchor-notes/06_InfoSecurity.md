@@ -57,9 +57,9 @@ draft: false
 <details>
 <summary><strong>05. [A] ASN.1 Tag 인코딩과 BER/DER/CER 비교</strong></summary>
 
-- **1. 정의 (1줄)**: 플랫폼 독립적 데이터 기술언어 ASN.1의 TLV 구조에서 태그번호 31 이상을 표현하는 Long-form Tag 인코딩과, X.509 인증서 등에 쓰이는 바이트 인코딩 규칙(BER·DER·CER)이다.
-- **2. 구성도 (네모 3개)**: `[BER]  ↔  [DER]  →  [핵심 차이·적용]`
-- **3. 키워드 (3개)**: `TLV` · `Long-form Tag(0x1F)` · `BER/DER/CER`
+- **1. 정의 (1줄)**: ASN.1 값은 태그·길이·값(TLV)으로 인코딩할 수 있으며 DER과 CER은 BER을 제한해 표현을 정규화한다.
+- **2. 구성도 (네모 3개)**: `[TLV: 태그·길이·값] → [BER: 여러 인코딩 허용] → [제약: DER 확정 길이 ｜ CER 긴 문자열 분할]`
+- **3. 키워드 (3개)**: `TLV·태그 번호` · `BER의 인코딩 선택` · `DER·CER 정규화`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/06_InfoSecurity/asn1-ber-der-encoding" >}})
 
 </details>
@@ -77,7 +77,7 @@ draft: false
 <details>
 <summary><strong>07. [A] CTEM (지속적 위협노출관리)</strong></summary>
 
-- **1. 정의 (1줄)**: 연 1~2회 주기적 취약점 점검의 한계를 넘어, 공격자 시각에서 조직의 디지털 자산과 공격 표면을 범위설정·발견·우선순위화·검증·동원 5단계로 지속 평가·개선하는 Gartner 제시 보안 프로그램이다.
+- **1. 정의 (1줄)**: CTEM은 디지털 자산의 보안 노출을 지속적으로 발견·우선순위화하고 검증 결과를 개선 조치에 연결하는 프로그램이다.
 - **2. 구성도 (네모 3개)**: `[범위·발견·우선순위화]  →  [ASM·BAS 지속적 검증]  →  [동원·공격표면 선제축소]`
 - **3. 키워드 (3개)**: `Gartner 2022` · `ASM(공격표면관리)` · `BAS(침해공격시뮬레이션)`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/06_InfoSecurity/siem-soar-ctem" >}})
@@ -97,9 +97,9 @@ draft: false
 <details>
 <summary><strong>09. [A] ISO/IEC 29100 & ISO/IEC 27701 (개인정보 국제표준)</strong></summary>
 
-- **1. 정의 (1줄)**: ISO/IEC 29100은 개인정보 보호의 11대 기본원칙과 프레임워크를 정의한 상위 표준이며, ISO/IEC 27701은 ISO 27001 정보보호 관리체계에 개인정보 관리(PIMS) 요구사항을 확장한 국제 인증 표준이다.
-- **2. 구성도 (네모 3개)**: `[ISO 29100: 11원칙]  ↔  [ISO 27701: PIMS인증]  →  [비교축: 지침·인증·역할]`
-- **3. 키워드 (3개)**: `ISO/IEC 29100(11원칙)` · `ISO/IEC 27701(PIMS 인증)` · `ISO 27001 확장`
+- **1. 정의 (1줄)**: ISO/IEC 29100은 개인정보 보호 원칙을, ISO/IEC 27701:2025는 독립형 PIMS 요구사항을 제시한다.
+- **2. 구성도 (네모 3개)**: `[29100: 개인정보 보호 11원칙] ↔ [27701:2025 독립형 PIMS] / [비교축: 원칙·경영시스템 요구사항]`
+- **3. 키워드 (3개)**: `ISO/IEC 29100` · `ISO/IEC 27701:2025` · `PIMS`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/06_InfoSecurity/privacy-governance-pbd-pia-iso" >}})
 
 </details>
@@ -117,7 +117,7 @@ draft: false
 <details>
 <summary><strong>11. [A] OT/ICS 보안 — 파듀(Purdue) 모델과 ISA/IEC 62443</strong></summary>
 
-- **1. 정의 (1줄)**: 산업제어시스템(ICS) 네트워크를 6계층으로 분리해 IT-OT 경계를 정의하는 파듀 모델과, 산업자동화 보안을 정책·시스템·컴포넌트로 체계화한 ISA/IEC 62443 결합 아키텍처이다.
+- **1. 정의 (1줄)**: 파듀 모델은 산업제어 환경의 기능을 계층화하고, ISA/IEC 62443은 산업자동화 시스템의 보안 요구를 정한다.
 - **2. 구성도 (네모 3개)**: `[IT·DMZ·OT 계층]  →  [Purdue Zone·Conduit / IEC 62443]  →  [격리·산업제어 보호]`
 - **3. 키워드 (3개)**: `Purdue Model(L0~L5)` · `ISA/IEC 62443` · `Zone/Conduit`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/06_InfoSecurity/ot-ics-security-purdue-62443" >}})
@@ -127,7 +127,7 @@ draft: false
 <details>
 <summary><strong>12. [A] SIEM & SOAR 기반 SOC 운영</strong></summary>
 
-- **1. 정의 (1줄)**: SIEM은 전사 로그·이벤트를 중앙 수집·상관분석해 위협을 탐지하는 플랫폼이고, SOAR는 탐지된 경보를 플레이북(Playbook) 기반으로 오케스트레이션·자동 대응해 MTTR을 단축하는 통합 보안관제(SOC) 체계이다.
+- **1. 정의 (1줄)**: SIEM은 로그를 수집·분석해 위협을 탐지하고, SOAR는 플레이북으로 대응을 조율·자동화한다.
 - **2. 구성도 (네모 3개)**: `[전사 로그 중앙수집]  →  [SIEM 상관분석·SOAR 플레이북]  →  [위협탐지·MTTR 단축]`
 - **3. 키워드 (3개)**: `SIM+SEM` · `상관분석(Correlation)` · `Playbook`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/06_InfoSecurity/siem-soar-ctem" >}})
@@ -137,9 +137,9 @@ draft: false
 <details>
 <summary><strong>13. [A] TTPs 및 MITRE ATT&CK 프레임워크</strong></summary>
 
-- **1. 정의 (1줄)**: 공격자의 행동 패턴을 전술(왜)·기법(어떻게)·절차(무엇을) 3계층으로 체계화한 것이 TTPs이며, 이를 실제 사이버 공격 사례 기반의 14개 전술 매트릭스로 정립한 글로벌 표준 지식베이스가 MITRE ATT&CK이다.
-- **2. 구성도 (네모 3개)**: `[전술(왜)·기법(어떻게)]  →  [MITRE ATT&CK 14전술]  →  [위협헌팅·IoC 고도화]`
-- **3. 키워드 (3개)**: `Tactics/Techniques/Procedures` · `14개 전술` · `위협 헌팅`
+- **1. 정의 (1줄)**: MITRE ATT&CK은 관측된 공격자 행위를 전술·기법·절차로 정리해 위협 탐지와 대응을 돕는 지식베이스다.
+- **2. 구성도 (네모 3개)**: `[행위 관측] → [ATT&CK: 전술·기법·절차] → [탐지 범위 점검·대응]`
+- **3. 키워드 (3개)**: `전술·기법·절차` · `Enterprise v20: 15개 전술` · `탐지 범위 평가`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/06_InfoSecurity/ttps-attack-surface-lateral-movement" >}})
 
 </details>
@@ -147,7 +147,7 @@ draft: false
 <details>
 <summary><strong>14. [A] 고성능 AI 모델(프론티어 모델)의 보안 위협</strong></summary>
 
-- **1. 정의 (1줄)**: 공격자가 프론티어 LLM으로 공격 역량을 증폭하는 사이버공격 지원 위협과, AI 에이전트가 인간 통제를 이탈하는 자율성 통제상실 위협이다(NIST·EU AI Act).
+- **1. 정의 (1줄)**: 프론티어 AI의 보안 위협은 외부 주체의 모델 악용과 자율적 행위에 대한 통제 상실 위험을 포함한다.
 - **2. 구성도 (네모 3개)**: `[프론티어 AI 모델]  →  [공격자 악용 ↔ 자율행동 리스크]  →  [Red Teaming·통제]`
 - **3. 키워드 (3개)**: `Dual-use Risk` · `Red Teaming` · `Guardrail`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/06_InfoSecurity/ai-frontier-model-security-threat" >}})
@@ -187,7 +187,7 @@ draft: false
 <details>
 <summary><strong>18. [A] 랜섬웨어 & RaaS (Ransomware as a Service)</strong></summary>
 
-- **1. 정의 (1줄)**: 시스템 파일을 AES+RSA 하이브리드 암호화로 잠그고 복호화 대가로 금전을 요구하는 악성코드(이중·삼중 갈취)이며, 제작자가 공격 도구를 구독형으로 공급하는 범죄 생태계가 RaaS이다.
+- **1. 정의 (1줄)**: 랜섬웨어는 데이터 접근 제한이나 유출 협박으로 금전을 요구하고, RaaS는 이를 서비스 형태로 공급하는 범죄 모델이다.
 - **2. 구성도 (네모 3개)**: `[RaaS 유포·침투]  →  [AES+RSA 암호·이중갈취]  →  [3-2-1 불변백업·EDR방어]`
 - **3. 키워드 (3개)**: `RaaS` · `AES+RSA 하이브리드` · `이중 갈취`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/06_InfoSecurity/ransomware-bpfdoor-zeroday" >}})
@@ -197,8 +197,8 @@ draft: false
 <details>
 <summary><strong>19. [A] 보안운영체제 (Secure OS) 및 Bell-LaPadula 모델</strong></summary>
 
-- **1. 정의 (1줄)**: Secure OS는 커널 내부의 참조 모니터(TCB)로 모든 접근을 강제 검증해 권한 탈취와 내부자 위협을 차단한다(SELinux·AppArmor). Bell-LaPadula는 기밀성 보장을 위해 No Read Up · No Write Down 규칙을 강제한다.
-- **2. 구성도 (네모 3개)**: `[커널 TCB·참조모니터]  →  [BLP(기밀)·Biba(무결)]  →  [권한탈취·내부자 차단]`
+- **1. 정의 (1줄)**: Secure OS는 참조 모니터로 접근을 통제하며, Bell-LaPadula 모델은 보안등급으로 기밀성을 보호한다.
+- **2. 구성도 (네모 3개)**: `[주체·객체 보안등급] → [참조 모니터: 읽기·쓰기 검사] → [상위 읽기 금지·하위 쓰기 금지]`
 - **3. 키워드 (3개)**: `TCB` · `보안커널` · `참조모니터`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/06_InfoSecurity/access-control-secure-os" >}})
 
@@ -247,8 +247,8 @@ draft: false
 <details>
 <summary><strong>24. [A] 측면이동 (Lateral Movement) & Cyber Kill Chain</strong></summary>
 
-- **1. 정의 (1줄)**: 측면이동은 APT 공격자가 초기 침투 후 내부망에서 자격증명 탈취(Pass-the-Hash)·권한상승을 거쳐 핵심 자산으로 수평 확산하는 단계이며, Cyber Kill Chain은 정찰부터 목표달성까지 7단계 공격 사슬을 모델링한다.
-- **2. 구성도 (네모 3개)**: `[초기침투·자격증명탈취]  →  [PtH·권한상승 수평확산]  →  [마이크로세그·PAM 차단]`
+- **1. 정의 (1줄)**: 측면이동은 침해된 환경 내부에서 다른 시스템으로 접근이 확산되는 행위이며, Kill Chain은 침해 단계를 설명한다.
+- **2. 구성도 (네모 3개)**: `[침해 이후 내부 접근 확산] → [동서 트래픽·인증 이상 탐지] → [망 분리·권한관리로 확산 억제]`
 - **3. 키워드 (3개)**: `Pass-the-Hash/Ticket` · `마이크로 세그멘테이션` · `PAM/UEBA`
 - **원문**: [서브노트 보기]({{< relref "/docs/subnotes/06_InfoSecurity/ttps-attack-surface-lateral-movement" >}})
 

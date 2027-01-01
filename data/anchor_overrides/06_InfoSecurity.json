@@ -62,7 +62,8 @@
       "diagram": "[사용자 생체·PIN]  →  [Authenticator·WebAuthn 공개키]  →  [서버 검증·Passwordless]"
     },
     "06_InfoSecurity_ot-ics-security-purdue-62443": {
-      "diagram": "[IT·DMZ·OT 계층]  →  [Purdue Zone·Conduit / IEC 62443]  →  [격리·산업제어 보호]"
+      "diagram": "[IT·DMZ·OT 계층]  →  [Purdue Zone·Conduit / IEC 62443]  →  [격리·산업제어 보호]",
+      "definition": "파듀 모델은 산업제어 환경의 기능을 계층화하고, ISA/IEC 62443은 산업자동화 시스템의 보안 요구를 정한다."
     },
     "06_InfoSecurity_n2sf-network-security": {
       "definition": "N²SF는 국가·공공기관 업무와 데이터 중요도에 따라 보안등급과 접근통제를 차등 적용하는 망 보안체계이다.",
@@ -102,7 +103,8 @@
         "means": "Dual-use 위험평가·Red Teaming·가드레일",
         "kind": "보안위협"
       },
-      "diagram": "[프론티어 AI 모델]  →  [공격자 악용 ↔ 자율행동 리스크]  →  [Red Teaming·통제]"
+      "diagram": "[프론티어 AI 모델]  →  [공격자 악용 ↔ 자율행동 리스크]  →  [Red Teaming·통제]",
+      "definition": "프론티어 AI의 보안 위협은 외부 주체의 모델 악용과 자율적 행위에 대한 통제 상실 위험을 포함한다."
     },
     "06_InfoSecurity_continuous-authentication": {
       "cues": {
@@ -117,6 +119,15 @@
         "means": "Shadow NHI 식별·단기 자격증명·자동 순환/폐기",
         "kind": "보안체계"
       }
+    },
+    "06_InfoSecurity_asn1-ber-der-encoding": {
+      "definition": "ASN.1 값은 태그·길이·값(TLV)으로 인코딩할 수 있으며 DER과 CER은 BER을 제한해 표현을 정규화한다.",
+      "diagram": "[TLV: 태그·길이·값] → [BER: 여러 인코딩 허용] → [제약: DER 확정 길이 ｜ CER 긴 문자열 분할]",
+      "keywords": [
+        "TLV·태그 번호",
+        "BER의 인코딩 선택",
+        "DER·CER 정규화"
+      ]
     }
   }
 }

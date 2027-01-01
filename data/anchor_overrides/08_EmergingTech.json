@@ -36,7 +36,8 @@
       "diagram": "[센서·운항환경]  →  [인지·판단·제어 + 안전표준]  →  [차량·선박 자율운항]"
     },
     "08_EmergingTech_affective-ai": {
-      "diagram": "[표정·음성·텍스트·생체신호]  →  [정서 인식·추론·생성]  →  [공감형 서비스·윤리통제]"
+      "diagram": "[표정·음성·텍스트·생체신호]  →  [정서 인식·추론·생성]  →  [공감형 서비스·윤리통제]",
+      "definition": "정서 AI는 표정·음성·텍스트·생체신호 등으로 사람의 정서 상태를 추정하고 상호작용을 조정하는 기술이다."
     },
     "08_EmergingTech_aiaas-public-saas-guideline": {
       "diagram": "[기관 데이터·AI 수요]  →  [AIaaS·SaaS·보안등급 선택]  →  [신속 도입·책임 통제]"
@@ -106,6 +107,15 @@
     },
     "08_EmergingTech_cloudnative-serverless": {
       "diagram": "[Microservice·Container·Event]  →  [Cloud Native·FaaS/BaaS]  →  [자동확장·민첩배포]"
+    },
+    "08_EmergingTech_ai-impact-assessment": {
+      "definition": "AI 영향평가는 도입과 운영 과정에서 기본권·안전·편향 위험을 식별하고 완화하는 평가 절차다.",
+      "diagram": "[대상 판별·준비] → [위험 식별·분석·완화] → [보고·모니터링·재평가]",
+      "keywords": [
+        "대상 판별",
+        "위험 분석·완화",
+        "보고·재평가"
+      ]
     }
   }
 }

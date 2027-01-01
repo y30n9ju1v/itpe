@@ -1,10 +1,12 @@
 {
   "overrides": {
     "04_ComputerSystems_ai-datacenter-infra": {
-      "diagram": "[GPU·NPU 클러스터]  →  [고속 패브릭·DCI·냉각]  →  [대규모 AI 학습·추론]"
+      "diagram": "[GPU·NPU 클러스터]  →  [고속 패브릭·DCI·냉각]  →  [대규모 AI 학습·추론]",
+      "definition": "AI 데이터센터는 가속기 클러스터와 고속 네트워크·전력·냉각을 결합해 대규모 AI 학습·추론을 지원한다."
     },
     "04_ComputerSystems_cpu-addressing-mode": {
-      "diagram": "[명령어·Operand]  →  [직접·간접·인덱스 주소지정]  →  [유효주소·데이터 접근]"
+      "diagram": "[명령어·Operand]  →  [직접·간접·인덱스 주소지정]  →  [유효주소·데이터 접근]",
+      "definition": "주소지정방식은 명령어의 피연산자 필드로 실제값이나 피연산자의 유효주소를 결정하는 규칙이다."
     },
     "04_ComputerSystems_hbm-cxl-pim": {
       "diagram": "[HBM: 대역폭]  ↔  [CXL: 메모리 공유]  ↔  [PIM: 연산 이동]"
@@ -22,7 +24,8 @@
       "diagram": "[CPU 스케줄링]  ↔  [디스크 스케줄링]  ↔  [실시간 스케줄링]"
     },
     "04_ComputerSystems_dual-mode-privilege-ring": {
-      "diagram": "[User·Kernel Mode]  →  [Protection Ring·권한검사]  →  [격리·시스템 보호]"
+      "diagram": "[User·Kernel Mode]  →  [Protection Ring·권한검사]  →  [격리·시스템 보호]",
+      "definition": "이중 모드와 보호 링은 실행 권한을 구분해 특권 명령과 보호 자원 접근을 제한하는 CPU 보호 기법이다."
     },
     "04_ComputerSystems_dr-strategy-availability": {
       "diagram": "[RTO·RPO·업무등급]  →  [Pilot·Warm·Active-Active]  →  [가용성·비용 최적화]"
@@ -77,6 +80,38 @@
     },
     "04_ComputerSystems_storage-types-block-file-object": {
       "diagram": "[Block: 볼륨]  ↔  [File: 계층경로]  ↔  [Object: 메타데이터]"
+    },
+    "04_ComputerSystems_genetic-algorithm": {
+      "diagram": "[초기 개체군·적합도 평가] → [선택·교차·돌연변이] → [세대 교체·재평가 ↺]"
+    },
+    "04_ComputerSystems_algorithm-complexity-big-o": {
+      "definition": "알고리즘 복잡도는 입력 크기에 따른 시간·공간 비용의 증가율이며, Big-O는 점근적 상한을 나타낸다.",
+      "diagram": "[입력 크기 n] → [연산·메모리 비용 함수] → [점근적 상한 O(g(n))]",
+      "keywords": [
+        "시간·공간 복잡도",
+        "입력 크기 n",
+        "점근적 상한"
+      ]
+    },
+    "04_ComputerSystems_edge-computing": {
+      "diagram": "[엣지: 데이터 발생지 근처 처리] ↔ [클라우드: 중앙 자원 처리] / [비교축: 지연·대역폭·확장성]"
+    },
+    "04_ComputerSystems_dram-sram-comparison": {
+      "definition": "DRAM은 커패시터에 전하를 저장해 리프레시가 필요하고, SRAM은 래치로 값을 유지한다.",
+      "diagram": "[DRAM: 1T1C·리프레시] ↔ [SRAM: 래치·6T] / [비교축: 속도·밀도·용도]"
+    },
+    "04_ComputerSystems_system-bus-arbitration": {
+      "diagram": "[여러 장치의 버스 요청] → [중재: 데이지 체인·독립 요청·분산] → [한 장치에 점유권 부여]"
+    },
+    "04_ComputerSystems_chiplet-advanced-packaging": {
+      "definition": "칩렛은 기능별 소형 다이를 제작하고 고속 인터커넥트와 어드밴스드 패키징으로 통합하는 구조다.",
+      "diagram": "[모놀리식: 단일 다이] ↔ [칩렛: 복수 다이·패키징] / [비교축: 수율·재사용·연결 비용]"
+    },
+    "04_ComputerSystems_computer-architecture-von-neumann-harvard": {
+      "diagram": "[폰노이만: 명령·데이터 경로 공유] ↔ [하버드: 저장소·경로 분리] / [비교축: 동시 접근·병목]"
+    },
+    "04_ComputerSystems_serverless-faas": {
+      "definition": "FaaS는 제공자가 서버와 확장을 관리하며 이벤트가 발생할 때 사용자 함수를 실행하는 서버리스 모델이다."
     }
   }
 }

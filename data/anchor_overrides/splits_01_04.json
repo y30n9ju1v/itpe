@@ -1,7 +1,8 @@
 {
   "overrides": {
     "01_InfoStrategy_ai-ethics-governance-legal__1": {
-      "diagram": "[2020 윤리기준(3·10)]  →  [2026 윤리원칙(3가치·7원칙)]  →  [인간중심·신뢰 AI]"
+      "diagram": "[2020 윤리기준(3·10)]  →  [2026 윤리원칙(3가치·7원칙)]  →  [인간중심·신뢰 AI]",
+      "definition": "국내 AI 윤리 기준은 2020년 3대 원칙·10대 요건에서 2026년 3대 가치·7대 원칙 체계로 개편됐다."
     },
     "01_InfoStrategy_ai-ethics-governance-legal__2": {
       "diagram": "[법·윤리·기술 위험]  →  [인공지능기본법·EU AI Act]  →  [책임·안전·투명 통제]"
@@ -10,7 +11,8 @@
       "diagram": "[재해·장애 발생]  →  [ISO 22301·DRS(미·핫·웜·콜)]  →  [핵심업무 연속성 보장]"
     },
     "01_InfoStrategy_bcp-drs-business-continuity__2": {
-      "diagram": "[업무중단 영향 분석]  →  [핵심업무·복구우선순위]  →  [MTPD·MBCO·RTO·RPO]"
+      "diagram": "[업무중단 영향 분석]  →  [핵심업무·복구우선순위]  →  [MTPD·MBCO·RTO·RPO]",
+      "definition": "BIA는 업무 중단의 시간별 영향을 분석해 핵심 업무와 복구 우선순위·목표를 도출하는 절차다."
     },
     "01_InfoStrategy_eai-esb-api-gateway__1": {
       "diagram": "[이기종 앱·데이터]  →  [어댑터·메시지큐(Hub/Bus)]  →  [전사 프로세스 통합]"
@@ -19,7 +21,8 @@
       "diagram": "[SOA 기반 서비스]  →  [논리 Bus·라우팅·변환]  →  [느슨한 결합·오케스트레이션]"
     },
     "01_InfoStrategy_eai-esb-api-gateway__3": {
-      "diagram": "[클라이언트 요청]  →  [단일진입점(인증·라우팅)]  →  [MSA 트래픽·보안 제어]"
+      "diagram": "[클라이언트 요청]  →  [단일진입점(인증·라우팅)]  →  [MSA 트래픽·보안 제어]",
+      "definition": "API Gateway는 클라이언트 요청의 진입점에서 인증·라우팅·트래픽 제어를 처리하는 게이트웨이다."
     },
     "01_InfoStrategy_it-investment-performance-management__1": {
       "diagram": "[선정·통제·평가(ROI/TCO)]  →  [Solow 생산성 패러독스]  →  [측정오류·시차·관리극복]"
@@ -31,7 +34,8 @@
       "diagram": "[업무·비용·기술 측정]  →  [운영성과평가(매뉴얼)]  →  [유지·고도화·통폐합·폐기]"
     },
     "01_InfoStrategy_itsm-itil-service-management__1": {
-      "diagram": "[고객중심 IT 서비스]  →  [ISO 20000 SMS·SLA]  →  [PDCA 지속 운영·개선]"
+      "diagram": "[고객중심 IT 서비스]  →  [ISO 20000 SMS·SLA]  →  [PDCA 지속 운영·개선]",
+      "definition": "ITSM은 IT 서비스를 계획·운영·개선하는 활동이며, ISO/IEC 20000-1은 서비스관리체계 요구사항을 규정한다."
     },
     "01_InfoStrategy_itsm-itil-service-management__2": {
       "diagram": "[V3: 5단계 수명주기]  ↔  [V4: SVS·6대 가치사슬]  →  [비교축: 구조·민첩성·가치]"
@@ -40,7 +44,13 @@
       "diagram": "[인시던트(신속복구)]  ↔  [문제관리(RCA·KEDB)]  →  [비교축: 목적·주기·포트폴리오]"
     },
     "01_InfoStrategy_project-program-portfolio-pmbok__1": {
-      "diagram": "[6판(5프로세스·10영역)]  →  [7판(12·8)·8판(6·7)]  →  [가치중심 프로젝트 성과]"
+      "diagram": "[6판: 5개 프로세스 그룹·10개 지식영역] / [7판: 12개 원칙·8개 성과영역] / [8판: 6개 원칙·7개 성과영역]",
+      "definition": "PMBOK은 프로젝트에서 목표와 가치를 달성하는 데 필요한 원칙과 관리 방법을 정리한 PMI 지침이다.",
+      "keywords": [
+        "프로세스 그룹(6판)",
+        "원칙(7·8판)",
+        "성과영역(7·8판)"
+      ]
     },
     "01_InfoStrategy_project-program-portfolio-pmbok__2": {
       "diagram": "[프로젝트(단일 산출물)]  →  [프로그램(연계 시너지)]  →  [포트폴리오(전략·자원배분)]"
@@ -58,19 +68,23 @@
       "diagram": "[MECE: 중복배제·누락방지]  ↔  [LISS: 선형독립·생성집합]  →  [비교축: 원리·적용·표준성]"
     },
     "02_SoftwareEngineering_devops-sre-platform__1": {
-      "diagram": "[Dev·Ops 단절 해소]  →  [CALMS 문화·CI/CD·IaC]  →  [신속·안정 지속 배포]"
+      "diagram": "[Dev·Ops 단절 해소]  →  [CALMS 문화·CI/CD·IaC]  →  [신속·안정 지속 배포]",
+      "definition": "DevOps는 개발·운영 팀이 협업과 자동화를 통해 소프트웨어를 빠르고 안정적으로 제공하는 접근이다."
     },
     "02_SoftwareEngineering_devops-sre-platform__2": {
-      "diagram": "[SLI·SLO·오류예산]  →  [4대 황금신호·Toil 자동화]  →  [정량적 신뢰성 확보]"
+      "diagram": "[SLI·SLO·오류예산]  →  [4대 황금신호·Toil 자동화]  →  [정량적 신뢰성 확보]",
+      "definition": "SRE는 SLO와 오류예산으로 서비스 신뢰성을 관리하고 반복 운영 작업을 자동화하는 공학적 접근이다."
     },
     "02_SoftwareEngineering_devops-sre-platform__3": {
-      "diagram": "[개발팀 인지부하 증가]  →  [IDP·Golden Path 구축]  →  [셀프서비스·DevEx 향상]"
+      "diagram": "[개발팀 인지부하 증가]  →  [IDP·Golden Path 구축]  →  [셀프서비스·DevEx 향상]",
+      "definition": "플랫폼 엔지니어링은 내부 개발자 플랫폼과 표준 작업 경로를 셀프서비스로 제공하는 개발 지원 방식이다."
     },
     "02_SoftwareEngineering_lowcode-productline__1": {
       "diagram": "[WYSIWYG·사전컴포넌트]  →  [시민개발자 신속 구축]  →  [생산성 vs 벤더종속]"
     },
     "02_SoftwareEngineering_lowcode-productline__2": {
-      "diagram": "[도메인공학(Core Assets)]  →  [피처모델·가변성 관리]  →  [응용공학(변형제품군)]"
+      "diagram": "[도메인공학(Core Assets)]  →  [피처모델·가변성 관리]  →  [응용공학(변형제품군)]",
+      "definition": "SPL은 공통 핵심자산과 제품별 가변 기능을 조합해 제품군을 체계적으로 생산하는 재사용 방법론이다."
     },
     "02_SoftwareEngineering_sw-architecture-styles__1": {
       "diagram": "[아키텍처 스타일 선택]  →  [ATAM·유틸리티 트리]  →  [감도·트레이드오프·위험점]"
@@ -121,10 +135,12 @@
       "diagram": "[약한학습기 순차(직렬)]  →  [오차가중치·잔차 보완]  →  [편향 감소·정확도 극대화]"
     },
     "03_DataProcessing_ml-basics-knn-kmeans-dbscan__1": {
-      "diagram": "[Lazy Learning·스케일링]  →  [거리기반 K개 이웃탐색]  →  [다수결(분류)·평균(회귀)]"
+      "diagram": "[Lazy Learning·스케일링]  →  [거리기반 K개 이웃탐색]  →  [다수결(분류)·평균(회귀)]",
+      "definition": "KNN은 가장 가까운 K개 학습 데이터의 다수결이나 평균으로 분류·회귀하는 지도학습 기법이다."
     },
     "03_DataProcessing_ml-basics-knn-kmeans-dbscan__2": {
-      "diagram": "[군집 수 K·초기중심점]  →  [할당·Centroid 반복갱신]  →  [SSE 최소화·Elbow 선정]"
+      "diagram": "[군집 수 K·초기중심점]  →  [할당·Centroid 반복갱신]  →  [SSE 최소화·Elbow 선정]",
+      "definition": "K-means는 K개 중심에 데이터를 할당하고 중심을 반복 갱신해 군집 내 제곱오차를 줄이는 군집 알고리즘이다."
     },
     "03_DataProcessing_ml-basics-knn-kmeans-dbscan__3": {
       "diagram": "[반경(Eps)·최소점(MinPts)]  →  [핵심·경계·노이즈 분류]  →  [비구형 군집·이상치 탐지]"
@@ -136,13 +152,25 @@
       "diagram": "[NewSQL: ACID+수평확장]  ↔  [인메모리: RAM·초저지연]  →  [비교축: 영속성·일관성·용도]"
     },
     "03_DataProcessing_nosql-types-modeling__3": {
-      "diagram": "[노드·엣지·속성 저장]  →  [인덱스프리 인접성 탐색]  →  [무조인 다단계 관계분석]"
+      "diagram": "[노드·관계·속성] → [관계 따라 탐색] → [다단계 관계 분석]",
+      "definition": "그래프 DB는 노드와 관계를 직접 모델링해 여러 단계로 연결된 데이터를 탐색하는 데이터베이스다.",
+      "keywords": [
+        "노드·관계",
+        "속성 그래프",
+        "그래프 순회"
+      ]
     },
     "03_DataProcessing_sql-join-optimizer__1": {
       "diagram": "[릴레이션 입력]  →  [순수(σ·π·⋈·÷)·집합연산]  →  [절차적 질의 결과]"
     },
     "03_DataProcessing_sql-join-optimizer__2": {
-      "diagram": "[NL(인덱스·OLTP)]  →  [Sort-Merge(정렬·부등호)]  →  [Hash(대용량·동등조인)]"
+      "diagram": "[NL: 외부 행마다 내부 조회] / [Sort-Merge: 정렬 후 병합] / [Hash: 해시 구축·탐색]",
+      "definition": "물리 조인은 NL의 반복 조회, Sort-Merge의 정렬·병합, Hash의 해시 구축·탐색으로 행을 결합한다.",
+      "keywords": [
+        "입력 행 수·인덱스",
+        "정렬·병합",
+        "동등 조건·해시"
+      ]
     },
     "03_DataProcessing_sql-join-optimizer__3": {
       "diagram": "[RBO: 고정 규칙기반]  ↔  [CBO: 통계·비용기반]  →  [비교축: 기준·카디널리티·계획]"
@@ -178,19 +206,23 @@
       "diagram": "[대규모 행렬·벡터 연산]  →  [SIMT·SM·Warp·Tensor]  →  [고대역폭 AI·과학 병렬처리]"
     },
     "04_ComputerSystems_parallel-computing-npu__3": {
-      "diagram": "[딥러닝 MAC·컨볼루션]  →  [온칩SRAM·INT8/4 양자화]  →  [고전력효율(TOPS/W)·저지연]"
+      "diagram": "[딥러닝 MAC·컨볼루션]  →  [온칩SRAM·INT8/4 양자화]  →  [고전력효율(TOPS/W)·저지연]",
+      "definition": "NPU는 행렬 곱셈·누적 등 신경망 연산에 특화해 AI 워크로드를 효율적으로 처리하는 가속기다."
     },
     "04_ComputerSystems_process-lifecycle-context-switch__1": {
-      "diagram": "[New→Ready→Run→Wait]  →  [PCB(PID·PC·레지스터)]  →  [커널 프로세스 수명관리]"
+      "diagram": "[생성: New → Ready] → [Ready ↔ Running · Running → Waiting → Ready] → [Running → Terminated · PCB 정리]",
+      "definition": "OS는 프로세스 상태를 전이시키고, PID·상태·프로그램 카운터·레지스터 등 관리 정보를 PCB에 보관한다."
     },
     "04_ComputerSystems_process-lifecycle-context-switch__2": {
-      "diagram": "[인터럽트·타임슬라이스]  →  [PCB 문맥 저장·복원]  →  [TLB플러시 오버헤드·ASID]"
+      "diagram": "[인터럽트·타임슬라이스]  →  [PCB 문맥 저장·복원]  →  [TLB플러시 오버헤드·ASID]",
+      "definition": "문맥교환은 CPU 실행 대상을 바꿀 때 현재 레지스터·PC를 저장하고 다음 실행 대상의 상태를 복원하는 과정이다."
     },
     "04_ComputerSystems_tree-algorithms-btree-avl__1": {
       "diagram": "[다진 균형·동일 리프깊이]  →  [노드 분할·병합·리프연결]  →  [디스크 I/O 최소화·DB인덱스]"
     },
     "04_ComputerSystems_tree-algorithms-btree-avl__2": {
-      "diagram": "[전위(NLR)·중위(LNR)]  →  [후위(LRN)·DFS 스택/재귀]  →  [BST정렬·수식트리 계산]"
+      "diagram": "[전위(NLR)·중위(LNR)]  →  [후위(LRN)·DFS 스택/재귀]  →  [BST정렬·수식트리 계산]",
+      "definition": "이진트리 순회는 루트 방문 순서에 따라 전위(NLR)·중위(LNR)·후위(LRN)로 나뉜다."
     },
     "04_ComputerSystems_tree-algorithms-btree-avl__3": {
       "diagram": "[균형인수(BF: -1·0·+1)]  →  [LL·RR·LR·RL 회전복원]  →  [편향 방지·O(log N) 보장]"

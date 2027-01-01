@@ -4,7 +4,8 @@
       "diagram": "[물·데·네·전·세·표·응]  →  [계층별 캡슐화·역캡슐화]  →  [이기종 상호운용성]"
     },
     "05_Networks_osi-tcp-handshake__2": {
-      "diagram": "[SYN→SYN+ACK→ACK]  →  [전이중 연결·FIN 종료]  →  [TIME_WAIT·SYN방어]"
+      "diagram": "[수립: SYN → SYN+ACK → ACK] → [정상 종료: 양방향 FIN·ACK] → [TIME_WAIT: 지연 세그먼트 처리]",
+      "definition": "TCP는 SYN·ACK로 연결을 수립하고, 정상 종료 시 양방향의 송신을 FIN·ACK로 닫는다."
     },
     "05_Networks_subnetting-vlsm__1": {
       "diagram": "[호스트 상위비트 차용]  →  [서브넷마스크 AND 연산]  →  [서브넷 분할·2^H-2]"
@@ -13,16 +14,24 @@
       "diagram": "[가변길이 마스크(VLSM)]  →  [CIDR Prefix(/n) 집계]  →  [주소절약·경로요약]"
     },
     "05_Networks_transport-tcp-udp-sctp__1": {
-      "diagram": "[TCP: 연결·흐름/혼잡]  ↔  [UDP: 비연결·저지연]  →  [비교축: 신뢰·속도·순서]"
+      "diagram": "[TCP: 연결·순서·재전송] ↔ [UDP: 비연결·데이터그램] / [비교축: 신뢰성·순서·메시지 경계]",
+      "definition": "TCP는 연결형 신뢰성 바이트 스트림을, UDP는 비연결형 데이터그램 전송을 제공한다."
     },
     "05_Networks_transport-tcp-udp-sctp__2": {
-      "diagram": "[4-Way+Cookie 연결]  →  [멀티스트리밍·멀티호밍]  →  [HOL방지·고신뢰전송]"
+      "diagram": "[4단계 연결·쿠키] → [멀티스트리밍·멀티호밍] → [스트림 간 HOL 완화·경로 장애 대응]",
+      "definition": "SCTP는 메시지 경계를 보존하면서 멀티스트리밍과 멀티호밍을 지원하는 신뢰성 전송 프로토콜이다.",
+      "keywords": [
+        "RFC 9260",
+        "멀티스트리밍·HOL 완화",
+        "멀티호밍·경로 장애 대응"
+      ]
     },
     "06_InfoSecurity_access-control-secure-os__1": {
       "diagram": "[식별·인증·인가 요청]  →  [MAC·DAC·RBAC·ABAC]  →  [등급·역할·속성 통제]"
     },
     "06_InfoSecurity_access-control-secure-os__2": {
-      "diagram": "[커널 TCB·참조모니터]  →  [BLP(기밀)·Biba(무결)]  →  [권한탈취·내부자 차단]"
+      "diagram": "[주체·객체 보안등급] → [참조 모니터: 읽기·쓰기 검사] → [상위 읽기 금지·하위 쓰기 금지]",
+      "definition": "Secure OS는 참조 모니터로 접근을 통제하며, Bell-LaPadula 모델은 보안등급으로 기밀성을 보호한다."
     },
     "06_InfoSecurity_ai-adversarial-attacks__1": {
       "diagram": "[오염·섭동 노이즈 주입]  →  [포이즌·이베이전·추출·전복]  →  [오분류·모델/데이터유출]"
@@ -85,7 +94,13 @@
       "diagram": "[기획·설계 초기단계]  →  [7대원칙·기본값 내재화]  →  [사전예방 프라이버시]"
     },
     "06_InfoSecurity_privacy-governance-pbd-pia-iso__2": {
-      "diagram": "[ISO 29100: 11원칙]  ↔  [ISO 27701: PIMS인증]  →  [비교축: 지침·인증·역할]"
+      "diagram": "[29100: 개인정보 보호 11원칙] ↔ [27701:2025 독립형 PIMS] / [비교축: 원칙·경영시스템 요구사항]",
+      "definition": "ISO/IEC 29100은 개인정보 보호 원칙을, ISO/IEC 27701:2025는 독립형 PIMS 요구사항을 제시한다.",
+      "keywords": [
+        "ISO/IEC 29100",
+        "ISO/IEC 27701:2025",
+        "PIMS"
+      ]
     },
     "06_InfoSecurity_privacy-governance-pbd-pia-iso__3": {
       "diagram": "[구축·변경 사전단계]  →  [침해위험 분석·개선계획]  →  [법정예방·사전적정성]"
@@ -97,7 +112,8 @@
       "diagram": "[미개방·가명 데이터]  →  [폐쇄·격리 분석환경]  →  [제로반출·안전데이터활용]"
     },
     "06_InfoSecurity_ransomware-bpfdoor-zeroday__1": {
-      "diagram": "[RaaS 유포·침투]  →  [AES+RSA 암호·이중갈취]  →  [3-2-1 불변백업·EDR방어]"
+      "diagram": "[RaaS 유포·침투]  →  [AES+RSA 암호·이중갈취]  →  [3-2-1 불변백업·EDR방어]",
+      "definition": "랜섬웨어는 데이터 접근 제한이나 유출 협박으로 금전을 요구하고, RaaS는 이를 서비스 형태로 공급하는 범죄 모델이다."
     },
     "06_InfoSecurity_ransomware-bpfdoor-zeroday__2": {
       "diagram": "[Linux BPF 소켓 악용]  →  [무포트 매직패킷 수신]  →  [방화벽우회·은닉원격제어]"
@@ -106,10 +122,12 @@
       "diagram": "[공식패치 부재 취약점]  →  [CVE 공개 전 악용]  →  [가상패칭·행위기반 EDR]"
     },
     "06_InfoSecurity_siem-soar-ctem__1": {
-      "diagram": "[전사 로그 중앙수집]  →  [SIEM 상관분석·SOAR 플레이북]  →  [위협탐지·MTTR 단축]"
+      "diagram": "[전사 로그 중앙수집]  →  [SIEM 상관분석·SOAR 플레이북]  →  [위협탐지·MTTR 단축]",
+      "definition": "SIEM은 로그를 수집·분석해 위협을 탐지하고, SOAR는 플레이북으로 대응을 조율·자동화한다."
     },
     "06_InfoSecurity_siem-soar-ctem__2": {
-      "diagram": "[범위·발견·우선순위화]  →  [ASM·BAS 지속적 검증]  →  [동원·공격표면 선제축소]"
+      "diagram": "[범위·발견·우선순위화]  →  [ASM·BAS 지속적 검증]  →  [동원·공격표면 선제축소]",
+      "definition": "CTEM은 디지털 자산의 보안 노출을 지속적으로 발견·우선순위화하고 검증 결과를 개선 조치에 연결하는 프로그램이다."
     },
     "06_InfoSecurity_supply-chain-cloud-native-security__1": {
       "diagram": "[개발·오픈소스·유통]  →  [SBOM(SPDX)·Shift-Left]  →  [서드파티 변조·침해차단]"
@@ -124,13 +142,20 @@
       "diagram": "[IKEv2 SA(SPI) 협상]  →  [AH/ESP 전송·터널모드]  →  [L3 IP패킷·VPN 터널]"
     },
     "06_InfoSecurity_ttps-attack-surface-lateral-movement__1": {
-      "diagram": "[전술(왜)·기법(어떻게)]  →  [MITRE ATT&CK 14전술]  →  [위협헌팅·IoC 고도화]"
+      "diagram": "[행위 관측] → [ATT&CK: 전술·기법·절차] → [탐지 범위 점검·대응]",
+      "definition": "MITRE ATT&CK은 관측된 공격자 행위를 전술·기법·절차로 정리해 위협 탐지와 대응을 돕는 지식베이스다.",
+      "keywords": [
+        "전술·기법·절차",
+        "Enterprise v20: 15개 전술",
+        "탐지 범위 평가"
+      ]
     },
     "06_InfoSecurity_ttps-attack-surface-lateral-movement__2": {
       "diagram": "[5대 노출 진입점 식별]  →  [ASM 지속탐지·평가]  →  [제로트러스트 표면최소화]"
     },
     "06_InfoSecurity_ttps-attack-surface-lateral-movement__3": {
-      "diagram": "[초기침투·자격증명탈취]  →  [PtH·권한상승 수평확산]  →  [마이크로세그·PAM 차단]"
+      "diagram": "[침해 이후 내부 접근 확산] → [동서 트래픽·인증 이상 탐지] → [망 분리·권한관리로 확산 억제]",
+      "definition": "측면이동은 침해된 환경 내부에서 다른 시스템으로 접근이 확산되는 행위이며, Kill Chain은 침해 단계를 설명한다."
     },
     "06_InfoSecurity_wifi-security-network-devices__1": {
       "diagram": "[FW(차단)·IDS(탐지)]  →  [IPS(방지)·VPN(암호화)]  →  [경계·내부 다계층 방어]"
@@ -139,19 +164,28 @@
       "diagram": "[WEP(RC4)→WPA(TKIP)]  →  [WPA2(AES-CCMP)→WPA3]  →  [SAE·802.1X 무선보안]"
     },
     "08_EmergingTech_agentic-ai-mcp-multiagent__1": {
-      "diagram": "[목표 분해·ReAct 계획]  →  [도구호출·장기기억 루프]  →  [자율과업·PoLP/HITL]"
+      "diagram": "[목표 분해·ReAct 계획]  →  [도구호출·장기기억 루프]  →  [자율과업·PoLP/HITL]",
+      "definition": "에이전틱 AI는 목표를 바탕으로 계획을 세우고 도구를 실행하며 피드백에 따라 행동을 조정하는 AI다."
     },
     "08_EmergingTech_agentic-ai-mcp-multiagent__2": {
-      "diagram": "[Host·Client 요청]  →  [JSON-RPC·HTTP 전송]  →  [Server(T·R·P) M+N표준]"
+      "diagram": "[Host·Client 요청]  →  [JSON-RPC·HTTP 전송]  →  [Server(T·R·P) M+N표준]",
+      "definition": "MCP는 AI 애플리케이션이 외부 도구·리소스·프롬프트에 접근하는 방식을 표준화한 프로토콜이다."
     },
     "08_EmergingTech_agentic-ai-mcp-multiagent__3": {
-      "diagram": "[오케스트레이터 분배]  →  [전문·검증(Critic)·실행]  →  [A2A 협업·신뢰경계관리]"
+      "diagram": "[오케스트레이터 분배]  →  [전문·검증(Critic)·실행]  →  [A2A 협업·신뢰경계관리]",
+      "definition": "다중 에이전트 시스템은 독립된 여러 에이전트가 상호작용하며 공동 또는 개별 목표를 수행하는 시스템이다."
     },
     "08_EmergingTech_ai-basic-law-user-protection__1": {
-      "diagram": "[고영향AI 10대영역]  →  [생성물표시·영향평가]  →  [산업진흥·신뢰규제 균형]"
+      "diagram": "[인공지능기본법] → { [제31조: 사전 고지·생성물 표시] ｜ [제34·35조: 고영향 AI 조치·평가 노력] }",
+      "definition": "인공지능기본법은 국내 AI 산업 진흥과 신뢰 확보를 위해 사업자의 투명성·안전성 기준을 정한 법률이다.",
+      "keywords": [
+        "제31조: 고지·표시 의무",
+        "제34조: 고영향 AI 사업자 조치",
+        "제35조: 사전 기본권 영향평가 노력"
+      ]
     },
     "08_EmergingTech_ai-basic-law-user-protection__2": {
-      "diagram": "[생성물표시·워터마크]  →  [설명제공·이의제기절차]  →  [오정보·취약이용자 보호]"
+      "diagram": "[제31조: 고지·생성물 표시] ｜ [서비스 안내·이의제기] → [이용자 피해 예방·구제]"
     },
     "08_EmergingTech_ai-hardware-gpu-tpu-multigpu__1": {
       "diagram": "[GPU: 범용·CUDA/Tensor]  ↔  [TPU: ASIC·Systolic]  →  [비교축: 유연성·전성비]"
@@ -160,7 +194,8 @@
       "diagram": "[초거대 모델·데이터]  →  [DP·MP·PP·TP·ZeRO]  →  [NVLink·All-reduce 확장]"
     },
     "08_EmergingTech_ai-risk-governance-standards__1": {
-      "diagram": "[GOVERN 기반·MAP 식별]  →  [MEASURE 측정·MANAGE]  →  [자발적 AI 위험관리]"
+      "diagram": "[GOVERN: 전 과정 공통] ｜ [MAP: 맥락·위험 파악] ↔ [MEASURE·MANAGE: 측정·대응]",
+      "definition": "NIST AI RMF는 거버넌스를 바탕으로 AI 생애주기의 위험을 식별·측정·관리하는 자발적 프레임워크다."
     },
     "08_EmergingTech_ai-risk-governance-standards__2": {
       "diagram": "[AI 전생애주기 HLS]  →  [PDCA·AI영향평가 운영]  →  [AIMS 제3자 국제인증]"
@@ -175,7 +210,8 @@
       "diagram": "[ADAS(Lv0~2) 운전자보조]  ↔  [ADS(Lv3~5) 시스템주도]  →  [비교축: 주체·ODD·제어]"
     },
     "08_EmergingTech_autonomous-driving-navigation-safety__2": {
-      "diagram": "[ISO 21448 성능한계]  →  [ISO/PAS 8800 AI안전]  →  [편향·분포변화 ODD검증]"
+      "diagram": "[ISO 26262: 오작동] / [ISO 21448: 의도된 기능 한계] / [ISO/PAS 8800: 차량 AI 안전]",
+      "definition": "SOTIF는 의도된 기능의 한계로 생기는 위험을, ISO/PAS 8800은 차량 AI의 안전 위험을 다룬다."
     },
     "08_EmergingTech_autonomous-driving-navigation-safety__3": {
       "diagram": "[IMO MASS Lv1~4]  →  [SAN/INS·망분리/성숙도]  →  [Fail-safe 안전자율운항]"
@@ -199,13 +235,20 @@
       "diagram": "[가중치 비변경 지시문]  →  [Few-shot·CoT·ToT·역할]  →  [정확·구조화 출력유도]"
     },
     "08_EmergingTech_llm-alignment-prompt-engineering__3": {
-      "diagram": "[도구·컨텍스트 인터페이스]  →  [Plan-Act-Observe·가드레일]  →  [오류복구·안정 에이전트]"
+      "diagram": "[도구·컨텍스트 인터페이스]  →  [Plan-Act-Observe·가드레일]  →  [오류복구·안정 에이전트]",
+      "definition": "하네스 엔지니어링은 에이전트의 도구 연결·실행 루프·검증·복구를 포함한 실행 환경을 설계하는 기법이다."
     },
     "08_EmergingTech_llm-lightweight-inference-performance__1": {
       "diagram": "[양자화·프루닝·증류]  →  [LoRA/QLoRA·KV캐시압축]  →  [모델경량·학습/추론절감]"
     },
     "08_EmergingTech_llm-lightweight-inference-performance__2": {
-      "diagram": "[Prefill: 첫토큰(TTFT)]  ↔  [Decode: 토큰당(TPOT)]  →  [비교축: 병렬·메모리·배칭]"
+      "diagram": "[요청 수신] → [첫 토큰: TTFT] → [나머지 토큰: TPOT]",
+      "definition": "TTFT는 요청부터 첫 토큰까지의 지연이고, TPOT는 첫 토큰 이후 출력 토큰당 평균 생성 시간이다.",
+      "keywords": [
+        "첫 토큰 지연(TTFT)",
+        "토큰당 시간(TPOT)",
+        "대기열·Prefill·Decode"
+      ]
     },
     "08_EmergingTech_llm-lightweight-inference-performance__3": {
       "diagram": "[KV캐시 단편화 문제]  →  [블록테이블·비연속페이징]  →  [Prefix공유·서빙처리량↑]"
@@ -220,7 +263,8 @@
       "diagram": "[ANI(특정과업 특화)]  →  [AGI(인간수준 범용지능)]  →  [ASI(인간초월 초지능)]"
     },
     "08_EmergingTech_multimodal-llm-generative-model-quality__1": {
-      "diagram": "[텍스트·이미지·음성 입력]  →  [전용인코더·프로젝션·CLIP]  →  [통합표현·Cross-Attention]"
+      "diagram": "[텍스트·이미지·음성 입력]  →  [전용인코더·프로젝션·CLIP]  →  [통합표현·Cross-Attention]",
+      "definition": "멀티모달 LLM은 텍스트·이미지·음성 등 여러 양식의 입력을 통합해 이해하거나 결과를 생성하는 모델이다."
     },
     "08_EmergingTech_multimodal-llm-generative-model-quality__2": {
       "diagram": "[인코더 잠재분포(μ·σ)]  →  [재매개변수화(z=μ+εσ)]  →  [ELBO(복원+KL) 생성]"

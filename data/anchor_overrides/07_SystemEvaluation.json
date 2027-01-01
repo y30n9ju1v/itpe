@@ -15,6 +15,12 @@
         "means": "IOPS(초당 I/O 횟수) × Block Size = Throughput(MB/s)",
         "kind": "성능지표"
       }
+    },
+    "07_SystemEvaluation_ai-inference-benchmark": {
+      "definition": "AI 추론 벤치마크는 지정된 워크로드에서 처리량·지연·정확도·시스템 전력을 측정해 시스템을 비교한다."
+    },
+    "07_SystemEvaluation_ieee-iec-standards-comparison": {
+      "definition": "IEEE는 네트워크·컴퓨팅 등의 표준을, IEC는 전기·전자·관련 기술의 국제표준을 개발한다."
     }
   }
 }
