@@ -1,0 +1,41 @@
+= 1개의 공공 IT 서비스 개발기로 꿰는 소프트웨어 공학
+:subtitle: 개발자 언어로 번역해 요구사항·설계·비용·테스트·품질·DevOps·AI 코드·안전까지 한 번에 이해하는 기술사 해설서
+:author: ITPE Notes
+:revdate: 2027-01-01
+:lang: ko
+:doctype: book
+:toc: macro
+:toc-title: 목차
+:toclevels: 2
+:sectnums!:
+:icons!:
+:table-caption: 표
+:source-highlighter: highlight.js
+:tip-caption: 헷갈리기 쉬운 포인트
+:important-caption: 핵심 확인
+:note-caption: 참고
+:warning-caption: 주의
+
+toc::[]
+
+include::chapters/00_prologue.adoc[]
+
+include::chapters/01_process_methodology.adoc[]
+
+include::chapters/02_requirements_cost.adoc[]
+
+include::chapters/03_design_oop_uml.adoc[]
+
+include::chapters/04_architecture_platform.adoc[]
+
+include::chapters/05_config_cicd_devops.adoc[]
+
+include::chapters/06_testing_coverage.adoc[]
+
+include::chapters/07_quality_process_debt.adoc[]
+
+include::chapters/08_security_opensource.adoc[]
+
+include::chapters/09_ai_safety_extension.adoc[]
+
+include::chapters/10_appendix.adoc[]
