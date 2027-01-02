@@ -8,17 +8,8 @@
 
 SCTP의 4대 특징은 두음 **스·호·보·메**(멀티**스**트리밍·멀티**호**밍·**보**안 4-Way+Cookie·**메**시지 경계 Chunk)이며, 연결 수립 절차는 **I·I·C·C** 네 단계입니다.
 
-[source,text]
-----
-[ 클라이언트 (또는 gNB) ]                         [ 서버 (또는 5G AMF) ]
-         │  ────── 1. INIT ─────────────────────▶  │  (상태 미저장)
-         │  ◀───── 2. INIT-ACK (HMAC Cookie) ───  │  (쿠키 생성 후 반송)
-         │  ────── 3. COOKIE-ECHO ──────────────▶  │  (쿠키 검증 통과 시)
-         │  ◀───── 4. COOKIE-ACK ───────────────  │  (Association 수립)
-
-  * 멀티스트리밍: 1개 Association 안에 독립 스트림 다수 → 스트림 간 HoL 완화
-  * 멀티호밍    : 복수 IP 바인딩 + HEARTBEAT 감시       → 경로 장애 시 자동 절체
-----
+.SCTP 연결 수립의 네 메시지
+image::fig_book5_03_1.png[SCTP 연결 수립의 네 메시지,width=100%,align="center"]
 
 TCP가 3-Way Handshake에서 ``SYN``을 받자마자 백로그 큐에 상태를 저장해 **SYN Flood**에 노출되는 반면, SCTP는 서버가 HMAC으로 서명한 **상태 미저장(Stateless) Cookie**를 ``INIT-ACK``에 실어 보낸 뒤 ``COOKIE-ECHO``가 돌아와 검증될 때만 자원을 할당해 **INIT Flooding**을 원천 방어합니다. 또한 ``12B 공통 헤더`` 뒤에 ``DATA``, ``SACK``, ``HEARTBEAT`` 같은 **Chunk** 단위를 붙여 **메시지 경계**를 그대로 보존합니다.
 
@@ -69,16 +60,8 @@ TCP가 3-Way Handshake에서 ``SYN``을 받자마자 백로그 큐에 상태를 
 * **흐름 제어(Flow Control, 두음 정·슬)**: **송·수신 단말 간 1:1 처리 속도 차이**를 조율합니다. 매번 1패킷씩 확인하는 정지대기(Stop-and-Wait) 대신 **슬라이딩 윈도우(Sliding Window)**를 써서, 수신 측이 헤더에 실어 보내는 **RWND(Receive Window)**만큼 연속 전송해 수신 버퍼 오버플로우를 막습니다.
 * **혼잡 제어(Congestion Control, 두음 슬·회·임·빠)**: **중간 라우터와 네트워크 전체 정체(다대다)**를 예방합니다. 송신 측이 자체 계산하는 **CWND(Congestion Window)**로 송신율을 동적 조절하며, 확인 응답을 받지 않고 네트워크에 둘 수 있는 데이터 양은 ``min(RWND, CWND)``로 제한됩니다. 두 값의 단위는 바이트입니다.
 
-[source,text]
-----
-TCP Reno 계열의 예
-  Slow Start: ACK에 따라 증가, 조건이 맞으면 RTT당 대략 두 배
-    -> ssthresh 부근에서 Congestion Avoidance: RTT당 약 1 MSS 증가
-    -> 중복 ACK 3개: Fast Retransmit, 미확인 데이터량의 약 절반을 ssthresh로 설정
-    -> Fast Recovery: 손실을 메운 ACK를 받으면 cwnd를 ssthresh에 맞춤
-
-  재전송 타임아웃이면 cwnd를 낮추고 Slow Start에서 다시 시작
-----
+.TCP Reno의 혼잡 윈도우 변화
+image::fig_book5_03_2.png[TCP Reno의 혼잡 윈도우 변화,width=100%,align="center"]
 
 3개의 중복 ACK는 같은 수신 위치까지 확인했다는 뜻입니다. 뒤의 데이터가 먼저 도착했을 가능성이 있어 타임아웃 전에 빠른 재전송을 수행합니다. 위 그래프의 규칙은 Reno 계열을 설명한 것이며, 구현이나 혼잡 제어 알고리즘에 따라 다릅니다. https://www.rfc-editor.org/rfc/rfc5681.html[RFC 5681 TCP 혼잡 제어]
 
@@ -126,21 +109,13 @@ TCP Reno 계열의 예
 * **HTTP/2**: 단일 TCP 연결 안에서 여러 스트림을 쪼개 섞어 보내는 **멀티플렉싱**과 **HPACK** 헤더 압축을 도입했습니다. 그러나 아래 계층이 TCP이기 때문에 **패킷 1개만 유실되어도 모든 스트림이 멈추는 TCP 레벨 HOL Blocking**이 잔존했습니다.
 * **HTTP/3 (RFC 9114)**: **UDP 위의 QUIC**으로 HTTP 메시지를 전송합니다. TLS 1.3 핸드셰이크와 패킷 보호는 QUIC에 통합됩니다.
 
-[source,text]
-----
-[ HTTP/1.1 ]  [TCP1: req/res] [TCP2: req/res] [TCP3: req/res]  (다수 연결, HOL 존재)
-[ HTTP/2   ]  [단일 TCP 연결: 스트림1 | 스트림2 | 스트림3]      (TCP 패킷 유실 시 전체 정지)
-[ HTTP/3   ]  [QUIC(UDP+TLS1.3): 독립 스트림1 | 스트림2 | 스트림3]
-                                 └─ 빠진 데이터가 있는 스트림이 해당 바이트를 기다림
-
-프로토콜 스택: [HTTP/3] - [QUIC (TLS 1.3 내장)] - [UDP] - [IP]
-               [HTTP/2] - [TLS 1.3] - [TCP] - [IP]
-----
+.HTTP/2와 HTTP/3에서 손실의 영향이 달라지는 이유
+image::fig_book5_03_3.png[HTTP/2와 HTTP/3에서 손실의 영향이 달라지는 이유,width=100%,align="center"]
 
 QUIC의 4대 혁신은 두음 **연·홀·이·암**으로 외우시면 정확합니다.
 
 1. **연결 설정 단축**: 기존 ``TCP(1-RTT) + TLS(1~2RTT)``를 통합해 일반적인 새 연결은 약 **1 RTT** 뒤에 요청을 보낼 수 있습니다. 재연결에서 서버가 허용한 경우에만 **0-RTT** 조기 데이터를 사용합니다.
-2. **홀 블로킹 제거**: 서로 다른 스트림은 각자의 바이트 순서를 따릅니다. 한 패킷에 여러 스트림의 데이터가 실렸다면 해당 스트림이 함께 영향을 받고, 연결의 혼잡 제어도 공유합니다.
+2. **전송 계층의 스트림 간 홀 블로킹 완화**: 서로 다른 스트림은 각자의 바이트 순서를 따릅니다. 한 패킷에 여러 스트림의 데이터가 실렸다면 해당 스트림이 함께 영향을 받고, 연결의 혼잡 제어도 공유합니다.
 3. **연결 이동(Connection Migration)**: IP·포트 4-튜플 대신 **Connection ID**로 세션을 식별합니다. 와이파이에서 이동통신으로 바뀌어도 상대가 이동을 지원하고 새 경로를 검증할 수 있으면 연결을 이어갈 수 있습니다.
 4. **암호화 내장**: **TLS 1.3**이 선택 옵션이 아니라 QUIC 프레임에 기본 통합되어 헤더 메타데이터 노출을 최소화합니다.
 
@@ -150,7 +125,7 @@ QUIC의 4대 혁신은 두음 **연·홀·이·암**으로 외우시면 정확�
 | 항목 | HTTP/2 | HTTP/3 (QUIC, RFC 9114)
 
 | **전송 계층**
-| **TCP** (별도 TLS 1.3 계층 중첩)
+| **TCP**. HTTPS에서는 TCP와 HTTP/2 사이에 TLS가 있음
 | **UDP 위 QUIC** (TLS 1.3 핸드셰이크 통합)
 
 | **헤더 압축**
@@ -159,7 +134,7 @@ QUIC의 4대 혁신은 두음 **연·홀·이·암**으로 외우시면 정확�
 
 | **멀티플렉싱**
 | 단일 TCP 위 다중화 (**TCP HOL 잔존**)
-| **스트림 간 HOL Blocking 제거** (독립 복구)
+| 스트림별 순서와 복구. 같은 패킷에 들어 있던 스트림과 연결의 혼잡 제어는 함께 영향을 받을 수 있음
 
 | **연결 마이그레이션**
 | 미지원 (IP 변경 시 TCP 재수립 필요)
@@ -169,6 +144,8 @@ QUIC의 4대 혁신은 두음 **연·홀·이·암**으로 외우시면 정확�
 | 높음 (``TCP 443`` 표준 허용)
 | HTTPS는 일반적으로 UDP 443을 사용합니다. 사용할 수 없으면 TCP 기반 HTTP로 재시도할 수 있습니다.
 |===
+
+**같은 PDF 다운로드에서 손실을 비교해 보기.** PDF 스트림 A와 발급 상태를 표시하는 스트림 B가 같은 연결을 씁니다. HTTP/2에서는 A가 차지한 TCP 바이트 일부가 빠지면, 그 뒤의 B 바이트가 네트워크를 통해 도착했어도 TCP의 순서 전달이 복구될 때까지 HTTP/2가 받아 볼 수 없습니다. HTTP/3에서 손실 패킷에 A의 데이터만 있고 B의 데이터가 별도 패킷으로 정상 수신됐다면 B는 먼저 진행할 수 있습니다. 두 스트림의 데이터가 같은 패킷에 실렸다면 둘 다 영향을 받고, 한 연결의 전송 예산도 공유합니다. https://www.rfc-editor.org/rfc/rfc9000.html#section-13[RFC 9000의 패킷 손실과 스트림]
 
 ``Alt-Svc``는 서버가 HTTP/3 접속 경로를 알리는 방법입니다. UDP 경로가 열려 있지 않으면 클라이언트가 지원하는 TCP 기반 HTTP로 재시도할 수 있는지 확인합니다. https://www.rfc-editor.org/rfc/rfc9000.html[RFC 9000 QUIC] · https://www.rfc-editor.org/rfc/rfc9114.html[RFC 9114 HTTP/3]
 
@@ -185,21 +162,12 @@ QUIC의 4대 혁신은 두음 **연·홀·이·암**으로 외우시면 정확�
 
 TLS 1.2는 설정에 따라 현대적 AEAD와 임시 키 교환을 지원합니다. RFC 9325는 오래된 프로토콜과 취약한 선택지를 배제하는 배포 지침을 제공하고 TLS 1.3을 지원할 것을 권고합니다. TLS 1.2를 함께 운영할 때는 허용 프로토콜과 암호 스위트를 점검합니다. https://www.rfc-editor.org/rfc/rfc9325.html[RFC 9325 TLS 배포 지침]
 
-[source,text]
-----
-[ TLS 1.2 : 2-RTT 핸드셰이크 (인증서 평문 노출) ]
-  Client ──── ClientHello ─────────────────────────────────────▶ Server
-  Client ◀─── ServerHello + Cert + ServerHelloDone ───────────── Server
-  Client ──── ClientKeyExchange + ChangeCipherSpec + Finished ─▶ Server
-  Client ◀─── ChangeCipherSpec + Finished ────────────────────── Server
-
-[ TLS 1.3 : 1-RTT 핸드셰이크 (ServerHello 직후부터 암호화) ]
-  Client ──── ClientHello (+ key_share) ───────────────────────▶ Server
-  Client ◀─── ServerHello + [EncryptedExtensions+Cert+Finished]  Server
-  Client ──── [Finished] ──▶ 애플리케이션 데이터 즉시 전송 (PSK 재연결 0-RTT)
-----
+.TLS 1.2와 TLS 1.3의 전체 핸드셰이크 비교
+image::fig_book5_03_4.png[TLS 1.2와 TLS 1.3의 전체 핸드셰이크 비교,width=100%,align="center"]
 
 TLS 1.3의 3대 핵심 개선은 두음 **AEAD · 1RTT · PFS**로 정리됩니다.
+
+**왕복 횟수의 범위를 정하기.** RTT가 40 ms이고, TCP 연결은 이미 맺어졌으며, 세션 재개나 HelloRetryRequest가 없는 정상적인 신규 연결이라고 가정합니다. 그림의 일반적인 TLS 1.2 전체 협상 2 RTT는 약 **80 ms**, TLS 1.3의 1 RTT는 약 **40 ms**에 해당합니다. DNS 조회, 새 TCP 연결, 인증 처리 시간, 발급 서버 처리 시간은 이 계산에 포함되지 않습니다. https://www.rfc-editor.org/rfc/rfc8446.html[RFC 8446의 TLS 1.3 핸드셰이크]
 
 .TLS 1.2와 TLS 1.3 비교
 [cols="1,2,2",options="header"]
@@ -244,14 +212,8 @@ TLS 1.3의 3대 핵심 개선은 두음 **AEAD · 1RTT · PFS**로 정리됩니�
 
 일반 DNS 응답에는 데이터 출처를 암호학적으로 확인할 수 있는 서명이 없습니다. **DNSSEC** 검증 리졸버는 서명을 확인해 응답 데이터의 출처와 무결성을 검증합니다. 핵심 레코드 4종은 **키·알·디·엔**으로 기억합니다.
 
-[source,text]
-----
-[검증 리졸버에 설정된 루트 신뢰 앵커]
-   -> 루트 DNSKEY 검증
-   -> 루트가 서명한 .kr의 DS 확인 -> .kr DNSKEY 검증
-   -> .kr의 서명된 위임을 따라 권한 존의 DNSKEY 확인
-   -> 권한 존의 RRSIG로 요청한 레코드 집합 검증
-----
+.DNSSEC 검증 체인이 위임을 확인하는 순서
+image::fig_book5_03_5.png[DNSSEC 검증 체인이 위임을 확인하는 순서,width=100%,align="center"]
 
 * **DNSKEY**: ``RRSIG`` 서명을 검증할 네임서버 비대칭 공개키 레코드입니다.
 * **RRSIG**: RRset(리소스 레코드셋)에 대한 전자서명 값을 담은 레코드입니다.
@@ -298,12 +260,8 @@ DNS 해석이 끝나면 정적 리소스(CSS, 이미지, 안내 PDF)는 원본 �
 
 외부에 서비스 기능을 표준 인터페이스로 공개하는 **Open API**의 양대 구현 방식이 **SOAP**과 **REST**입니다.
 
-[source,text]
-----
-[ 외부 앱 / 타 기관 ] ──▶ [ API Gateway ] ──▶ [ SOAP 서비스 (XML·WSDL·금융/B2B) ]
-                           OAuth2.0 · JWT      [ REST 서비스 (JSON·URI·공공포털) ]
-                           Rate Limit · WAF
-----
+.API 게이트웨이와 두 종류의 서비스 인터페이스
+image::fig_book5_03_6.png[API 게이트웨이와 두 종류의 서비스 인터페이스,width=100%,align="center"]
 
 .SOAP와 REST 비교
 [cols="1,2,2",options="header"]
@@ -333,15 +291,8 @@ REST 아키텍처의 **6대 제약**은 두음 **클·무·캐·계·균·코**(
 
 공공 포털에서 국회 생중계, 재난 알림 영상, 비대면 화상 민원 상담을 제공하려면 허용 지연 시간과 전송 계층(**티·유**)에 맞는 스트리밍 프로토콜을 골라야 합니다.
 
-[source,text]
-----
-[ 인코더/OBS ] ──RTMP 또는 SRT(인제스트)──▶ [ 스트리밍 서버 (트랜스코딩: 1080p/720p/480p) ]
-                                                        │
-                                                        ▼
-[ 시청자 단말 ] ◀──HLS(.m3u8) / DASH(.mpd)─── [ CDN (대규모 배포, ABR 품질 자동 전환) ]
-
-[ 화상 민원 상담 ]  [ 시민 ] ◀─── WebRTC (P2P, UDP/SRTP, 200ms 미만) ───▶ [ 담당관 ]
-----
+.대규모 방송과 양방향 상담의 데이터 전달 방식
+image::fig_book5_03_7.png[대규모 방송과 양방향 상담의 데이터 전달 방식,width=100%,align="center"]
 
 .주요 멀티미디어 스트리밍 프로토콜 비교
 [cols="1,1,1,2",options="header"]
