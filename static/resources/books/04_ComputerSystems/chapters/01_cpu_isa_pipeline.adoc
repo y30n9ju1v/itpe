@@ -412,3 +412,14 @@ image::fig_book4_01_7.png[시스템 버스 중재에서 요청과 승인의 경�
 2. **레지스터·ISA·파이프라인**: ``CMP`` 명령어가 ``C``/``V`` 플래그를 다루는 차이, ``RISC-V`` 고정 길이 ``Load/Store`` 구조가 파이프라인 효율을 높이는 이유, 3대 해저드(``구·데·제``)의 대표 해법은 무엇입니까?
 3. **멀티코어와 버스**: 폴락의 법칙이 멀티코어 전환의 근거가 되는 이유와, 집중식 버스 중재(``데·폴·독``)에서 기아 문제를 완화하는 정책은 무엇입니까?
 ****
+
+[.practice]
+.종합 연습 04–01 · 파이프라인
+****
+*문제*　이상적인 5단 파이프라인이 명령 20개를 실행한다. 데이터 대기로 총 3사이클이 추가된다면?
+
+*채점 기준*　채우기와 배출을 포함해 5 + 20 − 1 = 24사이클이다. 대기를 더하면 27사이클이다. 인접 명령의 결과 의존성과 전달 가능 시점을 확인한다.
+
+*관련 기출*　https://y30n9ju1v.github.io/itpe/docs/past-exams/04_computersystems/02_hardwaresystems/01_hw_design_operation/pipeline-hazard/[파이프라인 해저드 (Pipeline Hazard)] (컴시응 135회) +
+*백지 복습*　https://y30n9ju1v.github.io/itpe/docs/anchor-notes/04_computersystems/#04_ComputerSystems_pipeline-hazard[앵커노트 39 · 파이프라인 및 해저드] · https://y30n9ju1v.github.io/itpe/docs/subnotes/04_computersystems/pipeline-hazard/[서브노트]
+****

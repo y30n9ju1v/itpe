@@ -314,3 +314,14 @@ image::fig_esg_data_value_chain_dx_map.jpg[온실가스 배출 범위(Scope 1·2
 2. **AI 윤리·CAT 두음**: 2026 AI 윤리원칙(``존·공·지 / 인·프·공·책·안·신·투``)과 CAT 2.0(``안·강·공·투·프``, ``준·시·결·유``) 및 국제표준 3종(``23894·42001·38507``)을 정확히 짝지을 수 있습니까?
 3. **ESG·전환 도구**: ``Scope 1·2·3`` 경계, ``BPR(급·전·핵)`` vs ``PI(점·부·지)``, ``TAM-SAM-SOM`` vs ``TAM(PU/PEOU)``의 차이를 한 줄씩 구분할 수 있습니까?
 ****
+
+[.practice]
+.종합 연습 01–08 · AI 거버넌스
+****
+*문제*　자동 분류가 특정 집단의 신청을 자주 반려한다. 재개 조건을 제시하라.
+
+*채점 기준*　자동 반려를 중지하고 담당자가 재심한다. 집단별 오반려율과 표본 규모를 확인하고 책임자가 개선 결과와 이의신청 절차를 승인한 뒤 재개한다.
+
+*관련 기출*　https://y30n9ju1v.github.io/itpe/docs/past-exams/01_infostrategy/03_ai_ethics/ai-governance/[AI 거버넌스 (AI Governance)] (정보관리 137회) +
+*백지 복습*　https://y30n9ju1v.github.io/itpe/docs/anchor-notes/01_infostrategy/#01_InfoStrategy_ai-ethics-governance-legal__2[앵커노트 01 · AI 거버넌스 · 법적·기술적 이슈] · https://y30n9ju1v.github.io/itpe/docs/subnotes/01_infostrategy/ai-ethics-governance-legal/[서브노트]
+****

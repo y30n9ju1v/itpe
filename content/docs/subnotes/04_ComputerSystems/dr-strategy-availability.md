@@ -7,24 +7,24 @@ past_exam_refs: ["PECS 140회 (five-nines-availability)", "PEIM 140회 (rto-rpo)
 core_topic_refs: ["mgmt/topic10-1"]
 source_status: "기출+핵토 통합"
 priority: "A"
-verified_at: "2026-12-13"
+verified_at: "2027-01-02"
 weight: 1
 ---
 
 # [A] 재해복구 전략과 고가용성 목표지표 (DR Strategy, RTO/RPO, Five Nines) 서브노트
 
 > **두음 머리에 박기 🧠**
-> - **P·W·A / 글·분·충** (DR: **P**ilot Light·**W**arm Standby·**A**ctive-Active / 멀티리전: **글**로벌LB·**분**산DB·**충**돌해결)
-> - **단·연·소·네** (위협: **단**일장애점(SPOF)·**연**쇄장애·**소**프트웨어·**네**트워크파티션)
+> - **RTO·RPO** — 복구까지의 목표 시간·복원할 데이터의 목표 시점
+> - **P·W·A** — Pilot Light·Warm Standby·Active-Active
 
 ---
 
 | 항목 | 내용 |
 | :--- | :--- |
-| **토픽명** | **재해복구 전략(DR), RTO/RPO, Five Nines** |
-| **정의** | **RTO/RPO** 기준 DR 전략(Pilot·Warm·Active-Active), **FTS·HA**, 연 5.26분(99.999%) **Five Nines** 고가용성 체계이다. |
-| **키워드** | RTO/RPO, Pilot/Warm/Active-Active, FTS/HA, Five Nines, CRDT/LWW |
-| **개념도** | `[Backup] → [Pilot Light] → [Warm Standby] → [Active-Active]` (`A=MTTF/(MTTF+MTTR)`, `99.999%=5.26m/년`) |
-| **구성요소** | 1. **RTO/RPO·FTS/HA**: 복구시간·손실시점, FTS(HW 무중단) vs HA(신속 Failover)<br>2. **DR 3전략(P·W·A)**: Pilot(DB 최소) / Warm(축소 상시) / Active-Active(양방향, near-zero)<br>3. **멀티리전(글·분·충)**: 글로벌 LB(Anycast), 분산DB(Spanner/CockroachDB), LWW/CRDT<br>4. **위협(단·연·소·네)**: 계층 이중화 + Split-brain·연쇄장애를 카오스엔지니어링 검증 |
-| **비교** | **Pilot / Warm Standby**: 핵심DB·축소 대기 / RTO 수분~수시간 / 비용 낮음~중<br><br>**Active-Active**: 양방향 동시 수신 / near-zero 목표 / 비용 최고 |
-| **차별화** | 1. **[실무 패턴] Tier별 차등 DR**: 결제=Active-Active, 일반=Warm/Pilot로 과잉투자 방지<br>2. **[실무 패턴] 카오스 DR 훈련**: 서킷브레이커·장애주입으로 실측 RTO 검증 |
+| **토픽명** | **재해복구 전략(DR)과 고가용성(HA)** |
+| **정의** | 재해복구는 업무 영향 분석에서 정한 시간 안에 서비스를 복구하고 허용된 데이터 손실 범위를 지키기 위한 체계다. 고가용성은 장애 시에도 서비스를 계속 제공할 수 있도록 구성하는 설계 목표다. |
+| **키워드** | BIA, RTO, RPO, 장애 전환, Five Nines |
+| **개념도** | `[업무별 손실 허용치] → [복제·대기 자원 결정] → [전환·복귀·정합성 검증]` |
+| **구성요소** | 1. **Pilot Light** — 핵심 자원 상시 유지, 재해 시 확장<br>2. **Warm Standby** — 축소 운영 환경 대기<br>3. **Active-Active** — 복수 환경 동시 서비스, 충돌 조정 필요 |
+| **비교** | **RTO** — 장애부터 서비스 복구까지의 목표<br>**RPO** — 장애 직전 어느 시점까지 데이터를 복원할지 정한 목표 |
+| **차별화** | [답안 제언] 365일 시간 가용성 99.999%의 중단 예산은 525,600분 × 0.00001 = 5.256분. 개별 재해의 복구 목표와 분리 |

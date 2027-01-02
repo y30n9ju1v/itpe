@@ -9,7 +9,7 @@ title: "소프트웨어공학"
 
 | 번호 | 등급 | 토픽명 | 정의 |
 | :---: | :---: | :--- | :--- |
-| 1 | **A** | [AI 생성 코드·오픈웨이트 모델의 오픈소스 라이선스 리스크]({{< relref "/docs/subnotes/02_SoftwareEngineering/ai-generated-code-license-risk" >}}) | 생성형 AI 학습 코드 기반 생성이나 오픈웨이트 모델 활용 시, 원본 오픈소스 라이선스 의무(고지·소스 공개)의 승계 불명확으로 발생하는 컴플라이언스 리스크다. |
+| 1 | **A** | [AI 생성 코드·오픈웨이트 모델의 오픈소스 라이선스 리스크]({{< relref "/docs/subnotes/02_SoftwareEngineering/ai-generated-code-license-risk" >}}) | AI 생성 코드와 공개 가중치를 사용하는 프로젝트에서 출처와 버전별 이용 조건을 파악하고, 수정·서비스 제공·재배포 시 적용되는 고지 및 공개 의무를 각각 확인하는 관리 활동이다. |
 | 2 | **A** | [AI 소프트웨어 품질 보증 테스트 기법]({{< relref "/docs/subnotes/02_SoftwareEngineering/ai-sw-testing" >}}) | 확률적 특성으로 기존 오라클 적용이 어려운 AI SW를 위해 메타모픽 테스트, 뉴런 커버리지(DeepGauge), 적대적 강건성 검증(안전반경·형식검증)을 적용하는 특화 테스트 기법이다. |
 | 3 | **A** | [CI/CD (지속적 통합/지속적 배포)]({{< relref "/docs/subnotes/02_SoftwareEngineering/ci-cd" >}}) | 코드 변경을 짧은 주기로 통합·검증하는 **CI(지속적 통합)**와 운영 환경까지 신속·안전하게 전달·배포하는 **CD(지속적 전달·배포)**로 구성된 DevOps 자동화 파이프라인이다. |
 | 4 | **A** | [DevSecOps와 소프트웨어 보안 품질]({{< relref "/docs/subnotes/02_SoftwareEngineering/devsecops-security-quality" >}}) | Shift Left 원칙으로 파이프라인 초기부터 보안 검사를 자동화하는 DevSecOps를 통해 ISO/IEC 25010 보안성(기·무·부·책·인)을 내재화하는 체계다. |
@@ -37,13 +37,13 @@ title: "소프트웨어공학"
 | 26 | B | [소프트웨어 설계 원리 (추상화, 정보은닉, 단계적분해, 모듈화)]({{< relref "/docs/subnotes/02_SoftwareEngineering/information-hiding" >}}) | 소프트웨어 복잡성을 관리하는 4대 설계 원칙으로, **추상화**, Parnas(1972)가 제안해 내부 구현을 은폐하는 **정보은닉**, **단계적 분해**, **모듈화**가 유기적으로 연결되어 유지보수성과 재사용성의 기반이 된다. |
 | 27 | B | [소프트웨어 테일러링]({{< relref "/docs/subnotes/02_SoftwareEngineering/sw-tailoring" >}}) | 조직의 표준 소프트웨어 개발 방법론과 프로세스를 개별 프로젝트의 규모·위험도·기술 특성·일정에 맞게 추가·삭제·수정해 최적화하는 맞춤형 프로세스 조정 활동이다. |
 | 28 | B | [소프트웨어 품질보증(SQA)과 인스펙션]({{< relref "/docs/subnotes/02_SoftwareEngineering/sw-quality-assurance-inspection" >}}) | **SQA**는 개발 프로세스와 산출물이 품질 기준을 충족하는지 체계적으로 확인하는 활동이다. 핵심 정적 검토 기법인 **인스펙션**은 산출물을 구조화된 절차로 검토해 테스트 단계 대비 1/10 비용으로 결함을 조기 제거한다. |
-| 29 | B | [소프트웨어 품질성능 평가시험 (GS인증)]({{< relref "/docs/subnotes/02_SoftwareEngineering/sw-quality-performance-test" >}}) | 소프트웨어의 기능·비기능 품질 요구 충족 여부를 **ISO/IEC 25010(SQuaRE)** 국제표준 모델로 시험·인증하는 제도이다. 국내 TTA의 **GS인증**이 대표적이며 공공 SW 조달의 품질보증에 활용된다. |
+| 29 | B | [GS인증과 상용 소프트웨어 품질성능 평가시험(BMT)]({{< relref "/docs/subnotes/02_SoftwareEngineering/sw-quality-performance-test" >}}) | GS인증은 지정된 인증기관이 소프트웨어 제품을 시험해 품질 기준 충족 여부를 인증하는 제도다. 상용 소프트웨어 품질성능 평가시험은 발주기관이 구매 목적과 환경에 적합한 제품을 비교하는 절차다. |
 | 30 | B | [소프트웨어 프로세스(SP) 품질인증]({{< relref "/docs/subnotes/02_SoftwareEngineering/sp-software-process-quality" >}}) | 소프트웨어 진흥법에 근거해 조직의 개발·관리 프로세스 역량 수준을 공인 기준(CMMI·SPICE)으로 평가하고 등급을 부여하는 국내 프로세스 품질인증 제도이다. |
 | 31 | B | [슈퍼앱(Super App)과 미니앱(Mini App) 아키텍처]({{< relref "/docs/subnotes/02_SoftwareEngineering/super-app-mini-app" >}}) | 메신저·결제 등 핵심 기반 앱 위에 다양한 독립 서비스(미니앱)를 동적 탑재해, 사용자가 단일 앱에서 금융·쇼핑·교통 등 일상 서비스를 원스톱으로 이용하게 하는 통합 플랫폼 아키텍처이다. |
 | 32 | B | [오픈소스 라이선스 정책 변경과 SBOM 공급망 관리]({{< relref "/docs/subnotes/02_SoftwareEngineering/opensource-license-sbom" >}}) | 클라우드 무임승차 문제로 Redis·MongoDB 등이 개방형에서 준폐쇄형(**SSPL·BSL**)으로 전환되면서, SW 구성요소·라이선스·취약점을 기계 판독 형식으로 관리하는 **SBOM**이 공급망 보안의 핵심 수단으로 활용된다. |
 | 33 | B | [요구사항 공학]({{< relref "/docs/subnotes/02_SoftwareEngineering/requirements-engineering" >}}) | 소프트웨어 생명주기(SDLC) 전 과정에서 이해관계자의 요구사항을 체계적으로 **도출·분석·명세·검증(도·분·명·검)**하고, 변경사항을 **추적·통제(협·기·추·변)**하는 시스템 엔지니어링 활동이다. |
 | 34 | B | [코드 리팩토링 및 코드 악취]({{< relref "/docs/subnotes/02_SoftwareEngineering/sw-refactoring-badsmells" >}}) | 외부 기능 동작은 그대로 유지하면서 내부 가독성과 구조를 개선하는 **리팩토링**과, 결합도 증가·응집도 저하 등 리팩토링이 필요한 신호를 탐지해 통제하는 **코드 악취(중·대·발·산)** 관리 기술이다. |
-| 35 | C | [MCDC & 커버리지]({{< relref "/docs/subnotes/02_SoftwareEngineering/mcdc-coverage" >}}) | 복합 조건식 내 각 개별 조건이 다른 조건의 영향 없이 **전체 결정 결과에 독립적으로 영향을 미치는 경로**를 검증하는 고신뢰성 화이트박스 커버리지 기법이다. |
+| 35 | C | [MC/DC와 테스트 커버리지]({{< relref "/docs/subnotes/02_SoftwareEngineering/mcdc-coverage" >}}) | 복합 결정식에서 개별 조건이 결정 결과에 독립적으로 영향을 줄 수 있음을 테스트 쌍으로 확인하는 구조적 커버리지 기준이다. 필요한 사례 수는 조건 간 의존성, 실행 가능 조합과 적용 기준에 따라 달라진다. |
 | 36 | C | [McCabe 순환 복잡도]({{< relref "/docs/subnotes/02_SoftwareEngineering/mccabe-complexity" >}}) | 프로그램의 제어흐름그래프(CFG) 위상 구조를 분석해 선형 독립 경로 수($V(G)=E-N+2$, 단일 모듈 $P=1$ 기준; 일반식 $E-N+2P$)를 산출함으로써, 모듈의 논리적 복잡도와 최소 테스트 케이스 수를 정량 측정하는 정적 품질 메트릭이다. |
 | 37 | C | [SIL과 HIL 테스팅]({{< relref "/docs/subnotes/02_SoftwareEngineering/sil-hil-testing" >}}) | 임베디드·실시간 제어시스템에서 V-모델 통합·시스템 테스트를 수행하는 시뮬레이션 검증 기법이다. **SIL**은 SW와 가상환경 모델을 PC에서 함께 실행하고, **HIL**은 실제 ECU를 실시간 시뮬레이터에 연결해 검증한다. |
 | 38 | C | [UML 및 디자인 패턴]({{< relref "/docs/subnotes/02_SoftwareEngineering/uml-design-pattern" >}}) | 고품질 객체지향 설계를 위한 **5대 원칙(SOLID)**, 시스템 구조와 동적 행위를 시각화하는 표준 모델링 언어 **UML**, 반복되는 설계 문제를 해결하는 **GoF 디자인 패턴(생·구·행)**을 아우르는 종합 설계 기술이다. |

@@ -1,7 +1,7 @@
 = 1개의 공공 IT 사업으로 꿰는 정보전략 및 관리
 :subtitle: 개발자 언어로 번역해 기획·발주·수행·감리·운영·재해·AI·통계까지 한 번에 이해하는 기술사 해설서
 :author: ITPE Notes
-:revdate: 2027-01-01
+:revdate: 2027-01-02
 :lang: ko
 :doctype: book
 :toc: macro

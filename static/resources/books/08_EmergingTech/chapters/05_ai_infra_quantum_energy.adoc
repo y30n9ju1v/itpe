@@ -175,3 +175,14 @@ VPP 통합 AI 아키텍처의 실시간성과 정확성을 확보하기 위해 �
 | 5.3 QML·뉴로모픽 | 중·얽·간 / 수·누·임·스 / 폰·뉴 | NISQ 하이브리드 VQC 선별 적용, SNN·이벤트 카메라 초저전력
 | 5.4 VPP AI 최적화 | 에·환·상·행·보·정 / S·A·P·R·γ / 집·결·갱 | 시계열→GNN→RL 폐루프, 위상인식 제어, 드리프트 대응 MLOps
 |===
+
+[.practice]
+.종합 연습 08–05 · 분산학습
+****
+*문제*　GPU 1개에서 80분 걸리던 같은 학습이 4개에서 25분 걸렸다. 가속과 효율을 계산하라.
+
+*채점 기준*　가속비는 80/25 = 3.2배, 병렬 효율은 3.2/4 = 80%다. 입력 대기와 동기화 시간을 분리하고 동일 품질에 도달했는지 확인한다.
+
+*관련 기출*　https://y30n9ju1v.github.io/itpe/docs/past-exams/08_emergingtech/01_ai_iot_cloud/multi-gpu-training/[딥러닝 멀티 GPU 기술] (정보관리 134회 · 컴시응 140회) +
+*백지 복습*　https://y30n9ju1v.github.io/itpe/docs/anchor-notes/08_emergingtech/#08_EmergingTech_ai-hardware-gpu-tpu-multigpu__2[앵커노트 12 · 멀티 GPU 분산학습 (DP·MP·PP·TP)] · https://y30n9ju1v.github.io/itpe/docs/subnotes/08_emergingtech/ai-hardware-gpu-tpu-multigpu/[서브노트]
+****

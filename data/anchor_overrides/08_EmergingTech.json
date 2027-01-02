@@ -40,13 +40,26 @@
       "definition": "정서 AI는 표정·음성·텍스트·생체신호 등으로 사람의 정서 상태를 추정하고 상호작용을 조정하는 기술이다."
     },
     "08_EmergingTech_aiaas-public-saas-guideline": {
-      "diagram": "[기관 데이터·AI 수요]  →  [AIaaS·SaaS·보안등급 선택]  →  [신속 도입·책임 통제]"
+      "diagram": "[기관 데이터·AI 수요]  →  [AIaaS·SaaS·보안등급 선택]  →  [신속 도입·책임 통제]",
+      "definition": "AIaaS는 모델이나 학습·추론 기능을 서비스로 제공한다. 공공 SaaS 도입 시에는 데이터 처리 범위와 운영 책임을 확인한다.",
+      "keywords": [
+        "모델 API",
+        "학습·추론 플랫폼",
+        "서비스 수준·종료 조건"
+      ]
     },
     "08_EmergingTech_it-regulations-policies": {
-      "diagram": "[데이터·SW 사업활동]  →  [개인정보보호법·SW진흥법 통제]  →  [활용·권리·공정경쟁]"
+      "diagram": "[데이터·SW 사업활동]  →  [개인정보보호법·SW진흥법 통제]  →  [활용·권리·공정경쟁]",
+      "definition": "공공 IT 사업에서는 데이터 처리 목적에 따라 개인정보 보호 요건을, 사업 유형에 따라 발주·계약 및 시장 영향 기준을 확인한다.",
+      "keywords": [
+        "개인정보 보호법",
+        "소프트웨어 진흥법",
+        "SW 영향평가"
+      ]
     },
     "08_EmergingTech_opc-ua-industrial-protocol": {
-      "diagram": "[센서·PLC·SCADA·MES]  →  [OPC UA 정보모델·보안통신]  →  [벤더중립 수직·수평통합]"
+      "diagram": "[센서·PLC·SCADA·MES]  →  [OPC UA 정보모델·보안통신]  →  [벤더중립 수직·수평통합]",
+      "definition": "OPC UA는 산업 장비와 시스템이 공통 정보 모델과 통신 서비스를 통해 데이터를 교환하도록 하는 플랫폼 독립 표준이다."
     },
     "08_EmergingTech_digital-therapeutics": {
       "diagram": "[질환·임상근거]  →  [DTx SW 개발·임상·허가]  →  [예방·관리·치료]"
@@ -55,25 +68,46 @@
       "diagram": "[AI 탐색·고차원 문제]  →  [MCTS·차원의 저주·모라벡 역설]  →  [ANI 한계·AGI 과제]"
     },
     "08_EmergingTech_blockchain-consensus": {
-      "diagram": "[분산 노드·거래]  →  [PoW·PoS·BFT 합의]  →  [일관 원장·트릴레마]"
+      "diagram": "[분산 노드·거래]  →  [PoW·PoS·BFT 합의]  →  [일관 원장·트릴레마]",
+      "definition": "분산 합의는 여러 노드가 공유 기록의 순서와 유효성에 합의하는 절차로, 참여 조건과 장애 가정에 따라 방식이 달라진다.",
+      "keywords": [
+        "작업증명·지분증명",
+        "PBFT",
+        "참여 조건·장애 가정"
+      ]
     },
     "08_EmergingTech_large-scale-ai-public-sector": {
-      "diagram": "[공공 데이터·업무 수요]  →  [LLM·RAG·보안 아키텍처]  →  [PoC·도입·모니터링]"
+      "diagram": "[외부 API·자체 배포] + [RAG·미세조정] + [질의응답·절차·에이전트]",
+      "definition": "공공 LLM 도입은 업무와 데이터의 민감도를 기준으로 모델 배포 위치, 근거 보완 방법, 도구 실행 권한을 각각 결정하는 과정이다.",
+      "keywords": [
+        "데이터 처리 경계",
+        "인용 정확도",
+        "도구 승인"
+      ]
     },
     "08_EmergingTech_cloud-service-model-multicloud": {
       "diagram": "[업무·책임 요구]  →  [IaaS·PaaS·SaaS·FaaS / MultiCloud]  →  [민첩성·가용성·Lock-in 통제]"
     },
     "08_EmergingTech_physical-ai-vla": {
-      "diagram": "[Vision·Language·센서]  →  [VLA·World Model 판단]  →  [로봇 Action·환경 피드백]"
+      "diagram": "[Vision·Language·센서]  →  [VLA·World Model 판단]  →  [로봇 Action·환경 피드백]",
+      "definition": "피지컬 AI는 센서로 환경을 인식하고 행동을 결정한 뒤 그 결과를 다시 관측해 물리적 작업을 수행하는 시스템이다."
     },
     "08_EmergingTech_public-cloud-procurement-safety-review": {
-      "diagram": "[공공 클라우드 수요]  →  [CSAP·안전성검토·전문계약]  →  [신속조달·사후점검]"
+      "diagram": "[공공 클라우드 수요]  →  [CSAP·안전성검토·전문계약]  →  [신속조달·사후점검]",
+      "definition": "공공 클라우드 조달은 서비스 인증 범위와 기관의 안전성 검토 요건을 확인한 뒤 적합한 계약 방식과 운영 조건을 정하는 절차다.",
+      "keywords": [
+        "서비스 인증 범위",
+        "도입 기관 안전성 검토",
+        "디지털서비스 전문계약"
+      ]
     },
     "08_EmergingTech_national-ai-computing-center": {
-      "diagram": "[정부 정책·민간 투자]  →  [GPU·AI반도체·DC 공동 인프라]  →  [산업지원·Sovereign AI]"
+      "diagram": "[정부 정책·민간 투자]  →  [GPU·AI반도체·DC 공동 인프라]  →  [산업지원·Sovereign AI]",
+      "definition": "국가AI컴퓨팅센터는 대규모 연산 자원을 구축해 산학연의 AI 개발과 연구에 필요한 컴퓨팅 자원을 제공하는 공동 인프라다."
     },
     "08_EmergingTech_smart-city-data-sustainability": {
-      "diagram": "[도시·공공 데이터]  →  [거버넌스·공유·스마트 인프라]  →  [환경·사회·운영 지속가능성]"
+      "diagram": "[도시·공공 데이터]  →  [거버넌스·공유·스마트 인프라]  →  [환경·사회·운영 지속가능성]",
+      "definition": "스마트시티 데이터 거버넌스는 도시 데이터의 수집·공유·활용에 관한 책임과 품질·접근 기준을 정해 여러 기관의 협업을 지원한다."
     },
     "08_EmergingTech_neural-network-training-fundamentals": {
       "diagram": "[입력·예측·정답]  →  [손실함수·역전파·경사하강]  →  [가중치 갱신·성능 향상]"
@@ -82,40 +116,94 @@
       "diagram": "[복잡 ML·저전력 요구]  →  [QML 양자회로 / SNN 스파이크]  →  [가속·에너지효율]"
     },
     "08_EmergingTech_word-embedding-tfidf-word2vec": {
-      "diagram": "[말뭉치·단어]  →  [TF-IDF / Word2Vec 학습]  →  [희소·밀집 벡터표현]"
+      "diagram": "[말뭉치] → [통계 가중치: TF-IDF] ↔ [문맥 기반 임베딩: Word2Vec]",
+      "definition": "TF-IDF는 문서 안의 단어 빈도와 문서 집합에서의 희소성을 가중하고, Word2Vec은 주변 단어와의 관계를 밀집 벡터로 학습한다.",
+      "title": "단어 표현 비교 (TF-IDF, Word2Vec)"
     },
     "08_EmergingTech_ip-rights-sw-impact-assessment": {
-      "diagram": "[창작물·공공 SW 사업]  →  [지식재산권 / SW영향평가]  →  [권리보호·시장영향 통제]"
+      "diagram": "[창작물·공공 SW 사업]  →  [지식재산권 / SW영향평가]  →  [권리보호·시장영향 통제]",
+      "definition": "지식재산권은 창작물·발명 등의 권리를 보호한다. 공공 SW 영향평가는 사업이 민간 시장에 미치는 영향을 사전에 검토한다.",
+      "keywords": [
+        "저작권",
+        "산업재산권",
+        "민간 서비스 대체 가능성"
+      ]
     },
     "08_EmergingTech_digitaltwin-edge": {
-      "diagram": "[물리 센서·IoT]  →  [Edge 처리·Digital Twin 시뮬레이션]  →  [예측·최적제어]"
+      "diagram": "[물리 센서·IoT]  →  [Edge 처리·Digital Twin 시뮬레이션]  →  [예측·최적제어]",
+      "definition": "디지털 트윈은 실제 자산과 가상 모델을 데이터로 연결해 상태를 분석·예측한다. 메타버스는 이를 가상 공간에서 함께 볼 수 있게 한다."
     },
     "08_EmergingTech_plm-to-llm-training": {
-      "diagram": "[대규모 비라벨 텍스트]  →  [Pretrain·SFT·RLHF]  →  [정렬된 범용 LLM]"
+      "diagram": "[대규모 비라벨 텍스트]  →  [Pretrain·SFT·RLHF]  →  [정렬된 범용 LLM]",
+      "definition": "사전학습 언어 모델은 대규모 텍스트에서 언어 패턴을 학습한다. 이후 지도 미세조정과 선호도 학습으로 응답 행동을 조정할 수 있다."
     },
     "08_EmergingTech_vpp-ai-optimization-rl-gnn-timeseries": {
       "diagram": "[전력·기상·계통 데이터]  →  [시계열 예측·GNN·RL]  →  [VPP 수급·비용 최적화]"
     },
     "08_EmergingTech_machine-unlearning": {
-      "diagram": "[삭제요청 데이터 Df]  →  [Exact·Approximate Unlearning]  →  [영향 제거 모델 M′]"
+      "diagram": "[삭제요청 데이터 Df]  →  [Exact·Approximate Unlearning]  →  [영향 제거 모델 M′]",
+      "definition": "머신 언러닝은 학습 데이터 중 지정된 부분의 영향을 모델에서 제거하거나 줄이고, 제거 효과와 잔여 성능을 검증하는 기술이다."
     },
     "08_EmergingTech_llm-rag-technology": {
-      "diagram": "[질의·문서 Corpus]  →  [Embedding·Vector 검색·LLM]  →  [근거 기반 답변]"
+      "diagram": "[질의·문서 Corpus]  →  [Embedding·Vector 검색·LLM]  →  [근거 기반 답변]",
+      "definition": "LLM은 학습한 패턴을 바탕으로 문장을 생성한다. RAG는 질의와 관련된 외부 자료를 검색해 생성 시 근거로 제공한다.",
+      "keywords": [
+        "언어 모델",
+        "근거 검색",
+        "인용·사실 검증"
+      ]
     },
     "08_EmergingTech_public-mydata-utilization": {
-      "diagram": "[정보주체 전송요구]  →  [공공데이터·표준 API·인증]  →  [본인·제3자 서비스]"
+      "diagram": "[본인 확인·제공 요구] → [대상 정보·수신자 확인] → [제공·이력 관리]",
+      "definition": "공공 마이데이터는 정보주체의 요청에 따라 행정기관 등이 보유한 본인 행정정보를 법정 범위에서 제공하는 제도다.",
+      "keywords": [
+        "전자정부법 제43조의2",
+        "본인정보 제공요구권",
+        "제공 범위·철회"
+      ]
     },
     "08_EmergingTech_cloudnative-serverless": {
-      "diagram": "[Microservice·Container·Event]  →  [Cloud Native·FaaS/BaaS]  →  [자동확장·민첩배포]"
+      "diagram": "[Microservice·Container·Event]  →  [Cloud Native·FaaS/BaaS]  →  [자동확장·민첩배포]",
+      "definition": "클라우드 네이티브는 자동화와 독립 배포를 활용한 설계·운영 방식이다. 서버리스는 실행 자원 관리를 제공자에게 위임하는 모델이다."
     },
     "08_EmergingTech_ai-impact-assessment": {
-      "definition": "AI 영향평가는 도입과 운영 과정에서 기본권·안전·편향 위험을 식별하고 완화하는 평가 절차다.",
+      "definition": "AI 영향평가는 기본권에 미치는 영향을 식별하고 완화책을 정하는 절차다. 인공지능기본법 제35조는 고영향 AI의 사전 평가 노력을 규정한다.",
       "diagram": "[대상 판별·준비] → [위험 식별·분석·완화] → [보고·모니터링·재평가]",
       "keywords": [
         "대상 판별",
         "위험 분석·완화",
         "보고·재평가"
       ]
+    },
+    "08_EmergingTech_ambient-computing": {
+      "definition": "앰비언트 컴퓨팅은 주변 센서와 장치가 사용자의 상황을 파악해 명시적 조작을 줄이면서 필요한 서비스를 제공하는 방식이다."
+    },
+    "08_EmergingTech_lstm-gru": {
+      "definition": "LSTM은 셀 상태와 입력·망각·출력 게이트로, GRU는 갱신·리셋 게이트로 순환 신경망에서 전달할 기억을 조절한다."
+    },
+    "08_EmergingTech_rpa-hyperautomation": {
+      "definition": "RPA는 반복적인 규칙 기반 작업을 자동화한다. 하이퍼오토메이션은 프로세스 분석과 AI 등을 결합해 업무 전반으로 범위를 넓힌다."
+    },
+    "08_EmergingTech_dark-factory": {
+      "definition": "다크 팩토리는 로봇·센서·자동 제어를 통합해 상시 현장 인력 없이 생산할 수 있도록 설계한 공장이다."
+    },
+    "08_EmergingTech_web3-decentralized-web": {
+      "definition": "Web3는 분산원장과 스마트 계약 등을 활용해 디지털 자산과 서비스 운영에 사용자의 직접 참여를 확대하려는 웹 모델이다."
+    },
+    "08_EmergingTech_ai-datacenter-special-act": {
+      "definition": "인공지능 데이터센터 산업 진흥에 관한 특별법은 인허가 일괄처리 신청과 요건별 지원 근거를 두며 2027년 3월 10일 시행 예정이다.",
+      "diagram": "[시행 예정 특별법]  →  [관계기관 협의·복합 인허가]  →  [구축 절차 지원]",
+      "keywords": [
+        "추진체계",
+        "복합 인허가 일괄처리",
+        "전력계통영향평가 특례"
+      ]
+    },
+    "08_EmergingTech_large-sw-proposal-evaluation": {
+      "definition": "대형 SW 사업 전문평가는 전문 평가위원이 제안 내용을 심층 검토해 기술 수행 역량을 평가하는 절차다. 적용 여부는 해당 공고에서 확인한다."
+    },
+    "08_EmergingTech_hyperparameter-tuning-bayesian-optimization": {
+      "definition": "파라미터는 학습으로 추정하는 값이고, 하이퍼파라미터는 학습 절차와 구조를 정하는 설정으로 검증 결과에 따라 조정한다."
     }
   }
 }

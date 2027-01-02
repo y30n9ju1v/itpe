@@ -305,3 +305,14 @@ image::fig_book2_chaos_engineering_loop.jpg[카오스 엔지니어링 4단계 �
 2. 무중단 배포 **롤·블·카**(그리고 Shadow·Feature Flag)의 자원·롤백 차이와, 신·구 버전 공존 시 DB 스키마 **확·이·축** 전략이 왜 필수인지 구분해 적을 수 있습니다.
 3. 월 100만 건에서 성공률 SLO가 99.9%일 때 허용 실패 건수를 계산하고, 시간 기반 가용성의 오류 예산과 단위가 다른 이유를 설명할 수 있습니까? 장애가 나면 **Metrics → Traces → Logs**로 어떤 순서로 확인합니까?
 ****
+
+[.practice]
+.종합 연습 02–05 · SLO·배포
+****
+*문제*　월 20만 요청, 성공 목표 99.9%, 현재 실패 175건이다. 추가 실패 40건이 예상되는 배포를 평가하라.
+
+*채점 기준*　허용 실패는 200건, 잔여량은 25건이다. 예상치는 15건 초과다. 배포를 보류하거나 노출 범위를 줄이고 중단 기준을 둔다.
+
+*관련 기출*　https://y30n9ju1v.github.io/itpe/docs/past-exams/02_softwareengineering/05_sw_quality/slo-error-budget/[SLO와 에러 버짓 (Service Level Objective & Error Budget)] (컴시응 138회) +
+*백지 복습*　https://y30n9ju1v.github.io/itpe/docs/anchor-notes/02_softwareengineering/#02_SoftwareEngineering_devops-sre-platform__2[앵커노트 10 · SRE (사이트 신뢰성 공학, Site Reliability Engineering)] · https://y30n9ju1v.github.io/itpe/docs/subnotes/02_softwareengineering/devops-sre-platform/[서브노트]
+****

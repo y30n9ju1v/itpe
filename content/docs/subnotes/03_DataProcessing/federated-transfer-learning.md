@@ -3,9 +3,9 @@ title: "연합학습과 전이학습"
 date: 2026-07-12T18:15:41+09:00
 tags: ["자료처리", "머신러닝", "연합학습", "전이학습", "FedAvg", "파인튜닝", "서브노트"]
 draft: false
-past_exam_refs: ["PEIM 139회·PECS 137회 (quantum-machine-learning)"]
+past_exam_refs: []
 core_topic_refs: ["algo/topic16-1", "algo/topic19-1", "algo/topic19-2"]
-source_status: "기출+핵토 통합"
+source_status: "핵토 기반"
 priority: "C"
 verified_at: "2026-12-13"
 weight: 3
@@ -15,7 +15,7 @@ weight: 3
 
 > **두음 머리에 박기 🧠**
 > - **배·로·전·집·반** (연합학습 5단계: 모델 **배**포, **로**컬 학습, 파라미터 **전**송, **집**계, **반**복)
-> - **F·E** (전이학습 2대 전략: **F**eature Extraction(출력층만 학습), **F**ine-tuning(전체/일부 재학습) — 목표 데이터량에 따라 선택)
+> - **FE·FT** (전이학습 2대 전략: **F**eature Extraction(출력층만 학습), **F**ine-tuning(전체/일부 재학습) — 목표 데이터량에 따라 선택)
 
 ---
 

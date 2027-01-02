@@ -1,0 +1,18 @@
+{{- if and .IsPage .File (hasPrefix .File.Path "docs/subnotes/") -}}
+  {{- $book := path.Base (path.Dir .File.Path) -}}
+  {{- $id := printf "%s_%s" $book .File.ContentBaseName -}}
+  {{- $chapters := slice -}}
+  {{- range $key, $chapter := hugo.Data.anchor_chapters -}}
+    {{- if eq (index (split $key "__") 0) $id -}}
+      {{- $chapters = $chapters | append $chapter -}}
+    {{- end -}}
+  {{- end -}}
+  {{- if not $chapters -}}{{ errorf "No textbook chapter for %s" .File.Path }}{{- end -}}
+  <nav class="markdown subnote-books" aria-label="관련 교재">
+    <strong>관련 교재</strong>
+    {{ range $i, $chapter := sort (uniq $chapters) }}
+      {{ if $i }} · {{ end }}
+      {{ partial "book-chapter" (dict "book" $book "chapter" (printf "%v" $chapter)) }}
+    {{ end }}
+  </nav>
+{{- end -}}

@@ -208,3 +208,14 @@ image::fig_book3_10_4.png[민원 질의를 규정 안내와 통계 조회로 연
 2. **RAG**의 환각을 줄이기 위해 **Semantic Chunking**과 **Dense+Sparse(BM25) 하이브리드 검색**, 그리고 **RRF·Re-ranker**가 어떤 순서로 결합되는지 화살표로 그려 보십시오.
 3. **Text2SQL**의 4대 구성요소(**스·의·생·검**)를 나열하고, 운영 DB를 보호하기 위한 보안·성능 통제 수단 3가지(**Read-only/RLS**, **바인딩 변수·AST Allow-list**, **EXPLAIN 사전 검증**)를 써 보십시오.
 ****
+
+[.practice]
+.종합 연습 03–10 · ANN·RAG
+****
+*문제*　정확 검색 상위 5개 중 ANN이 4개를 찾았다. 필수 조항 3개 중 1개만 검색됐다. 두 지표는?
+
+*채점 기준*　ANN Recall@5는 80%, 근거 Recall@5는 약 33.3%다. 탐색 오차와 별개로 문서 분할·임베딩·필터가 필수 조항을 누락하는지 확인한다.
+
+*관련 기출*　https://y30n9ju1v.github.io/itpe/docs/past-exams/03_dataprocessing/03_dbms_distributed/vector-database-hnsw-ivf/[벡터 데이터베이스와 HNSW/IVF 검색 알고리즘] (정보관리 137회) +
+*백지 복습*　https://y30n9ju1v.github.io/itpe/docs/anchor-notes/03_dataprocessing/#03_DataProcessing_vector-database-hnsw-ivf[앵커노트 17 · 벡터 데이터베이스와 HNSW/IVF 검색 알고리즘] · https://y30n9ju1v.github.io/itpe/docs/subnotes/03_dataprocessing/vector-database-hnsw-ivf/[서브노트]
+****

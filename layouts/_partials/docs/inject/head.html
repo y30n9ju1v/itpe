@@ -1,0 +1,7 @@
+{{- if and .IsPage .File (hasPrefix .File.Path "docs/anchor-notes/") -}}
+<style>
+  details[id] { scroll-margin-top: 5rem; }
+  details[id]:target { outline: 2px solid currentColor; outline-offset: 3px; }
+  details[id]:target > summary { font-weight: bold; }
+</style>
+{{- end -}}

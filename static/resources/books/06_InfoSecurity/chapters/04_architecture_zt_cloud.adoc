@@ -10,7 +10,7 @@
 
 **제로트러스트(Zero Trust)**는 네트워크 위치만으로 접근을 허용하지 않습니다. 자원 접근 전에 주체·단말과 요청 맥락으로 정책을 평가합니다. 연결 후에도 단말 상태나 사용자 권한이 달라지면 기존 세션을 재평가하거나 종료합니다. https://csrc.nist.gov/pubs/sp/800/207/final[NIST SP 800-207]
 
-==== NIST SP 800-207 논리 아키텍처: PE·PA·PEP
+==== NIST SP 800-207 논리 아키텍처 — PE·PA·PEP
 
 제로트러스트의 표준 청사진인 ``NIST SP 800-207``은 제어 평면(Control Plane)과 데이터 평면(Data Plane)을 철저히 분리합니다. 핵심 컴포넌트는 **PE**, **PA**, **PEP** 세 가지입니다.
 
@@ -300,3 +300,14 @@ image::fig_book6_04_6.png[시설의 이상 관측을 확인하고 보고하는 �
 * **OT·물리 확장**: 제어망은 **파듀 모델**과 **ISA/IEC 62443(Zone/Conduit·SL)**으로 격리하고, 시설 상공은 **안티드론(탐·추·식·대·C2)**으로 보호합니다.
 
 이제 인프라는 단단해졌습니다. 다음 5장에서는 이 단단한 플랫폼 위에 막 올라타기 시작한 새로운 두뇌, **AI·LLM·MCP·API**가 어떤 전혀 다른 공격 표면을 만들어 내는지 살펴보겠습니다.
+
+[.practice]
+.종합 연습 06–04 · 제로 트러스트
+****
+*문제*　내부망의 미관리 단말에서 관리자가 민감 문서를 요청했다. 허용 조건을 설계하라.
+
+*채점 기준*　신원과 단말 상태, 문서 민감도, 업무 권한을 함께 평가한다. 미충족 시 거절하고 관리 단말 전환 후 재평가하며 판단 근거를 기록한다.
+
+*관련 기출*　https://y30n9ju1v.github.io/itpe/docs/past-exams/06_infosecurity/03_infoprotection/zero-trust-maturity-model/[경계 기반 보안과 제로 트러스트 성숙도 모델 2.0] (정보관리 135회 · 컴시응 134회,135회,140회) +
+*백지 복습*　https://y30n9ju1v.github.io/itpe/docs/anchor-notes/06_infosecurity/#06_InfoSecurity_zero-trust-architecture[앵커노트 48 · 제로 트러스트 보안 모델 및 ZTNA] · https://y30n9ju1v.github.io/itpe/docs/subnotes/06_infosecurity/zero-trust-architecture/[서브노트]
+****

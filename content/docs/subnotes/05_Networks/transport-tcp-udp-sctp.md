@@ -22,7 +22,7 @@ weight: 1
 | 항목 | 내용 |
 | :--- | :--- |
 | **토픽명** | **TCP / UDP / SCTP(RFC 9260) 전송계층 프로토콜** |
-| **정의** | 신뢰성 **TCP**, 저지연 **UDP**, 멀티스트리밍·멀티호밍으로 스트림 간 HoL을 완화하고 경로 장애에 대응하는 메시지 지향 **SCTP**(RFC 9260) 체계이다. |
+| **정의** | TCP는 순서 있는 바이트 스트림을 제공하고 UDP는 전달·순서를 보장하지 않는 데이터그램을 보낸다. SCTP는 메시지 경계를 유지하며 멀티스트리밍으로 스트림 간 대기를 줄이고 멀티호밍으로 경로 장애에 대응한다. |
 | **키워드** | 3-Way vs 4-Way+Cookie, 멀티스트리밍, 멀티호밍(HEARTBEAT), Chunk, 5G N2(NGAP) |
 | **개념도** | `[SCTP]` 독립 스트림(스트림 간 HoL 완화) + 다중 IP(경로 장애 시 절체)<br>`[4-Way]` INIT → INIT-ACK(Cookie) → COOKIE-ECHO → COOKIE-ACK |
 | **구성요소** | 1. **TCP vs UDP**: TCP(3-Way·슬라이딩윈도우, 신뢰성) vs UDP(8B·비연결, DNS/RTP)<br>2. **멀티스트리밍**: 1 Association 내 독립 스트림으로 전송계층 HoL Blocking 해소<br>3. **멀티호밍**: 복수 IP 바인딩 + `HEARTBEAT` 감시로 장애 시 자동 Failover<br>4. **4-Way+Cookie·Chunk**: HMAC Cookie(상태 미저장)로 INIT Flooding 방어, 12B 헤더+Chunk(DATA/SACK/HEARTBEAT) |

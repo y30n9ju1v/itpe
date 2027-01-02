@@ -235,7 +235,6 @@ image::fig_book6_01_4.png[같은 PDF라도 전송과 저장의 암호화는 다�
 | 정해진 조건에서 선택한 암호문의 복호 결과가 제공되는 모델입니다.
 |===
 
-
 [IMPORTANT]
 ====
 새 통신·저장 설계에는 검증된 라이브러리의 AEAD를 사용합니다. AES-GCM은 **같은 키에서 nonce를 재사용하지 않도록** 라이브러리와 서비스의 생성 정책을 맞추고, 인증 태그 검증에 성공한 데이터만 사용합니다. 키 설정·보호 방법은 TLS나 KMS 등 채택한 표준에 따릅니다.
@@ -398,3 +397,14 @@ image::fig_book6_01_8.png[양자 시대 전환 계획에서 구분할 기술,wid
 * **양자 전환 준비**: ``HNDL`` 위협을 고려해 ``FIPS 203/204/205`` 기반 하이브리드 전환 로드맵을 수립합니다.
 
 이제 암호학과 인코딩의 토대가 준비되었습니다. 다음 **2장**에서는 발급 서비스 사용자가 실제로 로그인하고, ``X.509`` 인증서와 전자서명으로 증명서의 진위를 증명하는 **``PKI``·인증·신원관리** 영역으로 넘어가겠습니다.
+
+[.practice]
+.종합 연습 06–01 · 암호 전환 관리
+****
+*문제*　장기 보관 문서 시스템의 암호 전환 계획에 들어갈 자산과 검수 증적은?
+
+*채점 기준*　인증서·라이브러리·장비별 사용 알고리즘과 교체 주기를 기록한다. 표준 지원 여부, 기존 문서 검증과 상호운용 시험, 복구 절차를 함께 남긴다.
+
+*관련 기출*　https://y30n9ju1v.github.io/itpe/docs/past-exams/06_infosecurity/01_securitytech/quantum-cryptography-qkd-pqc/[양자 암호 기술: QKD와 PQC] (정보관리 135회) +
+*백지 복습*　https://y30n9ju1v.github.io/itpe/docs/anchor-notes/06_infosecurity/#06_InfoSecurity_ecc-pqc-quantum-cryptography__3[앵커노트 43 · 양자내성암호 (PQC, Post-Quantum Cryptography)] · https://y30n9ju1v.github.io/itpe/docs/subnotes/06_infosecurity/ecc-pqc-quantum-cryptography/[서브노트]
+****

@@ -283,3 +283,14 @@ https://www.law.go.kr/lsInfoP.do?lsiSeq=291225[데이터산업법 제20조] · h
 2. **거버넌스·품질**: **CoA**(프·인·조·진·교)를 중심으로 준비도(6기준)·성숙도(도·활·확·최)를 진단하고, **ISO 8000**(구·의·적)·품질 6차원(정·완·일·유·유·적)·**DQC-V/M**으로 품질을 정량화하며, 공공데이터는 **공공데이터 품질인증**(기관의 DB 품질·품질관리 체계 심사)과 **생·관·활** 체계로 신뢰성을 확보합니다.
 3. **가치 증명**: **비·복·네·시** 특성을 지닌 데이터 자산은 품질 평가 후 **비·시·수·옵**(비용·시장·수익 DCF·옵션) 모델로 객관적 가치를 산정해 거래·무형자산 인식·개방 우선순위 결정에 활용합니다.
 ****
+
+[.practice]
+.종합 연습 03–06 · 데이터 품질
+****
+*문제*　원천 파일은 정상인데 보고서에 전날 수치가 남았다. 조사 순서와 재발 방지책은?
+
+*채점 기준*　원천 도착, 변환 완료, 집계 갱신 시각을 계보 순으로 대조한다. 최신성 목표와 책임자를 등록하고 지연 경보 및 재처리 검증을 둔다.
+
+*관련 기출*　https://y30n9ju1v.github.io/itpe/docs/past-exams/03_dataprocessing/05_dataquality/data-swamp/[데이터 늪 (Data Swamp)] (정보관리 137회,139회) +
+*백지 복습*　https://y30n9ju1v.github.io/itpe/docs/anchor-notes/03_dataprocessing/#03_DataProcessing_data-lake-data-fabric[앵커노트 32 · 데이터 레이크와 데이터 패브릭] · https://y30n9ju1v.github.io/itpe/docs/subnotes/03_dataprocessing/data-lake-data-fabric/[서브노트]
+****

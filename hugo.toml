@@ -49,6 +49,7 @@ theme = "hugo-book"
       "! /resources/exam-archive/**",
       "! /resources/books/**/chapters/**",
       "! /resources/books/**/figures/**",
+      "! /resources/books/*.adoc",
       "! /resources/books/**/*.adoc",
       "! /resources/books/**/*.css",
     ]

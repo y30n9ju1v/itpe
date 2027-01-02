@@ -388,3 +388,14 @@ image::fig_book5_01_9.png[공유 매체에서 전송 차례를 정하는 방법,
 2. **프레이밍·오류·다중 접근**: HDLC 비트 스터핑 규칙(연속 ``1`` 5개 뒤 ``0``), ``GBN`` 대 ``SR`` ARQ 재전송 범위, ``CSMA/CD`` 대 ``CSMA/CA``(``RTS/CTS``) 차이를 적습니다.
 3. **연결**: 온라인 민원 증명서 발급에서 ``SDH`` 50ms 링 보호, ``HARQ(CC/IR)``, ``Wi-Fi 6 OFDMA``가 각각 어느 구간의 문제를 해결하는지 한 줄로 연결합니다.
 ****
+
+[.practice]
+.종합 연습 05–01 · 채널 용량
+****
+*문제*　대역폭 1 MHz, 선형 신호대잡음비 15인 채널의 샤논 용량과 실제 처리량 차이를 설명하라.
+
+*채점 기준*　1 MHz × log₂(1 + 15) = 4 Mbit/s가 이론 상한이다. 프레임 헤더와 재전송 때문에 응용 처리량은 더 작을 수 있다.
+
+*관련 기출*　https://y30n9ju1v.github.io/itpe/docs/past-exams/05_networks/03_communicationsystems/shannon-channel-capacity/[채널용량과 샤논 제3정리 (Shannon Information Capacity Theorem)] (컴시응 135회) +
+*백지 복습*　https://y30n9ju1v.github.io/itpe/docs/anchor-notes/05_networks/#05_Networks_shannon-channel-capacity[앵커노트 40 · 채널용량과 샤논 정리] · https://y30n9ju1v.github.io/itpe/docs/subnotes/05_networks/shannon-channel-capacity/[서브노트]
+****

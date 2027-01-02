@@ -26,10 +26,12 @@
       "diagram": "[개인·민감 데이터]  →  [가명·DP·동형암호·합성데이터]  →  [활용·프라이버시 균형]"
     },
     "06_InfoSecurity_digital-forensics-principles": {
-      "diagram": "[현장 식별·수집]  →  [무결성·연계보관·분석]  →  [재현·보고·법정 제출]"
+      "diagram": "[현장 식별·수집]  →  [무결성·연계보관·분석]  →  [재현·보고·법정 제출]",
+      "definition": "디지털 포렌식은 전자 증거를 적법하게 수집·보존·분석해 증거의 무결성과 처리 과정의 신뢰성을 입증하는 활동이다."
     },
     "06_InfoSecurity_owasp-top10-security": {
-      "diagram": "[웹 입력·인증·권한]  →  [OWASP 취약점·공격]  →  [Secure Coding·WAF·검증]"
+      "diagram": "[웹 입력·인증·권한]  →  [OWASP 취약점·공격]  →  [Secure Coding·WAF·검증]",
+      "definition": "OWASP Top 10은 주요 웹 애플리케이션 위험을 분류한다. 각 위험을 설계·구현 단계의 예방 통제와 검증 항목에 연결한다."
     },
     "06_InfoSecurity_digital-envelope-dual-signature": {
       "diagram": "[원문·세션키·다이제스트]  →  [전자봉투·이중서명]  →  [기밀성·무결성·부인방지]"
@@ -38,13 +40,16 @@
       "diagram": "[기밀성 C]  ↔  [무결성 I]  ↔  [가용성 A]"
     },
     "06_InfoSecurity_zero-trust-architecture": {
-      "diagram": "[사용자·기기·요청]  →  [PE·PA·PEP 지속검증]  →  [최소권한·세션 통제]"
+      "diagram": "[사용자·기기·요청]  →  [PE·PA·PEP 지속검증]  →  [최소권한·세션 통제]",
+      "definition": "제로 트러스트는 네트워크 위치만으로 신뢰하지 않고 주체·단말·자원과 요청 맥락을 평가해 최소한의 권한을 부여한다."
     },
     "06_InfoSecurity_pki-digital-signature": {
-      "diagram": "[원문·개인키]  →  [Hash·전자서명·인증서]  →  [공개키 검증·부인방지]"
+      "diagram": "[원문·개인키]  →  [Hash·전자서명·인증서]  →  [공개키 검증·부인방지]",
+      "definition": "PKI는 인증서로 신원과 공개키를 연결한다. 전자서명은 대응하는 공개키로 서명자와 메시지 무결성을 검증할 수 있게 한다."
     },
     "06_InfoSecurity_anti-drone-system": {
-      "diagram": "[불법·위협 드론]  →  [탐지·추적·식별·C2]  →  [재밍·포획·무력화]"
+      "diagram": "[불법·위협 드론]  →  [탐지·추적·식별·C2]  →  [재밍·포획·무력화]",
+      "definition": "안티드론 시스템은 비행체를 탐지·추적·식별하고 위험도와 권한에 따라 대응을 조정하는 통합 방호 체계다."
     },
     "06_InfoSecurity_transport-layer-security-ssl-ipsec-vpn": {
       "diagram": "[보호 대상·계층]  →  [TLS / IPSec·VPN 터널]  →  [기밀성·무결성·인증]"
@@ -59,7 +64,13 @@
       "diagram": "[공격표면·초기침투]  →  [MITRE TTP·측면이동]  →  [탐지·차단·헌팅]"
     },
     "06_InfoSecurity_fido-passwordless": {
-      "diagram": "[사용자 생체·PIN]  →  [Authenticator·WebAuthn 공개키]  →  [서버 검증·Passwordless]"
+      "diagram": "[서비스별 키 등록] → [인증기의 요청 서명] → [서버의 공개키 검증]",
+      "definition": "FIDO2는 서비스별 공개키 자격 증명으로 사용자를 인증한다. 생체정보나 PIN은 인증기에서 사용자를 확인하는 수단이다.",
+      "keywords": [
+        "WebAuthn",
+        "CTAP",
+        "기기 내 사용자 확인"
+      ]
     },
     "06_InfoSecurity_ot-ics-security-purdue-62443": {
       "diagram": "[IT·DMZ·OT 계층]  →  [Purdue Zone·Conduit / IEC 62443]  →  [격리·산업제어 보호]",
@@ -76,19 +87,29 @@
       "diagram": "[사용자·Client]  →  [OAuth 인가 / SAML 인증 Assertion]  →  [Resource·SSO 접근]"
     },
     "06_InfoSecurity_owasp-llm-top10-prompt-injection": {
-      "diagram": "[사용자·외부 Context]  →  [Prompt Injection·Model DoS]  →  [검증·격리·Rate Limit]"
+      "diagram": "[사용자·외부 Context]  →  [Prompt Injection·Model DoS]  →  [검증·격리·Rate Limit]",
+      "definition": "OWASP LLM Top 10의 2023판은 프롬프트 인젝션을 LLM01, 모델 서비스 거부를 LLM04로 분류한다.",
+      "keywords": [
+        "2023판 기준",
+        "LLM01 입력 신뢰 경계",
+        "LLM04 자원 통제"
+      ]
     },
     "06_InfoSecurity_digital-forensics-artifact": {
-      "diagram": "[Disk·Memory·Registry·Log]  →  [Artifact 수집·Timeline 분석]  →  [사용자 행위·증거 재구성]"
+      "diagram": "[Disk·Memory·Registry·Log]  →  [Artifact 수집·Timeline 분석]  →  [사용자 행위·증거 재구성]",
+      "definition": "디지털 포렌식 아티팩트는 운영체제와 앱이 남긴 기록으로, 여러 출처의 시각과 행위 정보를 대조해 사건을 재구성하는 데 쓰인다."
     },
     "06_InfoSecurity_apec-cbpr-cross-border-privacy": {
-      "diagram": "[기업 자율신청]  →  [APEC 프라이버시 기준 검증]  →  [CBPR 인증·국경간 이전]"
+      "diagram": "[기업의 개인정보 처리 체계] → [기준 충족 평가] → [인증·이전 근거 별도 확인]",
+      "definition": "CBPR은 참여 기업의 국경 간 개인정보 처리 체계가 공통 프라이버시 기준을 충족하는지 평가하는 인증 제도다."
     },
     "06_InfoSecurity_ddos-attack-defense": {
-      "diagram": "[공격자·Bot]  →  [반사·증폭·자원고갈 트래픽]  →  [Victim·탐지·차단]"
+      "diagram": "[공격자·Bot]  →  [반사·증폭·자원고갈 트래픽]  →  [Victim·탐지·차단]",
+      "definition": "DDoS는 분산된 트래픽이 회선이나 서비스 자원을 소진시켜 가용성을 떨어뜨리는 위협으로, 병목 위치별 방어가 필요하다."
     },
     "06_InfoSecurity_zero-knowledge-proof-zkp": {
-      "diagram": "[증명자·비밀 Witness]  →  [상호작용·Commit/Challenge]  →  [완전성·건전성·영지식성]"
+      "diagram": "[증명자·비밀 Witness]  →  [상호작용·Commit/Challenge]  →  [완전성·건전성·영지식성]",
+      "definition": "영지식 증명은 증명자가 명제의 참 여부 이외에 비밀에 관한 추가 정보를 드러내지 않고 검증자를 납득시키는 증명 방식이다."
     },
     "06_InfoSecurity_access-control-secure-os": {
       "cues": {
@@ -111,7 +132,8 @@
         "purpose": "사용자 개입 없이 세션 중 신원을 실시간 지속 검증",
         "means": "행동생체인식·컨텍스트 기반 Trust Score 평가",
         "kind": "인증기술"
-      }
+      },
+      "definition": "무자각 지속인증은 로그인 이후에도 행동과 환경 신호로 신뢰 수준을 재평가해 필요할 때 추가 인증을 요구한다."
     },
     "06_InfoSecurity_non-human-identity": {
       "cues": {
@@ -128,6 +150,44 @@
         "BER의 인코딩 선택",
         "DER·CER 정규화"
       ]
+    },
+    "06_InfoSecurity_spoofing-attack": {
+      "definition": "스푸핑은 주소·이름 등 식별 정보를 위조해 다른 주체로 오인시키는 위협으로, 계층별 출처 확인과 무결성 검증이 필요하다."
+    },
+    "06_InfoSecurity_api-aiot-security": {
+      "definition": "API 보안은 호출 주체와 대상 자원의 권한을 확인하며, AIoT 보안은 단말 신뢰와 데이터·모델·업데이트의 무결성까지 관리한다."
+    },
+    "06_InfoSecurity_tpm-hardware-root-of-trust": {
+      "definition": "TPM은 키를 보호하고 플랫폼 상태 측정값을 관리해 부팅 과정과 장치의 신뢰 상태를 확인하도록 지원하는 보안 모듈이다."
+    },
+    "06_InfoSecurity_nis-security-review": {
+      "definition": "공공 정보화사업의 보안성 검토는 적용 대상과 검토 기관을 확인하고 구축 전에 보안대책의 적정성을 점검하는 절차다."
+    },
+    "06_InfoSecurity_symmetric-asymmetric-key": {
+      "definition": "대칭키 방식은 공유 비밀키를 사용하고, 비대칭키 방식은 공개키와 개인키의 쌍을 사용한다."
+    },
+    "06_InfoSecurity_chinese-wall-brewer-nash-model": {
+      "definition": "만리장성 모델은 사용자의 과거 접근 이력을 바탕으로 이해충돌 관계에 있는 다른 조직의 정보 접근을 제한한다."
+    },
+    "06_InfoSecurity_sandbox-and-whitebox": {
+      "definition": "샌드박스는 격리 환경에서 실행 행위를 관찰하고, 화이트박스 분석은 코드와 내부 구조를 조사해 위험을 찾는다."
+    },
+    "06_InfoSecurity_credential-stuffing-qshing": {
+      "definition": "크리덴셜 스터핑은 유출된 계정 정보의 재사용을, 큐싱은 QR 코드로 위장한 피싱을 이용하는 위협이다.",
+      "diagram": "[계정 재사용 위험] ↔ [QR 링크 위장] → [다중 인증·이동 주소 확인]",
+      "keywords": [
+        "비밀번호 재사용",
+        "QR 피싱",
+        "다중 인증"
+      ]
+    },
+    "06_InfoSecurity_common-criteria-cc": {
+      "definition": "CC는 평가 대상의 보안기능과 보증 요구사항을 명세하고 평가하는 공통 기준이다. 인증서 상호인정은 협정의 적용 범위를 확인한다.",
+      "diagram": "[보호프로파일·보안목표명세서] → [평가 대상의 기능·보증 평가] → [인증 범위 확인]"
+    },
+    "06_InfoSecurity_fds-fraud-detection-system": {
+      "definition": "FDS는 거래와 접속 이력에서 이상 징후를 찾아 위험도에 따라 추가 확인이나 거래 보류를 수행하는 시스템이다.",
+      "diagram": "[거래·단말 정보] → [규칙·모델 기반 위험 평가] → [추가 확인·보류·사후 검토]"
     }
   }
 }

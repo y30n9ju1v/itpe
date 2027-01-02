@@ -11,9 +11,9 @@ title: "데이터처리"
 | :---: | :---: | :--- | :--- |
 | 1 | **A** | [AI 학습용 데이터 품질관리]({{< relref "/docs/subnotes/03_DataProcessing/ai-training-data-quality" >}}) | GIGO 원칙에 따라 AI 학습 데이터셋의 정확성·완전성·일관성·대표성·편향 없음을 생애주기 전반에서 체계적으로 검증·확보하는 품질관리 활동이다. |
 | 2 | **A** | [CNN과 RNN 비교]({{< relref "/docs/subnotes/03_DataProcessing/cnn-vs-rnn" >}}) | 합성곱 연산으로 이미지 등 격자형 데이터의 공간적·지역적 특징을 계층적으로 추출하는 신경망이 CNN이다. 반면 RNN은 순환 구조로 은닉 상태를 유지하며 순차 데이터의 시간적 의존성을 학습한다. |
-| 3 | **A** | [DB 동시성 제어 및 격리수준]({{< relref "/docs/subnotes/03_DataProcessing/db-concurrency-control" >}}) | 다중 트랜잭션 환경에서 갱신손실·Dirty/Non-Repeatable/Phantom Read 이상현상을 방지하는 제어 기술과, 성능·정합성 트레이드오프를 조율하는 4단계 격리수준 표준이다. |
-| 4 | **A** | [DB 무결성 제약조건 및 참조 무결성]({{< relref "/docs/subnotes/03_DataProcessing/db-integrity-constraints" >}}) | 데이터베이스의 정확성·일관성·유효성을 DBMS 수준에서 강제 보장하는 규칙의 총칭이다. 그중 참조 무결성은 외래키(FK)가 부모 기본키(PK)에 존재하거나 NULL이 되도록 제약해 고아 레코드를 방지한다. |
-| 5 | **A** | [DB 인덱스: 클러스터드 vs 논클러스터드]({{< relref "/docs/subnotes/03_DataProcessing/db-index-structures" >}}) | 컬럼값과 행 위치를 매핑해 검색 속도를 높이는 자료구조로, 키 순서로 데이터 행을 보관하는 클러스터드와 별도 구조에 행 위치자(RID·PK)를 저장하는 논클러스터드 인덱스로 나뉜다. |
+| 3 | **A** | [DB 동시성 제어 및 격리수준]({{< relref "/docs/subnotes/03_DataProcessing/db-concurrency-control" >}}) | 동시성 제어는 여러 트랜잭션의 읽기·쓰기가 충돌할 때 데이터의 일관성을 유지하는 기법이다. 격리수준은 다른 트랜잭션의 변경을 어디까지 관찰할 수 있는지와 허용되는 이상 현상을 정한다. |
+| 4 | **A** | [DB 무결성 제약조건 및 참조 무결성]({{< relref "/docs/subnotes/03_DataProcessing/db-integrity-constraints" >}}) | 무결성 제약은 열의 허용값·행의 식별자·테이블 간 참조 관계에 대해 선언된 규칙을 DBMS가 검사하는 장치다. 참조 무결성은 외래키 값이 참조 대상 키와 일치하도록 하며 NULL 허용 여부 등을 별도로 정한다. |
+| 5 | **A** | [DB 인덱스: 클러스터드 vs 논클러스터드]({{< relref "/docs/subnotes/03_DataProcessing/db-index-structures" >}}) | 인덱스는 검색 키를 이용해 필요한 행을 빠르게 찾는 보조 접근 구조다. SQL Server의 클러스터형 인덱스는 리프에 데이터 행을, 비클러스터형은 키와 행 위치자 등을 저장한다. |
 | 6 | **A** | [DB 파티셔닝 및 샤딩]({{< relref "/docs/subnotes/03_DataProcessing/db-partitioning-sharding" >}}) | 단일 DBMS 내부에서 대용량 테이블을 논리적으로 분할해 관리·조회 효율을 높이는 기술이 파티셔닝이다. 샤딩은 수평 확장(Scale-out)을 위해 데이터를 여러 독립 물리 노드에 분산 저장하는 기술이다. |
 | 7 | **A** | [DB 회복 기법 및 ARIES]({{< relref "/docs/subnotes/03_DataProcessing/db-recovery-aries" >}}) | 트랜잭션 장애 시 WAL(Write-Ahead Logging) 원칙과 비휘발성 로그를 활용해 장애 이전의 일관된 상태(ACID 지속성)로 복구하는 기술과 표준 알고리즘(ARIES)이다. |
 | 8 | **A** | [NoSQL 유형, 모델링 패턴, 인메모리/그래프 DB]({{< relref "/docs/subnotes/03_DataProcessing/nosql-types-modeling" >}}) | 비관계형 모델·분산 확장에 초점을 둔 NoSQL 4대 유형과 Query-Driven 모델링, ACID·수평확장을 결합한 NewSQL·인메모리·그래프 DB 체계이다. |
@@ -23,7 +23,7 @@ title: "데이터처리"
 | 12 | **A** | [기계학습 성능평가 지표]({{< relref "/docs/subnotes/03_DataProcessing/ml-performance-metrics" >}}) | 분류 모델의 실제·예측값을 TP·FP·FN·TN으로 집계한 혼동행렬을 기반으로 정밀도·재현율·F1-Score와 ROC·PR 곡선을 산출해 평가·튜닝하는 기법이다. |
 | 13 | **A** | [데이터 품질관리 및 ISO 8000]({{< relref "/docs/subnotes/03_DataProcessing/data-quality-iso8000" >}}) | 데이터 자산의 신뢰성과 정합성을 유지하는 품질관리·거버넌스 체계로, 데이터 자체와 관리 프로세스를 평가하는 국제표준 ISO 8000을 기반으로 수행한다. |
 | 14 | **A** | [벡터 데이터베이스와 HNSW/IVF 검색 알고리즘]({{< relref "/docs/subnotes/03_DataProcessing/vector-database-hnsw-ivf" >}}) | 고차원 실수 벡터(임베딩)를 저장하고 의미적 유사도 기준으로 **ANN(근사 최근접 이웃) 검색**을 수행하는 LLM 및 RAG 기반 AI 특화 데이터베이스 기술 |
-| 15 | **A** | [분산 데이터베이스의 CAP 및 PACELC 이론]({{< relref "/docs/subnotes/03_DataProcessing/db-cap-pacelc" >}}) | CAP 정리는 네트워크 분할(P) 시 일관성(C)과 가용성(A) 중 하나를 택해야 한다는 이론이며, PACELC 정리는 평상시(E) 지연시간(L)과 일관성(C)의 트레이드오프까지 확장 명시한다. |
+| 15 | **A** | [분산 데이터베이스의 CAP 및 PACELC 이론]({{< relref "/docs/subnotes/03_DataProcessing/db-cap-pacelc" >}}) | CAP는 통신 분할이 발생한 분산 시스템에서 선형화 가능성과 모든 정상 노드의 요청에 대한 가용성을 동시에 보장할 수 없다는 정리다. PACELC는 정상 시에도 지연과 일관성의 상충을 고려하는 모델이다. |
 | 16 | **A** | [비지도 군집분석: SOM과 실루엣 계수]({{< relref "/docs/subnotes/03_DataProcessing/clustering-som-silhouette" >}}) | 경쟁 학습으로 고차원 데이터의 위상을 보존하며 2D 격자에 투영하는 비지도 신경망인 SOM과, 군집 내 응집도와 군집 간 분리도를 정량화해 클러스터링 품질을 평가하는 실루엣 계수를 다룬다. |
 | 17 | **A** | [시계열 데이터 이상치 탐지]({{< relref "/docs/subnotes/03_DataProcessing/time-series-anomaly-detection" >}}) | 시간 순서대로 수집되는 데이터에서 정상 패턴을 벗어난 비정상 관측값을 실시간으로 식별하는 분석 기법이다. 설비 예지보전·금융 사기·네트워크 침입 탐지 등 신속한 이상 감지가 필요한 영역에 활용한다. |
 | 18 | **A** | [시계열 분석: 정상성과 AR·MA·ARIMA]({{< relref "/docs/subnotes/03_DataProcessing/time-series-analysis-arima" >}}) | 연도·분기·월별 등 시간 순서로 관측된 자료를 정상성(Stationary) 가정 하에 분석해 미래를 예측하는 통계 기법이다. AR·MA·ARIMA 모형을 활용해 추세·계절·순환·불규칙 요인을 분해하고 모델링한다. |
@@ -32,8 +32,8 @@ title: "데이터처리"
 | 21 | B | [SVM: 마진 분류와 커널 트릭]({{< relref "/docs/subnotes/03_DataProcessing/svm-classification" >}}) | 클래스 간 마진(결정경계와 서포트 벡터의 거리)을 최대화하는 최적 초평면을 탐색하는 지도학습 이진 분류 알고리즘이다. 선형 분리가 어려운 데이터는 커널 트릭으로 고차원 공간에 매핑해 비선형 분류로 확장한다. |
 | 22 | B | [k-fold 교차검증과 머신러닝 모델 평가 절차]({{< relref "/docs/subnotes/03_DataProcessing/kfold-cross-validation" >}}) | 전체 데이터를 k개 폴드로 나누어 각 폴드를 1회씩 검증셋, 나머지를 학습셋으로 k번 반복 평가해 일반화 성능을 안정적으로 추정하는 기법이다. 회귀(MAE·RMSE·R²) 및 분류(F1·ROC-AUC) 지표와 결합한다. |
 | 23 | B | [공간 데이터베이스: 공간 연산자와 R-Tree 인덱스]({{< relref "/docs/subnotes/03_DataProcessing/spatial-database-gis" >}}) | 점·선·면 등 공간 객체(Geometry)와 위상관계를 OGC Simple Features 표준으로 저장·분석하는 전문 DB이다. OGC 공간 연산자와 MBR 계층 기반의 R-Tree·R+-Tree·R*-Tree 인덱스를 포함한다. |
-| 24 | B | [공공데이터 품질인증]({{< relref "/docs/subnotes/03_DataProcessing/public-data-quality-certification" >}}) | 공공데이터법 제22조(공공데이터의 품질관리) 및 시행령 제17조에 근거해 행정안전부(NIA 위탁)가 공공기관 보유 데이터의 품질 수준을 심사·인증하는 제도이다. 공공데이터의 신뢰성과 민간·공공 활용성을 높이는 데 목적이 있다. |
-| 25 | B | [기본 자료구조: 연결 리스트와 이진 탐색 트리]({{< relref "/docs/subnotes/03_DataProcessing/basic-data-structures" >}}) | 노드와 포인터로 동적 연결해 삽입·삭제가 O(1)인 선형 자료구조 연결리스트와, 왼쪽<부모<오른쪽 정렬 규칙으로 평균 O(log n) 고속 탐색을 지원하는 비선형 이진 탐색 트리(BST) |
+| 24 | B | [공공데이터 품질인증]({{< relref "/docs/subnotes/03_DataProcessing/public-data-quality-certification" >}}) | 공공데이터 품질인증은 기관 보유 데이터베이스의 품질과 기관의 관리 체계를 함께 심사해 우수 기관에 인증을 부여하는 제도다. 공공데이터법상 관리 책무와 해당 연도 인증 심사기준을 구분한다. |
+| 25 | B | [기본 자료구조: 연결 리스트와 이진 탐색 트리]({{< relref "/docs/subnotes/03_DataProcessing/basic-data-structures" >}}) | 연결 리스트는 노드 간 링크로 순서를 나타내는 선형 구조다. 이진 탐색 트리는 각 노드의 키보다 작은 키를 왼쪽에, 큰 키를 오른쪽에 두어 비교 결과에 따라 탐색 범위를 줄인다. |
 | 26 | B | [데이터 가치평가]({{< relref "/docs/subnotes/03_DataProcessing/data-valuation" >}}) | 데이터 거래와 활용 시 자산의 경제적 가치를 비용·시장·수익·옵션 접근법으로 객관적으로 산정하는 평가 체계이다. 2022년 데이터산업진흥법 시행과 함께 데이터 거래 활성화를 위해 제도화되었다. |
 | 27 | B | [데이터 레이크와 데이터 패브릭]({{< relref "/docs/subnotes/03_DataProcessing/data-lake-data-fabric" >}}) | 스키마 없이 원천 데이터를 대용량 저장하는 데이터 레이크와, 온프레미스·클라우드·하이브리드 등 이기종 환경의 데이터를 능동적 메타데이터와 AI·ML로 통합 관리·분석하는 데이터 패브릭 아키텍처이다. |
 | 28 | B | [데이터 모델링 및 정규화]({{< relref "/docs/subnotes/03_DataProcessing/db-normalization" >}}) | 데이터 중복을 제거해 삽입·삭제·수정 이상현상을 방지하는 단계적 설계 기법이 정규화이다. 반대로 반정규화는 조회 성능과 개발 편의를 높이기 위해 무결성을 일부 양보하고 의도적으로 중복을 허용하는 기술이다. |
@@ -45,7 +45,7 @@ title: "데이터처리"
 | 34 | B | [랜덤 샘플링과 필터링 기법]({{< relref "/docs/subnotes/03_DataProcessing/sampling-filtering-techniques" >}}) | 빅데이터 스트림 급증으로 전체 처리가 어려운 환경에서 모집단 대표성을 확보하도록 동일 확률로 표본을 추출하는 랜덤 샘플링 기법이다. 활용 목적에 맞는 유의미한 데이터만 선별해 품질을 높이는 필터링 기법을 함께 다룬다. |
 | 35 | B | [블룸 필터 (Bloom Filter)]({{< relref "/docs/subnotes/03_DataProcessing/bloom-filter" >}}) | 극소량의 메모리로 원소의 미포함은 확실히, 포함 여부는 가능성으로 판별하는 확률적 자료구조이다. 오탐(False Positive)은 발생할 수 있으나 이론상 미탐(False Negative)은 발생하지 않는다(단, 구현·삭제 변형 시 예외 유의). |
 | 36 | B | [아웃라이어(이상치) 탐지]({{< relref "/docs/subnotes/03_DataProcessing/outlier-detection" >}}) | 통계적으로 평균 ±2σ(3σ) 범위를 벗어나는 등 다른 데이터와 현저히 다른 패턴을 보이는 관측값을 탐지하는 기법이다. 금융 사기나 장비 고장 감지처럼 이상치 자체가 분석 목표가 되는 영역에 활용한다. |
-| 37 | B | [앙상블 기법: 배깅·부스팅·랜덤포레스트]({{< relref "/docs/subnotes/03_DataProcessing/ensemble-bagging-boosting-randomforest" >}}) | 다수의 예측 모형을 학습시켜 결과를 종합함으로써 단일 모형보다 신뢰성을 높이고 과적합을 줄이는 기계학습 기법이다. 데이터 샘플링 기반의 배깅·부스팅과 변수 샘플링을 결합한 랜덤포레스트가 대표적이다. |
+| 37 | B | [앙상블 기법: 배깅·부스팅·랜덤포레스트]({{< relref "/docs/subnotes/03_DataProcessing/ensemble-bagging-boosting-randomforest" >}}) | 앙상블은 여러 학습기의 결과를 결합해 예측 성능을 높이는 방법이다. 배깅은 표본을 바꿔 독립적으로 학습한 결과를 결합하고 부스팅은 기존 모델의 오차를 보완하는 학습기를 차례로 더한다. |
 | 38 | B | [연관 규칙 분석: 지지도·신뢰도·향상도]({{< relref "/docs/subnotes/03_DataProcessing/association-rule-analysis" >}}) | 트랜잭션 데이터에서 항목 간 동시 출현 패턴을 지지도·신뢰도·향상도로 정량화해 규칙을 도출하는 데이터마이닝 기법이다. 장바구니 분석과 상품 추천 시스템 등에 활용된다. |
 | 39 | B | [오픈소스 DBMS 전환 및 마이그레이션]({{< relref "/docs/subnotes/03_DataProcessing/opensource-dbms-migration" >}}) | 비용 절감과 벤더 종속성 탈피를 위해 상용 DBMS(Oracle 등)를 오픈소스 DBMS(PostgreSQL, MySQL 등)로 전환하는 작업이다. SQL 방언과 데이터 타입 차이에 따른 이기종 전환 복잡성 관리가 핵심이다. |
 | 40 | B | [이미지 데이터 어노테이션]({{< relref "/docs/subnotes/03_DataProcessing/data-annotation" >}}) | AI·ML 모델 학습을 위해 원시 이미지에 레이블·메타데이터·주석을 부착하는 데이터 전처리 작업이다. 분류·탐지·분할 등 컴퓨터 비전 모델의 정확도와 품질을 좌우하는 핵심 과정이다. |

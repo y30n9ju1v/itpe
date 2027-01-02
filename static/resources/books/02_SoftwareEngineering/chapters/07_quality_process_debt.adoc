@@ -153,3 +153,14 @@ image::fig_book2_iso25010_3r_lifecycle.jpg[ISO/IEC 25010:2023 제품 품질 9대
 2. **QA와 QC**의 역할과 **Fagan 인스펙션**의 목적을 구분할 수 있습니까? SP 2·3등급은 각각 프로젝트와 조직의 어떤 역량을 봅니까?
 3. **발산적 변경 vs 산탄총 수술**, **Fowler 기술부채 4분면(의·비 × 신·무)**, **유지보수 4유형(수·적·완·예)** 및 **3R(역·재·재) + Strangler Fig** 전략을 한 문장으로 연결할 수 있습니까?
 ****
+
+[.practice]
+.종합 연습 02–07 · 기술부채
+****
+*문제*　배포마다 같은 모듈에서 결함이 반복된다. 개선 작업의 우선순위와 완료 기준은?
+
+*채점 기준*　변경 빈도와 장애 복구 시간을 근거로 순위를 정한다. 회귀시험을 먼저 확보하고 결합도를 낮춘 뒤 배포당 회귀 결함과 수정 시간을 비교한다.
+
+*관련 기출*　https://y30n9ju1v.github.io/itpe/docs/past-exams/02_softwareengineering/05_sw_quality/sw-technical-debt/[소프트웨어 기술 부채 (SW Technical Debt)] (정보관리 135회,139회) +
+*백지 복습*　https://y30n9ju1v.github.io/itpe/docs/anchor-notes/02_softwareengineering/#02_SoftwareEngineering_sw-technical-debt[앵커노트 29 · 소프트웨어 기술 부채(SW Technical Debt)] · https://y30n9ju1v.github.io/itpe/docs/subnotes/02_softwareengineering/sw-technical-debt/[서브노트]
+****

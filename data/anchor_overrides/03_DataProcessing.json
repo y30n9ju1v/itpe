@@ -1,11 +1,17 @@
 {
   "overrides": {
     "03_DataProcessing_db-concurrency-control": {
-      "diagram": "[동시 트랜잭션]  →  [Lock·MVCC·격리수준]  →  [이상현상·충돌 방지]",
-      "definition": "동시성 제어는 트랜잭션 충돌을 관리하고, 격리수준은 동시 실행 중 허용되는 관찰과 이상 현상의 범위를 정한다."
+      "diagram": "[동시 접근] → [격리수준과 잠금·MVCC] → [허용되는 이상 현상 확인]",
+      "definition": "동시성 제어는 트랜잭션 충돌을 관리하고, 격리수준은 동시 실행 중 허용되는 관찰과 이상 현상의 범위를 정한다.",
+      "keywords": [
+        "격리수준",
+        "잠금·MVCC",
+        "더티 리드·반복 불가능 읽기·팬텀"
+      ]
     },
     "03_DataProcessing_db-integrity-constraints": {
-      "diagram": "[삽입·수정·삭제]  →  [도메인·개체·참조 제약]  →  [정확성·일관성 보장]"
+      "diagram": "[삽입·수정·삭제] → [도메인·개체·참조 제약 검사] → [반영·거부·참조 동작]",
+      "definition": "무결성 제약은 열의 허용값, 행의 식별자, 테이블 간 참조 관계 등 선언한 규칙을 DBMS가 검사하도록 한다."
     },
     "03_DataProcessing_db-recovery-aries": {
       "diagram": "[WAL·체크포인트]  →  [Analysis·Redo·Undo]  →  [장애복구·일관성]",
@@ -18,11 +24,17 @@
       "diagram": "[KNN: 지도 분류]  ↔  [K-means·DBSCAN: 군집]  →  [데이터별 선택]"
     },
     "03_DataProcessing_ml-performance-metrics": {
-      "diagram": "[혼동행렬 TP·FP·FN·TN]  →  [정밀도·재현율·F1]  →  [ROC·AUC 평가]"
+      "diagram": "[실제값·예측 점수] → [고정 임곗값: 혼동행렬·F1] ↔ [임곗값 변화: ROC·AUC]",
+      "definition": "혼동행렬로 특정 임곗값의 정밀도·재현율·F1을 계산하고, ROC 곡선과 AUC로 임곗값 전반의 판별력을 평가한다."
     },
     "03_DataProcessing_db-cap-pacelc": {
       "diagram": "[Partition 발생: A↔C]  →  [Else 정상: L↔C]  →  [시스템 트레이드오프]",
-      "definition": "CAP는 네트워크 분할 시 일관성과 가용성의 절충을, PACELC는 정상 시 지연과 일관성의 절충까지 설명한다."
+      "definition": "CAP는 네트워크 분할 시 일관성과 가용성의 절충을, PACELC는 정상 시 지연과 일관성의 절충까지 설명한다.",
+      "keywords": [
+        "일·가·분",
+        "PA/EL vs PC/EC",
+        "결과적 일관성(Eventual)"
+      ]
     },
     "03_DataProcessing_spatial-database-gis": {
       "diagram": "[공간 객체·좌표]  →  [R-Tree 필터·공간연산]  →  [GIS 질의·분석]"
@@ -43,7 +55,8 @@
       "diagram": "[병목·슬로우쿼리 탐지]  →  [SQL·인덱스·설계·환경 튜닝]  →  [응답시간·TPS 개선]"
     },
     "03_DataProcessing_bigdata-visualization": {
-      "diagram": "[목적·데이터 이해]  →  [차트·공간·관계 시각화]  →  [검증·인사이트 전달]"
+      "diagram": "[목적·데이터 이해]  →  [차트·공간·관계 시각화]  →  [검증·인사이트 전달]",
+      "definition": "빅데이터 시각화는 분석 목적에 맞게 데이터를 집계해 분포·추세·관계·이상치를 도표나 지도로 보여 주는 기법이다."
     },
     "03_DataProcessing_bigdata-platform-lambda-kappa-kafka": {
       "diagram": "[배치·스트림 데이터]  →  [Lambda·Kappa·Kafka 처리]  →  [저장·분석·서비스]"
@@ -73,8 +86,13 @@
       "diagram": "[CoA·조직]  ↔  [분석 Process]  ↔  [People·Data·Tech 역량]"
     },
     "03_DataProcessing_db-index-structures": {
-      "definition": "클러스터드 인덱스의 리프에는 데이터 행이, 논클러스터드 인덱스의 리프에는 별도 행 위치자가 저장된다.",
-      "diagram": "[클러스터드: 리프=데이터 행] ↔ [논클러스터드: 리프=행 위치자] / [비교축: 리프 구성·추가 조회]"
+      "definition": "SQL Server에서 클러스터형 인덱스의 리프는 데이터 행을 담고, 비클러스터형은 키와 행 위치자 등을 담는다.",
+      "diagram": "[클러스터드: 리프=데이터 행] ↔ [논클러스터드: 리프=행 위치자] / [비교축: 리프 구성·추가 조회]",
+      "keywords": [
+        "B+Tree",
+        "RID/PK 위치자",
+        "선택도(Selectivity)"
+      ]
     },
     "03_DataProcessing_vector-database-hnsw-ivf": {
       "definition": "벡터 DB는 임베딩을 저장하고 HNSW·IVF 등으로 유사한 벡터를 근사 검색한다.",
@@ -135,7 +153,8 @@
       "diagram": "[LDW: 논리 통합] ｜ [Star: 차원 직접 연결] ↔ [Snowflake: 차원 정규화]"
     },
     "03_DataProcessing_olap-oltp-comparison": {
-      "diagram": "[OLTP: 짧은 거래·갱신] ↔ [OLAP: 다차원 집계] / [비교축: 작업 유형·지연·일관성]"
+      "diagram": "[거래 기록: OLTP] → [추출·변환·적재] → [시간·지역별 집계: OLAP]",
+      "definition": "OLTP는 개별 거래의 정확한 처리에, OLAP는 집계 데이터의 다차원 분석에 초점을 둔다."
     },
     "03_DataProcessing_overfitting-underfitting": {
       "diagram": "[과적합: 학습 오차↓·검증 오차↑] ↔ [과소적합: 둘 다↑] / [비교축: 분산·편향]"
@@ -150,6 +169,36 @@
         "밀도(Density)",
         "연결 중심성(Degree)",
         "근접·매개 중심성"
+      ]
+    },
+    "03_DataProcessing_basic-data-structures": {
+      "definition": "연결 리스트는 삽입 위치와 필요한 노드를 알면 O(1)에 링크를 바꾼다. 이진 탐색 트리의 탐색은 높이 h에 대해 O(h)다.",
+      "diagram": "[연결 리스트: 순차 탐색] ↔ [BST: 키 비교·분기] → [균형 여부와 연산 비용]",
+      "keywords": [
+        "노드 연결",
+        "BST 정렬 규칙",
+        "균형 시 탐색 O(log n)"
+      ]
+    },
+    "03_DataProcessing_dataops-vs-devops": {
+      "definition": "DataOps는 수집·변환·제공 파이프라인에 자동 시험과 지속적인 관측을 적용해 데이터 변경과 품질을 관리한다."
+    },
+    "03_DataProcessing_crud-matrix-data-modeling": {
+      "definition": "CRUD 매트릭스는 업무와 데이터 개체를 교차해 생성·조회·수정·삭제 책임과 누락을 확인하는 표다."
+    },
+    "03_DataProcessing_elk-stack-observability": {
+      "definition": "ELK는 Logstash로 로그를 수집·변환하고 Elasticsearch에 색인한 뒤 Kibana로 검색·시각화하는 구성이다."
+    },
+    "03_DataProcessing_distributed-db-transparency": {
+      "definition": "분산 DB의 투명성은 위치·분할·복제 등 물리적 분산의 세부 사항을 감춰 사용자가 하나의 논리적 DB로 접근하게 하는 성질이다."
+    },
+    "03_DataProcessing_public-data-quality-certification": {
+      "definition": "공공데이터 품질인증은 기관이 보유한 DB의 품질과 기관의 품질관리 체계를 함께 심사해 우수 기관에 인증을 부여하는 제도다.",
+      "diagram": "[대상 기관·DB 선정] → [데이터 품질·관리 체계 심사] → [기관 인증·개선]",
+      "keywords": [
+        "공공데이터법 제22조 품질관리",
+        "기관 단위 심사",
+        "데이터산업법상 품질인증과 구분"
       ]
     }
   }

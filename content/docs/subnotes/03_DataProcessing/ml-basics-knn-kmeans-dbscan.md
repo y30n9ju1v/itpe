@@ -3,9 +3,9 @@ title: "기계학습 기초와 KNN·K-means·DBSCAN 비교"
 date: 2026-07-12T18:15:41+09:00
 tags: ["자료처리", "머신러닝", "KNN", "K-means", "DBSCAN", "지도학습", "비지도학습", "서브노트"]
 draft: false
-past_exam_refs: ["PECS 140회 (asic)"]
+past_exam_refs: []
 core_topic_refs: ["algo/topic10-5", "algo/topic10-2", "stat/topic11-3"]
-source_status: "기출+핵토 통합"
+source_status: "핵토 기반"
 priority: "A"
 verified_at: "2026-12-13"
 weight: 1

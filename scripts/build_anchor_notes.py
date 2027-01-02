@@ -9,7 +9,7 @@ Each topic renders as a collapsible <details> block grouped by priority (A -> B 
   1. 정의 (1줄)
   2. 구성도 (네모 3개: [박스1] → [박스2] → [박스3] or ↔ for comparisons)
   3. 키워드 (3개)
-  + 두음 1개 힌트 + 원본 서브노트 relref 링크
+  + 원본 서브노트와 관련 교재 장 링크
 """
 
 import json
@@ -625,6 +625,8 @@ def main():
         else {}
     )
     anchor_overrides = load_anchor_overrides()
+    chapters = json.loads((WORKSPACE_ROOT / "data/anchor_chapters.json").read_text())
+    covered = set()
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     used_override_ids = set()
     split_parent_ids = set(splits.keys())
@@ -713,7 +715,7 @@ def main():
                 override = anchor_overrides.get(c["id"], {})
                 if override:
                     used_override_ids.add(c["id"])
-                title = (c.get("doc_title") or c.get("title", "")).strip()
+                title = (override.get("title") or c.get("doc_title") or c.get("title", "")).strip()
                 # Escape HTML inside summary safely (keep Korean/symbols readable)
                 title_disp = title.replace("<", "&lt;").replace(">", "&gt;")
                 defn = override.get("definition") or one_line_definition(c.get("definition", ""), max_len=165)
@@ -726,14 +728,22 @@ def main():
                     quality_warnings.append(c["id"])
                 kw_disp = " · ".join(f"`{k}`" for k in kws) if kws else "-"
                 box3 = override.get("diagram") or build_three_box_diagram(c, kws)
+                if len(re.findall(r"\[[^\[\]]+\]", box3)) != 3 or len(set(kws)) != 3:
+                    raise ValueError(f"Expected three boxes and distinct keywords: {c['id']}")
                 relref_path = sanitize_relref_path(c.get("doc_url", ""), c.get("source_file", ""), cat_id)
 
-                lines.append("<details>")
+                anchor = c["id"]
+                if anchor in covered or not re.fullmatch(r"[A-Za-z0-9_-]+", anchor):
+                    raise ValueError(f"Invalid or duplicate topic id: {anchor}")
+                covered.add(anchor)
+                chapter = chapters[anchor]
+                lines.append(f'<details id="{anchor}">')
                 lines.append(f"<summary><strong>{idx_num:02d}. [{tier}] {title_disp}</strong></summary>")
                 lines.append("")
                 lines.append(f"- **1. 정의 (1줄)**: {defn}")
                 lines.append(f"- **2. 구성도 (네모 3개)**: `{box3}`")
                 lines.append(f"- **3. 키워드 (3개)**: {kw_disp}")
+                lines.append(f'- **관련 교재**: {{{{< book-chapter "{cat_id}" "{chapter}" >}}}}')
                 lines.append(f"- **원문**: [서브노트 보기]({{{{< relref \"{relref_path}\" >}}}})")
                 lines.append("")
                 lines.append("</details>")
@@ -742,6 +752,9 @@ def main():
         out_file = OUT_DIR / f"{cat_id}.md"
         out_file.write_text("\n".join(lines).rstrip() + "\n", encoding="utf-8")
         print(f"Wrote {out_file.relative_to(WORKSPACE_ROOT)} ({len(cards)} topics: A={cat_tiers['A']}, B={cat_tiers['B']}, C={cat_tiers['C']})")
+
+    if set(chapters) != covered:
+        raise ValueError(f"Unused chapter mappings: {set(chapters) - covered}")
 
     # Write _index.md
     idx_lines = [
@@ -764,6 +777,8 @@ def main():
         "3. **키워드 (3개)** — 토픽명에 나온 범위를 빠짐없이 덮고, 각각 본문 한 줄로 풀어 쓸 수 있는 용어를 고릅니다.",
         "",
         "3칸을 다 채운 뒤에는 키워드마다 설명 한 줄을 붙여 1교시 답안 본문으로 확장합니다.",
+        "",
+        "카드의 **관련 교재**를 누르면 해당 장의 첫 쪽으로 이동합니다. [전권 통합 색인과 연습문제](../../resources/books/index.html)에서도 개념을 검색할 수 있습니다.",
         "",
         "## 영역별 앵커노트 목록",
         "",

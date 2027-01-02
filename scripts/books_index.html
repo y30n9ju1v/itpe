@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ITPE Notes · 전권 통합 색인</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#122945;background:#f4f7fa;font:16px/1.6 system-ui,sans-serif;word-break:keep-all}
+main,header div{max-width:1080px;margin:auto;padding:28px 5%}
+header{background:#112b48;color:white}header b{color:#72ded2;letter-spacing:.16em;font-size:.8rem}
+h1{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.2;margin:12px 0}p{margin:6px 0}
+h2{font-size:1.16rem;margin:0 0 12px}a{color:#115898;text-underline-offset:4px}
+nav{margin-bottom:32px}nav section{display:flex;flex-wrap:wrap;align-items:center;gap:9px;padding:10px 0;border-bottom:1px solid #d8e1e8}
+nav b{width:110px}nav a{border:1px solid #abd6ce;padding:5px 10px;color:#105c54;background:#edfffb;border-radius:5px;text-decoration:none;font-size:.92rem}
+a:hover,a:focus{background:#d1f5ee;color:#13483f}
+form{display:flex;gap:8px;flex-wrap:wrap}input,select{font:inherit;min-width:0;padding:9px 12px;border:1px solid #93a6ba;border-radius:6px;background:white;color:inherit}
+input{flex:3 1 16rem}select{flex:1 1 10rem}output,small{color:#4e6581;font-size:.88rem}output{display:block;margin:12px 0}
+article{padding:18px 20px;border:1px solid #dbe4ed;background:white;border-radius:8px;margin:10px 0}
+h3{font-size:1.08rem;margin:4px 0 8px}article div{display:flex;gap:8px 20px;flex-wrap:wrap;font-size:.92rem}
+summary{cursor:pointer;color:#31536c;margin-top:10px;font-size:.88rem}li{font-size:.9rem}ul{padding-left:1.4rem}
+@media(max-width:620px){nav b{width:100%}nav section{gap:5px}nav a{padding:3px 6px}article{padding:14px}}
+</style>
+<header><div><b>ITPE NOTES　/　MASTER SERIES</b><h1>전권 통합 색인</h1>
+<p>민원 증명서 한 건이 발급되기까지, 8개 과목의 개념을 연결해 보세요.</p></div></header>
+<main>
+<nav aria-label="개념 관계도"><h2>개념 관계도</h2>
+<!-- routes -->
+</nav>
+<h2>장별 찾아보기</h2>
+<form role="search"><input type="search" placeholder="개념·약어·기출 회차 검색" aria-label="검색어"><select aria-label="과목"><option value="">전 과목</option><!-- options --></select></form>
+<output aria-live="polite"></output>
+<!-- chapters -->
+</main>
+<script>
+const search = document.querySelector('input'), subject = document.querySelector('select')
+const chapters = [...document.querySelectorAll('article')]
+function filter(){
+  const words = search.value.trim().toLowerCase().split(/\s+/)
+  let count = 0
+  for (const item of chapters){
+    item.hidden = (subject.value && item.dataset.book !== subject.value) ||
+      !words.every(word => item.textContent.toLowerCase().includes(word))
+    if (!item.hidden) count++
+  }
+  document.querySelector('output').textContent = count ? count+'개 장 · PDF 링크는 해당 쪽에서 열립니다.' : '결과가 없습니다. 검색어나 과목을 바꿔 보세요.'
+}
+document.querySelector('form').onsubmit = e => e.preventDefault()
+search.oninput = subject.onchange = filter
+filter()
+</script>
+</html>

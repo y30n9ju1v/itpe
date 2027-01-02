@@ -309,3 +309,14 @@ image::fig_book6_06_5.png[복수의 Windows 기록으로 사건 시간대를 검
 ====
 
 이제 우리는 공공 서비스를 **지키고(SIEM·SOAR·CTEM)**, **이상 거래를 차단하고(FDS)**, **민감 문서를 잠그며(DRM·DLP)**, **사고의 진실을 법정 증거로 입증하는(디지털 포렌식·아티팩트)** 운영 체계를 완성했습니다. 다음 7장에서는 이 모든 기술적 통제를 법령, 인증, 국가 사전 검토, 그리고 개인정보보호 거버넌스와 연결해 조직 차원의 완벽한 체계로 완성합니다.
+
+[.practice]
+.종합 연습 06–06 · 증거 관리
+****
+*문제*　서버와 관제 시스템의 기록이 3분 어긋난다. 조사 타임라인을 어떻게 만들까?
+
+*채점 기준*　원본과 수집 이력을 보존한다. 기준 시계와 각 장비의 편차를 기록하고 분석 사본에서만 시각을 보정해 요청 ID로 사건을 연결한다.
+
+*관련 기출*　https://y30n9ju1v.github.io/itpe/docs/past-exams/06_infosecurity/05_digitalforensics/digital-forensics/[디지털 포렌식 (Digital Forensics)] (정보관리 140회) +
+*백지 복습*　https://y30n9ju1v.github.io/itpe/docs/anchor-notes/06_infosecurity/#06_InfoSecurity_digital-forensics-principles[앵커노트 39 · 디지털 포렌식 5대 원칙] · https://y30n9ju1v.github.io/itpe/docs/subnotes/06_infosecurity/digital-forensics-principles/[서브노트]
+****

@@ -8,7 +8,7 @@
 
 개발자 관점에서 머신러닝 모델은 "데이터에서 수학적 결정 경계를 학습한 거대한 함수"입니다. 일반 소프트웨어는 ``if/else`` 조건문이 명확히 보이지만, 딥러닝 모델은 수억 개의 가중치 속에 판단 규칙이 녹아 있습니다. 공격자는 바로 이 **블랙박스적 특성과 데이터 의존성**을 파고듭니다.
 
-==== 4대 적대적 공격: 포·이·엑·전
+==== 4대 적대적 공격
 
 AI 모델을 겨냥한 대표 공격은 공격 시점과 목표에 따라 **포이즈닝·이베이전·익스트랙션·전도** 네 가지로 정리됩니다.
 
@@ -20,7 +20,7 @@ AI 모델을 겨냥한 대표 공격은 공격 시점과 목표에 따라 **포�
 .AI 모델의 생애주기에 따른 방어 지점
 image::fig_book6_05_1.png[AI 모델의 생애주기에 따른 방어 지점,width=100%,align="center"]
 
-==== 학습 데이터를 지키는 3대 PET 기술: 동·차·연
+==== 학습 데이터를 지키는 3대 PET 기술
 
 AI 학습에 공공 데이터나 의료·금융 데이터를 쓰려면 원본 개인정보를 노출하지 않는 **PET(Privacy Enhancing Technology, 개인정보 강화 기술)**가 필수입니다.
 
@@ -104,7 +104,6 @@ image::fig_book6_05_2.png[모델 출력의 개인정보 노출을 낮추는 점�
 
 **무제한 자원 사용(Unbounded Consumption)**에 대비하려면 호출 횟수뿐 아니라 토큰, 동시 실행 수, 도구 실행 횟수, 요청당 시간 예산에 상한을 둡니다.
 
-
 [cols="1,2,2", options="header"]
 |===
 | 비교 항목 | 전통적 네트워크 DoS | LLM Model DoS (Unbounded Consumption)
@@ -173,8 +172,9 @@ LLM이 사내 문서나 DB, 이메일, 깃허브와 손쉽게 붙도록 표준�
 .MCP 도구 호출을 업무 정책으로 검증하는 순서
 image::fig_book6_05_5.png[MCP 도구 호출을 업무 정책으로 검증하는 순서,width=100%,align="center"]
 
+==== MCP 도구 연동에서 점검할 위험 일곱 가지
 
-==== MCP 7대 취약점: 프·권·오·악·민·S·도
+이 책의 학습용 분류입니다. 각 위험을 도구 등록, 호출 승인, 실행, 결과 반환 중 어디서 통제할지 구분합니다.
 
 * **프롬프트 인젝션**: MCP 서버가 읽어 들인 외부 문서·웹페이지 속 악성 지시가 LLM을 장악합니다.
 * **권한 상승**: MCP 서버 프로세스에 과도한 파일·OS 권한이 부여되어 원래 금지된 자원까지 접근합니다.
@@ -244,6 +244,17 @@ image::fig_book6_05_6.png[AIoT를 구성하는 계층과 대표 방어,width=100
 * **모델과 학습 데이터**: **포·이·엑·전** 공격에 맞서 **적대적 훈련·AI 레드팀**을 돌리고, **동형암호·차분프라이버시·연합학습(PET)**과 **머신 언러닝**으로 프라이버시를 지킵니다.
 * **LLM과 프론티어 모델**: **OWASP LLM Top 10(2023/2025)**을 구분해 **직접·간접 인젝션**, **Model DoS(토큰 비용 방어)**, 그리고 **자율성 통제 상실(HITL·샌드박싱·킬 스위치)**에 이중으로 대비합니다.
 * **생체·합성 미디어**: 안면인식 결제는 **별도 동의·Cancelable Biometrics·3D Liveness**로, 딥페이크는 **C2PA** 출처 검증으로 대응합니다.
-* **MCP·API·AIoT**: MCP 7대 취약점은 **최소 권한·Allowlist·컨테이너 격리·HITL**로, API는 **게이트웨이·OAuth 2.0+PKCE·BOLA/BFLA/BOPLA 통제**로, AIoT는 **TPM·DTLS·TEE·OTA·VLAN 분리**로 마감합니다.
+* **MCP·API·AIoT**: MCP 연동 위험은 **최소 권한·Allowlist·컨테이너 격리·HITL**로, API는 **게이트웨이·OAuth 2.0+PKCE·BOLA/BFLA/BOPLA 통제**로, AIoT는 **TPM·DTLS·TEE·OTA·VLAN 분리**로 마감합니다.
 
 이제 아키텍처와 AI·API의 모든 계층을 세웠습니다. 다음 6장에서는 사고가 실제로 터졌을 때 어떻게 탐지하고 흔적을 보전하며(포렌식·DLP), 평소 운영 보안(SIEM·SOAR·백업)을 굴리는지 살펴보겠습니다.
+
+[.practice]
+.종합 연습 06–05 · MCP 도구 권한
+****
+*문제*　안내 챗봇이 문서 조회 후 발급까지 요청받았다. 호출 경계를 어디에 둘까?
+
+*채점 기준*　읽기와 발급 도구를 분리한다. 서버가 대상자와 권한을 다시 확인하고 사용자에게 최종 대상과 효과를 보여 준 뒤 승인 결과와 실행 ID를 남긴다.
+
+*관련 기출*　https://y30n9ju1v.github.io/itpe/docs/past-exams/06_infosecurity/03_infoprotection/mcp-security/[MCP (Model Context Protocol) 보안 취약점] (정보관리 137회) +
+*백지 복습*　https://y30n9ju1v.github.io/itpe/docs/anchor-notes/06_infosecurity/#06_InfoSecurity_mcp-security[앵커노트 10 · MCP(Model Context Protocol) 보안 취약점] · https://y30n9ju1v.github.io/itpe/docs/subnotes/06_infosecurity/mcp-security/[서브노트]
+****

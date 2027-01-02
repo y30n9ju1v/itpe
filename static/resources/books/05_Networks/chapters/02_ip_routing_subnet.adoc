@@ -366,3 +366,14 @@ TLS 패스스루는 IP·포트로 연결을 전달합니다. HTTP 경로로 ``/a
 2. **L4 스위치(IP+포트·고속·DSR)**와 **L7 스위치(URL·Cookie·SSL 오프로딩)**의 차이를 워크로드 예시와 함께 말할 수 있습니다.
 3. 2장의 8개 핵심 주제가 단일 공공 민원 포털 요청 흐름 안에서 어떤 순서로 이어지는지 한 문단으로 설명할 수 있습니다.
 ****
+
+[.practice]
+.종합 연습 05–02 · VLSM
+****
+*문제*　192.168.4.0/24를 90대와 40대에 큰 순서로 배정하고 남은 대역을 쓰라.
+
+*채점 기준*　90대는 .0/25, 40대는 .128/26이다. .192/26이 남는다. 각 사용 가능 호스트 수는 일반적인 LAN에서 126대와 62대다.
+
+*관련 기출*　https://y30n9ju1v.github.io/itpe/docs/past-exams/05_networks/02_networkdesign/subnetting-vlsm/[서브네팅·슈퍼네팅·VLSM (Subnetting / Supernetting / VLSM)] (정보관리 139회) +
+*백지 복습*　https://y30n9ju1v.github.io/itpe/docs/anchor-notes/05_networks/#05_Networks_subnetting-vlsm__2[앵커노트 22 · VLSM (가변 길이 서브넷 마스크) & CIDR] · https://y30n9ju1v.github.io/itpe/docs/subnotes/05_networks/subnetting-vlsm/[서브노트]
+****

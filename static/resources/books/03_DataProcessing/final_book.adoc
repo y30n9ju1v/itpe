@@ -1,7 +1,7 @@
 = 1개의 공공 데이터 플랫폼으로 꿰는 자료처리 및 데이터베이스
 :subtitle: 개발자 언어로 번역해 자료구조·DB 설계·튜닝·분산 DB·레이크·품질·ML·벡터 DB까지 한 번에 이해하는 기술사 해설서
 :author: ITPE Notes
-:revdate: 2027-01-01
+:revdate: 2027-01-02
 :lang: ko
 :doctype: book
 :toc: macro

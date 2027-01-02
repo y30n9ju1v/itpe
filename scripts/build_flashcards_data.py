@@ -101,7 +101,7 @@ def parse_subnote_file(filepath, cat_id):
 
     rel_path = os.path.relpath(filepath, WORKSPACE_ROOT)
     doc_slug = filename.replace('.md', '')
-    doc_url = f"../docs/subnotes/{cat_id}/{doc_slug}/"
+    doc_url = f"../docs/subnotes/{cat_id.lower()}/{doc_slug}/"
 
     card = {
         "id": f"{cat_id}_{doc_slug}",

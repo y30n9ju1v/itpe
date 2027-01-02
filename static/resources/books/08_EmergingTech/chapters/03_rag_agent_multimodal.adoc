@@ -255,3 +255,14 @@ image::fig_book8_03_8.png[공공 AI 상담의 입력·응답·운영 점검,widt
 ---
 
 이로써 차세대 공공 AI 플랫폼의 **지능 엔진(2장)**과 **응용·에이전트·신뢰 계층(3장)**이 모두 맞물렸습니다. 다음 4장에서는 이 지능을 물리 세계와 산업 현장으로 끌어내리는 **피지컬 AI·엣지 AI·산업 특화 기술**을 살펴보겠습니다.
+
+[.practice]
+.종합 연습 08–03 · RAG·에이전트
+****
+*문제*　답변이 폐지된 조례를 정확히 인용했다. 검색과 생성 중 어디부터 고칠까?
+
+*채점 기준*　시행일·관할 필터와 색인 갱신 시점을 먼저 확인한다. 유효 조항 검색률, 인용 충실도, 최종 정답률을 따로 채점하고 근거 부족 시 담당자에게 넘긴다.
+
+*관련 기출*　https://y30n9ju1v.github.io/itpe/docs/past-exams/08_emergingtech/01_ai_iot_cloud/rag-retrieval-augmented-generation/[RAG (검색 증강 생성, Retrieval Augmented Generation)] (정보관리 134회,139회 · 컴시응 135회,137회) +
+*백지 복습*　https://y30n9ju1v.github.io/itpe/docs/anchor-notes/08_emergingtech/#08_EmergingTech_agentic-ai-mcp-multiagent__1[앵커노트 14 · 에이전틱 AI (Agentic AI)] · https://y30n9ju1v.github.io/itpe/docs/subnotes/08_emergingtech/agentic-ai-mcp-multiagent/[서브노트]
+****

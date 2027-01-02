@@ -211,8 +211,6 @@ image::fig_book4_05_5.png[최단경로와 최소신장트리가 푸는 문제,wi
 
 탐색 공간이 너무 넓거나 목적함수가 미분 불가능한 조합 최적화 문제(스케줄링, 신경망 구조 탐색 ``NAS``, 라우팅 등)에서는 기존 경사 하강법이나 완전탐색이 통하지 않습니다. **유전 알고리즘(Genetic Algorithm)**은 다윈 진화론의 자연선택·교차·돌연변이를 모방해 전역 최적해(Global Optimum)를 근사 탐색하는 대표적인 **메타휴리스틱**입니다.
 
-두음은 5단계 절차 **초·적·선·교·돌**(초기 개체군 생성 → 적합도 평가 → 선택 → 교차 → 돌연변이)과 선택 3대 방식 **룰·토·엘**(룰렛 휠, 토너먼트, 엘리트)입니다.
-
 .유전 알고리즘의 평가와 새 개체군 생성
 image::fig_book4_05_6.png[유전 알고리즘의 평가와 새 개체군 생성,width=100%,align="center"]
 
@@ -246,4 +244,15 @@ image::fig_book4_05_6.png[유전 알고리즘의 평가와 새 개체군 생성,
 1. **복잡도와 설계 기법**: 실시간 SLA는 점근 상한 ``O``로 재며(``Θ``는 상·하한 일치), 문제 구조에 따라 **분·동·탐·백**과 그래프 순회(**DFS** 스택 vs **BFS** 큐, Enqueue 시점 방문 표시)를 선택합니다.
 2. **정렬과 균형 트리**: 퀵정렬(피·분·재)은 무작위 피벗으로 편중 가능성을 낮추고 작은 구간만 재귀 호출해 스택을 줄입니다. ``Introsort``는 깊이 한도에서 힙 정렬로 전환해 최악 시간을 ``O(n log n)``으로 제한하며, 디스크 인덱스는 ``B+Tree``, 조회 위주는 ``AVL``(``LL·RR·LR·RL``), 삭제는 **후위 순회**를 씁니다.
 3. **최단경로·MST·유전 알고리즘**: 음수 가중치는 ``Bellman-Ford``, 희소/밀집 MST는 ``Kruskal``(Union-Find 경로 압축) / ``Prim``으로 갈리며, 미분 불가능한 대규모 최적화는 **초·적·선·교·돌** 유전 알고리즘으로 전역 근사해를 탐색합니다.
+****
+
+[.practice]
+.종합 연습 04–05 · 탐색 복잡도
+****
+*문제*　정렬된 배열 1,024건에서 없는 키를 찾는다. 선형 탐색과 이진 탐색의 최악 비교 횟수는?
+
+*채점 기준*　원소 한 개와의 대소 비교를 한 번으로 센다. 순차 전수 탐색은 1,024회, 이진 탐색은 최대 11회다. 잦은 삽입 시 정렬 유지 비용도 계산한다.
+
+*관련 기출*　https://y30n9ju1v.github.io/itpe/docs/past-exams/04_computersystems/05_algorithms/big-o-notation/[알고리즘 복잡도와 O-Notation] (정보관리 134회) +
+*백지 복습*　https://y30n9ju1v.github.io/itpe/docs/anchor-notes/04_computersystems/#04_ComputerSystems_algorithm-complexity-big-o[앵커노트 31 · 알고리즘 복잡도와 O-Notation] · https://y30n9ju1v.github.io/itpe/docs/subnotes/04_computersystems/algorithm-complexity-big-o/[서브노트]
 ****

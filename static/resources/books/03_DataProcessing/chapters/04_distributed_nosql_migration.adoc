@@ -316,3 +316,14 @@ image::fig_book3_04_6.png[DB 마이그레이션과 전환 검증,width=100%,alig
 * **파티셔닝·샤딩·NoSQL**: 단일 DB 논리 분할(**범·해·리·컴**)과 물리 샤딩(샤드 키·Consistent Hashing·Cross-Shard Join 회피)의 차이를 구분하고, NoSQL 4유형(**도·키·컬·그**)·모델링(**임·레·버**)·Polyglot Persistence를 사례에 적용할 수 있습니까?
 * **오픈소스 전환·HA**: 전환 7단계(**현·목·변·이·테·전·안**)에서 **CDC + Blue-Green Cutover**, 옵티마이저 재튜닝, **Patroni/InnoDB Cluster** 기반 HA 병행 설계를 빠짐없이 나열할 수 있습니까?
 ****
+
+[.practice]
+.종합 연습 03–04 · 분산 DB
+****
+*문제*　발급 직후 복제본에서 조회하면 문서가 안 보인다. 두 대응책과 비용은?
+
+*채점 기준*　쓰기 직후에는 원본으로 읽기를 보내거나 복제 위치가 커밋 지점에 도달할 때까지 기다린다. 각각 원본 부하와 대기시간이 증가한다.
+
+*관련 기출*　https://y30n9ju1v.github.io/itpe/docs/past-exams/03_dataprocessing/03_dbms_distributed/distributed-db-transparency/[분산 데이터베이스의 투명성 (Distributed DB Transparency)] (정보관리 139회) +
+*백지 복습*　https://y30n9ju1v.github.io/itpe/docs/anchor-notes/03_dataprocessing/#03_DataProcessing_db-cap-pacelc[앵커노트 18 · 분산 데이터베이스의 CAP 및 PACELC 이론] · https://y30n9ju1v.github.io/itpe/docs/subnotes/03_dataprocessing/db-cap-pacelc/[서브노트]
+****

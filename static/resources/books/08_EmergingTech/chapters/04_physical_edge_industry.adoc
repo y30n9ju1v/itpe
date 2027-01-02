@@ -242,3 +242,14 @@ image::fig_book8_04_7.png[스마트시티의 공유 범위와 통제 방식,widt
 | 4.7 OPC UA | 디·티 / 노·참·타 / P·S·M·E | ISA-95 수직·수평 통합, over TSN 실시간 제어, X.509/TLS
 | 4.8 스마트시티·ESG | F·A·I·R / 정·조·품·보·공·윤 / E·S·G | 데이터 최소화·비식별화, 데이터 신탁, ESG 통합관제
 |===
+
+[.practice]
+.종합 연습 08–04 · 피지컬 AI
+****
+*문제*　물류 로봇이 통신 단절 중에도 움직여야 한다. 현장과 중앙의 책임을 나누라.
+
+*채점 기준*　장애물 감지와 안전 정지 판단은 현장에 둔다. 중앙은 경로 최적화와 이력 분석을 맡고 단절·재연결 시험에서 정지 거리와 명령 중복을 확인한다.
+
+*관련 기출*　https://y30n9ju1v.github.io/itpe/docs/past-exams/08_emergingtech/01_ai_iot_cloud/physical-ai/[피지컬 AI (Physical AI)] (정보관리 140회 · 컴시응 140회) +
+*백지 복습*　https://y30n9ju1v.github.io/itpe/docs/anchor-notes/08_emergingtech/#08_EmergingTech_physical-ai-vla[앵커노트 47 · 피지컬 AI(Physical AI) 기술요소·동향과 VLA(Vision-Language-Action) 모델] · https://y30n9ju1v.github.io/itpe/docs/subnotes/08_emergingtech/physical-ai-vla/[서브노트]
+****

@@ -140,7 +140,6 @@ class CertificateIssuer {
 }
 ----
 
-
 두 방식의 차이를 한눈에 비교하면 다음과 같습니다.
 
 [cols="18,41,41",options="header"]
@@ -276,4 +275,15 @@ Spring 진영에서는 **Spring AOP**가 바로 이 Proxy 패턴의 교과서적
 1. 설계 4대 원리(``추·정·단·모``)와 정보은닉(``pri·def·pro·pub``)의 목적, 그리고 캡슐화와의 차이를 한 문장으로 설명할 수 있습니까?
 2. ``SOLID``(``단·개·리·인·의``) 중 OCP·DIP가 다형성·DI(``생·세·메``)와 맞물리는 구조를 그리고, 상속보다 조합(``강·캡·유·다·불`` vs ``LSP·얕``)을 우선하는 이유를 말할 수 있습니까?
 3. 유스케이스 ``include``/``extend``, 활동·상태·시퀀스 다이어그램의 쓰임새와 GoF Proxy 4대 유형·Decorator 차이를 증명서 발급 사례로 설명할 수 있습니까?
+****
+
+[.practice]
+.종합 연습 02–03 · 객체 설계
+****
+*문제*　발급 유형 세 가지와 통지 채널 네 가지가 독립적으로 늘어난다. 클래스 설계를 제안하라.
+
+*채점 기준*　발급 객체가 통지 인터페이스에 처리를 위임한다. 조합마다 하위 클래스를 만드는 대신 채널 구현을 교체하고 테스트 대역으로 실패를 검증한다.
+
+*관련 기출*　https://y30n9ju1v.github.io/itpe/docs/past-exams/02_softwareengineering/02_analysis_design/composition-over-inheritance/[상속보다 조합 (Composition over Inheritance)] (컴시응 140회) +
+*백지 복습*　https://y30n9ju1v.github.io/itpe/docs/anchor-notes/02_softwareengineering/#02_SoftwareEngineering_composition-over-inheritance[앵커노트 13 · 상속보다 조합 (Composition over Inheritance)] · https://y30n9ju1v.github.io/itpe/docs/subnotes/02_softwareengineering/composition-over-inheritance/[서브노트]
 ****

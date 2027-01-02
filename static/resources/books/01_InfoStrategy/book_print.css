@@ -354,3 +354,14 @@ table.tableblock .title {
 
 /* Hide footer boilerplate */
 #footer { display: none; }
+
+/* Chapter practice and references */
+.sidebarblock.practice {
+  background: #f0fdfa;
+  border-color: #99d5ca;
+  border-left-color: #0f766e;
+  line-height: 1.55;
+}
+.sidebarblock.practice > .content > .title { color: #115e59; }
+.practice p { margin: 1.5mm 0; }
+.practice a { color: #075985; text-decoration: underline; }

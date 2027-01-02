@@ -1,23 +1,44 @@
 {
   "overrides": {
     "07_SystemEvaluation_system-availability": {
-      "diagram": "[고장·복구 시간]  →  [MTTF·MTTR·MTBF·가용도]  →  [직렬·병렬 신뢰성 설계]"
+      "diagram": "[MTBF: 순가동시간/고장 수] + [MTTR: 평균 복구시간] → [가용성 추정 MTBF/(MTBF+MTTR)]",
+      "definition": "신뢰성은 일정 기간 고장 없이 동작할 확률이고, 시간 가용성은 측정 대상 시간 중 서비스를 사용할 수 있었던 비율이다.",
+      "keywords": [
+        "무고장 확률",
+        "평균 가동 구간",
+        "평균 복구 구간"
+      ],
+      "title": "소프트웨어 신뢰성 및 가용성 평가"
     },
     "07_SystemEvaluation_e-government-performance-metrics": {
       "diagram": "[정보화사업 목표·비용]  →  [효과성·효율성·운영지표]  →  [평가·개선·예산 환류]"
     },
     "07_SystemEvaluation_littles-amdahl-law": {
-      "diagram": "[부하·병렬화 조건]  →  [Little L=λW / Amdahl 가속비]  →  [용량·성능 한계 예측]"
+      "diagram": "[평균 체류 수 L=λW] ｜ [암달: 작업량 고정] ↔ [구스타프슨: 시간 고정]",
+      "definition": "리틀의 법칙은 안정된 시스템의 평균 체류 건수를 설명하고, 암달과 구스타프슨의 법칙은 각각 고정 작업량과 확장 작업량의 병렬 가속을 설명한다.",
+      "keywords": [
+        "Little's Law",
+        "Amdahl's Law (병렬화 한계)",
+        "Gustafson's Law"
+      ]
     },
     "07_SystemEvaluation_iops-throughput": {
       "cues": {
         "purpose": "스토리지 랜덤 I/O 응답성과 순차 대용량 전송 성능 정량 평가",
         "means": "IOPS(초당 I/O 횟수) × Block Size = Throughput(MB/s)",
         "kind": "성능지표"
-      }
+      },
+      "definition": "IOPS는 초당 완료한 입출력 횟수이고, 같은 구간의 처리량은 IOPS에 요청당 평균 전송량을 곱한 값이다.",
+      "diagram": "[완료 건수/초] × [평균 바이트/건] → [처리량 B/s]",
+      "keywords": [
+        "IOPS",
+        "평균 I/O 크기",
+        "MB/s와 MiB/s"
+      ]
     },
     "07_SystemEvaluation_ai-inference-benchmark": {
-      "definition": "AI 추론 벤치마크는 지정된 워크로드에서 처리량·지연·정확도·시스템 전력을 측정해 시스템을 비교한다."
+      "definition": "AI 추론 벤치마크는 같은 시나리오와 품질 기준에서 처리량과 지연을 비교하며 전력 실측이 있으면 에너지 효율도 평가한다.",
+      "diagram": "[모델·부하·품질 기준 고정] → [지연·처리량 측정] → [목표 충족 여부·비용 비교]"
     },
     "07_SystemEvaluation_ieee-iec-standards-comparison": {
       "definition": "IEEE는 네트워크·컴퓨팅 등의 표준을, IEC는 전기·전자·관련 기술의 국제표준을 개발한다."

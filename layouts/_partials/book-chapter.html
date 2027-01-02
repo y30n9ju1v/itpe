@@ -1,0 +1,6 @@
+{{- $book := .book -}}
+{{- $chapter := .chapter -}}
+{{- $page := index hugo.Data.book_pages $book $chapter -}}
+{{- if not $page -}}{{ errorf "Missing PDF page for %s chapter %s" $book $chapter }}{{- end -}}
+{{- $pdf := printf "resources/books/%s/%s_Book.pdf" $book $book | relURL -}}
+<a href="{{ $pdf }}#page={{ $page }}">{{ int (substr $book 1 1) }}권 {{ $chapter }}장 · {{ $page }}쪽</a>

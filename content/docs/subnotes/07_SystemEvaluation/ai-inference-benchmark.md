@@ -3,7 +3,7 @@ title: "AI 추론 인프라 벤치마크 평가지표"
 date: 2026-09-07T23:12:17+09:00
 tags: ["시스템평가", "성능평가", "AI추론", "벤치마크", "전력효율성", "MLPerf", "서브노트"]
 draft: false
-past_exam_refs: ["PECS 140회 (ai-inference-benchmark)", "PECS 140회 (iops-throughput)"]
+past_exam_refs: ["PECS 140회 (ai-inference-benchmark)"]
 core_topic_refs: []
 source_status: "기출 기반"
 priority: "A"
@@ -26,5 +26,7 @@ weight: 1
 | **키워드** | MLPerf Inference, Server/Offline, TTFT/TPOT, 성능/W, PUE(시설), TPCx-AI(E2E) |
 | **개념도** | `[ GPU/NPU/ASIC + 서버 ] → [ 표준 추론 워크로드 ] → [ 처리량·지연·정확도·시스템 전력 ]`<br>`[ 시설 지표 ] PUE·탄소효율(TCO 결합)  /  [ E2E 플랫폼 ] TPCx-AI(데이터·학습·서빙)` |
 | **구성요소** | 1. **처리량·지연시간**: QPS·tokens/s(Server/Offline), 요청 지연·TTFT·TPOT(백분위수·부하조건 병기)<br>2. **정확도 기준**: 표준 워크로드별 품질 임계치(예: 99%·99.9% of FP32) 충족 여부<br>3. **시스템 전력·시설**: 벽전력 기반 평균전력·에너지/추론·성능/W(시스템) vs PUE·탄소효율(시설)<br>4. **벤치마크 범위**: MLPerf Inference(추론 전용) vs TPCx-AI(데이터관리·학습·스코어링·서빙 E2E) |
-| **비교** | **기존 HW 벤치마크 (SPECint/tpmC)**<br>- 정형 워크로드(CPU 정수·OLTP) 대상, 단일 처리속도 중심<br><br>**AI 추론 벤치마크 (MLPerf 등)**<br>- LLM 추론·생성 등 실서비스 유사 시나리오, 처리량+지연+정확도+전력효율 통합 평가 |
-| **차별화** | 1. **[실무 패턴] TCO 기반 가속기 선정**: MLPerf의 성능/W와 PUE를 결합해 동일 전력예산 내 최대 처리량 GPU/NPU 채택<br>2. **[답안 제언] 양자화 정확도 SLA 병행**: FP8/INT4 최적화 시 Accuracy 임계치와 TTFT/TPOT를 동시 관리 |
+| **비교** | **MLPerf Inference** — 같은 모델·시나리오·품질 기준에서 추론 성능 비교<br>**TPCx-AI** — 데이터 처리·학습·점수 산출·서빙 등 종단 간 처리 평가 |
+| **차별화** | 1. **[답안 제언]** 동일 모델·품질 기준·시나리오에서 지연 목표를 만족하는 처리량 비교<br>2. **[일반적 실무 패턴]** 전력 실측 결과가 제출된 같은 구성에서만 성능/W 비교. 시설 PUE는 별도 표기 |
+
+**근거 자료**　[MLCommons 데이터센터 추론 벤치마크](https://mlcommons.org/benchmarks/inference-datacenter/)

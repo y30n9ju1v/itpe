@@ -15,7 +15,8 @@
       "definition": "BIA는 업무 중단의 시간별 영향을 분석해 핵심 업무와 복구 우선순위·목표를 도출하는 절차다."
     },
     "01_InfoStrategy_eai-esb-api-gateway__1": {
-      "diagram": "[이기종 앱·데이터]  →  [어댑터·메시지큐(Hub/Bus)]  →  [전사 프로세스 통합]"
+      "diagram": "[이기종 앱·데이터]  →  [어댑터·메시지큐(Hub/Bus)]  →  [전사 프로세스 통합]",
+      "definition": "EAI는 어댑터와 메시지 중계 등을 이용해 서로 다른 사내 애플리케이션의 데이터와 업무 흐름을 연결한다."
     },
     "01_InfoStrategy_eai-esb-api-gateway__2": {
       "diagram": "[SOA 기반 서비스]  →  [논리 Bus·라우팅·변환]  →  [느슨한 결합·오케스트레이션]"
@@ -28,7 +29,8 @@
       "diagram": "[선정·통제·평가(ROI/TCO)]  →  [Solow 생산성 패러독스]  →  [측정오류·시차·관리극복]"
     },
     "01_InfoStrategy_it-investment-performance-management__2": {
-      "diagram": "[재무·고객·프로세스·학습]  →  [인과 전략맵·KPI]  →  [IT 전략 균형 평가]"
+      "diagram": "[재무·고객·프로세스·학습]  →  [인과 전략맵·KPI]  →  [IT 전략 균형 평가]",
+      "definition": "IT-BSC는 여러 관점의 성과지표를 전략 목표와 연결해 IT 투자의 기여도와 개선 방향을 평가한다."
     },
     "01_InfoStrategy_it-investment-performance-management__3": {
       "diagram": "[업무·비용·기술 측정]  →  [운영성과평가(매뉴얼)]  →  [유지·고도화·통폐합·폐기]"
@@ -38,7 +40,8 @@
       "definition": "ITSM은 IT 서비스를 계획·운영·개선하는 활동이며, ISO/IEC 20000-1은 서비스관리체계 요구사항을 규정한다."
     },
     "01_InfoStrategy_itsm-itil-service-management__2": {
-      "diagram": "[V3: 5단계 수명주기]  ↔  [V4: SVS·6대 가치사슬]  →  [비교축: 구조·민첩성·가치]"
+      "diagram": "[V3: 5단계 수명주기]  ↔  [V4: SVS·6대 가치사슬]  →  [비교축: 구조·민첩성·가치]",
+      "definition": "ITIL은 IT 서비스 관리 지침으로, v3는 서비스 수명주기를, ITIL 4는 가치체계와 가치사슬을 중심으로 활동을 구성한다."
     },
     "01_InfoStrategy_itsm-itil-service-management__3": {
       "diagram": "[인시던트(신속복구)]  ↔  [문제관리(RCA·KEDB)]  →  [비교축: 목적·주기·포트폴리오]"
@@ -53,16 +56,19 @@
       ]
     },
     "01_InfoStrategy_project-program-portfolio-pmbok__2": {
-      "diagram": "[프로젝트(단일 산출물)]  →  [프로그램(연계 시너지)]  →  [포트폴리오(전략·자원배분)]"
+      "diagram": "[프로젝트(단일 산출물)]  →  [프로그램(연계 시너지)]  →  [포트폴리오(전략·자원배분)]",
+      "definition": "프로젝트는 고유한 결과를 만들고, 프로그램은 연관 사업의 편익을 조정하며, 포트폴리오는 전략에 따라 투자 대상을 선택한다."
     },
     "01_InfoStrategy_startup-data-analysis__1": {
-      "diagram": "[Funnel: 단계별 이탈률]  ↔  [Cohort: 집단별 리텐션]  →  [비교축: 축·지표·성장진단]"
+      "diagram": "[Funnel: 단계별 이탈률]  ↔  [Cohort: 집단별 리텐션]  →  [비교축: 축·지표·성장진단]",
+      "definition": "퍼널은 단계별 전환·이탈을, 코호트는 가입 시기 등 공통 특성을 가진 집단의 시간에 따른 행동 변화를 분석한다."
     },
     "01_InfoStrategy_startup-data-analysis__2": {
       "diagram": "[A/B Test: 인과·p-value]  ↔  [VDT: 목표지표 동인분해]  →  [비교축: 방식·목적·의사결정]"
     },
     "01_InfoStrategy_strategy-analysis-frameworks__1": {
-      "diagram": "[거시(PEST)·미시(3C)]  →  [교차분석(SWOT)]  →  [시장공략(STP: 세·타·포)]"
+      "diagram": "[거시(PEST)·미시(3C)]  →  [교차분석(SWOT)]  →  [시장공략(STP: 세·타·포)]",
+      "definition": "PEST·3C로 거시환경과 시장을 살피고, SWOT으로 전략 대안을 도출하며, STP로 목표 시장과 위치를 정한다."
     },
     "01_InfoStrategy_strategy-analysis-frameworks__2": {
       "diagram": "[MECE: 중복배제·누락방지]  ↔  [LISS: 선형독립·생성집합]  →  [비교축: 원리·적용·표준성]"
@@ -87,52 +93,69 @@
       "definition": "SPL은 공통 핵심자산과 제품별 가변 기능을 조합해 제품군을 체계적으로 생산하는 재사용 방법론이다."
     },
     "02_SoftwareEngineering_sw-architecture-styles__1": {
-      "diagram": "[아키텍처 스타일 선택]  →  [ATAM·유틸리티 트리]  →  [감도·트레이드오프·위험점]"
+      "diagram": "[아키텍처 스타일 선택]  →  [ATAM·유틸리티 트리]  →  [감도·트레이드오프·위험점]",
+      "definition": "아키텍처 스타일은 구성요소의 연결 규칙을 정한다. ATAM은 품질 시나리오로 설계의 위험과 상충 관계를 분석한다."
     },
     "02_SoftwareEngineering_sw-architecture-styles__2": {
-      "diagram": "[논리·구현·프로세스·배포]  →  [유스케이스(+1) 중심통합]  →  [이해관계자 다각도 명세]"
+      "diagram": "[논리·구현·프로세스·배포]  →  [유스케이스(+1) 중심통합]  →  [이해관계자 다각도 명세]",
+      "definition": "4+1 뷰는 논리·개발·프로세스·물리 관점의 아키텍처를 주요 시나리오로 연결해 설계의 일관성을 확인한다."
     },
     "02_SoftwareEngineering_sw-maintenance-3r__1": {
       "diagram": "[Lehman 8대 진화법칙]  →  [ISO 14764(수·적·완·예)]  →  [체계적 유지보수 관리]"
     },
     "02_SoftwareEngineering_sw-maintenance-3r__2": {
-      "diagram": "[역공학(설계 복원)]  →  [재공학(구조 개선)]  →  [재개발(신규 아키텍처)]"
+      "diagram": "[역공학(설계 복원)]  →  [재공학(구조 개선)]  →  [재개발(신규 아키텍처)]",
+      "definition": "역공학은 구현에서 설계를 복원하고, 재공학은 기존 시스템을 개선하며, 재개발은 요구사항을 바탕으로 다시 구축한다."
     },
     "02_SoftwareEngineering_sw-testing-fundamentals__1": {
-      "diagram": "[결함집중·살충제패러독스]  →  [테스팅 7원칙·용이성]  →  [효율적 품질검증 전략]"
+      "diagram": "[결함 위험·맥락] → [입력 제어·결과 관찰] → [회귀시험 갱신]",
+      "definition": "테스팅 7원칙은 검증의 한계와 우선순위를 설명하며, 테스트 용이성은 입력 제어와 결과 관찰이 얼마나 쉬운지를 나타낸다.",
+      "keywords": [
+        "결함 집중",
+        "반복 시험의 한계",
+        "제어성·관찰성"
+      ]
     },
     "02_SoftwareEngineering_sw-testing-fundamentals__2": {
       "diagram": "[개발(요·설·구) 대칭]  →  [단·통·시·인 V-모델]  →  [하향(Stub)·상향(Driver)]"
     },
     "02_SoftwareEngineering_sw-testing-fundamentals__3": {
-      "diagram": "[발생가능성 × 영향도]  →  [리스크 매트릭스 산정]  →  [고위험 영역 우선집중]"
+      "diagram": "[발생가능성 × 영향도]  →  [리스크 매트릭스 산정]  →  [고위험 영역 우선집중]",
+      "definition": "위험 기반 테스팅은 결함의 발생 가능성과 업무 영향도를 평가해 우선순위와 테스트 강도를 정한다."
     },
     "02_SoftwareEngineering_uml-design-pattern__1": {
-      "diagram": "[구조(클·컴·배·패)]  ↔  [행위(유·시·활·상)]  →  [비교축: 정적·동적·설계소통]"
+      "diagram": "[구조(클·컴·배·패)]  ↔  [행위(유·시·활·상)]  →  [비교축: 정적·동적·설계소통]",
+      "definition": "UML 구조 다이어그램은 클래스·컴포넌트 등 정적 관계를, 행위 다이어그램은 메시지·상태 등 동적 변화를 표현한다."
     },
     "02_SoftwareEngineering_uml-design-pattern__2": {
-      "diagram": "[생성(객체 생성 위임)]  →  [구조(클래스·객체 조합)]  →  [행위(책임분배·재사용)]"
+      "diagram": "[생성(객체 생성 위임)]  →  [구조(클래스·객체 조합)]  →  [행위(책임분배·재사용)]",
+      "definition": "GoF 패턴은 반복되는 객체지향 설계 문제의 해결 방식을 객체 생성·구조 결합·행위 협력으로 분류한 것이다."
     },
     "03_DataProcessing_bigdata-platform-lambda-kappa-kafka__1": {
       "diagram": "[람다: 배치·스피드·서빙]  ↔  [카파: 단일 로그스트림]  →  [비교축: 계층·재처리·복잡도]"
     },
     "03_DataProcessing_bigdata-platform-lambda-kappa-kafka__2": {
-      "diagram": "[Kafka(Pub/Sub·파티션)]  →  [실시간 이벤트 스트리밍]  →  [HDFS(대용량 분산저장)]"
+      "diagram": "[Kafka(Pub/Sub·파티션)]  →  [실시간 이벤트 스트리밍]  →  [HDFS(대용량 분산저장)]",
+      "definition": "하둡의 HDFS는 파일을 블록 단위로 분산 저장하고, 카프카는 이벤트를 토픽의 파티션에 기록해 여러 소비자에게 전달한다."
     },
     "03_DataProcessing_data-modeling-erd-relationship__1": {
-      "diagram": "[개체·속성·관계(ERD)]  →  [개념→논리→물리 변환]  →  [릴레이션·PK/FK 무결성]"
+      "diagram": "[개체·속성·관계(ERD)]  →  [개념→논리→물리 변환]  →  [릴레이션·PK/FK 무결성]",
+      "definition": "ERD는 개체·속성·관계를 표현하고, 관계형 모델은 이를 테이블과 키·무결성 제약으로 구체화한다."
     },
     "03_DataProcessing_data-modeling-erd-relationship__2": {
       "diagram": "[공통(슈퍼)·고유(서브)]  →  [변별자·배타/포함 제약]  →  [싱글·플러스·개별 변환]"
     },
     "03_DataProcessing_data-modeling-erd-relationship__3": {
-      "diagram": "[식별자: PK전이·실선]  ↔  [비식별자: 일반FK·점선]  →  [비교축: 종속성·키비대화·조인]"
+      "diagram": "[식별자: PK전이·실선]  ↔  [비식별자: 일반FK·점선]  →  [비교축: 종속성·키비대화·조인]",
+      "definition": "식별 관계에서는 부모 키가 자식 기본키의 일부이고, 비식별 관계에서는 외래키로만 참조된다."
     },
     "03_DataProcessing_ensemble-bagging-boosting-randomforest__1": {
-      "diagram": "[부트스트랩·피처무작위]  →  [병렬 학습·다수결결합]  →  [분산(과적합) 감소]"
+      "diagram": "[부트스트랩·피처무작위]  →  [병렬 학습·다수결결합]  →  [분산(과적합) 감소]",
+      "definition": "배깅은 복원추출 표본별 모델의 예측을 합쳐 분산을 줄인다. 랜덤 포레스트는 각 분기에서 후보 특성도 무작위로 고른다."
     },
     "03_DataProcessing_ensemble-bagging-boosting-randomforest__2": {
-      "diagram": "[약한학습기 순차(직렬)]  →  [오차가중치·잔차 보완]  →  [편향 감소·정확도 극대화]"
+      "diagram": "[현재 앙상블] → [표본 재가중 또는 음의 기울기 학습] → [새 학습기 결합]",
+      "definition": "부스팅은 약한 학습기를 순차적으로 더해 이전 모델의 오차를 보완한다. AdaBoost는 표본 가중치를, GBM은 손실의 기울기를 이용한다."
     },
     "03_DataProcessing_ml-basics-knn-kmeans-dbscan__1": {
       "diagram": "[Lazy Learning·스케일링]  →  [거리기반 K개 이웃탐색]  →  [다수결(분류)·평균(회귀)]",
@@ -149,7 +172,8 @@
       "diagram": "[문서·KV·컬럼·그래프]  →  [조회중심(Query-Driven)]  →  [샤딩·수평확장·유연스키마]"
     },
     "03_DataProcessing_nosql-types-modeling__2": {
-      "diagram": "[NewSQL: ACID+수평확장]  ↔  [인메모리: RAM·초저지연]  →  [비교축: 영속성·일관성·용도]"
+      "diagram": "[NewSQL: ACID+수평확장]  ↔  [인메모리: RAM·초저지연]  →  [비교축: 영속성·일관성·용도]",
+      "definition": "NewSQL은 분산 확장과 SQL 트랜잭션을 결합하고, 인메모리 DB는 주 데이터를 메모리에 둔다. 두 특성은 함께 구현할 수 있다."
     },
     "03_DataProcessing_nosql-types-modeling__3": {
       "diagram": "[노드·관계·속성] → [관계 따라 탐색] → [다단계 관계 분석]",
@@ -176,13 +200,15 @@
       "diagram": "[RBO: 고정 규칙기반]  ↔  [CBO: 통계·비용기반]  →  [비교축: 기준·카디널리티·계획]"
     },
     "04_ComputerSystems_algorithm-design-paradigms__1": {
-      "diagram": "[분할정복·DP(메모이제이션)]  →  [탐욕법·백트래킹(가지치기)]  →  [문제특성별 최적해 도출]"
+      "diagram": "[부분 문제의 관계] → [분할정복·DP 선택] ↔ [선택·탐색 전략: 탐욕법·백트래킹]",
+      "definition": "분할정복은 독립 문제를 나누고, DP는 중복 계산을 재사용한다. 탐욕법은 국소 선택을, 백트래킹은 탐색 중 가지치기를 활용한다."
     },
     "04_ComputerSystems_algorithm-design-paradigms__2": {
       "diagram": "[DFS: 스택·재귀·깊이]  ↔  [BFS: 큐·너비·최단경로]  →  [비교축: 자료구조·활용·O(V+E)]"
     },
     "04_ComputerSystems_nonvolatile-memory-rom-fram-ssd__1": {
-      "diagram": "[ROM 계열: 펌웨어·XIP]  ↔  [FRAM: 강유전체·고속RAM]  →  [비교축: 쓰기성·내구성·용도]"
+      "diagram": "[ROM 계열: 펌웨어·XIP]  ↔  [FRAM: 강유전체·고속RAM]  →  [비교축: 쓰기성·내구성·용도]",
+      "definition": "ROM과 FRAM은 전원 없이도 데이터를 유지한다. FRAM은 강유전체의 잔류 분극을 이용하며 반복적인 읽기·쓰기에 쓰인다."
     },
     "04_ComputerSystems_nonvolatile-memory-rom-fram-ssd__2": {
       "diagram": "[페이지읽기·블록소거]  →  [FTL·웨어레벨링·TRIM]  →  [쓰기증폭(WA) 완화·수명]"
@@ -194,13 +220,15 @@
       "diagram": "[디스크 I/O 요청 큐]  →  [SSTF·SCAN·C-SCAN·SLTF]  →  [탐색·회전지연·기아 최소화]"
     },
     "04_ComputerSystems_os-synchronization__1": {
-      "diagram": "[공유자원 경쟁상태]  →  [Mutex·Semaphore·Monitor]  →  [임계영역 3대조건(상·진·한)]"
+      "diagram": "[공유자원 경쟁상태]  →  [Mutex·Semaphore·Monitor]  →  [임계영역 3대조건(상·진·한)]",
+      "definition": "동기화는 공유 자원에 접근하는 작업의 순서를 조정한다. 뮤텍스는 임계 영역의 상호배제를, 세마포어는 허용 수나 신호를 관리한다."
     },
     "04_ComputerSystems_os-synchronization__2": {
       "diagram": "[저우선 락점유·중우선 선점]  →  [고우선 태스크 무한지연]  →  [우선순위 상속(PIP)·올림(PCP)]"
     },
     "04_ComputerSystems_parallel-computing-npu__1": {
-      "diagram": "[명령어·데이터 스트림]  →  [SISD·SIMD·MISD·MIMD]  →  [병렬성·암달의 법칙 한계]"
+      "diagram": "[명령어·데이터 스트림]  →  [SISD·SIMD·MISD·MIMD]  →  [병렬성·암달의 법칙 한계]",
+      "definition": "병렬 컴퓨팅은 여러 처리 자원이 작업을 나누어 실행한다. 플린 분류는 명령 흐름과 데이터 흐름의 수를 기준으로 한다."
     },
     "04_ComputerSystems_parallel-computing-npu__2": {
       "diagram": "[대규모 행렬·벡터 연산]  →  [SIMT·SM·Warp·Tensor]  →  [고대역폭 AI·과학 병렬처리]"

@@ -324,7 +324,6 @@ image::fig_book6_07_7.png[Global CBPR 인증 신청과 심사 흐름,width=100%,
 
 해외 SaaS를 도입하는 기관은 개인정보가 국외에서 조회·보관·처리되는지 파악한 뒤 **개인정보 보호법 제28조의8**에서 적용 근거와 보호조치를 확인합니다. 인증 근거를 사용하는 경우에도 개보위가 고시한 인증에 해당하는지와 법정 추가 조치를 모두 확인해야 합니다. https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1029332483[개인정보 국외 이전 조문]
 
-
 [cols="1,2,2", options="header"]
 |===
 | 비교 항목 | EU GDPR 적정성 결정 | APEC CBPR
@@ -341,3 +340,14 @@ image::fig_book6_07_7.png[Global CBPR 인증 신청과 심사 흐름,width=100%,
 민원 상담에 해외 AI API를 붙일 때는 먼저 어떤 개인정보가 API 사업자에게 전달되는지 확인합니다. 이전 근거, 재위탁·보관 조건 및 삭제 절차를 문서화하고, 인증서가 있다면 적용되는 조직과 서비스 범위를 함께 확인합니다.
 
 이로써 우리는 하나의 공공 IT 서비스를 관통해 **기초 암호와 인증 → 공격 방어 → 제로트러스트·클라우드 → AI·API 보안 → 관제·포렌식·DLP·FDS → 거버넌스·인증·개인정보보호**로 이어지는 정보보안의 전 지형을 한 호흡으로 완주했습니다.
+
+[.practice]
+.종합 연습 06–07 · 가명정보
+****
+*문제*　연구용 발급 통계에 희귀 직업과 상세 주소가 함께 있다. 제공 전 조치를 제안하라.
+
+*채점 기준*　처리 목적과 근거를 확인한다. 세부 지역과 직업을 일반화하고 추가정보를 분리한다. 다른 자료와의 결합 가능성과 잔여 식별 위험을 재평가한다.
+
+*관련 기출*　https://y30n9ju1v.github.io/itpe/docs/past-exams/06_infosecurity/06_privacyprotection/pseudonymization/[가명처리 기법 (Pseudonymization)] (정보관리 139회 · 컴시응 140회) +
+*백지 복습*　https://y30n9ju1v.github.io/itpe/docs/anchor-notes/06_infosecurity/#06_InfoSecurity_pseudonymization-data-safe-zone__1[앵커노트 34 · 가명처리 8대 기법 · 처리 절차] · https://y30n9ju1v.github.io/itpe/docs/subnotes/06_infosecurity/pseudonymization-data-safe-zone/[서브노트]
+****

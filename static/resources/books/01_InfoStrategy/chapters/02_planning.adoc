@@ -164,3 +164,14 @@ image::fig_eai_esb_apigw_coexistence.jpg[EAI·ESB·API Gateway 역할 비교와 
 2. **EA/ITA → ISP → ISMP → RFP**의 흐름과, ISP 직후 바로 발주하지 않고 ISMP를 거치는 이유를 말할 수 있는가?
 3. **EAI·ESB·API Gateway**의 대표 프로토콜·역할 차이와 **Strangler Fig 병행 운영**, **Service Mesh(남-북/동-서)**, **SPOF 대응**을 한 장으로 그릴 수 있는가?
 ****
+
+[.practice]
+.종합 연습 01–02 · ISP·ISMP
+****
+*문제*　기관별 중복 인증을 해소할 때 중장기 계획과 개별 구축계획의 산출물을 나누라.
+
+*채점 기준*　ISP에서 공통 인증 목표와 기관별 이행 순서를 정한다. ISMP에서 이번 연계 대상, 인터페이스, 비용과 검수 조건을 구체화한다.
+
+*관련 기출*　https://y30n9ju1v.github.io/itpe/docs/past-exams/01_infostrategy/01_infostrategy_planning/isp-ismp/[ISP와 ISMP (정보전략계획 vs 정보시스템 마스터플랜)] (정보관리 138회) +
+*백지 복습*　https://y30n9ju1v.github.io/itpe/docs/anchor-notes/01_infostrategy/#01_InfoStrategy_ea-ita[앵커노트 18 · 전사 아키텍처 및 EA/ITA 체계] · https://y30n9ju1v.github.io/itpe/docs/subnotes/01_infostrategy/ea-ita/[서브노트]
+****

@@ -8,10 +8,17 @@
       "definition": "TCP는 SYN·ACK로 연결을 수립하고, 정상 종료 시 양방향의 송신을 FIN·ACK로 닫는다."
     },
     "05_Networks_subnetting-vlsm__1": {
-      "diagram": "[호스트 상위비트 차용]  →  [서브넷마스크 AND 연산]  →  [서브넷 분할·2^H-2]"
+      "diagram": "[주소와 접두사 길이] → [네트워크 경계 계산] → [IPv4 일반 LAN 2ᴴ−2, 점대점 /31은 2개]",
+      "definition": "IP 서브네팅은 주소 접두사를 늘려 한 네트워크를 더 작은 주소 대역으로 나누는 기법이다.",
+      "keywords": [
+        "서브넷 마스크",
+        "호스트 비트 H",
+        "IPv4 /31·/32 예외"
+      ]
     },
     "05_Networks_subnetting-vlsm__2": {
-      "diagram": "[가변길이 마스크(VLSM)]  →  [CIDR Prefix(/n) 집계]  →  [주소절약·경로요약]"
+      "diagram": "[가변길이 마스크(VLSM)]  →  [CIDR Prefix(/n) 집계]  →  [주소절약·경로요약]",
+      "definition": "VLSM은 서브넷 수요에 따라 접두사 길이를 다르게 정하고, CIDR은 클래스 경계 없이 주소를 할당하고 경로를 집계한다."
     },
     "05_Networks_transport-tcp-udp-sctp__1": {
       "diagram": "[TCP: 연결·순서·재전송] ↔ [UDP: 비연결·데이터그램] / [비교축: 신뢰성·순서·메시지 경계]",
@@ -46,7 +53,8 @@
       "diagram": "[비밀번호+고유 Salt]  →  [Key Stretching·Argon2]  →  [레인보우테이블 무력화]"
     },
     "06_InfoSecurity_covert-social-engineering-attacks__1": {
-      "diagram": "[워터링홀: 사이트감염]  ↔  [스피어피싱: 표적메일]  →  [비교축: 유포·접근·APT]"
+      "diagram": "[워터링홀: 사이트감염]  ↔  [스피어피싱: 표적메일]  →  [비교축: 유포·접근·APT]",
+      "definition": "워터링홀은 표적 집단이 방문하는 사이트를 이용하고, 스피어피싱은 특정 수신자에게 맞춘 메시지로 신뢰를 악용한다."
     },
     "06_InfoSecurity_covert-social-engineering-attacks__2": {
       "diagram": "[시간·전력·전자기파]  →  [SPA/DPA·타이밍 분석]  →  [비밀키 추출·상수시간방어]"
@@ -61,7 +69,8 @@
       "diagram": "[OI·PI 해시 결합(POMD)]  →  [고객 개인키 단일서명]  →  [상점/은행 정보분리검증]"
     },
     "06_InfoSecurity_ecc-pqc-quantum-cryptography__1": {
-      "diagram": "[유한체 타원곡선(ECDLP)]  →  [ECDH·ECDSA 연산]  →  [짧은키(256b)·저전력]"
+      "diagram": "[유한체 타원곡선(ECDLP)]  →  [ECDH·ECDSA 연산]  →  [짧은키(256b)·저전력]",
+      "definition": "타원곡선 암호는 타원곡선 위 점의 연산을 사용하는 공개키 암호 기술로, 키 합의와 전자서명 등에 활용한다."
     },
     "06_InfoSecurity_ecc-pqc-quantum-cryptography__2": {
       "diagram": "[BB84 양자상태 전송]  →  [기저대조·오류율 검증]  →  [도청탐지·비밀키 합의]"
@@ -82,13 +91,16 @@
       "diagram": "[중소·소규모 사업자]  →  [자가진단·항목/현장간소화]  →  [비용·기간단축(3년유효)]"
     },
     "06_InfoSecurity_oauth-saml__1": {
-      "diagram": "[Auth Code + PKCE]  →  [인가서버 Access Token]  →  [패스워드 비노출 인가]"
+      "diagram": "[인가 코드·PKCE] → [액세스 토큰 발급] → [자원 서버에서 대상·권한 확인]",
+      "definition": "OAuth 2.0은 클라이언트가 액세스 토큰으로 허용된 범위의 보호 자원에 접근하게 하는 인가 프레임워크다."
     },
     "06_InfoSecurity_oauth-saml__2": {
-      "diagram": "[OAuth 2.0 인가 기반]  →  [ID Token(JWT)·UserInfo]  →  [경량 신원인증(AuthN)]"
+      "diagram": "[사용자 인증] → [ID 토큰 발급] → [클라이언트의 발급자·대상·서명 검증]",
+      "definition": "OIDC는 OAuth 2.0에 인증 계층을 더해 클라이언트가 ID 토큰을 검증하고 사용자의 신원을 확인하게 한다."
     },
     "06_InfoSecurity_oauth-saml__3": {
-      "diagram": "[IdP 인증·XML 서명]  →  [SAML Assertion 교환]  →  [SP 연동 엔터프라이즈SSO]"
+      "diagram": "[IdP 인증·XML 서명]  →  [SAML Assertion 교환]  →  [SP 연동 엔터프라이즈SSO]",
+      "definition": "SAML 2.0은 신원 제공자가 발행한 XML 형식의 인증·속성 주장 등을 서비스 제공자가 검증해 연합 인증과 SSO를 지원하는 표준이다."
     },
     "06_InfoSecurity_privacy-governance-pbd-pia-iso__1": {
       "diagram": "[기획·설계 초기단계]  →  [7대원칙·기본값 내재화]  →  [사전예방 프라이버시]"
@@ -103,7 +115,8 @@
       ]
     },
     "06_InfoSecurity_privacy-governance-pbd-pia-iso__3": {
-      "diagram": "[구축·변경 사전단계]  →  [침해위험 분석·개선계획]  →  [법정예방·사전적정성]"
+      "diagram": "[구축·변경 사전단계]  →  [침해위험 분석·개선계획]  →  [법정예방·사전적정성]",
+      "definition": "개인정보 영향평가는 개인정보파일의 구축·변경 등에 따른 침해 위험을 사전에 분석하고 개선 방안을 마련하는 절차다."
     },
     "06_InfoSecurity_pseudonymization-data-safe-zone__1": {
       "diagram": "[목적설정·위험성검토]  →  [삭제·대체·총계·범주화]  →  [추가정보 분리·결합활용]"
@@ -116,7 +129,13 @@
       "definition": "랜섬웨어는 데이터 접근 제한이나 유출 협박으로 금전을 요구하고, RaaS는 이를 서비스 형태로 공급하는 범죄 모델이다."
     },
     "06_InfoSecurity_ransomware-bpfdoor-zeroday__2": {
-      "diagram": "[Linux BPF 소켓 악용]  →  [무포트 매직패킷 수신]  →  [방화벽우회·은닉원격제어]"
+      "diagram": "[서버 관측 기록] → [프로세스·통신 대조] → [격리·증거 보존]",
+      "definition": "BPFDoor는 리눅스 환경의 백도어로, 대응 시 프로세스와 네트워크 기록을 대조해 이상 행위를 확인한다.",
+      "keywords": [
+        "리눅스",
+        "행위 탐지",
+        "사고 대응"
+      ]
     },
     "06_InfoSecurity_ransomware-bpfdoor-zeroday__3": {
       "diagram": "[공식패치 부재 취약점]  →  [CVE 공개 전 악용]  →  [가상패칭·행위기반 EDR]"
@@ -139,7 +158,8 @@
       "diagram": "[공개키 인증·키교환]  →  [TLS 1.3 1-RTT·AEAD]  →  [PFS·L4/L7 구간암호화]"
     },
     "06_InfoSecurity_transport-layer-security-ssl-ipsec-vpn__2": {
-      "diagram": "[IKEv2 SA(SPI) 협상]  →  [AH/ESP 전송·터널모드]  →  [L3 IP패킷·VPN 터널]"
+      "diagram": "[IKEv2 SA(SPI) 협상]  →  [AH/ESP 전송·터널모드]  →  [L3 IP패킷·VPN 터널]",
+      "definition": "IPsec은 IP 계층에서 통신을 보호하는 프로토콜 모음으로, 터널 모드 등을 통해 네트워크 간 VPN을 구성할 수 있다."
     },
     "06_InfoSecurity_ttps-attack-surface-lateral-movement__1": {
       "diagram": "[행위 관측] → [ATT&CK: 전술·기법·절차] → [탐지 범위 점검·대응]",
@@ -198,16 +218,19 @@
       "definition": "NIST AI RMF는 거버넌스를 바탕으로 AI 생애주기의 위험을 식별·측정·관리하는 자발적 프레임워크다."
     },
     "08_EmergingTech_ai-risk-governance-standards__2": {
-      "diagram": "[AI 전생애주기 HLS]  →  [PDCA·AI영향평가 운영]  →  [AIMS 제3자 국제인증]"
+      "diagram": "[AI 전생애주기 HLS]  →  [PDCA·AI영향평가 운영]  →  [AIMS 제3자 국제인증]",
+      "definition": "ISO/IEC 42001은 조직이 AI 경영시스템을 수립·운영하고 지속적으로 개선하기 위한 요구사항을 규정한 국제표준이다."
     },
     "08_EmergingTech_ai-risk-governance-standards__3": {
-      "diagram": "[3대가치(존엄·공동·지속)]  →  [7대원칙·신뢰성 7속성]  →  [인간중심 책임 AI구현]"
+      "diagram": "[윤리적 가치] → [설계 요구사항·통제] → [평가 지표와 운영 증거]",
+      "definition": "국가 AI 윤리원칙은 개발과 이용 과정에서 지킬 가치를 제시한다. 신뢰성 평가는 이를 실제로 구현했는지 지표와 증거로 확인한다."
     },
     "08_EmergingTech_ai-risk-governance-standards__4": {
       "diagram": "[자율→공동→정부규제]  →  [EU AI Act·10²⁵ FLOPs]  →  [위험기반 GPAI 차등규율]"
     },
     "08_EmergingTech_autonomous-driving-navigation-safety__1": {
-      "diagram": "[ADAS(Lv0~2) 운전자보조]  ↔  [ADS(Lv3~5) 시스템주도]  →  [비교축: 주체·ODD·제어]"
+      "diagram": "[ADAS(Lv0~2) 운전자보조]  ↔  [ADS(Lv3~5) 시스템주도]  →  [비교축: 주체·ODD·제어]",
+      "definition": "ADAS는 운전자의 주행을 보조하고, ADS는 설계된 운행 조건에서 동적 운전 작업 전체를 수행하는 시스템이다."
     },
     "08_EmergingTech_autonomous-driving-navigation-safety__2": {
       "diagram": "[ISO 26262: 오작동] / [ISO 21448: 의도된 기능 한계] / [ISO/PAS 8800: 차량 AI 안전]",
@@ -217,10 +240,17 @@
       "diagram": "[IMO MASS Lv1~4]  →  [SAN/INS·망분리/성숙도]  →  [Fail-safe 안전자율운항]"
     },
     "08_EmergingTech_cloud-service-model-multicloud__1": {
-      "diagram": "[IaaS(인프라)→PaaS]  →  [SaaS(앱)→FaaS(서버리스)]  →  [추상화·공유책임 스펙트럼]"
+      "diagram": "[인프라: IaaS] ↔ [실행 환경: PaaS·함수 실행: FaaS] ↔ [완성 앱: SaaS]",
+      "definition": "IaaS·PaaS·SaaS는 제공자가 관리하는 자원 범위에 따른 구분이다. FaaS는 이벤트에 따라 함수를 실행하는 서버리스 방식이다.",
+      "keywords": [
+        "관리 책임 경계",
+        "인프라·플랫폼·응용",
+        "이벤트 기반 실행"
+      ]
     },
     "08_EmergingTech_cloud-service-model-multicloud__2": {
-      "diagram": "[복수 CSP 분산배치]  →  [K8s·Terraform·IAM통합]  →  [Lock-in완화·가용성/주권]"
+      "diagram": "[복수 CSP 분산배치]  →  [K8s·Terraform·IAM통합]  →  [Lock-in완화·가용성/주권]",
+      "definition": "멀티클라우드는 둘 이상의 클라우드 사업자를 활용하는 전략으로, 서비스별 장점과 운영 복잡성·데이터 이전 비용을 함께 평가한다."
     },
     "08_EmergingTech_intelligent-edge-ondevice-ai__1": {
       "diagram": "[데이터 발생 인접노드]  →  [MEC·게이트웨이·연합학습]  →  [초저지연·대역폭절감]"
@@ -229,7 +259,13 @@
       "diagram": "[온디바이스: NPU·경량화]  ↔  [클라우드: 초거대·고연산]  →  [비교축: 지연·보안·전력]"
     },
     "08_EmergingTech_llm-alignment-prompt-engineering__1": {
-      "diagram": "[SFT→RM→PPO(KL제약)]  →  [DPO·RAFT(순위/RAG학습)]  →  [인간선호·도메인 정렬]"
+      "diagram": "[RLHF: 선호 보상] ｜ [순위 RAFT: 우수 응답] ｜ [검색 RAFT: 근거 문서]",
+      "definition": "RLHF는 사람의 피드백을 활용한 강화학습이다. RAFT는 문맥에 따라 응답 순위 기반 미세조정이나 검색 증강 미세조정을 뜻한다.",
+      "keywords": [
+        "인간 피드백",
+        "Reward rAnked FineTuning",
+        "Retrieval Augmented Fine Tuning"
+      ]
     },
     "08_EmergingTech_llm-alignment-prompt-engineering__2": {
       "diagram": "[가중치 비변경 지시문]  →  [Few-shot·CoT·ToT·역할]  →  [정확·구조화 출력유도]"
@@ -257,7 +293,8 @@
       "diagram": "[선택(UCT)·확장]  →  [시뮬레이션(Rollout)]  →  [역전파·최적경로 도출]"
     },
     "08_EmergingTech_mcts-ai-fundamental-limits__2": {
-      "diagram": "[차원의저주: 공간희소화]  ↔  [모라벡: 감각운동 난이도]  →  [비교축: PCA·체화AI해법]"
+      "diagram": "[차원의저주: 공간희소화]  ↔  [모라벡: 감각운동 난이도]  →  [비교축: PCA·체화AI해법]",
+      "definition": "차원의 저주는 고차원에서 표본이 희소해지는 현상이고, 모라벡의 역설은 인간에게 쉬운 감각·운동 과제가 AI에 어려울 수 있다는 관찰이다."
     },
     "08_EmergingTech_mcts-ai-fundamental-limits__3": {
       "diagram": "[ANI(특정과업 특화)]  →  [AGI(인간수준 범용지능)]  →  [ASI(인간초월 초지능)]"
@@ -267,7 +304,13 @@
       "definition": "멀티모달 LLM은 텍스트·이미지·음성 등 여러 양식의 입력을 통합해 이해하거나 결과를 생성하는 모델이다."
     },
     "08_EmergingTech_multimodal-llm-generative-model-quality__2": {
-      "diagram": "[인코더 잠재분포(μ·σ)]  →  [재매개변수화(z=μ+εσ)]  →  [ELBO(복원+KL) 생성]"
+      "diagram": "[인코더: 평균·분산] → [잠재변수 표본 추출] → [디코더: 복원·생성]",
+      "definition": "VAE는 입력의 잠재분포를 학습하고 그 분포에서 뽑은 잠재변수로 데이터를 복원·생성하는 확률적 생성 모델이다.",
+      "keywords": [
+        "재매개변수화",
+        "복원 손실",
+        "KL 발산"
+      ]
     },
     "08_EmergingTech_neural-network-training-fundamentals__1": {
       "diagram": "[예측값·실제정답 비교]  →  [MSE(회귀)·Cross-Entropy]  →  [스칼라오차·역전파기준]"
@@ -288,10 +331,12 @@
       "diagram": "[토큰임베딩+위치인코딩]  →  [Q·K·V Multi-Head 병렬]  →  [장거리의존성·병렬학습]"
     },
     "08_EmergingTech_transformer-self-attention-moe__2": {
-      "diagram": "[입력토큰→Router(게이팅)]  →  [Top-K Expert 희소활성]  →  [연산절감·로드밸런싱]"
+      "diagram": "[입력토큰→Router(게이팅)]  →  [Top-K Expert 희소활성]  →  [연산절감·로드밸런싱]",
+      "definition": "희소 MoE는 라우터가 입력 토큰마다 일부 전문가만 선택해 모델 전체 용량과 실제 계산량을 분리하는 구조다."
     },
     "08_EmergingTech_transformer-self-attention-moe__3": {
-      "diagram": "[두 어텐션맵 차(A1-λA2)]  →  [어텐션 노이즈 캔슬링]  →  [장문맥집중·환각억제]"
+      "diagram": "[두 어텐션맵 차(A1-λA2)]  →  [어텐션 노이즈 캔슬링]  →  [장문맥집중·환각억제]",
+      "definition": "차등 트랜스포머는 두 어텐션 분포의 가중 차를 이용해 공통으로 나타나는 불필요한 주의를 줄이는 구조다."
     },
     "08_EmergingTech_vpp-ai-optimization-rl-gnn-timeseries__1": {
       "diagram": "[상태(S)·행동(A) 상호작용]  →  [MDP·Q-Learning/DQN/PPO]  →  [누적보상(R) 최적정책]"

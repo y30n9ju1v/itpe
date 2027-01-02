@@ -1,7 +1,7 @@
 = 1개의 공공 IT 서비스 통신망으로 꿰는 컴퓨터 네트워크
 :subtitle: 개발자 언어로 번역해 물리·계층·라우팅·TCP/QUIC·TLS·SDN·5G·6G까지 한 번에 이해하는 기술사 해설서
 :author: ITPE Notes
-:revdate: 2027-01-01
+:revdate: 2027-01-02
 :lang: ko
 :doctype: book
 :toc: macro

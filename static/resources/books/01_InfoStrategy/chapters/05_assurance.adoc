@@ -46,7 +46,6 @@
 
 이 세 주체가 한 현장에 모일 때 가장 위험한 것은 **역할 충돌과 이해상충** 입니다. PMO는 대책을 세우고 실행을 지원하는 역할(Action), 감리는 그 결과를 독립적으로 확인하는 역할(Verification)입니다. 만약 같은 법인이 PMO와 감리를 겸직하면 "내가 짠 코드를 내가 리뷰하고 통과 도장을 찍는" 꼴이 됩니다. 그래서 **동일 법인의 겸직을 엄격히 금지** 하고, 착수 시점에 RACI 차트로 경계를 못 박아야 합니다.
 
-[source,text]
 image::fig_audit_pmo_pmc_rnr_triangle.jpg[PMO·PMC·정보시스템 감리 역할(R&R) 비교,width=100%,align="center"]
 
 === 5.2 구축 3단계·상주감리, 그리고 운영·유지보수 감리
@@ -167,4 +166,15 @@ image::fig_audit_lifecycle_cloud_bigdata.jpg[정보시스템 감리 수명주기
 1. **역할 경계와 법령**: 감리(``제57·58·60조``, 독립 제3자 검증) vs PMO(``제64조의2``, 정보화 상시 지원) vs PMC(복합·EPC 총괄 위임)
 2. **단계와 운영 점검**: 구축 ``예·현·시``(요구·설계·종료/상주감리), 운영(``서·변·문·보·용·성·백``) ↔ 유지보수(``요·계·영·테·형·이·문``)
 3. **지능정보기술 감리**: 클라우드(``계·이·운``, CSAP·공동책임모델·6R) · 빅데이터(``수·저·처·분·시``), 정적 문서 → **IaC·CI/CD 증적 기반 상시 데이터 감리**
+****
+
+[.practice]
+.종합 연습 01–05 · PMO·감리
+****
+*문제*　재시험 결과표에는 통과라고 쓰였지만 원시 로그가 없다. 세 주체의 역할은?
+
+*채점 기준*　PMO는 재현 자료와 조치 이력을 모은다. 감리는 원자료와 판정의 일치 여부를 독립 검증한다. 발주기관은 미확인 사항을 해소한 뒤 검수를 결정한다.
+
+*관련 기출*　https://y30n9ju1v.github.io/itpe/docs/past-exams/01_infostrategy/04_it_audit/pmo-vs-audit/[PMO와 정보시스템 감리 비교] (정보관리 136회) +
+*백지 복습*　https://y30n9ju1v.github.io/itpe/docs/anchor-notes/01_infostrategy/#01_InfoStrategy_it-audit-pmo[앵커노트 08 · IT 감리 및 PMO] · https://y30n9ju1v.github.io/itpe/docs/subnotes/01_infostrategy/it-audit-pmo/[서브노트]
 ****

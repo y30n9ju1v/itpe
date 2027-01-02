@@ -1,7 +1,7 @@
 = 1개의 공공 IT 서비스 개발기로 꿰는 소프트웨어 공학
 :subtitle: 개발자 언어로 번역해 요구사항·설계·비용·테스트·품질·DevOps·AI 코드·안전까지 한 번에 이해하는 기술사 해설서
 :author: ITPE Notes
-:revdate: 2027-01-01
+:revdate: 2027-01-02
 :lang: ko
 :doctype: book
 :toc: macro

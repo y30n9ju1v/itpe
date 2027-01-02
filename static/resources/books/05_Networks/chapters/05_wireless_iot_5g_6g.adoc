@@ -352,3 +352,14 @@ image::fig_book5_05_8.png[차세대 저지연 서비스에서 측정할 구간,w
 2. **5G 특화망과 SBA·Open RAN(독·하·위·공 / A·S·U·N / 알·디·씨·릭)**: 이음 5G(``4.7GHz/28GHz``)는 ``RAN·5GC·UE·MEC·슬라이스·OAM`` 6대 대상을 다층 방어하며, ``SBA``(``AMF·SMF·UPF·NRF``, ``mTLS+OAuth 2.0``)와 ``분산 UPF+MEC``로 사용자 트래픽의 이동 경로를 줄이고 ``O-RAN``(``7.2x``, ``E2/O1/A1``, ``RIC``)으로 벤더 종속을 깹니다.
 3. **AI-Native 6G와 촉각 인터넷**에서는 **무선 지연**, **서비스 왕복 지연**, **마감 내 전달 성공률**을 구분하고 IMT-2030의 시나리오별 목표를 설명합니다.
 ****
+
+[.practice]
+.종합 연습 05–05 · 무선 접속
+****
+*문제*　청사에 새 AP를 설치했는데 구형 단말만 느리다. 추가 구매 전에 확인할 것은?
+
+*채점 기준*　단말 지원 대역·채널 폭과 실제 협상 속도를 대조한다. 동일 위치에서 재전송률과 채널 점유율을 비교하고 유선 상향 링크 병목도 분리한다.
+
+*관련 기출*　https://y30n9ju1v.github.io/itpe/docs/past-exams/05_networks/02_networkdesign/wifi-7/[Wi-Fi 7 (IEEE 802.11be)] (정보관리 139회 · 컴시응 134회) +
+*백지 복습*　https://y30n9ju1v.github.io/itpe/docs/anchor-notes/05_networks/#05_Networks_wifi7-standard[앵커노트 24 · WiFi 7 및 차세대 무선 표준] · https://y30n9ju1v.github.io/itpe/docs/subnotes/05_networks/wifi7-standard/[서브노트]
+****

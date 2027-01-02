@@ -1,7 +1,7 @@
 = 1개의 공공 IT 서비스 보안 체계로 꿰는 정보보안
 :subtitle: 개발자 언어로 번역해 암호·인증·공격방어·제로트러스트·N2SF·AI 보안·포렌식·ISMS-P까지 한 번에 이해하는 기술사 해설서
 :author: ITPE Notes
-:revdate: 2027-01-01
+:revdate: 2027-01-02
 :lang: ko
 :doctype: book
 :toc: macro

@@ -1,7 +1,7 @@
 = 1개의 차세대 공공 AI 플랫폼으로 꿰는 최신 기술
 :subtitle: 개발자 언어로 번역해 Transformer·RAG·Agentic AI·피지컬 AI·클라우드·양자·AI 법제까지 한 번에 이해하는 기술사 해설서
 :author: ITPE Notes
-:revdate: 2027-01-01
+:revdate: 2027-01-02
 :lang: ko
 :doctype: book
 :toc: macro

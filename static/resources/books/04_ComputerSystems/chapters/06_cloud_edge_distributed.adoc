@@ -345,3 +345,14 @@ CBDC를 실제 국가 결제망에 도입할 때는 금융 안정과 개인정�
 * **안정·보안 대책**: **한·무·선**(보유한도·무이자·선택적 공개)으로 뱅크런을 막고, 오프라인 결제에서는 단말의 보안 영역, 거래 한도, 재연결 후 정산을 조합해 이중지불 위험을 줄입니다.
 * **프라이버시 기술**: ``ZKP``(영지식증명)와 동형암호(``PET``)를 결합해 결제 내역 보호와 ``AML``/``CFT`` 추적성을 양립시킵니다.
 ***
+
+[.practice]
+.종합 연습 04–06 · 쿠버네티스
+****
+*문제*　컨테이너는 실행 중이나 초기 데이터 적재에 90초가 걸린다. 요청 유입과 재시작을 어떻게 제어할까?
+
+*채점 기준*　시작 탐침으로 초기화 시간을 확보한다. 준비 탐침을 통과한 인스턴스에만 전달하고 생존 탐침은 복구 불가능한 정지 상태를 구별한다.
+
+*관련 기출*　https://y30n9ju1v.github.io/itpe/docs/past-exams/04_computersystems/04_os_virtualization/kubernetes/[쿠버네티스 (Kubernetes)] (정보관리 137회) +
+*백지 복습*　https://y30n9ju1v.github.io/itpe/docs/anchor-notes/04_computersystems/#04_ComputerSystems_k8s-virtualization[앵커노트 38 · 컨테이너 가상화 및 쿠버네티스] · https://y30n9ju1v.github.io/itpe/docs/subnotes/04_computersystems/k8s-virtualization/[서브노트]
+****

@@ -201,3 +201,14 @@ image::fig_coso_iso31000_integration.jpg[COSO 5요소와 ISO 31000 결합 모델
 * 구성도 (네모 3개): ``[통제환경·위험평가] → [통제활동·정보소통] → [모니터링·개선]``
 * 키워드 (3개): ``통·위·통·정·모`` · ``COSO ERM`` · ``SOX법``
 ****
+
+[.practice]
+.종합 연습 01–01 · 투자 심의
+****
+*문제*　발급 화면 개편 후 방문 건수가 늘었다. 사업 성공을 판단할 지표와 책임자를 정하라.
+
+*채점 기준*　방문 증가는 재시도 때문일 수 있다. 민원 부서장이 신청 시작 대비 완료율과 건당 처리비를 개편 전후 같은 기간으로 비교한다.
+
+*관련 기출*　https://y30n9ju1v.github.io/itpe/docs/past-exams/01_infostrategy/01_infostrategy_planning/it-governance/[IT 거버넌스 (IT Governance)] (정보관리 134회) +
+*백지 복습*　https://y30n9ju1v.github.io/itpe/docs/anchor-notes/01_infostrategy/#01_InfoStrategy_it-governance-cobit[앵커노트 25 · IT 거버넌스 및 COBIT] · https://y30n9ju1v.github.io/itpe/docs/subnotes/01_infostrategy/it-governance-cobit/[서브노트]
+****

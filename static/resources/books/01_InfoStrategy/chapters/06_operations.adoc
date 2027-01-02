@@ -106,8 +106,7 @@ image::fig_itil4_svs_incident_to_problem.jpg[ITIL 4 서비스 운영 흐름: 인
 
 이 혼란을 막는 구조가 바로 **SLA · OLA · UC** 3층 계약 체계입니다.
 
-[source,text]
-* **SLA**(Service Level Agreement): 발주기관과 수행사 사이의 **대외 계약**입니다. 가용률, 응답시간, 장애조치시간, 위반 시 위약금(Service Credit)을 명시하며 **법적 구속력**이 있습니다.
+* **SLA**(Service Level Agreement): 발주기관과 수행사 사이의 **대외 계약**입니다. 가용률, 응답시간, 장애조치시간, 미달 시 조치와 서비스 이용료 차감(Service Credit) 조건을 정합니다. 계약에 편입된 범위와 구제 조항을 확인합니다.
 * **OLA**(Operational Level Agreement): 수행사 내부의 개발팀·운영팀·네트워크팀 등이 SLA를 지키기 위해 맺는 **대내 협약**입니다. 법적 구속력은 없지만, SLA 목표(예: 99.9%)를 각 팀으로 역산 배분해 내부 병목을 없앱니다.
 * **UC**(Underpinning Contract): 수행사가 외부 CSP, 통신 회선사, 상용 솔루션 벤더와 맺는 **기반 계약**입니다. 상위 SLA를 지킬 수 있도록 공급사별 지원 시간과 복구 책임을 맞춥니다. 예를 들어 인증 공급사의 복구 약속이 4시간인데 우회수단 없이 인증에 의존한다면, 수행사가 1시간 안에 발급 서비스를 복구하겠다고 보장하기 어렵습니다.
 
@@ -173,4 +172,15 @@ image::fig_sla_ola_uc_public_grading.jpg[SLA·OLA·UC 계약 계층과 공공 �
 1. **ITIL V4**의 핵심 구조(**SVS**, **SVC** 6활동 ``P·I·E·D·O·D``, 4대 차원, 34개 프랙티스)와 **ISO/IEC 20000-1**·**SRE**(SLI/SLO/Error Budget)의 역할 분담을 한 문장으로 말할 수 있는가?
 2. **인시던트 관리**(신속 복구)와 **문제 관리**(RCA·KEDB)의 차이, 그리고 **파·카·포** 3단계의 포함 관계를 그릴 수 있는가?
 3. **SLA·OLA·UC**의 대상과 책임을 구분하고, 공공 정보시스템의 일상 운영 SLA와 **A1~A4** 재해복구 목표가 무엇을 재는지 설명할 수 있는가?
+****
+
+[.practice]
+.종합 연습 01–06 · SLA·OLA·UC
+****
+*문제*　외부 인증 복구 약속이 4시간인데 발급은 1시간 내 복구해야 한다. 무엇을 조정할까?
+
+*채점 기준*　인증이 필수라면 공급사 계약을 단축하거나 승인된 대체 인증 경로를 둔다. 탐지·전환·검증 시간까지 내부 협약에 배분하고 전환 훈련으로 검증한다.
+
+*관련 기출*　https://y30n9ju1v.github.io/itpe/docs/past-exams/01_infostrategy/01_infostrategy_planning/public-sla/[공공 SLA와 정보시스템 등급제 (전자정부법 개정)] (정보관리 139회) +
+*백지 복습*　https://y30n9ju1v.github.io/itpe/docs/anchor-notes/01_infostrategy/#01_InfoStrategy_public-sla-system-grading[앵커노트 44 · 공공 SLA와 정보시스템 등급제] · https://y30n9ju1v.github.io/itpe/docs/subnotes/01_infostrategy/public-sla-system-grading/[서브노트]
 ****

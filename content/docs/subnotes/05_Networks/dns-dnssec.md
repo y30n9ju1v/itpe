@@ -7,24 +7,25 @@ past_exam_refs: ["PECS 137회 (dns-security)"]
 core_topic_refs: ["nw/topic12-1"]
 source_status: "기출+핵토 통합"
 priority: "B"
-verified_at: "2026-12-13"
+verified_at: "2027-01-02"
 weight: 2
 ---
 
 # [B] DNS 및 DNSSEC 보안 서브노트
 
 > **두음 머리에 박기 🧠**
-> - **키·알·디·엔** (DNSSEC 핵심 리소스 레코드 4종: 공개키 레코드 **D**NS**K**EY, 전자서명 레코드 **R**RSIG, 상위 위임 해시 레코드 **D**S, 도메인 부재 증명 레코드 **N**SEC / NSEC3)
-> - **포·섹·크** (DNS 보안 위협 및 솔루션: 캐시 오염 DNS Cache **Po**isoning, 무결성 강화 DNS**SEC**, 쿼리 암호화 **C**ryptography (DoH/DoT))
+> - **DS·DNSKEY·RRSIG** — 하위 키 연결·공개키·레코드 집합 서명
 
 ---
 
 | 항목 | 내용 |
 | :--- | :--- |
-| **토픽명** | **Domain Name System (DNS) 및 보안 확장 표준인 DNSSEC** |
-| **정의** | 도메인 이름을 IP 주소로 매핑하는 **DNS**와, 캐시 포이즈닝(스푸핑) 공격을 방어하기 위해 공개키 전자서명을 도입해 응답 데이터의 무결성과 출처를 검증하는 보안 표준 **DNSSEC**이다. |
-| **키워드** | Recursive/Iterative Query, Cache Poisoning, RRSIG/DNSKEY/DS/NSEC, DoH(HTTPS) / DoT(TLS) |
-| **개념도** | **[ DNSSEC 신뢰 체인 (Chain of Trust) 검증 매커니즘 ]**<br>`[ 루트 존 (Root) ]` ────────── 위임 검증 ──────────➔ `[ .KR 존 (TLD) ]` (상위 존에 하위 키 해시 DS 등록)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`│`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`│`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`▼ 검증&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▼ 검증`<br>`[ Root DNSKEY ]` ── 서명 검증 ➔ `[ Root RRSIG ]` &nbsp;&nbsp;&nbsp;&nbsp;`[ TLD DNSKEY ]` ── 서명 검증 ➔ `[ TLD RRSIG ]`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`└─────────────────────── [ 상향식 전자서명 정합성 검증 성공 ] ───────────────────────┘` |
-| **구성요소** | 1. **DNS 쿼리 방식**: Recursive(로컬서버 대행질의 후 최종반환), Iterative(로컬서버 계층별 직접 순차질의)<br>2. **RRSIG**: RRset(리소스레코드셋) 대응 암호학적 디지털서명 수록 레코드<br>3. **DNSKEY**: RRSIG 서명 복호화·위변조 판정용 네임서버 비대칭 공개키 레코드<br>4. **DS(Delegation Signer)**: 하위존 DNSKEY 해시값 → 상위 부모존 배치 → 신뢰체인(Chain) 연결<br>5. **NSEC3**: 도메인 부재증명 시 이름 해시처리 → 해커의 도메인 사전수집 차단 |
-| **비교** | **일반 DNS**<br>- 보안성: 전무 (UDP 53 평문전송, 세션ID 탈취 시 캐시오염 노출)<br>- 데이터크기: 작음 (대부분 512Byte 이하, 단편화 없음)<br><br>**보안 DNS (DNSSEC)**<br>- 보안성: 출처인증·데이터무결성 검증(암호화 서명 확인, 질의 자체의 기밀성은 미제공)<br>- 데이터크기: 큼 (키/서명 포함 512Byte 초과 → EDNS0·TCP 53 전환 필요) |
-| **차별화** | **DNSSEC 한계 극복 위한 DoH/DoT 암호화 및 디도스 방어 연계**<br>1. **[표준·공식 권고] DoH/DoT 융합**: DNSSEC은 위변조방지(무결성)만 제공, 질의암호화 미제공 → HTTPS 이용 **DoH**, TLS 853포트 **DoT** 결합으로 질의 기밀성 보완<br>2. **[일반적 실무 패턴] DNS 증폭 DDoS 방어**: DNSSEC 적용 시 패킷크기 수배 증가 → 반사판(Reflector) 공격 악용 우려 → **RRL**(응답속도제한)로 동일IP 대량쿼리 속도조절<br>3. **[표준·공식 권고] EDNS0 활성화**: 대용량 서명레코드가 512Byte 제한으로 TCP 재시도 지연 발생 → UDP 한도 4096Byte로 확장, 전구간 활성화 |
+| **토픽명** | **DNS와 DNSSEC의 신뢰 사슬** |
+| **정의** | DNS는 도메인 이름에 해당하는 주소와 각종 자원 레코드를 조회하는 분산 이름 서비스다. DNSSEC은 신뢰 기준점에서 이어지는 서명 검증을 통해 DNS 데이터의 출처와 무결성을 확인한다. |
+| **키워드** | 재귀 질의, 권한 서버, 신뢰 기준점, DS, DNSKEY, RRSIG |
+| **개념도** | `[검증기의 신뢰 기준점] → [상위 DS와 하위 DNSKEY 연결] → [응답 레코드 집합의 서명 검증]` |
+| **구성요소** | 1. **DS** — 상위 존이 제공하는 하위 키의 다이제스트 등<br>2. **DNSKEY** — 서명 검증용 공개키<br>3. **RRSIG** — 레코드 집합에 대한 서명<br>4. **NSEC·NSEC3** — 레코드 부재 검증 |
+| **비교** | **DNSSEC** — 데이터 출처와 무결성 확인<br>**DoT·DoH** — 클라이언트와 해석기 사이 전송 보호 |
+| **차별화** | [답안 제언] DNSSEC 검증 실패와 서명되지 않은 응답 구분. 서명 만료·키 교체·검증기 시각 확인 |
+
+**근거 자료**　[RFC 4033](https://www.rfc-editor.org/rfc/rfc4033/)

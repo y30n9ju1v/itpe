@@ -150,13 +150,13 @@ image::fig_book4_07_3.png[칩렛·HBM을 하나의 패키지에 결합하는 구
 거대 AI 모델에서 GPU 연산 속도는 해마다 비약적으로 올라갔지만, CPU·GPU와 메모리 사이에서 데이터를 옮기는 속도가 이를 따라가지 못해 **메모리 벽(``Memory Wall``)**, 즉 폰 노이만 병목이 심화되었습니다. 예를 들어 작은 배치의 LLM 토큰 생성은 가중치·KV 캐시를 반복해서 읽어 메모리 대역폭이 병목이 되기 쉽습니다. 프롬프트 처리나 큰 배치에서는 행렬 연산이 병목이 될 수 있으므로 단계별로 측정합니다. 이를 극복하는 3대 차세대 기술이 두음 **에이치·씨·피**(**``HBM``**, **``CXL``**, **``PIM``**)입니다.
 
 * **``HBM``(High Bandwidth Memory)** — 물리 구현 **티·스·인**
-** ``TSV``(티)**: 4~12단 수직 적층된 DRAM 다이를 관통하는 수직 전극입니다.
-** 마이크로 범프(``Solder Bump``, 스)**: 적층 칩 사이를 촘촘히 연결하는 미세 접합 범프입니다.
-** 실리콘 인터포저(``Interposer``, 인)**: ``GPU``와 ``HBM`` 스택을 한 패키지 위에서 **1024 bit 와이드버스**로 직접 묶어 수백 GB/s~수 TB/s 대역폭을 공급하는 미세 배선판입니다.
+** **``TSV``(티)**: 4~12단 수직 적층된 DRAM 다이를 관통하는 수직 전극입니다.
+** **마이크로 범프(``Solder Bump``, 스)**: 적층 칩 사이를 촘촘히 연결하는 미세 접합 범프입니다.
+** **실리콘 인터포저(``Interposer``, 인)**: ``GPU``와 ``HBM`` 스택을 한 패키지 위에서 **1024 bit 와이드버스**로 직접 묶어 수백 GB/s~수 TB/s 대역폭을 공급하는 미세 배선판입니다.
 * **``CXL``(Compute Express Link)** — 서브 프로토콜 **아이·캐·멤**
-** ``CXL.io``(아이)**: ``PCIe 5.0/6.0`` 물리 계층 위에서 장치 검색·초기화·설정을 담당합니다.
-** ``CXL.cache``(캐)**: 지원하는 가속기가 호스트 메모리에 접근할 때 장치 캐시의 일관성을 유지합니다.
-** ``CXL.mem``(멤)**: 호스트가 장치에 붙은 메모리에 접근합니다. 여러 호스트에 풀의 용량을 할당하려면 스위칭과 관리 기능도 필요합니다. https://computeexpresslink.org/about-cxl/[CXL Consortium 프로토콜 설명]
+** **``CXL.io``(아이)**: ``PCIe 5.0/6.0`` 물리 계층 위에서 장치 검색·초기화·설정을 담당합니다.
+** **``CXL.cache``(캐)**: 지원하는 가속기가 호스트 메모리에 접근할 때 장치 캐시의 일관성을 유지합니다.
+** **``CXL.mem``(멤)**: 호스트가 장치에 붙은 메모리에 접근합니다. 여러 호스트에 풀의 용량을 할당하려면 스위칭과 관리 기능도 필요합니다. https://computeexpresslink.org/about-cxl/[CXL Consortium 프로토콜 설명]
 
 .HBM 적층과 CXL 메모리 풀링
 image::fig_book4_07_4.png[HBM 적층과 CXL 메모리 풀링,width=100%,align="center"]
@@ -337,3 +337,14 @@ image::fig_book4_07_7.png[영상 압축 방식과 프레임의 참조 관계,wid
 * **혼합 표준 진화**: ``H.264`` → ``HEVC``(50%↑) → ``AV1``(로열티 프리, ``HEVC`` 대비 20%↑) → ``VVC``(``HEVC`` 대비 50%↑) 순으로 발전합니다.
 * **실무 트레이드오프**: 표시 순서상 뒤쪽 프레임 참조는 압축에 도움이 될 수 있지만 재정렬 지연이 생깁니다. 저지연 목표에 맞춰 참조 구조를 선택합니다.
 ***
+
+[.practice]
+.종합 연습 04–07 · HBM·메모리 벽
+****
+*문제*　추론 한 단계에 12 GB를 읽는다. 유효 대역폭 600 GB/s일 때 전송 하한과 증설 방향은?
+
+*채점 기준*　12 ÷ 600 = 0.02초, 즉 20 ms다. 메모리 대기 비율을 확인하고 전송량 절감과 대역폭 확장을 연산기 증설과 비교한다.
+
+*관련 기출*　https://y30n9ju1v.github.io/itpe/docs/past-exams/04_computersystems/06_infraarchitecture/high-bandwidth-memory/[고대역 초고속 메모리 (HBM: High Bandwidth Memory)] (정보관리 134회 · 컴시응 137회,140회) +
+*백지 복습*　https://y30n9ju1v.github.io/itpe/docs/anchor-notes/04_computersystems/#04_ComputerSystems_hbm-cxl-pim[앵커노트 54 · 차세대 초고속 메모리 기술 HBM/CXL/PIM] · https://y30n9ju1v.github.io/itpe/docs/subnotes/04_computersystems/hbm-cxl-pim/[서브노트]
+****
