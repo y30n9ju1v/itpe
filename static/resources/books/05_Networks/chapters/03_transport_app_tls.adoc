@@ -335,7 +335,9 @@ image::fig_book5_03_7.png[대규모 방송과 양방향 상담의 데이터 전�
 [NOTE]
 ====
 **민원 발급 사례 (3장 종합 점검: 빠르고 안전한 공공 포털 서비스 공식)**
-시민이 누르는 버튼 한 번 뒤에는 (1) **DNSSEC+DoH/DoT**로 위변조 없는 IP를 찾고, (2) **CDN(Anycast)**에서 정적 리소스를 즉시 캐시 히트로 받으며, (3) **HTTP/3(QUIC) + TLS 1.3(1-RTT/0-RTT)**로 지연을 극한으로 줄이고, (4) **BBR·Window Scale**로 대용량 업로드를 버티며, (5) **API Gateway + REST(OWASP 대응)**로 백엔드를 보호하는 전 계층 협업 구조가 숨어 있습니다.
+시민이 포털을 열면 이름 해석과 연결 설정을 거쳐 서버 또는 CDN에서 응답을 받습니다. DNSSEC은 DNS 응답의 출처와 무결성을 검증하고, DoH·DoT는 적용 구간의 DNS 질의를 암호화합니다. 캐시 가능한 정적 자원은 CDN 캐시 적중 여부를 확인합니다. **HTTP/1.1·HTTP/2의 TCP 경로**에서는 TCP 연결과 TLS를 거치며 수신 윈도우가 병목이면 TCP Window Scale 협상을 확인합니다. **HTTP/3의 QUIC 경로**에서는 UDP 위 QUIC이 TLS 핸드셰이크를 통합하고 자체 흐름 제어를 사용합니다. 어느 경로에서도 민원 API의 처리시간과 성공 여부는 별도로 측정합니다. https://www.rfc-editor.org/rfc/rfc7323.html[RFC 7323 TCP Window Scale] · https://www.rfc-editor.org/rfc/rfc9114.html[RFC 9114 HTTP/3]
+
+같은 단말에서 HTTP/3와 HTTP/2를 비교할 때는 실제 협상 프로토콜, 신규 연결인지 재사용인지, DNS·TLS·서버 대기 측정 구간을 기록합니다. 다운로드가 빨라져도 서버 내부 발급 처리가 병목이면 4권 4.6절처럼 API에서 DB·스토리지까지 구간을 좁힙니다.
 ====
 
 .백지 3줄 착화 점검
