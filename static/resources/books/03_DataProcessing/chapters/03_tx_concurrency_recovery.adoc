@@ -215,6 +215,8 @@ image::fig_book3_03_4.png[ARIES의 분석·재실행·취소,width=100%,align="c
 * **Repeating History(역사 재현)**: Redo 단계에서 일단 크래시 직전의 정확한 상태까지 모두 재생해 놓아야, 이어지는 Undo 단계가 물리적 모순 없이 깔끔하게 역방향 롤백을 수행할 수 있습니다.
 * **CLR(Compensating Log Record)**: 만약 **복구(Undo)를 하다가 또 전원이 나가 버리면(Crash during Recovery)** 어떻게 될까요? ARIES는 Undo를 수행할 때마다 그 취소 작업 자체를 **CLR**이라는 로그로 남기고 ``undoNextLSN``으로 이미 되돌린 구간을 건너뛰게 합니다. 복구 중 다시 장애가 나면 Redo에서 CLR의 변경을 재현하고, Undo에서는 CLR의 ``undoNextLSN``을 따라 남은 작업을 이어갑니다. https://research.ibm.com/publications/aries-a-transaction-recovery-method-supporting-fine-granularity-locking-and-partial-rollbacks-using-write-ahead-logging[ARIES 원 논문]
 
+**커밋된 T1과 미완료 T2가 섞여 죽었을 때 ARIES 3단계 추적.** 수수료 결제를 마치고 커밋한 ``T1``과 발급 이력을 쓰다 중단된 ``T2``가 있는 상태에서 전원이 나갔다고 가정합니다. **Analysis**는 마지막 체크포인트부터 로그를 읽어 ``T1``은 커밋됨, ``T2``는 미완료(Active)로 분류하고 디스크에 덜 내려간 더티 페이지 목록을 복원합니다. **Redo**는 커밋 여부와 무관하게 ``T1``과 ``T2``의 누락 변경을 모두 재적용해 장애 직전 상태를 복원합니다. 이어 **Undo**가 미완료 ``T2``만 역순으로 취소하며 CLR을 기록하므로, 복구 도중 다시 전원이 나가도 같은 취소 작업을 중복하지 않습니다.
+
 TIP: **인프라 실무 팁 — WAL 디스크 물리 분리**
 데이터 파일의 랜덤 쓰기와 WAL 로그의 순차 쓰기가 같은 디스크에 몰리면 I/O 경합으로 성능이 무너집니다. WAL 로그를 별도의 고속 NVMe 스토리지에 물리적으로 분리하면 평소 쓰기 TPS가 높아질 뿐 아니라 장애 시 **RTO(복구 목표 시간)**도 크게 단축할 수 있습니다.
 
