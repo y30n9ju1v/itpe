@@ -8,6 +8,8 @@
 :toc-title: 목차
 :toclevels: 2
 :sectnums!:
+:imagesdir: figures
+:figure-caption: 그림
 :icons!:
 :table-caption: 표
 :source-highlighter: highlight.js

@@ -15,19 +15,8 @@
 
 **OLTP(On-Line Transaction Processing)**는 실시간 거래 데이터를 정확하고 빠르게 저장·수정·삭제하는 운영계 시스템입니다. 반면 **OLAP(On-Line Analytical Processing)**은 과거부터 축적된 대용량 데이터를 다양한 각도(차원)에서 집계·비교·추세 분석하는 분석계 시스템입니다.
 
-[source,text]
-----
-[운용 시스템: 민원 발급/결제]
-            |
-            v
-      [OLTP 운영 DB] --(야간/주기 ETL)--> [Staging] --> [DW / Data Mart]
-                                                             ^
-                                                             |
-                                                          [OLAP]
-                                                             ^
-                                                             |
-                                                   [분석 시스템: EIS/BI]
-----
+.운영계의 발급 데이터를 분석계로 옮기는 경로
+image::fig_book3_05_1.png[운영계의 발급 데이터를 분석계로 옮기는 경로,width=100%,align="center"]
 
 두 워크로드는 목적과 데이터 구조가 정반대이기 때문에 **같은 DB에서 함께 돌리지 않고 분리 운영**하는 것이 원칙입니다. 분리 운영의 3대 필요성은 두음 **서·성·관**으로 정리합니다.
 
@@ -82,23 +71,8 @@ OLAP의 다차원 분석 조작 4가지는 두음 **D·P·S·D**입니다.
 
 이를 극복하기 위해 기존 EDW와 하둡(Hadoop) 분산 저장소를 물리적 재배치 없이 논리적으로 통합해 조회하는 아키텍처가 **LDW(Logical Data Warehouse)**입니다.
 
-[source,text]
-----
-[원천 데이터: RDB(Sqoop/CDC) · 파일/로그(ETL)]
-                |
-                v
-   +-----------------------------------+
-   |   LDW 논리적 통합 계층             |
-   |  (Data Virtualization / 메타관리)  |
-   +--------+-----------------+--------+
-            |                 |
-            v                 v
-     [기존 EDW / ODS]   [Hadoop / NoSQL]
-     (정형·고성능 집계)  (비정형·대용량 병렬)
-            \                 /
-             v               v
-   [응용: 리포팅 · 다차원 분석 · 텍스트 마이닝]
-----
+.논리 데이터 웨어하우스(LDW)의 통합 조회
+image::fig_book3_05_2.png[논리 데이터 웨어하우스(LDW)의 통합 조회,width=100%,align="center"]
 
 LDW의 구성요소는 두음 **저·기·운**으로 묶어 기억하면 구조가 선명해집니다.
 
@@ -115,18 +89,8 @@ LDW는 오픈소스 하둡 기반 병렬처리로 **비용 절감·처리 속도
 * **Fact Table(사실 테이블)**: 발급 건수, 수수료 금액, 처리 소요시간처럼 **측정 가능한 수치(Measure)**와 각 차원 테이블을 가리키는 외래키(FK)가 모인 중심 테이블입니다. 행 수가 매우 많고 계속 쌓입니다.
 * **Dimension Table(차원 테이블)**: 시간(연/월/일), 지역(시도/시군구), 증명서 유형, 신청 채널처럼 사실을 **자르고 묶는 기준 속성**이 들어 있는 테이블입니다.
 
-[source,text]
-----
-[Star Schema: 비정규화 차원, 직접 연결]
-              [Dim_시간]
-                  |
-  [Dim_지역] -- [Fact_민원발급] -- [Dim_증명서유형]
-                  |
-              [Dim_채널]
-
-[Snowflake Schema: 차원 3NF 정규화, 다단계 연결]
-  [Dim_시도] <- [Dim_시군구] -- [Fact_민원발급] -- [Dim_서식] -> [Dim_분류]
-----
+.스타 스키마와 스노플레이크 스키마
+image::fig_book3_05_3.png[스타 스키마와 스노플레이크 스키마,width=100%,align="center"]
 
 .Star Schema vs Snowflake Schema 비교
 [cols="2,3,3",options="header"]
@@ -149,6 +113,12 @@ LDW는 오픈소스 하둡 기반 병렬처리로 **비용 절감·처리 속도
 | 조회 빈도와 응답 속도가 최우선인 일반 마트·BI에 적합합니다.
 | 차원 데이터 갱신이 잦고 저장 효율·정합성이 중요할 때 선택합니다.
 |===
+
+[NOTE]
+.직접 따라가기. 한 행이 세는 대상을 먼저 정하기
+====
+팩트 테이블의 **그레인(grain)**은 한 행이 무엇을 나타내는지 정한 기준입니다. ‘발급 완료 한 건’을 그레인으로 삼으면, 같은 신청에 시도 로그가 두 줄 있어도 성공 발급이 한 건이면 팩트는 한 줄입니다. 이 팩트를 시도 로그와 그대로 조인해 ``COUNT(*)`` 하면 한 건을 두 건으로 셉니다. 운영 지표를 만들 때는 발급 팩트에서 바로 집계하거나, 로그를 발급 단위로 먼저 모은 후 조인합니다. 실패를 포함한 처리 시도를 분석하려면 시도 한 건을 그레인으로 하는 팩트를 따로 둡니다.
+====
 
 ==== 차원 이력 관리: SCD(Slowly Changing Dimension)
 
@@ -185,16 +155,8 @@ LDW는 오픈소스 하둡 기반 병렬처리로 **비용 절감·처리 속도
 
 배치 처리의 정확성과 스트림 처리의 실시간성을 어떻게 결합하느냐에 따라 빅데이터 아키텍처는 **람다(Lambda)**와 **카파(Kappa)** 두 갈래로 나뉩니다.
 
-[source,text]
-----
-[Lambda 아키텍처: 배치 + 스트림 이중 경로]
-  [신규 데이터] --+--> [배치 레이어: All Data -> 배치뷰] ----+
-                  |                                           |--> [서빙 레이어 병합] -> 쿼리
-                  +--> [스피드 레이어: 증분 -> 실시간뷰] ----+
-
-[Kappa 아키텍처: 스트림 단일 경로]
-  [신규 데이터] --> [Kafka 등 이벤트 로그] --> [스피드 레이어(Only Stream)] --> [서빙 레이어] -> 쿼리
-----
+.람다와 카파의 데이터 처리 경로
+image::fig_book3_05_4.png[람다와 카파의 데이터 처리 경로,width=100%,align="center"]
 
 .Lambda vs Kappa 아키텍처 비교
 [cols="2,3,3",options="header"]
@@ -231,18 +193,8 @@ HDFS에서 **NameNode**는 파일 경로·블록 위치 같은 메타데이터�
 
 실시간 데이터의 고속도로 역할을 맡는 분산 메시징(MOM) 플랫폼이 **Apache Kafka**입니다. **Producer**(메시지 생성) -> **Broker**(Topic별 파티션에 분산 저장) -> **Consumer**(구독·소비) 구조의 Pub/Sub 모델을 따릅니다.
 
-[source,text]
-----
-[Producer: 발급 이벤트] ---> [Kafka Cluster: Topic = cert.issued]
-                                |  Partition 0: [msg0][msg1][msg2]...
-                                |  Partition 1: [msg0][msg1][msg2]...
-                                |  Partition 2: [msg0][msg1][msg2]...
-                                v
-                       [Consumer Group]
-                         |-- Consumer A (실시간 통계 갱신)
-                         |-- Consumer B (알림 발송 트리거)
-                         +-- Consumer C (로그/DW 적재)
-----
+.Kafka 토픽을 독립적으로 읽는 소비자 그룹
+image::fig_book3_05_5.png[Kafka 토픽을 독립적으로 읽는 소비자 그룹,width=100%,align="center"]
 
 Kafka는 소비자가 파티션에 기록된 오프셋 순서대로 이벤트를 읽게 합니다. 발급 이벤트를 통계·알림·관제의 소비자 그룹이 각자의 속도로 읽을 수 있습니다. 예를 들어 통계 DB에 건수를 반영하고 오프셋을 커밋하기 전에 소비자가 중단되면 이벤트가 다시 전달될 수 있습니다. 이벤트 ID를 통계 DB에 기록하고 집계 변경과 같은 트랜잭션으로 처리하면 중복 집계를 막을 수 있습니다. Kafka의 트랜잭션은 Kafka 토픽 간 읽기·쓰기와 오프셋을 묶을 수 있으며, 외부 DB의 반영은 목적지와 별도로 조율합니다. https://kafka.apache.org/41/design/design/[Kafka 메시지 전달 의미론]
 
@@ -252,25 +204,8 @@ Kafka는 소비자가 파티션에 기록된 오프셋 순서대로 이벤트를
 
 분산 DB, API 서버, Kafka 브로커가 수십 대로 늘어나면 텍스트 로그 파일을 서버마다 SSH로 열어 보는 방식은 불가능해집니다. **ELK 스택(Elastic Stack)**은 대규모 로그와 비정형 데이터를 실시간 수집·정제·색인·시각화하는 오픈소스 관측성(Observability) 플랫폼입니다. 전체 흐름은 두음 **비·로·엘·키**(Beats -> Logstash -> Elasticsearch -> Kibana)입니다.
 
-[source,text]
-----
-[웹/API/DB 서버 로그]
-        |
-        v
-   [Beats (Filebeat / Metricbeat): 경량 수집]
-        |
-        v
-   [Kafka: 트래픽 폭증 시 버퍼링 · 소비 지연 흡수]  <-- 대규모 권장
-        |
-        v
-   [Logstash: Input -> Filter(Grok 파싱) -> Output]
-        |
-        v
-   [Elasticsearch: 역색인(Inverted Index) · 샤드 · 레플리카]
-        |
-        v
-   [Kibana: 대시보드 시각화 · 이상 탐지 · 알림(Alerting)]
-----
+.ELK의 로그 수집·검색·시각화
+image::fig_book3_05_6.png[ELK의 로그 수집·검색·시각화,width=100%,align="center"]
 
 ==== Elasticsearch 핵심 구조(역·샤·레)와 RDBMS LIKE 검색의 차이
 
