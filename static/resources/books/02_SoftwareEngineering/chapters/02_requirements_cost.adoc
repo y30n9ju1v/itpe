@@ -157,18 +157,8 @@ image::fig_book2_requirements_pipeline.jpg[요구사항 공학 4단계와 비용
 * **서·스·네** (규모산정 3대 대상): **서**버(Web·WAS·DB), **스**토리지(데이터·백업), **네**트워크(스위치·방화벽)
 ====
 
-----
-[업무 요구: 일 최대 거래 · PER-003 동시 1,000명]
-                     |
-                     v
-[목표 TPS 산정 (x 피크 배율) · Little의 법칙 L = lambda x W]
-                     |
-                     v
-[CPU(tpmC/코어) · Memory(GB) · Storage(TB/IOPS) · Network(Mbps) 산출]
-                     |
-                     v
-[여유율(20~30%) · 이중화(N+1 · Active-Active · DR) 반영]
-----
+.업무 부하에서 목표 처리율과 인프라 배치 규모를 도출하는 순서
+image::fig_book2_capacity_planning.png[업무 부하에서 목표 처리율과 인프라 배치 규모를 도출하는 순서,width=100%,align="center"]
 
 핵심 공식 네 가지를 한자리에 모아 두었습니다.
 

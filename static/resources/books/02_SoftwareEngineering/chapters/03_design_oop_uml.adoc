@@ -15,20 +15,8 @@
 
 정보은닉을 잘 지키면 다섯 가지 장점(**변·결·재·보·테**)을 동시에 얻습니다. 내부 코드를 바꿔도 외부에 파급되지 않는 **변경 용이성**, 모듈 사이가 느슨해지는 **결합도 감소**, 인터페이스만 맞으면 다른 곳에 붙일 수 있는 **재사용성**, 민감 상태를 직접 건드리지 못하게 막는 **보안성**, 가짜(Mock) 구현체로 교체하기 쉬운 **테스트 용이성**입니다.
 
-----
-[복잡한 민원 발급 문제]
-   │
-   ▼ 1. 추상화 (핵심 본질 추출)
-   ▼ 2. 정보은닉 (내부 구현 은폐, public 인터페이스만 공개)
-   ▼ 3. 단계적 분해 (상위 → 하위 점진 분할)
-   ▼ 4. 모듈화 (독립 SW 단위 구성: 응집도↑, 결합도↓)
-
-[ 외부 호출자 ] ── 공개 인터페이스(public)로만 접근 ──▶ [ CertificateRepository ]
-                                                               │
-                                                               ▼ (내부 은닉)
-                                               [ 변경 가능성 높은 구현(private) ]
-                                               (MySQL SQL / Redis 캐시 / NoSQL)
-----
+.설계의 네 원리와 CertificateRepository의 정보은닉
+image::fig_book2_design_information_hiding.png[설계의 네 원리와 CertificateRepository의 정보은닉,width=100%,align="center"]
 
 면접이나 시험에서 가장 자주 헷갈리는 개념이 **캡슐화**와 **정보은닉**입니다. 두 개념의 차이는 다음 표로 명확히 구분할 수 있습니다.
 
@@ -133,18 +121,25 @@ DI는 고수준 모듈이 사용할 구현체를 외부(예: Spring IoC 컨테�
 4. **다중상속 복잡성**: 여러 부모를 동시에 상속할 때 다이아몬드 문제 같은 충돌이 발생합니다.
 5. **불필요 기능 상속**: 자식에게 맞지 않는 부모 메서드까지 물려받아 LSP 위반 위험이 커집니다.
 
-----
-[ 상속 (지양: White-box 재사용) ]
-class PdfResidentCertificate extends BasePdfGenerator
-  └─ 부모 내부 구현 노출, 컴파일 시점 고정, 강결합
+.증명서 발급에서 클래스 상속과 인터페이스 조합 비교
+image::fig_book2_inheritance_composition.png[증명서 발급에서 클래스 상속과 인터페이스 조합 비교,width=100%,align="center"]
 
-[ 조합 + 위임 (권장: Black-box 재사용) ]
-class CertificateIssuer {
-    private final DocumentRenderer renderer;   // has-a 관계
-    private final DigitalSigner signer;        // 인터페이스 위임
-}
-  └─ 런타임 구현체 교체 가능, 필요한 기능만 위임, 테스트 용이
+[source,java]
 ----
+class PdfResidentCertificate extends BasePdfGenerator {
+}
+
+class CertificateIssuer {
+    private final DocumentRenderer renderer;
+    private final DigitalSigner signer;
+
+    CertificateIssuer(DocumentRenderer renderer, DigitalSigner signer) {
+        this.renderer = renderer;
+        this.signer = signer;
+    }
+}
+----
+
 
 두 방식의 차이를 한눈에 비교하면 다음과 같습니다.
 
@@ -245,12 +240,8 @@ image::fig_book2_uml_usecase_sequence_state.jpg[UML 핵심 행위 다이어그�
 
 기출문제(PEIM 136회)에서 특히 집중 조명된 **Proxy 패턴**은 실제 객체(Real Subject)와 **동일한 인터페이스**를 구현한 대리자(Proxy)를 앞에 세워 접근을 제어하는 패턴입니다.
 
-----
-[ 클라이언트 ] ──▶ [ Proxy (대리자) ] ──── (권한 체크 / 로깅 / 캐싱 / @Transactional)
-                          │
-                          ▼ 접근 제어·위임
-                   [ Real Subject (실제 발급 서비스) ]
-----
+.클라이언트 호출을 프록시가 검사하고 실제 발급 서비스에 위임
+image::fig_book2_proxy_delegation.png[클라이언트 호출을 프록시가 검사하고 실제 발급 서비스에 위임,width=100%,align="center"]
 
 프록시는 목적에 따라 4가지 유형으로 나뉩니다.
 
